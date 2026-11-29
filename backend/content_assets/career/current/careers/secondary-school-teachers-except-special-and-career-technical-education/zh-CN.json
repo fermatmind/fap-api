@@ -1433,6 +1433,30 @@
       "item:secondary-school-teachers-except-special-and-career-technical-education.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:secondary-school-teachers-except-special-and-career-technical-education.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22767,6 +22791,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "高中学科教师按「课程标准」设计课堂、作业和评价，维护学生支持、「家校沟通」与班级教学责任。"
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "初中义务教育及高中课程要求不同，班主任、学科教学、教研和课后安排按学校及地区安排。"
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用课程标准、教材、「课时计划」及教案做单元目标。根据「学业质量」要求安排教学和随堂诊断。"
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用「形成性评价」、评分量规、「作业反馈」及错题归因判断理解，借助 LMS 或校内平台，但不公开学生排名或隐私。"
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "和备课组组织「集体备课」、同课异构、「学情记录」和家校沟通。关照学生差异及评价完整，按学校流程升级。"
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交课时、作业、诊断与反馈。"
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32368,7 +32488,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交课时、作业、诊断与反馈。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32383,7 +32513,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32398,7 +32538,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33071,7 +33221,17 @@
           }
         ]
       },
-      "definition_block": "高中学科教师按「课程标准」设计课堂、作业和评价，维护学生支持、「家校沟通」与班级教学责任。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "secondary-school-teachers-except-special-and-career-technical-education.sources.faq.1",
@@ -34122,9 +34282,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用课程标准、教材、「课时计划」及教案做单元目标。根据「学业质量」要求安排教学和随堂诊断。",
-        "用「形成性评价」、评分量规、「作业反馈」及错题归因判断理解，借助 LMS 或校内平台，但不公开学生排名或隐私。",
-        "和备课组组织「集体备课」、同课异构、「学情记录」和家校沟通。关照学生差异及评价完整，按学校流程升级。"
+        {
+          "$join": [
+            {
+              "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34496,7 +34686,17 @@
           }
         ]
       },
-      "work_context_block": "初中义务教育及高中课程要求不同，班主任、学科教学、教研和课后安排按学校及地区安排。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34976,7 +35176,7 @@
       "text": "高中教师每天忙什么？备课、评价和班级责任"
     }
   },
-  "source_content_sha256": "554d822724481262decf6742ab36aca7e1dfd1420c9a11b2063723abe5df720f",
+  "source_content_sha256": "6b5ad9bc712bb49e35cc30eb7797684cff84c3c6c5dd465a950c54d6b0142624",
   "subject": {
     "canonical_slug": "secondary-school-teachers-except-special-and-career-technical-education",
     "name": "高中教师",

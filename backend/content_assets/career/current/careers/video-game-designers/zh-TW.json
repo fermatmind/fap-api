@@ -38,6 +38,33 @@
       "item:video-game-designers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:video-game-designers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:video-game-designers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:video-game-designers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:video-game-designers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:video-game-designers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:video-game-designers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:video-game-designers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:video-game-designers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:video-game-designers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:video-game-designers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -9196,11 +9223,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "遊戲設計師把玩法寫成規則、關卡和數值，透過 GDD、白盒及試玩驗證玩家能否理解核心循環，再和製作團隊修到可交付。"
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "自研團隊從原型和試玩看設計；代理或營運團隊常要配合檔期和內容發布；受託專案有清楚的交件及授權條件。"
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 GDD 定義核心循環、教學流程、通關和失敗。以 Unity 或 Unreal 做關卡白盒，邀非作者試玩。"
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用試算表做經濟系統、經驗值和獎勵的數值平衡表。用留存、漏斗及事件紀錄比較設計改動後的行為。"
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "把玩法、數值與劇情交接給工程、美術和 QA。約定版號、著作權來源、分級檢視和回歸範圍。"
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "遊戲設計師把玩法寫成規則、關卡和數值，透過 GDD、白盒及試玩驗證玩家能否理解核心循環，再和製作團隊修到可交付。"
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用 Unity 或 Unreal 做一段五分鐘原型，附設計目的、關卡白盒及兩輪試玩紀錄。面談說得出捨棄哪個方案及為何。"
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "遊戲企劃少有獨立統計列。談聘書時先對保障月數、專案獎金和分紅條件，再問是維護現有內容或有新玩法決策權。"
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10135,7 +10271,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "遊戲設計師把玩法寫成規則、關卡和數值，透過 GDD、白盒及試玩驗證玩家能否理解核心循環，再和製作團隊修到可交付。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "video-game-designers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10150,7 +10296,17 @@
             }
           },
           {
-            "answer": "用 Unity 或 Unreal 做一段五分鐘原型，附設計目的、關卡白盒及兩輪試玩紀錄。面談說得出捨棄哪個方案及為何。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "video-game-designers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10165,7 +10321,17 @@
             }
           },
           {
-            "answer": "遊戲企劃少有獨立統計列。談聘書時先對保障月數、專案獎金和分紅條件，再問是維護現有內容或有新玩法決策權。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "video-game-designers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10494,7 +10660,17 @@
           }
         ]
       },
-      "definition_block": "遊戲設計師把玩法寫成規則、關卡和數值，透過 GDD、白盒及試玩驗證玩家能否理解核心循環，再和製作團隊修到可交付。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "video-game-designers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "video-game-designers.sources.faq.1",
@@ -10622,7 +10798,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "video-game-designers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10856,9 +11042,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 GDD 定義核心循環、教學流程、通關和失敗。以 Unity 或 Unreal 做關卡白盒，邀非作者試玩。",
-        "用試算表做經濟系統、經驗值和獎勵的數值平衡表。用留存、漏斗及事件紀錄比較設計改動後的行為。",
-        "把玩法、數值與劇情交接給工程、美術和 QA。約定版號、著作權來源、分級檢視和回歸範圍。"
+        {
+          "$join": [
+            {
+              "$item": "video-game-designers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "video-game-designers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "video-game-designers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你願意把想法做成白盒、讓別人試玩，並用明確條件判斷到底要改哪一步。",
@@ -10892,7 +11108,17 @@
           }
         ]
       },
-      "work_context_block": "自研團隊從原型和試玩看設計；代理或營運團隊常要配合檔期和內容發布；受託專案有清楚的交件及授權條件。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "video-game-designers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11139,7 +11365,7 @@
       "text": "做遊戲企劃要會寫程式嗎？數值、關卡與薪資"
     }
   },
-  "source_content_sha256": "9e1aec6944873aaebe58db9cca4cc48772732dbd1ce4dc39aab02ada01d80a5e",
+  "source_content_sha256": "a5aebedc0df39cd446f3eb1f52d7e8f998ab05d95d604cd0a986293c1838a9ea",
   "subject": {
     "canonical_slug": "video-game-designers",
     "name": "遊戲設計師",

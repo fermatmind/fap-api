@@ -188,6 +188,30 @@
       "item:management-analysts.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
+      "item:management-analysts.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:management-analysts.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:management-analysts.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:management-analysts.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:management-analysts.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:management-analysts.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:management-analysts.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:management-analysts.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:management-analysts.profile.work-context-block.5": {
         "status": "pending_mapping"
       },
@@ -7443,6 +7467,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "管理分析师用访谈、数据和流程记录找运作瓶颈，提出能量化验收的改进；「流程所有者」负责上线与按月跟踪。"
+            ]
+          },
+          "id": "management-analysts.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "外部咨询更常在客户现场做诊断交付；内部改善可跟流程跑得更久；独立接单碰到授权材料和验收边界。"
+            ]
+          },
+          "id": "management-analysts.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "梳理 SIPOC、BPMN 和「流程图」，记录请求来源、SLA 与流程所有者，画当前路径和例外。"
+            ]
+          },
+          "id": "management-analysts.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用「流程挖掘」、SQL、Power BI 或 Excel 看时间戳、排队、返工和异常值，访谈确认同一批次的交接口径。"
+            ]
+          },
+          "id": "management-analysts.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "交现状图、试点工单、RACI 责任矩阵和「效益台账」。用已写阈值验证真实改善，跨时段、样本规模和缺项单列。"
+            ]
+          },
+          "id": "management-analysts.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交访谈提纲、诊断报告和试点方案。"
+            ]
+          },
+          "id": "management-analysts.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "management-analysts.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "management-analysts.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -9518,7 +9638,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交访谈提纲、诊断报告和试点方案。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "management-analysts.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -9533,7 +9663,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "management-analysts.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -9548,7 +9688,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "management-analysts.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -10030,7 +10180,17 @@
           }
         ]
       },
-      "definition_block": "管理分析师用访谈、数据和流程记录找运作瓶颈，提出能量化验收的改进；「流程所有者」负责上线与按月跟踪。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "management-analysts.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "management-analysts.sources.faq.1",
@@ -10633,9 +10793,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "梳理 SIPOC、BPMN 和「流程图」，记录请求来源、SLA 与流程所有者，画当前路径和例外。",
-        "用「流程挖掘」、SQL、Power BI 或 Excel 看时间戳、排队、返工和异常值，访谈确认同一批次的交接口径。",
-        "交现状图、试点工单、RACI 责任矩阵和「效益台账」。用已写阈值验证真实改善，跨时段、样本规模和缺项单列。"
+        {
+          "$join": [
+            {
+              "$item": "management-analysts.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "management-analysts.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "management-analysts.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "活动偏好只能帮助设计试验，不能判断资格或表现。",
@@ -10681,7 +10871,17 @@
           }
         ]
       },
-      "work_context_block": "外部咨询更常在客户现场做诊断交付；内部改善可跟流程跑得更久；独立接单碰到授权材料和验收边界。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "management-analysts.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10913,7 +11113,7 @@
       "text": "管理咨询和内部运营怎么选？先看流程诊断做什么"
     }
   },
-  "source_content_sha256": "59e2b6bcda8e92b101087b306debe3980bf533f149263e8be777ff824870d9b9",
+  "source_content_sha256": "e440eb22515a399bf9cda3113a7f6ebed89f2917025af459b1c3455bf1b6d9cd",
   "subject": {
     "canonical_slug": "management-analysts",
     "name": "管理分析师",

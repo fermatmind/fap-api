@@ -38,6 +38,33 @@
       "item:investment-fund-managers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:investment-fund-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:investment-fund-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:investment-fund-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:investment-fund-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:investment-fund-managers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:investment-fund-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:investment-fund-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:investment-fund-managers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:investment-fund-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:investment-fund-managers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -7038,11 +7065,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "基金經理人按基金目標與投資限制管理組合、申贖及風險，交決策、部位、限制及績效歸因。"
+            ]
+          },
+          "id": "investment-fund-managers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "投資人資金流動會影響基金能走多遠。行情、交易、申贖與淨值要按同時間截點看。"
+            ]
+          },
+          "id": "investment-fund-managers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按投資目標、公開說明書和風控限額決定持倉，並用基金會計計算的每日淨值核組合。"
+            ]
+          },
+          "id": "investment-fund-managers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用申贖、現金與追蹤誤差找風險，核證券及市場資料時點。"
+            ]
+          },
+          "id": "investment-fund-managers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "把投資決策、交易、基金會計、保管銀行與合規報表對齊。"
+            ]
+          },
+          "id": "investment-fund-managers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "基金經理人按基金目標與投資限制管理組合、申贖及風險，交決策、部位、限制及績效歸因。"
+            ]
+          },
+          "id": "investment-fund-managers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用教材投資組合做風險與贖回算例，附公開說明書的限制分類、資料時點與投資委員會覆核。"
+            ]
+          },
+          "id": "investment-fund-managers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部資料可對照財務及投資規劃分析合併類。經理人薪資另看資產規模、績效與風險責任。"
+            ]
+          },
+          "id": "investment-fund-managers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "investment-fund-managers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -7997,7 +8133,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "基金經理人按基金目標與投資限制管理組合、申贖及風險，交決策、部位、限制及績效歸因。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "investment-fund-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -8012,7 +8158,17 @@
             }
           },
           {
-            "answer": "用教材投資組合做風險與贖回算例，附公開說明書的限制分類、資料時點與投資委員會覆核。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "investment-fund-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -8027,7 +8183,17 @@
             }
           },
           {
-            "answer": "勞動部資料可對照財務及投資規劃分析合併類。經理人薪資另看資產規模、績效與風險責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "investment-fund-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -8353,7 +8519,17 @@
           }
         ]
       },
-      "definition_block": "基金經理人按基金目標與投資限制管理組合、申贖及風險，交決策、部位、限制及績效歸因。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "investment-fund-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "investment-fund-managers.sources.faq.1",
@@ -8497,7 +8673,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "investment-fund-managers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -8731,9 +8917,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "按投資目標、公開說明書和風控限額決定持倉，並用基金會計計算的每日淨值核組合。",
-        "用申贖、現金與追蹤誤差找風險，核證券及市場資料時點。",
-        "把投資決策、交易、基金會計、保管銀行與合規報表對齊。"
+        {
+          "$join": [
+            {
+              "$item": "investment-fund-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "investment-fund-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "investment-fund-managers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "願意對投資假設、風險及資金提出可查紀錄，能接受審查和不同意見。",
@@ -8767,7 +8983,17 @@
           }
         ]
       },
-      "work_context_block": "投資人資金流動會影響基金能走多遠。行情、交易、申贖與淨值要按同時間截點看。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "investment-fund-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -9001,7 +9227,7 @@
       "text": "基金經理人怎麼管持倉？資格、限額和臺灣薪資"
     }
   },
-  "source_content_sha256": "df88b74a5a6adc0c3ef0483f98242c424ecc393dc88d797c58dd21d2cdab61e9",
+  "source_content_sha256": "ac4754ec8cd28d21a757ddd40371841e141c32d182c24fdd4702102ad4ba0a18",
   "subject": {
     "canonical_slug": "investment-fund-managers",
     "name": "投信基金經理人",

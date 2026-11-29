@@ -38,6 +38,33 @@
       "item:treasurers-and-controllers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:treasurers-and-controllers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:treasurers-and-controllers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -9250,11 +9277,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "控制主管守財務報表、關帳、會計政策和內控。資金主管守銀行資金、流動性、融資與支付。"
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "跨法人時會計數和資金數可能因期間或在途轉帳差異。付款前務必核可動用價值。"
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "控制主管對 ERP、總帳、分錄、法人合併和關帳核對。"
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "資金主管追現金預測、外匯、授信及銀行對帳，核付款權限。"
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用職務分離、許可矩陣、憑證和稽核軌跡紀錄例外。"
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "控制主管守財務報表、關帳、會計政策和內控。資金主管守銀行資金、流動性、融資與支付。"
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "作品附調節表、付款許可矩陣、資金預測及三方核對證據，再標示關帳、銀行及付款的實際授權。"
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部製造業中階主管可作相鄰對照。兩種主管需問治理、法人、授權和銀行關係。"
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10172,7 +10308,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "控制主管守財務報表、關帳、會計政策和內控。資金主管守銀行資金、流動性、融資與支付。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "treasurers-and-controllers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10187,7 +10333,17 @@
             }
           },
           {
-            "answer": "作品附調節表、付款許可矩陣、資金預測及三方核對證據，再標示關帳、銀行及付款的實際授權。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "treasurers-and-controllers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10202,7 +10358,17 @@
             }
           },
           {
-            "answer": "勞動部製造業中階主管可作相鄰對照。兩種主管需問治理、法人、授權和銀行關係。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "treasurers-and-controllers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10528,7 +10694,17 @@
           }
         ]
       },
-      "definition_block": "控制主管守財務報表、關帳、會計政策和內控。資金主管守銀行資金、流動性、融資與支付。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "treasurers-and-controllers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "treasurers-and-controllers.sources.faq.1",
@@ -10672,7 +10848,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "treasurers-and-controllers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10906,9 +11092,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "控制主管對 ERP、總帳、分錄、法人合併和關帳核對。",
-        "資金主管追現金預測、外匯、授信及銀行對帳，核付款權限。",
-        "用職務分離、許可矩陣、憑證和稽核軌跡紀錄例外。"
+        {
+          "$join": [
+            {
+              "$item": "treasurers-and-controllers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "treasurers-and-controllers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "treasurers-and-controllers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡追原始憑證和批准，願將同一事件清楚分進會計、資金及治理。",
@@ -10942,7 +11158,17 @@
           }
         ]
       },
-      "work_context_block": "跨法人時會計數和資金數可能因期間或在途轉帳差異。付款前務必核可動用價值。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "treasurers-and-controllers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11189,7 +11415,7 @@
       "text": "財務控制主管和資金主管差在哪？簽核及薪資"
     }
   },
-  "source_content_sha256": "e190672e03be9ee0e5aa29e1fd93ddc2950c00ab4d25aba83725887d7e635578",
+  "source_content_sha256": "d20a921e87333e8535cb0b5f5ba3811b5f4888657ff009ec57f9fee482fa2e76",
   "subject": {
     "canonical_slug": "treasurers-and-controllers",
     "name": "財會控制主管與資金主管",

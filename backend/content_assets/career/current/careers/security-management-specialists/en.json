@@ -53,6 +53,36 @@
       "item:security-management-specialists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:security-management-specialists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:security-management-specialists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:security-management-specialists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:security-management-specialists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:security-management-specialists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:security-management-specialists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:security-management-specialists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:security-management-specialists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:security-management-specialists.profile.wave2-responsibility-4": {
+        "status": "pending_mapping"
+      },
+      "item:security-management-specialists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:security-management-specialists.quick-decision.fit-decision-checklist.1": {
         "status": "pending_mapping"
       },
@@ -9712,11 +9742,132 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Security management specialists help organizations choose, document and verify security controls. Their work can cover corporate safety, information security governance, supplier checks and preparations for incidents. Security governance converts policies into decisions with owners and dates. A vendor's SOC 2 report can be current and still exclude the service being bought. Record service scope, dates, compensating controls and who can accept the remaining risk in an exception."
+            ]
+          },
+          "id": "security-management-specialists.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Corporate security may combine people and facility protection. Governance and vendor-risk teams focus on ongoing evidence. Auditors independently assess controls and should not approve their own findings."
+            ]
+          },
+          "id": "security-management-specialists.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use a risk register and approved control framework such as NIST CSF 2.0 or ISO 27001. Give executives impact, ownership and deadlines."
+            ]
+          },
+          "id": "security-management-specialists.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Compare SOC 2 evidence or other assurance reports with the actual supplier service and period. Record exclusions and a corrective plan."
+            ]
+          },
+          "id": "security-management-specialists.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Maintain an incident response plan, tabletop exercise, asset inventory, exception log and executive risk acceptance workflow. Track issues in an assigned GRC tool."
+            ]
+          },
+          "id": "security-management-specialists.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Facilities specialists review incident and site records, verify access control and CCTV readiness with the assigned facility team, and document which corrective actions are accepted or remain open."
+            ]
+          },
+          "id": "security-management-specialists.profile.wave2-responsibility-4",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "ISO 27001 controls and evidence register is one common deliverable."
+            ]
+          },
+          "id": "security-management-specialists.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "security-management-specialists.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "security-management-specialists.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "O*NET structured fields"
+            ]
+          },
+          "id": "security-management-specialists.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10660,7 +10811,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "ISO 27001 controls and evidence register is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "security-management-specialists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10675,7 +10836,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "security-management-specialists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10690,7 +10861,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "security-management-specialists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10953,7 +11134,17 @@
           }
         ]
       },
-      "definition_block": "Security management specialists help organizations choose, document and verify security controls. Their work can cover corporate safety, information security governance, supplier checks and preparations for incidents. Security governance converts policies into decisions with owners and dates. A vendor's SOC 2 report can be current and still exclude the service being bought. Record service scope, dates, compensating controls and who can accept the remaining risk in an exception.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "security-management-specialists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "security-management-specialists.sources.faq.1",
@@ -11116,7 +11307,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "O*NET structured fields",
+        "heading": {
+          "$join": [
+            {
+              "$item": "security-management-specialists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11364,10 +11565,50 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use a risk register and approved control framework such as NIST CSF 2.0 or ISO 27001. Give executives impact, ownership and deadlines.",
-        "Compare SOC 2 evidence or other assurance reports with the actual supplier service and period. Record exclusions and a corrective plan.",
-        "Maintain an incident response plan, tabletop exercise, asset inventory, exception log and executive risk acceptance workflow. Track issues in an assigned GRC tool.",
-        "Facilities specialists review incident and site records, verify access control and CCTV readiness with the assigned facility team, and document which corrective actions are accepted or remain open."
+        {
+          "$join": [
+            {
+              "$item": "security-management-specialists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "security-management-specialists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "security-management-specialists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "security-management-specialists.profile.wave2-responsibility-4",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11426,7 +11667,17 @@
           }
         ]
       },
-      "work_context_block": "Corporate security may combine people and facility protection. Governance and vendor-risk teams focus on ongoing evidence. Auditors independently assess controls and should not approve their own findings."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "security-management-specialists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11601,7 +11852,7 @@
       "text": "Security Management Jobs: Who Owns the Risk Decision?"
     }
   },
-  "source_content_sha256": "f905ba0aae8e9b73c8c4b539d0969b1aefd2d1521671d178aa238e116f14b706",
+  "source_content_sha256": "07e860429eb352d67f9abbe414c3fa3826f2e61ecd8021082c532fa965179d83",
   "subject": {
     "canonical_slug": "security-management-specialists",
     "name": "Security Management Specialists",

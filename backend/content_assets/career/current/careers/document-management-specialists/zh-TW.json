@@ -43,6 +43,33 @@
       },
       "item:document-management-specialists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
+      },
+      "item:document-management-specialists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:document-management-specialists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:document-management-specialists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:document-management-specialists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:document-management-specialists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:document-management-specialists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:document-management-specialists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:document-management-specialists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:document-management-specialists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
       }
     },
     "module_order": [
@@ -9089,11 +9116,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "文件管理專員維護文件生命週期、版本、存取及留存規則。知識庫索引也要遵守原文件權限。"
+            ]
+          },
+          "id": "document-management-specialists.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "品質文件跨廠版別可能不同，政府機關檔案依法處理，民營資料另外看法規及契約。"
+            ]
+          },
+          "id": "document-management-specialists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按 ISO 9001 受控文件規則管理 SOP、版本控制、許可、生效及作廢。"
+            ]
+          },
+          "id": "document-management-specialists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以 SharePoint 或其他 DMS 管詮釋資料、存取控制、保存期限和異動，和資料主責核調閱。"
+            ]
+          },
+          "id": "document-management-specialists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "上 RAG 前對文件、索引、搜尋及生成結果做 ACL 和去識別判讀，保留稽查與追蹤。"
+            ]
+          },
+          "id": "document-management-specialists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "文件管理專員維護文件生命週期、版本、存取及留存規則。知識庫索引也要遵守原文件權限。"
+            ]
+          },
+          "id": "document-management-specialists.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "設計一張受控文件生命週期表，列原件、版號、適用日期與讀取群組，再測舊版是否仍可查到。"
+            ]
+          },
+          "id": "document-management-specialists.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部未單列企業文件管理。資訊維護只供系統向比較，再核品質制度、檔案及 RAG 權限責任。"
+            ]
+          },
+          "id": "document-management-specialists.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "document-management-specialists.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10046,7 +10182,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "文件管理專員維護文件生命週期、版本、存取及留存規則。知識庫索引也要遵守原文件權限。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "document-management-specialists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10061,7 +10207,17 @@
             }
           },
           {
-            "answer": "設計一張受控文件生命週期表，列原件、版號、適用日期與讀取群組，再測舊版是否仍可查到。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "document-management-specialists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10076,7 +10232,17 @@
             }
           },
           {
-            "answer": "勞動部未單列企業文件管理。資訊維護只供系統向比較，再核品質制度、檔案及 RAG 權限責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "document-management-specialists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10405,7 +10571,17 @@
           }
         ]
       },
-      "definition_block": "文件管理專員維護文件生命週期、版本、存取及留存規則。知識庫索引也要遵守原文件權限。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "document-management-specialists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -10549,7 +10725,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "document-management-specialists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10783,9 +10969,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "按 ISO 9001 受控文件規則管理 SOP、版本控制、許可、生效及作廢。",
-        "以 SharePoint 或其他 DMS 管詮釋資料、存取控制、保存期限和異動，和資料主責核調閱。",
-        "上 RAG 前對文件、索引、搜尋及生成結果做 ACL 和去識別判讀，保留稽查與追蹤。"
+        {
+          "$join": [
+            {
+              "$item": "document-management-specialists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "document-management-specialists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "document-management-specialists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你喜歡把不同部門的命名、批准和查詢變成員工能維護的規則。",
@@ -10819,7 +11035,17 @@
           }
         ]
       },
-      "work_context_block": "品質文件跨廠版別可能不同，政府機關檔案依法處理，民營資料另外看法規及契約。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "document-management-specialists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11066,7 +11292,7 @@
       "text": "企業文件管理怎麼管版本？RAG 權限、留存及薪資"
     }
   },
-  "source_content_sha256": "9a1e8128217c06be2b212e30fd0de2b17cae29dd20c0703efc2ec14128ab1d85",
+  "source_content_sha256": "e0e73b829ce249f08704c8cf0c0b3bb254063ee2dbb5b2b246379836101bea83",
   "subject": {
     "canonical_slug": "document-management-specialists",
     "name": "企業文件與知識管理專員",

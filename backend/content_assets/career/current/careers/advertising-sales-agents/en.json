@@ -53,6 +53,33 @@
       "item:advertising-sales-agents.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:advertising-sales-agents.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:advertising-sales-agents.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9694,11 +9721,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Advertising sales agents match a customer's objective, spending and audience to a publisher's or platform's inventory. They quote price and dates, negotiate terms and track what must be collected or replaced. An advertising sales agent quotes access to an audience and agrees what the publisher will deliver. An insertion order needs the rate, units, timing and policy constraints. Verify inventory and disclosure before promising a sponsored format that the operation cannot fulfill as written."
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Local media reps handle direct accounts and campaigns. Agency-facing teams negotiate packages, and digital or retail media sellers coordinate with inventory owners. SDR-style prospecting differs from account management."
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use Salesforce or HubSpot CRM to record qualification, bookings and billing contacts. Turn a rate card and agency brief into an insertion order with dates, units and responsibilities."
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Check Google Ad Manager forecasts with ad operations. Compare CPM, impressions and delivery limits, and specify when a makegood or rescheduling applies."
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Resolve IO changes, mark sponsored content and verify that a revised quote uses the same budget and placement. Keep the signed agreement in the billing record."
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Rate card and account plan is one common deliverable."
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10620,7 +10756,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Rate card and account plan is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "advertising-sales-agents.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10635,7 +10781,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "advertising-sales-agents.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10650,7 +10806,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "advertising-sales-agents.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10925,7 +11091,17 @@
           }
         ]
       },
-      "definition_block": "Advertising sales agents match a customer's objective, spending and audience to a publisher's or platform's inventory. They quote price and dates, negotiate terms and track what must be collected or replaced. An advertising sales agent quotes access to an audience and agrees what the publisher will deliver. An insertion order needs the rate, units, timing and policy constraints. Verify inventory and disclosure before promising a sponsored format that the operation cannot fulfill as written.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "advertising-sales-agents.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "advertising-sales-agents.sources.faq.1",
@@ -11072,7 +11248,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "advertising-sales-agents.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11320,9 +11506,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use Salesforce or HubSpot CRM to record qualification, bookings and billing contacts. Turn a rate card and agency brief into an insertion order with dates, units and responsibilities.",
-        "Check Google Ad Manager forecasts with ad operations. Compare CPM, impressions and delivery limits, and specify when a makegood or rescheduling applies.",
-        "Resolve IO changes, mark sponsored content and verify that a revised quote uses the same budget and placement. Keep the signed agreement in the billing record."
+        {
+          "$join": [
+            {
+              "$item": "advertising-sales-agents.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "advertising-sales-agents.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "advertising-sales-agents.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11381,7 +11597,17 @@
           }
         ]
       },
-      "work_context_block": "Local media reps handle direct accounts and campaigns. Agency-facing teams negotiate packages, and digital or retail media sellers coordinate with inventory owners. SDR-style prospecting differs from account management."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "advertising-sales-agents.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11555,7 +11781,7 @@
       "text": "Selling Advertising: Commissions, Quotas and Ad Inventory"
     }
   },
-  "source_content_sha256": "84ea6a6643d9d398b3c96b95d431a8d5bce3d8e2edb45299c6e8d4bfc5fc39c0",
+  "source_content_sha256": "176fe9abb76840c3675e356869760d587297f4a99c9796c9bf29d5e1a28c550b",
   "subject": {
     "canonical_slug": "advertising-sales-agents",
     "name": "Advertising sales agents",

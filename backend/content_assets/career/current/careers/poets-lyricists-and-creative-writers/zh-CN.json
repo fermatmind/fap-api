@@ -1406,6 +1406,30 @@
       "item:poets-lyricists-and-creative-writers.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:poets-lyricists-and-creative-writers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:poets-lyricists-and-creative-writers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:poets-lyricists-and-creative-writers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:poets-lyricists-and-creative-writers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:poets-lyricists-and-creative-writers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:poets-lyricists-and-creative-writers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:poets-lyricists-and-creative-writers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:poets-lyricists-and-creative-writers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:poets-lyricists-and-creative-writers.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22708,6 +22732,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "诗人、词作者和创意写作者用结构、音节与叙述交出文本。定稿要核可读或可唱，使用、署名和费用另在合同确认。"
+            ]
+          },
+          "id": "poets-lyricists-and-creative-writers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "出版常按稿费、印量、发行或版税约定，商业歌词看验收与使用范围，长文连载在截稿和平台政策下运转。"
+            ]
+          },
+          "id": "poets-lyricists-and-creative-writers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "诗歌用「分行」、节奏和意象搭配，歌词核拍位、字数、尾韵及歌词时间戳，写作业常交创作简报、版本单和定稿。"
+            ]
+          },
+          "id": "poets-lyricists-and-creative-writers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Word 修订、Markdown 或 Scrivener 做稿，跟曲作者核 demo、试唱及歌词落字。向出版社交校样、作者署名以及改动意见。"
+            ]
+          },
+          "id": "poets-lyricists-and-creative-writers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按《著作权法》和许可合同保留创作手稿、「复制」及传播范围、改编和结算报告。"
+            ]
+          },
+          "id": "poets-lyricists-and-creative-writers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交组诗、校样、目录和作者稿。"
+            ]
+          },
+          "id": "poets-lyricists-and-creative-writers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "poets-lyricists-and-creative-writers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "poets-lyricists-and-creative-writers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32216,7 +32336,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交组诗、校样、目录和作者稿。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "poets-lyricists-and-creative-writers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32231,7 +32361,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "poets-lyricists-and-creative-writers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32246,7 +32386,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "poets-lyricists-and-creative-writers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33025,7 +33175,17 @@
           }
         ]
       },
-      "definition_block": "诗人、词作者和创意写作者用结构、音节与叙述交出文本。定稿要核可读或可唱，使用、署名和费用另在合同确认。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "poets-lyricists-and-creative-writers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "poets-lyricists-and-creative-writers.sources.faq.1",
@@ -34076,9 +34236,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "诗歌用「分行」、节奏和意象搭配，歌词核拍位、字数、尾韵及歌词时间戳，写作业常交创作简报、版本单和定稿。",
-        "用 Word 修订、Markdown 或 Scrivener 做稿，跟曲作者核 demo、试唱及歌词落字。向出版社交校样、作者署名以及改动意见。",
-        "按《著作权法》和许可合同保留创作手稿、「复制」及传播范围、改编和结算报告。"
+        {
+          "$join": [
+            {
+              "$item": "poets-lyricists-and-creative-writers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "poets-lyricists-and-creative-writers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "poets-lyricists-and-creative-writers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34450,7 +34640,17 @@
           }
         ]
       },
-      "work_context_block": "出版常按稿费、印量、发行或版税约定，商业歌词看验收与使用范围，长文连载在截稿和平台政策下运转。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "poets-lyricists-and-creative-writers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34820,7 +35020,7 @@
       "text": "写诗作词怎样接稿？从定稿到版税和授权"
     }
   },
-  "source_content_sha256": "cdc5fbbe5eda4bf99339a1eb4eec5f9b1674259dd5c154193ea85139e662d03c",
+  "source_content_sha256": "c1a0f0ae78ae1c0cbc7f6f29554da0367caec7c515cf9f067402e3328eee896d",
   "subject": {
     "canonical_slug": "poets-lyricists-and-creative-writers",
     "name": "诗人、作词人与创意写作者",

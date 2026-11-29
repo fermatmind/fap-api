@@ -197,6 +197,30 @@
       "item:labor-relations-specialists.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
+      "item:labor-relations-specialists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:labor-relations-specialists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:labor-relations-specialists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:labor-relations-specialists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:labor-relations-specialists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:labor-relations-specialists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:labor-relations-specialists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:labor-relations-specialists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:labor-relations-specialists.profile.work-context-block.5": {
         "status": "pending_mapping"
       },
@@ -7482,6 +7506,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "劳动关系专员维护劳动用工台账、沟通记录与争议证据，协助调解或合规复核，判断权限由机构和程序决定。"
+            ]
+          },
+          "id": "labor-relations-specialists.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "组织员工关系岗处理日常沟通和申诉，外部争议服务更多看交证与过程协调；法定调解仲裁有独立职责和程序。"
+            ]
+          },
+          "id": "labor-relations-specialists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核「劳动合同」、变更协议、员工手册、「工会」沟通及「送达记录」，听双方意见并保访问范围。"
+            ]
+          },
+          "id": "labor-relations-specialists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "写「争议台账」、事实时间线、「证据目录」及「调解记录」，按劳动争议调解仲裁法识别「协商」、调解及仲裁的责任。"
+            ]
+          },
+          "id": "labor-relations-specialists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "和人事、法务、工会及经办一起核处理时点，交需要补证的事项，不擅承诺仲裁结果。"
+            ]
+          },
+          "id": "labor-relations-specialists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交争议受理、沟通和留痕。"
+            ]
+          },
+          "id": "labor-relations-specialists.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "labor-relations-specialists.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "labor-relations-specialists.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -9911,7 +10031,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交争议受理、沟通和留痕。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "labor-relations-specialists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -9926,7 +10056,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "labor-relations-specialists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -9941,7 +10081,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "labor-relations-specialists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -10427,7 +10577,17 @@
           }
         ]
       },
-      "definition_block": "劳动关系专员维护劳动用工台账、沟通记录与争议证据，协助调解或合规复核，判断权限由机构和程序决定。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "labor-relations-specialists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "labor-relations-specialists.sources.faq.1",
@@ -10928,9 +11088,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "核「劳动合同」、变更协议、员工手册、「工会」沟通及「送达记录」，听双方意见并保访问范围。",
-        "写「争议台账」、事实时间线、「证据目录」及「调解记录」，按劳动争议调解仲裁法识别「协商」、调解及仲裁的责任。",
-        "和人事、法务、工会及经办一起核处理时点，交需要补证的事项，不擅承诺仲裁结果。"
+        {
+          "$join": [
+            {
+              "$item": "labor-relations-specialists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "labor-relations-specialists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "labor-relations-specialists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "活动偏好只能帮助设计试验，不能判断资格或表现。",
@@ -10976,7 +11166,17 @@
           }
         ]
       },
-      "work_context_block": "组织员工关系岗处理日常沟通和申诉，外部争议服务更多看交证与过程协调；法定调解仲裁有独立职责和程序。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "labor-relations-specialists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11240,7 +11440,7 @@
       "text": "劳动关系专员做什么？争议一来先查哪份证据"
     }
   },
-  "source_content_sha256": "52a03913815c71806e02b96110469cdc220edb89b76f81c7c655d9c2b70252ec",
+  "source_content_sha256": "e4d6077d09ac7d73c3a21a3d01efec1958f3240c7381d66586ed85d3d5e29c45",
   "subject": {
     "canonical_slug": "labor-relations-specialists",
     "name": "劳动关系专员",

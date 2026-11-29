@@ -1424,6 +1424,30 @@
       "item:architects.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:architects.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:architects.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22995,6 +23019,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "建筑师负责把业主任务书、场地限制和规范落在图纸上。Revit 能做 BIM 协调，法定执业、设计签审和现场交接仍按实际角色分工。"
+            ]
+          },
+          "id": "architects.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "设计院看方案和施工图出身，地产甲方更关注预算、招标与过程控制，专项顾问在 BIM、幕墙或建筑性能接口有细分责任。驻场和投标加班按具体岗核。"
+            ]
+          },
+          "id": "architects.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "做任务书、总平面、平立剖、面积表和材料建议。用 AutoCAD、Revit、IFC 留模型和施工图版本。"
+            ]
+          },
+          "id": "architects.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "把机电、结构、消防和无障碍要求落实到会审记录，以施工图出图、「图纸会审」及 RFI 做签收。"
+            ]
+          },
+          "id": "architects.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按《注册建筑师条例》核注册、单位业务和签署范围；核项目适用的工程建设强制性规范，再交设计意见和变更单。"
+            ]
+          },
+          "id": "architects.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "业主方向、场地和成本一起变化。"
+            ]
+          },
+          "id": "architects.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "architects.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "architects.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32620,7 +32740,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "业主方向、场地和成本一起变化。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "architects.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32635,7 +32765,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "architects.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32650,7 +32790,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "architects.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33428,7 +33578,17 @@
           }
         ]
       },
-      "definition_block": "建筑师负责把业主任务书、场地限制和规范落在图纸上。Revit 能做 BIM 协调，法定执业、设计签审和现场交接仍按实际角色分工。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "architects.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "architects.sources.faq.1",
@@ -34479,9 +34639,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "做任务书、总平面、平立剖、面积表和材料建议。用 AutoCAD、Revit、IFC 留模型和施工图版本。",
-        "把机电、结构、消防和无障碍要求落实到会审记录，以施工图出图、「图纸会审」及 RFI 做签收。",
-        "按《注册建筑师条例》核注册、单位业务和签署范围；核项目适用的工程建设强制性规范，再交设计意见和变更单。"
+        {
+          "$join": [
+            {
+              "$item": "architects.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "architects.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "architects.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34853,7 +35043,17 @@
           }
         ]
       },
-      "work_context_block": "设计院看方案和施工图出身，地产甲方更关注预算、招标与过程控制，专项顾问在 BIM、幕墙或建筑性能接口有细分责任。驻场和投标加班按具体岗核。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "architects.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -35295,7 +35495,7 @@
       "text": "建筑师值得入行吗？画方案之后还有哪些责任"
     }
   },
-  "source_content_sha256": "f80b86f63a410fdd455a64c3f0ba4b1a8c8deb1df93de5fbbe1a4e0e05d3dfe6",
+  "source_content_sha256": "a76041f5fa2756c133aa4dc44e6922d7dba6a958f5fa6ac04183351a1f9ea7c0",
   "subject": {
     "canonical_slug": "architects",
     "name": "建筑师（不含景观与船舶）",

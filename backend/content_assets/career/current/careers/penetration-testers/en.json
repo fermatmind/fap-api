@@ -53,6 +53,36 @@
       "item:penetration-testers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:penetration-testers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-responsibility-4": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:penetration-testers.quick-decision.fit-decision-checklist.1": {
         "status": "pending_mapping"
       },
@@ -9778,11 +9808,132 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Penetration testers carry out authorized simulations to evaluate whether defensive controls work under plausible attack conditions. They agree objectives, safety limits and evidence custody in writing, then communicate outcomes and remediation priorities. A written rules-of-engagement record defines the systems, time and evidence custody that a penetration tester can use. A client’s request cannot by itself extend a partner’s permission. The final assessment names the owner who can approve remediation checks and receive the report."
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "An authorized assessment team may use specialized tools such as Burp Suite to inspect web application behavior under employer procedures. Consulting adds written client scope; internal assurance also tracks accepted remediation and closure."
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Draft an authorization memo and rules of engagement with allowed systems, calendar, escalation owner and stop criteria. Use NIST SP 800-115 for planning terminology."
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Review approved observations, map them to control categories such as the OWASP Top 10 when appropriate, and maintain a restricted evidence log."
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Write a findings register and remediation report. Record scope, evidence, reproducibility conclusions and the owner's acceptance for an authorized retest."
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Keep a restricted evidence folder under the agreed approval and custody terms. Learn how HTTP, identity and application permissions fit together. Read existing employer-approved findings and distinguish a web assessment report from an infrastructure or product design review."
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-responsibility-4",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Scope memo, evidence log and client readout is one common deliverable."
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation record and preparation"
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10705,7 +10856,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Scope memo, evidence log and client readout is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "penetration-testers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10720,7 +10881,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "penetration-testers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10735,7 +10906,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "penetration-testers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10998,7 +11179,17 @@
           }
         ]
       },
-      "definition_block": "Penetration testers carry out authorized simulations to evaluate whether defensive controls work under plausible attack conditions. They agree objectives, safety limits and evidence custody in writing, then communicate outcomes and remediation priorities. A written rules-of-engagement record defines the systems, time and evidence custody that a penetration tester can use. A client’s request cannot by itself extend a partner’s permission. The final assessment names the owner who can approve remediation checks and receive the report.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "penetration-testers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "penetration-testers.sources.faq.1",
@@ -11193,7 +11384,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation record and preparation",
+        "heading": {
+          "$join": [
+            {
+              "$item": "penetration-testers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11441,10 +11642,50 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Draft an authorization memo and rules of engagement with allowed systems, calendar, escalation owner and stop criteria. Use NIST SP 800-115 for planning terminology.",
-        "Review approved observations, map them to control categories such as the OWASP Top 10 when appropriate, and maintain a restricted evidence log.",
-        "Write a findings register and remediation report. Record scope, evidence, reproducibility conclusions and the owner's acceptance for an authorized retest.",
-        "Keep a restricted evidence folder under the agreed approval and custody terms. Learn how HTTP, identity and application permissions fit together. Read existing employer-approved findings and distinguish a web assessment report from an infrastructure or product design review."
+        {
+          "$join": [
+            {
+              "$item": "penetration-testers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "penetration-testers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "penetration-testers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "penetration-testers.profile.wave2-responsibility-4",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11503,7 +11744,17 @@
           }
         ]
       },
-      "work_context_block": "An authorized assessment team may use specialized tools such as Burp Suite to inspect web application behavior under employer procedures. Consulting adds written client scope; internal assurance also tracks accepted remediation and closure."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "penetration-testers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11677,7 +11928,7 @@
       "text": "Penetration Tester Careers Start With Written Scope"
     }
   },
-  "source_content_sha256": "caaa1f83c69c61c01d13de6a14c2f952ba400178c9e529de14563a909b6756a2",
+  "source_content_sha256": "c55f6a6b0f36dc217b13f7614d7bd1a410220d8c7f6dd379e0b260bed9d0e246",
   "subject": {
     "canonical_slug": "penetration-testers",
     "name": "Penetration Testers",

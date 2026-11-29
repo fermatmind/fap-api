@@ -1622,6 +1622,30 @@
       "item:chief-executives.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:chief-executives.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:chief-executives.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22854,6 +22878,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "首席执行官统筹战略执行、资源配置与组织问责，依章程和授权在董事会、经理层及业务负责人之间安排决策。"
+            ]
+          },
+          "id": "chief-executives.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "创始人、受聘经理人与集团子公司负责人各有持股、授权和考核方式。先分自己承担的日常运转、资源和董事会边界。"
+            ]
+          },
+          "id": "chief-executives.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以 P&L、现金流、「经营看板」和客户订单判断资源取舍，按预算、承诺和回退条件把方案写成董事会材料。"
+            ]
+          },
+          "id": "chief-executives.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核「公司章程」、公司法、董事会决议、关联交易或利益冲突申报及「授权矩阵」。不能从 CEO 头衔推出法定代表人或所有签字权。"
+            ]
+          },
+          "id": "chief-executives.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "交「经营计划」、决策备忘录、资源分配单、风险登记与事后复盘；用 OKR 或经营预算看执行偏差。"
+            ]
+          },
+          "id": "chief-executives.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交市场验证、跑道和用人。"
+            ]
+          },
+          "id": "chief-executives.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "chief-executives.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "chief-executives.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31743,7 +31863,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "主要交市场验证、跑道和用人。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "chief-executives.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31758,7 +31888,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "chief-executives.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31773,7 +31913,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "chief-executives.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32458,7 +32608,17 @@
           }
         ]
       },
-      "definition_block": "首席执行官统筹战略执行、资源配置与组织问责，依章程和授权在董事会、经理层及业务负责人之间安排决策。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "chief-executives.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "chief-executives.sources.faq.1",
@@ -33509,9 +33669,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "以 P&L、现金流、「经营看板」和客户订单判断资源取舍，按预算、承诺和回退条件把方案写成董事会材料。",
-        "核「公司章程」、公司法、董事会决议、关联交易或利益冲突申报及「授权矩阵」。不能从 CEO 头衔推出法定代表人或所有签字权。",
-        "交「经营计划」、决策备忘录、资源分配单、风险登记与事后复盘；用 OKR 或经营预算看执行偏差。"
+        {
+          "$join": [
+            {
+              "$item": "chief-executives.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "chief-executives.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "chief-executives.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33883,7 +34073,17 @@
           }
         ]
       },
-      "work_context_block": "创始人、受聘经理人与集团子公司负责人各有持股、授权和考核方式。先分自己承担的日常运转、资源和董事会边界。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "chief-executives.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34484,7 +34684,7 @@
       "text": "CEO每天拍什么板？公司治理、业绩与最终责任"
     }
   },
-  "source_content_sha256": "8cd862f48b06e544a191b53924cc0265820f6fc6fda261c224f17413fd7a58fd",
+  "source_content_sha256": "63778db63984b12f479e63ed0788529d6e2e9d0d529178d45d284bcb593b1a9a",
   "subject": {
     "canonical_slug": "chief-executives",
     "name": "首席执行官",

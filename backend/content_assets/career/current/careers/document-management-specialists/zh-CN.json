@@ -1738,6 +1738,30 @@
       },
       "item:document-management-specialists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
+      },
+      "item:document-management-specialists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:document-management-specialists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:document-management-specialists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:document-management-specialists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:document-management-specialists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:document-management-specialists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:document-management-specialists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:document-management-specialists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
       }
     },
     "module_order": [
@@ -22848,6 +22872,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "文控专员处理文件从起草到归档的版本与权限。知识库可用 RAG 辅助检索，但签发、生效、撤回和读取范围须能追到原记录。"
+            ]
+          },
+          "id": "document-management-specialists.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "工厂文控常跑车间料号和作业指导书，档案部门看可用性与保管期限，产品侧更关注搜索授权与知识维护。合同、图纸和作业文件的处置规则不同。"
+            ]
+          },
+          "id": "document-management-specialists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按 ISO 9001 受控文件、ISO 15489 文件管理和企业编号规则维护版号、变更单、审批与生效日。"
+            ]
+          },
+          "id": "document-management-specialists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 SharePoint 文档库或企业档案系统分角色做 ACL、审批流、保管期限表，记录「归档元数据」与「审计台账」。"
+            ]
+          },
+          "id": "document-management-specialists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "维护 RAG 索引时先处理脱敏和权限过滤，复核可见段落及旧版撤回，交引用定位和回归测试。"
+            ]
+          },
+          "id": "document-management-specialists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "现场必须换下旧版并查谁签发。"
+            ]
+          },
+          "id": "document-management-specialists.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "document-management-specialists.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "document-management-specialists.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32024,7 +32144,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "现场必须换下旧版并查谁签发。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "document-management-specialists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32039,7 +32169,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "document-management-specialists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32054,7 +32194,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "document-management-specialists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32724,7 +32874,17 @@
           }
         ]
       },
-      "definition_block": "文控专员处理文件从起草到归档的版本与权限。知识库可用 RAG 辅助检索，但签发、生效、撤回和读取范围须能追到原记录。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "document-management-specialists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -33716,9 +33876,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "按 ISO 9001 受控文件、ISO 15489 文件管理和企业编号规则维护版号、变更单、审批与生效日。",
-        "用 SharePoint 文档库或企业档案系统分角色做 ACL、审批流、保管期限表，记录「归档元数据」与「审计台账」。",
-        "维护 RAG 索引时先处理脱敏和权限过滤，复核可见段落及旧版撤回，交引用定位和回归测试。"
+        {
+          "$join": [
+            {
+              "$item": "document-management-specialists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "document-management-specialists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "document-management-specialists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33838,7 +34028,17 @@
           }
         ]
       },
-      "work_context_block": "工厂文控常跑车间料号和作业指导书，档案部门看可用性与保管期限，产品侧更关注搜索授权与知识维护。合同、图纸和作业文件的处置规则不同。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "document-management-specialists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34429,7 +34629,7 @@
       "text": "文控和知识库怎么选？版本、权限与薪资"
     }
   },
-  "source_content_sha256": "e9e1a93f07cd71688f6ae911157d8c61c76f6b45a1304a6183603e992e9b319f",
+  "source_content_sha256": "ba826ca9dfd0020ef91281aec220c52c070952af8afaac0081a9bf5cfd499e01",
   "subject": {
     "canonical_slug": "document-management-specialists",
     "name": "企业文档与知识管理专员",

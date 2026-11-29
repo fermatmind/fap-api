@@ -1376,6 +1376,30 @@
       "item:human-factors-engineers-and-ergonomists.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:human-factors-engineers-and-ergonomists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:human-factors-engineers-and-ergonomists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:human-factors-engineers-and-ergonomists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:human-factors-engineers-and-ergonomists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:human-factors-engineers-and-ergonomists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:human-factors-engineers-and-ergonomists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:human-factors-engineers-and-ergonomists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:human-factors-engineers-and-ergonomists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:human-factors-engineers-and-ergonomists.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -23725,6 +23749,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "人因工程师把任务错误、人体尺寸和操作负荷变成设计约束。样机或界面通过要看代表性用户、关键任务和复测证据。"
+            ]
+          },
+          "id": "human-factors-engineers-and-ergonomists.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "制造工位关注工具可达和重复动作，交互产品看真实任务是否完成，医疗产品中的验证按用途和机构规程处理。"
+            ]
+          },
+          "id": "human-factors-engineers-and-ergonomists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按任务分析、现场观察和「可用性测试」，从人体测量百分位推工位范围。以 RULA、REBA 做适用的姿态筛查，保留观察条件。"
+            ]
+          },
+          "id": "human-factors-engineers-and-ergonomists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 NASA-TLX 核主观负荷，记录成功率、关键错误、耗时和样本结构。对照 GB/T 18978.20-2024 框架核无障碍。"
+            ]
+          },
+          "id": "human-factors-engineers-and-ergonomists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Figma 或 CAD 快速画备选，Excel 或 R 复算结果，交风险登记、需求追溯和整改后的验收记录。"
+            ]
+          },
+          "id": "human-factors-engineers-and-ergonomists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交工位尺寸表、RULA 或 REBA 记录。"
+            ]
+          },
+          "id": "human-factors-engineers-and-ergonomists.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "human-factors-engineers-and-ergonomists.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "human-factors-engineers-and-ergonomists.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32847,7 +32967,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交工位尺寸表、RULA 或 REBA 记录。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "human-factors-engineers-and-ergonomists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32862,7 +32992,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "human-factors-engineers-and-ergonomists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32877,7 +33017,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "human-factors-engineers-and-ergonomists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33633,7 +33783,17 @@
           }
         ]
       },
-      "definition_block": "人因工程师把任务错误、人体尺寸和操作负荷变成设计约束。样机或界面通过要看代表性用户、关键任务和复测证据。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "human-factors-engineers-and-ergonomists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "human-factors-engineers-and-ergonomists.sources.faq.1",
@@ -34679,9 +34839,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "按任务分析、现场观察和「可用性测试」，从人体测量百分位推工位范围。以 RULA、REBA 做适用的姿态筛查，保留观察条件。",
-        "用 NASA-TLX 核主观负荷，记录成功率、关键错误、耗时和样本结构。对照 GB/T 18978.20-2024 框架核无障碍。",
-        "用 Figma 或 CAD 快速画备选，Excel 或 R 复算结果，交风险登记、需求追溯和整改后的验收记录。"
+        {
+          "$join": [
+            {
+              "$item": "human-factors-engineers-and-ergonomists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "human-factors-engineers-and-ergonomists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "human-factors-engineers-and-ergonomists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -35053,7 +35243,17 @@
           }
         ]
       },
-      "work_context_block": "制造工位关注工具可达和重复动作，交互产品看真实任务是否完成，医疗产品中的验证按用途和机构规程处理。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "human-factors-engineers-and-ergonomists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -35374,7 +35574,7 @@
       "text": "人因工程做什么？从工位和界面找出错原因"
     }
   },
-  "source_content_sha256": "f938ffd06b5e248d5f177e9f34ab3991ddc37cde21167654fb67424fb37ec7fb",
+  "source_content_sha256": "724358553438235c0684d1cb0dba9337c6ebd52131f914debbdc98cb457958c0",
   "subject": {
     "canonical_slug": "human-factors-engineers-and-ergonomists",
     "name": "人因工程师与工效学专家",

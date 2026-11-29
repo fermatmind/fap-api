@@ -38,6 +38,33 @@
       "item:public-relations-managers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:public-relations-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:public-relations-managers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8681,11 +8708,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "公關經理管對外口徑、媒體聯絡及危機分工。交事實時間線、發言人問答、許可紀錄和復盤。"
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "代理商可能同步服務多品牌。企業端另有高階會議及營運訊息先後，不能用客戶一句話代正式批准。"
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "管理媒體清單、媒體監測及議題分類、記者會、發言人問答並預演追問。"
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用版本化聲明與許可矩陣追營運證據、法務意見與發布順序。"
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "將媒體露出、引文錯置、更正紀錄和成效指標放回結案報告。"
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "公關經理管對外口徑、媒體聯絡及危機分工。交事實時間線、發言人問答、許可紀錄和復盤。"
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "交一組查證表、發言口徑版本及結案報告，清楚標誰可對外回答、依據和更新時點，保留對外版及更正路徑。"
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "臺灣公表可看專業服務業中階主管的合併口徑。公關職等另看對外簽核、夜間值班與預算。"
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9618,7 +9754,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "公關經理管對外口徑、媒體聯絡及危機分工。交事實時間線、發言人問答、許可紀錄和復盤。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "public-relations-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9633,7 +9779,17 @@
             }
           },
           {
-            "answer": "交一組查證表、發言口徑版本及結案報告，清楚標誰可對外回答、依據和更新時點，保留對外版及更正路徑。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "public-relations-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9648,7 +9804,17 @@
             }
           },
           {
-            "answer": "臺灣公表可看專業服務業中階主管的合併口徑。公關職等另看對外簽核、夜間值班與預算。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "public-relations-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9977,7 +10143,17 @@
           }
         ]
       },
-      "definition_block": "公關經理管對外口徑、媒體聯絡及危機分工。交事實時間線、發言人問答、許可紀錄和復盤。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "public-relations-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "public-relations-managers.sources.faq.1",
@@ -10121,7 +10297,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "public-relations-managers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10355,9 +10541,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "管理媒體清單、媒體監測及議題分類、記者會、發言人問答並預演追問。",
-        "用版本化聲明與許可矩陣追營運證據、法務意見與發布順序。",
-        "將媒體露出、引文錯置、更正紀錄和成效指標放回結案報告。"
+        {
+          "$join": [
+            {
+              "$item": "public-relations-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "public-relations-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "public-relations-managers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "能用時間線叫停未確認的說法，也能和記者、法務、營運及高階主管談同一件事。",
@@ -10391,7 +10607,17 @@
           }
         ]
       },
-      "work_context_block": "代理商可能同步服務多品牌。企業端另有高階會議及營運訊息先後，不能用客戶一句話代正式批准。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "public-relations-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10625,7 +10851,7 @@
       "text": "公關經理怎麼扛危機？發言關卡、日常與薪資"
     }
   },
-  "source_content_sha256": "e648f0c24b3acda16b5d59f48e7135ff4cbd7679ab597f3b864af7b6b7f0d236",
+  "source_content_sha256": "5fdf9d6c42ad9419b3cdf5327e4a1ca3e78dd2af31634b0cf8db3d8c3ec80fd8",
   "subject": {
     "canonical_slug": "public-relations-managers",
     "name": "公關經理",

@@ -86,6 +86,33 @@
       "item:actors.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:actors.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:actors.quick-decision.fit-decision-checklist.1": {
         "status": "pending_mapping"
       },
@@ -10189,11 +10216,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Actors interpret a role for the stage, screen, audio or live experiences. They prepare, audition, rehearse, respond to direction and deliver an approved performance within a production’s format and agreements. Actors rehearse blocking, respond to direction and record a performance that fits a specific stage or screen assignment. A take and a use agreement are separate deliverables. Production needs both an identifiable performance and permission for the ways it will be distributed."
+            ]
+          },
+          "id": "actors.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Repertory and live theater use rehearsal and performance schedules. Screen work may be short and location-based. Voice and motion capture often organize work by session and use scope."
+            ]
+          },
+          "id": "actors.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Read sides and the full script, mark beats and blocking, and rehearse timing and character choices. Confirm the slate, call sheet and scene changes."
+            ]
+          },
+          "id": "actors.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "For screen work, manage continuity and eyeline across takes. For stage, work with cues, projection and repeatability through a run."
+            ]
+          },
+          "id": "actors.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "For voice and motion capture, understand delivery, ADR and recording conditions. Read the agreement for performance use, residuals and consent for digital replicas."
+            ]
+          },
+          "id": "actors.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Blocking, rehearsal and cue notes is one common deliverable."
+            ]
+          },
+          "id": "actors.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "actors.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "actors.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "actors.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -11326,7 +11462,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Blocking, rehearsal and cue notes is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "actors.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -11341,7 +11487,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "actors.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -11356,7 +11512,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "actors.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -11634,7 +11800,17 @@
           }
         ]
       },
-      "definition_block": "Actors interpret a role for the stage, screen, audio or live experiences. They prepare, audition, rehearse, respond to direction and deliver an approved performance within a production’s format and agreements. Actors rehearse blocking, respond to direction and record a performance that fits a specific stage or screen assignment. A take and a use agreement are separate deliverables. Production needs both an identifiable performance and permission for the ways it will be distributed.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "actors.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -11781,7 +11957,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "actors.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -12064,9 +12250,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Read sides and the full script, mark beats and blocking, and rehearse timing and character choices. Confirm the slate, call sheet and scene changes.",
-        "For screen work, manage continuity and eyeline across takes. For stage, work with cues, projection and repeatability through a run.",
-        "For voice and motion capture, understand delivery, ADR and recording conditions. Read the agreement for performance use, residuals and consent for digital replicas."
+        {
+          "$join": [
+            {
+              "$item": "actors.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "actors.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "actors.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -12125,7 +12341,17 @@
           }
         ]
       },
-      "work_context_block": "Repertory and live theater use rehearsal and performance schedules. Screen work may be short and location-based. Voice and motion capture often organize work by session and use scope."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "actors.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -12380,7 +12606,7 @@
       "text": "Acting Careers: Paid Time, Auditions and Replica Rights"
     }
   },
-  "source_content_sha256": "66980fa0129d30d3bc50794760bf282d7315540d4fc24d936c539b556a015c6b",
+  "source_content_sha256": "4e47f39cfa89a5b9c9a4df11279e643b9ea275513a4f878af34fd6f2a362ccd9",
   "subject": {
     "canonical_slug": "actors",
     "name": "Actors",

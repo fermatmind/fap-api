@@ -38,6 +38,33 @@
       "item:financial-quantitative-analysts.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:financial-quantitative-analysts.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:financial-quantitative-analysts.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8564,11 +8591,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "金融量化分析師用統計和程式驗證訊號、風險或定價，交資料時點、樣本外驗證和風控條件。"
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "同一模型在研究端跑得動，不代表成交價或報價能實現。用真實時點和交易限制講述。"
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Python、pandas、SQL 建時點正確資料，核收盤價、除權息及樣本母體。"
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "拆訓練、驗證及樣本外資料，記前視偏誤、存活偏誤、交易成本及滑價。"
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以風險限額、壓力測試與模型變更單覆核，同時留下失效條件與回退。"
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "金融量化分析師用統計和程式驗證訊號、風險或定價，交資料時點、樣本外驗證和風控條件。"
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "拿公開成交資料做小回測，附資料發布時點、樣本外組、成本、去除有未來資訊的紀錄及回報。"
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "臺灣勞動部的統計及精算合併職類只能作相鄰對照。定級要看模型覆核、部署及失效責任。"
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9483,7 +9619,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "金融量化分析師用統計和程式驗證訊號、風險或定價，交資料時點、樣本外驗證和風控條件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-quantitative-analysts.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9498,7 +9644,17 @@
             }
           },
           {
-            "answer": "拿公開成交資料做小回測，附資料發布時點、樣本外組、成本、去除有未來資訊的紀錄及回報。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-quantitative-analysts.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9513,7 +9669,17 @@
             }
           },
           {
-            "answer": "臺灣勞動部的統計及精算合併職類只能作相鄰對照。定級要看模型覆核、部署及失效責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-quantitative-analysts.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9842,7 +10008,17 @@
           }
         ]
       },
-      "definition_block": "金融量化分析師用統計和程式驗證訊號、風險或定價，交資料時點、樣本外驗證和風控條件。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "financial-quantitative-analysts.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "financial-quantitative-analysts.sources.faq.1",
@@ -9986,7 +10162,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "financial-quantitative-analysts.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10220,9 +10406,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 Python、pandas、SQL 建時點正確資料，核收盤價、除權息及樣本母體。",
-        "拆訓練、驗證及樣本外資料，記前視偏誤、存活偏誤、交易成本及滑價。",
-        "以風險限額、壓力測試與模型變更單覆核，同時留下失效條件與回退。"
+        {
+          "$join": [
+            {
+              "$item": "financial-quantitative-analysts.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-quantitative-analysts.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-quantitative-analysts.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "願意重建資料時間、檢查滑價和失效情境，也能用同口徑向交易或風控交件。",
@@ -10256,7 +10472,17 @@
           }
         ]
       },
-      "work_context_block": "同一模型在研究端跑得動，不代表成交價或報價能實現。用真實時點和交易限制講述。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "financial-quantitative-analysts.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10490,7 +10716,7 @@
       "text": "量化分析師只要會回測嗎？資料洩漏、驗證及薪資"
     }
   },
-  "source_content_sha256": "8dad9a35a19c0dd83b348be0e1c53f98e6a88fdb26199e37a6b5d0b012336f58",
+  "source_content_sha256": "8c1c00302007673b866c422cadfe546d0f7e8470ce0b7fea78dee0e4f104b169",
   "subject": {
     "canonical_slug": "financial-quantitative-analysts",
     "name": "金融量化分析師",

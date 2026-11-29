@@ -38,6 +38,33 @@
       "item:media-programming-directors.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:media-programming-directors.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:media-programming-directors.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -7019,11 +7046,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "編播主管規劃節目表、受眾定位及播映窗口，依可用時長、素材到位和播放權決定上架或重播。"
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "節目臨時缺帶時，編播要跟購片、法務、廣告和播控決定替換。"
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核節目表、播出權以及重播與區域授權，查本地與 OTT 窗口。"
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "把成品長度、廣告區隔、臺呼與播控通知排成 rundown。"
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "回看收視率及觀看時長，分清節目影響與檔期或權限的變動。"
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "編播主管規劃節目表、受眾定位及播映窗口，依可用時長、素材到位和播放權決定上架或重播。"
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "交可重排的節目表，附受眾、片長、版權起訖、廣告區隔、更新版次及給播控的通知，讓接班人可讀回。"
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部表12節目編排及傳播子業中階主管平均92,346元，仍合列不同主管職務。談職級要附購片、排播權、收視與預算責任。"
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -7993,7 +8129,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "編播主管規劃節目表、受眾定位及播映窗口，依可用時長、素材到位和播放權決定上架或重播。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "media-programming-directors.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -8008,7 +8154,17 @@
             }
           },
           {
-            "answer": "交可重排的節目表，附受眾、片長、版權起訖、廣告區隔、更新版次及給播控的通知，讓接班人可讀回。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "media-programming-directors.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -8023,7 +8179,17 @@
             }
           },
           {
-            "answer": "勞動部表12節目編排及傳播子業中階主管平均92,346元，仍合列不同主管職務。談職級要附購片、排播權、收視與預算責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "media-programming-directors.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -8352,7 +8518,17 @@
           }
         ]
       },
-      "definition_block": "編播主管規劃節目表、受眾定位及播映窗口，依可用時長、素材到位和播放權決定上架或重播。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "media-programming-directors.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "media-programming-directors.sources.faq.1",
@@ -8496,7 +8672,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "media-programming-directors.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -8730,9 +8916,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "核節目表、播出權以及重播與區域授權，查本地與 OTT 窗口。",
-        "把成品長度、廣告區隔、臺呼與播控通知排成 rundown。",
-        "回看收視率及觀看時長，分清節目影響與檔期或權限的變動。"
+        {
+          "$join": [
+            {
+              "$item": "media-programming-directors.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "media-programming-directors.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "media-programming-directors.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡內容組合及受眾邏輯，能逐一核長度、版權和播出窗口。",
@@ -8766,7 +8982,17 @@
           }
         ]
       },
-      "work_context_block": "節目臨時缺帶時，編播要跟購片、法務、廣告和播控決定替換。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "media-programming-directors.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -9000,7 +9226,7 @@
       "text": "節目編播主管怎麼選檔？收視、版權與臺灣薪資"
     }
   },
-  "source_content_sha256": "07f03f679ff456365430bf79ca7ccbf97c98f55e6d4df6c949c2136de45d812f",
+  "source_content_sha256": "1d7059376d2452b562084464622b94e27bc812027922f86e09f30f641ef9f628",
   "subject": {
     "canonical_slug": "media-programming-directors",
     "name": "廣播電視與串流編播主管",

@@ -38,6 +38,33 @@
       "item:economists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:economists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:economists.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -7038,11 +7065,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "經濟研究員用價格、勞動、產業或政策資料解釋經濟現象，交可重算證據、假設與適用範圍。"
+            ]
+          },
+          "id": "economists.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "政府解政策，研究機構看總體，企業常追量價與供需。資料使用時點應清楚。"
+            ]
+          },
+          "id": "economists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "查 CPI、PPI、GDP、就業及國民所得，核樣本、基期和發布時點。"
+            ]
+          },
+          "id": "economists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 R、Stata、Python 或試算表做權數、季節調整、彈性估計或時間序列。"
+            ]
+          },
+          "id": "economists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "分清描述、預測和因果識別。交模型、信賴區間及替代情境。"
+            ]
+          },
+          "id": "economists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "經濟研究員用價格、勞動、產業或政策資料解釋經濟現象，交可重算證據、假設與適用範圍。"
+            ]
+          },
+          "id": "economists.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用主計總處公表做一頁可回算的備忘，附來源期、樣本權數、替換情境、資料異常及可比條件。"
+            ]
+          },
+          "id": "economists.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部未列經濟研究專屬。數理相鄰職類只比民間受僱方向，研究機構與公部門另查職等。"
+            ]
+          },
+          "id": "economists.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "economists.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -7980,7 +8116,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "經濟研究員用價格、勞動、產業或政策資料解釋經濟現象，交可重算證據、假設與適用範圍。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "economists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -7995,7 +8141,17 @@
             }
           },
           {
-            "answer": "用主計總處公表做一頁可回算的備忘，附來源期、樣本權數、替換情境、資料異常及可比條件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "economists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -8010,7 +8166,17 @@
             }
           },
           {
-            "answer": "勞動部未列經濟研究專屬。數理相鄰職類只比民間受僱方向，研究機構與公部門另查職等。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "economists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -8336,7 +8502,17 @@
           }
         ]
       },
-      "definition_block": "經濟研究員用價格、勞動、產業或政策資料解釋經濟現象，交可重算證據、假設與適用範圍。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "economists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "economists.sources.faq.1",
@@ -8480,7 +8656,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "economists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -8714,9 +8900,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "查 CPI、PPI、GDP、就業及國民所得，核樣本、基期和發布時點。",
-        "用 R、Stata、Python 或試算表做權數、季節調整、彈性估計或時間序列。",
-        "分清描述、預測和因果識別。交模型、信賴區間及替代情境。"
+        {
+          "$join": [
+            {
+              "$item": "economists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "economists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "economists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡辨識可比資料、追變動與替代假設，能用簡單話說清估計何時不成立。",
@@ -8750,7 +8966,17 @@
           }
         ]
       },
-      "work_context_block": "政府解政策，研究機構看總體，企業常追量價與供需。資料使用時點應清楚。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "economists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -8984,7 +9210,7 @@
       "text": "經濟研究員如何看懂物價？模型、政策與薪資"
     }
   },
-  "source_content_sha256": "7007caff877f226ee1edefe9f162fef13c05c10f6674cbb1b74671671b73f58d",
+  "source_content_sha256": "d3057c1cf9f7b1f2e6daabbded28db418b75ad72e98ea1a113169e0f30164fca",
   "subject": {
     "canonical_slug": "economists",
     "name": "經濟學家與經濟研究員",

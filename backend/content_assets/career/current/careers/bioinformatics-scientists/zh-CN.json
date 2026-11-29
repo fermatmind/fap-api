@@ -1460,6 +1460,30 @@
       "item:bioinformatics-scientists.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:bioinformatics-scientists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:bioinformatics-scientists.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22535,6 +22559,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "生物信息学把测序数据和样本元数据连起来，用 Linux、R 或 Python 留下一条可复现分析记录。图表要能追到样本、参考版本和处理批次。"
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "高校团队常要重做一版图和追加来源。企业平台偏队列、版本和成本，生物统计团队更关注设计、比较和复核责任，使用数据前先核同意及批准范围。"
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在人类公开表达数据或普通模式植物等非病原方向，先读 NGS 样本表，查 FASTQ 质检摘要和「样本编号」。GEO 与 SRA 用于追踪原始记录。"
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以 Linux、R、Python、Bioconductor 或 Nextflow 管理分析与版本。用 Git、环境锁定文件和容器摘要说明后来者如何核同一交付。"
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核参考组装、注释版本、批次和独立生物学重复；用 PCA 检查异常结构，只在证据覆盖范围内解释统计关联。"
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "想解释组间差异需把批次与分组分别核清。"
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32638,7 +32758,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "想解释组间差异需把批次与分组分别核清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "bioinformatics-scientists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32653,7 +32783,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "bioinformatics-scientists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32668,7 +32808,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "bioinformatics-scientists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33498,7 +33648,17 @@
           }
         ]
       },
-      "definition_block": "生物信息学把测序数据和样本元数据连起来，用 Linux、R 或 Python 留下一条可复现分析记录。图表要能追到样本、参考版本和处理批次。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "bioinformatics-scientists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "bioinformatics-scientists.sources.faq.1",
@@ -34555,9 +34715,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "在人类公开表达数据或普通模式植物等非病原方向，先读 NGS 样本表，查 FASTQ 质检摘要和「样本编号」。GEO 与 SRA 用于追踪原始记录。",
-        "以 Linux、R、Python、Bioconductor 或 Nextflow 管理分析与版本。用 Git、环境锁定文件和容器摘要说明后来者如何核同一交付。",
-        "核参考组装、注释版本、批次和独立生物学重复；用 PCA 检查异常结构，只在证据覆盖范围内解释统计关联。"
+        {
+          "$join": [
+            {
+              "$item": "bioinformatics-scientists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "bioinformatics-scientists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "bioinformatics-scientists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34894,7 +35084,17 @@
           }
         ]
       },
-      "work_context_block": "高校团队常要重做一版图和追加来源。企业平台偏队列、版本和成本，生物统计团队更关注设计、比较和复核责任，使用数据前先核同意及批准范围。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "bioinformatics-scientists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -35445,7 +35645,7 @@
       "text": "生物信息学要学到哪一步？从数据质检到复现"
     }
   },
-  "source_content_sha256": "85a4497a51c9f823a178827d2e4fbfc2bd3faf0f4725bf08008fa7c77e548f78",
+  "source_content_sha256": "61037847618d51b839e50cf143f520da2455a3fd8942f511a0a4092c6575c1d9",
   "subject": {
     "canonical_slug": "bioinformatics-scientists",
     "name": "生物信息学科学家",

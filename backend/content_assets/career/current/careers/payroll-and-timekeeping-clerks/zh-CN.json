@@ -1415,6 +1415,30 @@
       "item:payroll-and-timekeeping-clerks.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:payroll-and-timekeeping-clerks.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:payroll-and-timekeeping-clerks.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:payroll-and-timekeeping-clerks.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:payroll-and-timekeeping-clerks.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:payroll-and-timekeeping-clerks.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:payroll-and-timekeeping-clerks.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:payroll-and-timekeeping-clerks.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:payroll-and-timekeeping-clerks.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:payroll-and-timekeeping-clerks.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22473,6 +22497,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "薪酬考勤文员维护工时、班次和工资项目，做工资表复算、差异单及发放交接。制表、复核和付款分别授权。"
+            ]
+          },
+          "id": "payroll-and-timekeeping-clerks.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "自建薪资团队专注人员与工资数据；共享中心按批次跑量；外包服务还要按客户合同确认追件窗口和服务范围。"
+            ]
+          },
+          "id": "payroll-and-timekeeping-clerks.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在 HRIS、薪酬系统或「考勤机」里查「班次表」、打卡、「请假单」及「考勤补签」。按劳动合同与适用工时制核报酬项目。"
+            ]
+          },
+          "id": "payroll-and-timekeeping-clerks.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Excel 或 Power Query 做版本比较、人员主数据勾稽和工资表复算。根据适用规定记录报酬项目及发放时间。"
+            ]
+          },
+          "id": "payroll-and-timekeeping-clerks.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "交工资清单、工资支付记录、差异单、「银行代发回执」及补发队列，通过受控流程签核。"
+            ]
+          },
+          "id": "payroll-and-timekeeping-clerks.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交工资表和归因下钻。"
+            ]
+          },
+          "id": "payroll-and-timekeeping-clerks.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "payroll-and-timekeeping-clerks.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "payroll-and-timekeeping-clerks.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31804,7 +31924,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交工资表和归因下钻。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "payroll-and-timekeeping-clerks.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31819,7 +31949,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "payroll-and-timekeeping-clerks.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31834,7 +31974,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "payroll-and-timekeeping-clerks.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32507,7 +32657,17 @@
           }
         ]
       },
-      "definition_block": "薪酬考勤文员维护工时、班次和工资项目，做工资表复算、差异单及发放交接。制表、复核和付款分别授权。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "payroll-and-timekeeping-clerks.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "payroll-and-timekeeping-clerks.sources.faq.1",
@@ -33558,9 +33718,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "在 HRIS、薪酬系统或「考勤机」里查「班次表」、打卡、「请假单」及「考勤补签」。按劳动合同与适用工时制核报酬项目。",
-        "用 Excel 或 Power Query 做版本比较、人员主数据勾稽和工资表复算。根据适用规定记录报酬项目及发放时间。",
-        "交工资清单、工资支付记录、差异单、「银行代发回执」及补发队列，通过受控流程签核。"
+        {
+          "$join": [
+            {
+              "$item": "payroll-and-timekeeping-clerks.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "payroll-and-timekeeping-clerks.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "payroll-and-timekeeping-clerks.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33932,7 +34122,17 @@
           }
         ]
       },
-      "work_context_block": "自建薪资团队专注人员与工资数据；共享中心按批次跑量；外包服务还要按客户合同确认追件窗口和服务范围。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "payroll-and-timekeeping-clerks.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34326,7 +34526,7 @@
       "text": "薪酬考勤文员会被人工智能取代吗？发薪前查什么"
     }
   },
-  "source_content_sha256": "5c56ca2d5c18ec0d76af4d61526514e82006787f2a5a8e4b93a68a2a21ce883f",
+  "source_content_sha256": "197806b5181fa5cb172a84ace23baf7f277d33c717501eed49b6646430b5caa9",
   "subject": {
     "canonical_slug": "payroll-and-timekeeping-clerks",
     "name": "薪资与考勤文员",

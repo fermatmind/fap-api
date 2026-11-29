@@ -1412,6 +1412,30 @@
       "item:floral-designers.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:floral-designers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:floral-designers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:floral-designers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:floral-designers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:floral-designers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:floral-designers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:floral-designers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:floral-designers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:floral-designers.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22665,6 +22689,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "花艺师采购花材、复水保鲜，按用途做色彩和结构。店花看损耗与售后，婚礼还要核进场路线、固定方式和现场责任。"
+            ]
+          },
+          "id": "floral-designers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "花店的节奏由节庆和配送带动，酒店陈列更强调每周换花，婚礼工作室另有现场通道和拆场。不同店的夜班和绩效差别大。"
+            ]
+          },
+          "id": "floral-designers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用「花材清单」、到货分级、冷藏记录、复水和留样管理花材。插制核「花脚」、花泥或网格支撑、枝数和成品高度。"
+            ]
+          },
+          "id": "floral-designers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "把「色卡」、花器、吊点和进场表落实到婚礼方案；礼赠岗位接触销售、订单备注、替换及售后。"
+            ]
+          },
+          "id": "floral-designers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Excel 算 BOM、层次、损耗及临期用量。人社部目录列插花花艺师 4-09-10-05，可查技能框架和雇主实际条件。"
+            ]
+          },
+          "id": "floral-designers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交花束、订单备注和售后卡。"
+            ]
+          },
+          "id": "floral-designers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "floral-designers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "floral-designers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31667,7 +31787,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交花束、订单备注和售后卡。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "floral-designers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31682,7 +31812,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "floral-designers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31697,7 +31837,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "floral-designers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32405,7 +32555,17 @@
           }
         ]
       },
-      "definition_block": "花艺师采购花材、复水保鲜，按用途做色彩和结构。店花看损耗与售后，婚礼还要核进场路线、固定方式和现场责任。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "floral-designers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "floral-designers.sources.faq.1",
@@ -33451,9 +33611,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用「花材清单」、到货分级、冷藏记录、复水和留样管理花材。插制核「花脚」、花泥或网格支撑、枝数和成品高度。",
-        "把「色卡」、花器、吊点和进场表落实到婚礼方案；礼赠岗位接触销售、订单备注、替换及售后。",
-        "用 Excel 算 BOM、层次、损耗及临期用量。人社部目录列插花花艺师 4-09-10-05，可查技能框架和雇主实际条件。"
+        {
+          "$join": [
+            {
+              "$item": "floral-designers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "floral-designers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "floral-designers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33769,7 +33959,17 @@
           }
         ]
       },
-      "work_context_block": "花店的节奏由节庆和配送带动，酒店陈列更强调每周换花，婚礼工作室另有现场通道和拆场。不同店的夜班和绩效差别大。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "floral-designers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34164,7 +34364,7 @@
       "text": "花艺师的工作只插花吗？门店、婚礼与损耗"
     }
   },
-  "source_content_sha256": "ba4bfce2e0d032ef96914c1fec020573b544b35f2a4f8336674991b741e7c77f",
+  "source_content_sha256": "3ff5fa49a1fe542cfeb789434daa88d0db8cf99fe0422257eddb67d0aefe3299",
   "subject": {
     "canonical_slug": "floral-designers",
     "name": "花艺设计师",

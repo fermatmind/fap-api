@@ -137,6 +137,30 @@
       "item:video-game-designers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:video-game-designers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:video-game-designers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:video-game-designers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:video-game-designers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:video-game-designers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:video-game-designers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:video-game-designers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:video-game-designers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:video-game-designers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -12823,6 +12847,102 @@
             "sag"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Video game designers shape rules, progression and play. They specify a core loop, communicate it in a GDD, and use graybox builds, playtest notes and telemetry to decide what changes next. A design succeeds when a team can build and test it, then explain why players behave differently."
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Large studios divide levels, systems and narrative. Indie teams combine them. Live service work often tracks a release calendar and guardrails around an economy change."
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Write acceptance criteria for a core loop and pacing. Use a game design document, balance sheet and economy sources and sinks."
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Block out a level in Unity or Unreal Engine. Review encounter timing, the tutorial funnel and capture telemetry events through anonymized test IDs."
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Debrief in a bug tracker, compare cohorts and consider platform rules, ESRB disclosure and rights for art or audio assets."
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Rules, interaction matrices and economy tuning is one common deliverable."
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
         }
       ]
     },
@@ -14372,7 +14492,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Rules, interaction matrices and economy tuning is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "video-game-designers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -14387,7 +14517,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "video-game-designers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -14402,7 +14542,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "video-game-designers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -14680,7 +14830,17 @@
           }
         ]
       },
-      "definition_block": "Video game designers shape rules, progression and play. They specify a core loop, communicate it in a GDD, and use graybox builds, playtest notes and telemetry to decide what changes next. A design succeeds when a team can build and test it, then explain why players behave differently.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "video-game-designers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "video-game-designers.sources.faq.1",
@@ -15178,9 +15338,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Write acceptance criteria for a core loop and pacing. Use a game design document, balance sheet and economy sources and sinks.",
-        "Block out a level in Unity or Unreal Engine. Review encounter timing, the tutorial funnel and capture telemetry events through anonymized test IDs.",
-        "Debrief in a bug tracker, compare cohorts and consider platform rules, ESRB disclosure and rights for art or audio assets."
+        {
+          "$join": [
+            {
+              "$item": "video-game-designers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "video-game-designers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "video-game-designers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -15239,7 +15429,17 @@
           }
         ]
       },
-      "work_context_block": "Large studios divide levels, systems and narrative. Indie teams combine them. Live service work often tracks a release calendar and guardrails around an economy change."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "video-game-designers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -15614,7 +15814,7 @@
       "text": "Video Game Design Jobs: Playtests, Pay and AI"
     }
   },
-  "source_content_sha256": "dc768eceb125386d812a1204ad38cd684d898e566713fb70e9d01c9defcd15c5",
+  "source_content_sha256": "a8b93176927a2ac276abd52a9505ffe539206054c3fe7cb3344488f402979a33",
   "subject": {
     "canonical_slug": "video-game-designers",
     "name": "Video game designers",

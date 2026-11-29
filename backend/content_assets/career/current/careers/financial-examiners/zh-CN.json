@@ -1412,6 +1412,30 @@
       "item:financial-examiners.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:financial-examiners.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-examiners.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-examiners.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-examiners.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:financial-examiners.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-examiners.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-examiners.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-examiners.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:financial-examiners.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22505,6 +22529,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "金融检查员核机构是否按约定制度经营，做风险抽样、发现事实和整改复验。行政检查、内审及合规各有授权。"
+            ]
+          },
+          "id": "financial-examiners.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "监管与机构内审的权力、程序和交付不同；检查周期可能跨现场和非现场监测。真实材料访问依现场授权。"
+            ]
+          },
+          "id": "financial-examiners.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "围绕资本、流动性、信用风险或内控，核制度版本、数据提交和「检查记录」。按适用《商业银行资本管理办法》或对应监管制度读口径。"
+            ]
+          },
+          "id": "financial-examiners.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 SQL、Excel、抽样底稿、「审批轨迹」和原始凭证核例外。分开已确认问题、缺件与正常，列证据与适用条款。"
+            ]
+          },
+          "id": "financial-examiners.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "交检查记录、抽样范围、「整改台账」及「复验表」，按监管或内部授权安排签发和适当披露，避免将样本推成总体。"
+            ]
+          },
+          "id": "financial-examiners.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交抽样计划、证据记录和整改。"
+            ]
+          },
+          "id": "financial-examiners.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "financial-examiners.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "financial-examiners.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31625,7 +31745,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交抽样计划、证据记录和整改。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-examiners.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31640,7 +31770,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-examiners.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31655,7 +31795,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-examiners.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32312,7 +32462,17 @@
           }
         ]
       },
-      "definition_block": "金融检查员核机构是否按约定制度经营，做风险抽样、发现事实和整改复验。行政检查、内审及合规各有授权。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "financial-examiners.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "financial-examiners.sources.faq.1",
@@ -33298,9 +33458,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "围绕资本、流动性、信用风险或内控，核制度版本、数据提交和「检查记录」。按适用《商业银行资本管理办法》或对应监管制度读口径。",
-        "用 SQL、Excel、抽样底稿、「审批轨迹」和原始凭证核例外。分开已确认问题、缺件与正常，列证据与适用条款。",
-        "交检查记录、抽样范围、「整改台账」及「复验表」，按监管或内部授权安排签发和适当披露，避免将样本推成总体。"
+        {
+          "$join": [
+            {
+              "$item": "financial-examiners.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-examiners.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-examiners.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33672,7 +33862,17 @@
           }
         ]
       },
-      "work_context_block": "监管与机构内审的权力、程序和交付不同；检查周期可能跨现场和非现场监测。真实材料访问依现场授权。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "financial-examiners.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34067,7 +34267,7 @@
       "text": "金融检查员查些什么？抽样证据和整改责任"
     }
   },
-  "source_content_sha256": "4531f86cb7cfdd3e08eae1b0de583335bfde147bccf600f9f216a19bda1964b1",
+  "source_content_sha256": "c314725a1caf5dd755fa79df1cf556a8971fe124be938c53fb5a153e465dcd76",
   "subject": {
     "canonical_slug": "financial-examiners",
     "name": "金融审查员",

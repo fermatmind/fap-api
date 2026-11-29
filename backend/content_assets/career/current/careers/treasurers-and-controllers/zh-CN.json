@@ -1616,6 +1616,30 @@
       "item:treasurers-and-controllers.path.seven-day-trial.1": {
         "status": "mapped"
       },
+      "item:treasurers-and-controllers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:treasurers-and-controllers.profile.work-context-block.1": {
         "status": "pending_mapping"
       },
@@ -23052,6 +23076,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "司库管银行账户、流动性和付款；财务控制负责关账、总账及内控证据。两条职责在资金对账和授权交接汇合。"
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "集团财务常有专项司库和报告部门；中小企业可能并岗，但仍应区分经办、审批及对账。周期受付款日、月结和融资到期影响。"
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "司库用 TMS、银企直连、网银回单及「现金头寸」管理账户、融资、资金池、外币和流动性。"
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "财务控制用 ERP、总账、银行调节表和「关账清单」核凭证、科目、日期及追踪分录。"
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按「会计法」和授权矩阵做审批、付款与对账分离，保存回单、在途、凭证和复核记录，按适用资金规则确认跨实体权限。"
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交账户地图、TMS 与资金池报表。"
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32692,7 +32812,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "主要交账户地图、TMS 与资金池报表。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "treasurers-and-controllers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32707,7 +32837,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "treasurers-and-controllers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32722,7 +32862,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "treasurers-and-controllers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33384,7 +33534,17 @@
           }
         ]
       },
-      "definition_block": "司库管银行账户、流动性和付款；财务控制负责关账、总账及内控证据。两条职责在资金对账和授权交接汇合。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "treasurers-and-controllers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "treasurers-and-controllers.sources.faq.1",
@@ -34361,9 +34521,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "司库用 TMS、银企直连、网银回单及「现金头寸」管理账户、融资、资金池、外币和流动性。",
-        "财务控制用 ERP、总账、银行调节表和「关账清单」核凭证、科目、日期及追踪分录。",
-        "按「会计法」和授权矩阵做审批、付款与对账分离，保存回单、在途、凭证和复核记录，按适用资金规则确认跨实体权限。"
+        {
+          "$join": [
+            {
+              "$item": "treasurers-and-controllers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "treasurers-and-controllers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "treasurers-and-controllers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34483,7 +34673,17 @@
           }
         ]
       },
-      "work_context_block": "集团财务常有专项司库和报告部门；中小企业可能并岗，但仍应区分经办、审批及对账。周期受付款日、月结和融资到期影响。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "treasurers-and-controllers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34914,7 +35114,7 @@
       "text": "司库和财务控制经理差在哪？付款、资金和月结"
     }
   },
-  "source_content_sha256": "f5d590db4c448c2b7a52bf3406bb6a9c9526b95b90176aeece11a8fb87b88a4f",
+  "source_content_sha256": "cc8cb49e121c63cece0c7b51930f48cce9d655222bf99290f91e51ed2747375a",
   "subject": {
     "canonical_slug": "treasurers-and-controllers",
     "name": "司库与财务控制员",

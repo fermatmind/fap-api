@@ -1379,6 +1379,30 @@
       "item:general-and-operations-managers.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:general-and-operations-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:general-and-operations-managers.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -23532,6 +23556,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "运营总经理协调一段业务的日日交付、产能和成本，落实排班、流程、服务目标及异常升级。"
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "连锁看人效和服务，工厂看良品和节拍，客服中心盯排队和升级，管理责任要按预算及实际权限比较。"
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以 ERP、MES、WMS 与「订单看板」核产能、排班、库存及品质关，跟踪 SLA、「交付率」和「返工率」。"
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 SOP、交接班表、现场看板和「根因分析」组织改善，分清排队、资源短缺和质量隔离。"
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "交产能计划、班组工单、应急替代方案与月度 P&L，调资源按权限，质量和现场制度要守。"
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交产能、排班及良率。"
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32714,7 +32834,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交产能、排班及良率。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "general-and-operations-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32729,7 +32859,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "general-and-operations-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32744,7 +32884,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "general-and-operations-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33416,7 +33566,17 @@
           }
         ]
       },
-      "definition_block": "运营总经理协调一段业务的日日交付、产能和成本，落实排班、流程、服务目标及异常升级。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "general-and-operations-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "general-and-operations-managers.sources.faq.1",
@@ -34462,9 +34622,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "以 ERP、MES、WMS 与「订单看板」核产能、排班、库存及品质关，跟踪 SLA、「交付率」和「返工率」。",
-        "用 SOP、交接班表、现场看板和「根因分析」组织改善，分清排队、资源短缺和质量隔离。",
-        "交产能计划、班组工单、应急替代方案与月度 P&L，调资源按权限，质量和现场制度要守。"
+        {
+          "$join": [
+            {
+              "$item": "general-and-operations-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "general-and-operations-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "general-and-operations-managers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34794,7 +34984,17 @@
           }
         ]
       },
-      "work_context_block": "连锁看人效和服务，工厂看良品和节拍，客服中心盯排队和升级，管理责任要按预算及实际权限比较。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "general-and-operations-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -35127,7 +35327,7 @@
       "text": "运营总经理如何救交付？班组、产能和成本这笔账"
     }
   },
-  "source_content_sha256": "df3116f9c25180edb8d851517632d68976f153626f3f7233bf8f9bdfa9a11373",
+  "source_content_sha256": "8ecfa07b547a5b3231642cdeb2b31b3b4b79ebcd453069000d3d451df1b30014",
   "subject": {
     "canonical_slug": "general-and-operations-managers",
     "name": "总经理和运营经理",

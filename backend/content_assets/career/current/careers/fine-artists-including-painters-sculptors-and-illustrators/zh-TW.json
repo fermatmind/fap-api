@@ -38,6 +38,33 @@
       "item:fine-artists-including-painters-sculptors-and-illustrators.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:fine-artists-including-painters-sculptors-and-illustrators.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8564,11 +8591,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "視覺藝術家做繪畫、雕塑或插畫，交作品與媒材說明，另管理發表、展售、委託和圖像使用。"
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "自辦展售要負擔運輸、保險及協調；畫廊依代理條件抽成；委託需明作品、修訂和使用方式。"
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "做畫稿、雕塑、插畫，試顏料、底材、模型及媒材，記尺寸、作品編號和版本。"
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Procreate 或 Photoshop 做數位稿，核色彩、解析度、輸出及檔案權限。"
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "做作品集、展覽清單、圖像授權及版次證明，依著作權法和文化部契約指導原則核交件。"
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "視覺藝術家做繪畫、雕塑或插畫，交作品與媒材說明，另管理發表、展售、委託和圖像使用。"
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "選三件作品，列媒材、尺寸、創作過程、展示與商用條件。面談或投件用可核的作品清冊。"
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部沒有單列自營藝術家。受僱視覺職類可參考，作品、抽成與授權收入須按每案核算。"
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9535,7 +9671,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "視覺藝術家做繪畫、雕塑或插畫，交作品與媒材說明，另管理發表、展售、委託和圖像使用。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9550,7 +9696,17 @@
             }
           },
           {
-            "answer": "選三件作品，列媒材、尺寸、創作過程、展示與商用條件。面談或投件用可核的作品清冊。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9565,7 +9721,17 @@
             }
           },
           {
-            "answer": "勞動部沒有單列自營藝術家。受僱視覺職類可參考，作品、抽成與授權收入須按每案核算。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9894,7 +10060,17 @@
           }
         ]
       },
-      "definition_block": "視覺藝術家做繪畫、雕塑或插畫，交作品與媒材說明，另管理發表、展售、委託和圖像使用。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "fine-artists-including-painters-sculptors-and-illustrators.sources.faq.1",
@@ -10038,7 +10214,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10272,9 +10458,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "做畫稿、雕塑、插畫，試顏料、底材、模型及媒材，記尺寸、作品編號和版本。",
-        "用 Procreate 或 Photoshop 做數位稿，核色彩、解析度、輸出及檔案權限。",
-        "做作品集、展覽清單、圖像授權及版次證明，依著作權法和文化部契約指導原則核交件。"
+        {
+          "$join": [
+            {
+              "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你喜歡長期做作品並接受批評，能寫清媒材、版本、署名及授權。",
@@ -10308,7 +10524,17 @@
           }
         ]
       },
-      "work_context_block": "自辦展售要負擔運輸、保險及協調；畫廊依代理條件抽成；委託需明作品、修訂和使用方式。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10542,7 +10768,7 @@
       "text": "畫家和插畫家如何靠作品收入？展售與委託"
     }
   },
-  "source_content_sha256": "da66bedb1e908fccfd57455793b290cdf2d9e5f851839147966ebfc09631f579",
+  "source_content_sha256": "566e8b5251970cc6f129e52f1899839dc4ebd26ad493115479c5c12615b74d8a",
   "subject": {
     "canonical_slug": "fine-artists-including-painters-sculptors-and-illustrators",
     "name": "視覺藝術家與插畫創作者",

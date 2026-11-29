@@ -38,6 +38,33 @@
       "item:payroll-and-timekeeping-clerks.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:payroll-and-timekeeping-clerks.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:payroll-and-timekeeping-clerks.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:payroll-and-timekeeping-clerks.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:payroll-and-timekeeping-clerks.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:payroll-and-timekeeping-clerks.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:payroll-and-timekeeping-clerks.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:payroll-and-timekeeping-clerks.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:payroll-and-timekeeping-clerks.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:payroll-and-timekeeping-clerks.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:payroll-and-timekeeping-clerks.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8672,11 +8699,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "薪資出勤事務人員把刷卡、班表、請假加班紀錄對到工資明細和薪轉批次，保留漏刷卡補正、覆核和差異證據。"
+            ]
+          },
+          "id": "payroll-and-timekeeping-clerks.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "先對工時資料，再依工資制度算給付。員工的實際工時有爭議時，不用核准碼取代紀錄。"
+            ]
+          },
+          "id": "payroll-and-timekeeping-clerks.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "比班表和打卡，留請假單、加班單、漏刷卡補正與主管回填。"
+            ]
+          },
+          "id": "payroll-and-timekeeping-clerks.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Excel Power Query 或 HRIS 對勞保、健保、勞退與工資明細欄，請經辦確認生效日和基礎。"
+            ]
+          },
+          "id": "payroll-and-timekeeping-clerks.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核薪轉批次人數與總額，和覆核人隔離製表、放行及事後異動權限。"
+            ]
+          },
+          "id": "payroll-and-timekeeping-clerks.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "薪資出勤事務人員把刷卡、班表、請假加班紀錄對到工資明細和薪轉批次，保留漏刷卡補正、覆核和差異證據。"
+            ]
+          },
+          "id": "payroll-and-timekeeping-clerks.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "找勞動部出勤紀錄及工資明細範本，用虛擬輪班做跨日、缺卡、加班爭議三種測試，再讓同行照表重算。"
+            ]
+          },
+          "id": "payroll-and-timekeeping-clerks.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部人事事務人員欄含其他職務。談薪請分結薪頻率、群組數、調整、薪轉權和截止輪值。"
+            ]
+          },
+          "id": "payroll-and-timekeeping-clerks.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "payroll-and-timekeeping-clerks.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9594,7 +9730,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "薪資出勤事務人員把刷卡、班表、請假加班紀錄對到工資明細和薪轉批次，保留漏刷卡補正、覆核和差異證據。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "payroll-and-timekeeping-clerks.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9609,7 +9755,17 @@
             }
           },
           {
-            "answer": "找勞動部出勤紀錄及工資明細範本，用虛擬輪班做跨日、缺卡、加班爭議三種測試，再讓同行照表重算。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "payroll-and-timekeeping-clerks.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9624,7 +9780,17 @@
             }
           },
           {
-            "answer": "勞動部人事事務人員欄含其他職務。談薪請分結薪頻率、群組數、調整、薪轉權和截止輪值。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "payroll-and-timekeeping-clerks.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9950,7 +10116,17 @@
           }
         ]
       },
-      "definition_block": "薪資出勤事務人員把刷卡、班表、請假加班紀錄對到工資明細和薪轉批次，保留漏刷卡補正、覆核和差異證據。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "payroll-and-timekeeping-clerks.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "payroll-and-timekeeping-clerks.sources.faq.1",
@@ -10094,7 +10270,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "payroll-and-timekeeping-clerks.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10328,9 +10514,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "比班表和打卡，留請假單、加班單、漏刷卡補正與主管回填。",
-        "用 Excel Power Query 或 HRIS 對勞保、健保、勞退與工資明細欄，請經辦確認生效日和基礎。",
-        "核薪轉批次人數與總額，和覆核人隔離製表、放行及事後異動權限。"
+        {
+          "$join": [
+            {
+              "$item": "payroll-and-timekeeping-clerks.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "payroll-and-timekeeping-clerks.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "payroll-and-timekeeping-clerks.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "能在重複資料中看出例外，願意向員工和主管追查原始時間。",
@@ -10364,7 +10580,17 @@
           }
         ]
       },
-      "work_context_block": "先對工時資料，再依工資制度算給付。員工的實際工時有爭議時，不用核准碼取代紀錄。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "payroll-and-timekeeping-clerks.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10598,7 +10824,7 @@
       "text": "薪資專員怎麼算出勤？結薪實務、待遇與入門"
     }
   },
-  "source_content_sha256": "94775ec4fbaf9a4943e6106309c979aa06ce487b0df50f327cf6fd7b49ec86b0",
+  "source_content_sha256": "f914d8e862eac078ae269f9c37a9ba7d12181781047331577ad855971cca339a",
   "subject": {
     "canonical_slug": "payroll-and-timekeeping-clerks",
     "name": "薪資與出勤事務人員",

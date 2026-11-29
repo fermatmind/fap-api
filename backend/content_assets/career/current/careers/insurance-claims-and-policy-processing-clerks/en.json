@@ -41,6 +41,33 @@
       "item:insurance-claims-and-policy-processing-clerks.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:insurance-claims-and-policy-processing-clerks.quick-decision.fit-decision-checklist.1": {
         "status": "pending_mapping"
       },
@@ -7074,11 +7101,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Insurance processing clerks prepare and maintain policies or claim records, verify submitted fields and route unresolved items. They support processing and customer service within assigned permissions. A received endorsement request can be logged even when its effective date is disputed. Wait for the authorized version before changing the policy or communicating that it took effect."
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Carrier service teams manage renewal volume. Agency support coordinates client submissions. Claims intake and policy processing have different queues and approval owners."
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use Guidewire PolicyCenter or a comparable policy administration system to log endorsements, renewals and named insured changes. Match policy number and effective date."
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Record a first notice of loss or claim form in an approved claims system. Under assigned rules, clerks may compare coverage fields and calculate amounts. Refer disputed coverage or settlement to the authorized claims owner."
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Maintain a verification checklist, audit trail, indexing and document status. Distinguish received, incomplete, reviewed and authorized items in the work queue."
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Endorsement request and status record is one common deliverable."
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -8074,7 +8210,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Endorsement request and status record is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -8089,7 +8235,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -8104,7 +8260,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -8372,7 +8538,17 @@
           }
         ]
       },
-      "definition_block": "Insurance processing clerks prepare and maintain policies or claim records, verify submitted fields and route unresolved items. They support processing and customer service within assigned permissions. A received endorsement request can be logged even when its effective date is disputed. Wait for the authorized version before changing the policy or communicating that it took effect.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "insurance-claims-and-policy-processing-clerks.sources.faq.1",
@@ -8515,7 +8691,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -8760,9 +8946,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use Guidewire PolicyCenter or a comparable policy administration system to log endorsements, renewals and named insured changes. Match policy number and effective date.",
-        "Record a first notice of loss or claim form in an approved claims system. Under assigned rules, clerks may compare coverage fields and calculate amounts. Refer disputed coverage or settlement to the authorized claims owner.",
-        "Maintain a verification checklist, audit trail, indexing and document status. Distinguish received, incomplete, reviewed and authorized items in the work queue."
+        {
+          "$join": [
+            {
+              "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "Activity preferences can only help design trials; they cannot determine qualifications or performance.",
@@ -8796,7 +9012,17 @@
           }
         ]
       },
-      "work_context_block": "Carrier service teams manage renewal volume. Agency support coordinates client submissions. Claims intake and policy processing have different queues and approval owners."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "locale": "en",
@@ -8962,7 +9188,7 @@
       "text": "Insurance Processing Clerk Jobs: Forms, Dates and Pay"
     }
   },
-  "source_content_sha256": "a3353c622decf723f37fe4813f06bca09dc9c9a0183fc714e914647ae50112d1",
+  "source_content_sha256": "f334fb7ff4114c4d20735428227718ab49fd69e08d97f80532d7231f738e8a9d",
   "subject": {
     "canonical_slug": "insurance-claims-and-policy-processing-clerks",
     "name": "Insurance Claims and Policy Processing Clerk",

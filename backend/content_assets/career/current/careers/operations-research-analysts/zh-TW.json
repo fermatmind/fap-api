@@ -38,6 +38,33 @@
       "item:operations-research-analysts.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:operations-research-analysts.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:operations-research-analysts.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:operations-research-analysts.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:operations-research-analysts.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:operations-research-analysts.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:operations-research-analysts.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:operations-research-analysts.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:operations-research-analysts.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:operations-research-analysts.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:operations-research-analysts.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8460,11 +8487,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "運籌分析師把排班、路徑和庫存問題寫成目標、變數與限制，核解是否可行並交營運複核。"
+            ]
+          },
+          "id": "operations-research-analysts.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "物流需求會隨時間、路段與人員改變；製造排程還要查換線和材料。結果交付前須確認實際責任人。"
+            ]
+          },
+          "id": "operations-research-analysts.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "和營運建立目標函數、決策變數及可行解，必要時用 Python、OR-Tools 或 Gurobi。"
+            ]
+          },
+          "id": "operations-research-analysts.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按分班、產能、交期和庫存資料做整數規劃，判讀可行性、最佳界和求解時間。"
+            ]
+          },
+          "id": "operations-research-analysts.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用靈敏度分析比較資源或需求變化，留模型限制、人工例外、估算及正式驗收說明。"
+            ]
+          },
+          "id": "operations-research-analysts.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "運籌分析師把排班、路徑和庫存問題寫成目標、變數與限制，核解是否可行並交營運複核。"
+            ]
+          },
+          "id": "operations-research-analysts.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用小型線性規劃或整數規劃交一份可重跑的作品。附資料、目標、限制和至少一個不可行的反例。"
+            ]
+          },
+          "id": "operations-research-analysts.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部沒有單列運籌分析師。可參考數理類，但談薪另看模型上線、跨部門排程及成本責任。"
+            ]
+          },
+          "id": "operations-research-analysts.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "operations-research-analysts.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9396,7 +9532,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "運籌分析師把排班、路徑和庫存問題寫成目標、變數與限制，核解是否可行並交營運複核。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "operations-research-analysts.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9411,7 +9557,17 @@
             }
           },
           {
-            "answer": "用小型線性規劃或整數規劃交一份可重跑的作品。附資料、目標、限制和至少一個不可行的反例。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "operations-research-analysts.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9426,7 +9582,17 @@
             }
           },
           {
-            "answer": "勞動部沒有單列運籌分析師。可參考數理類，但談薪另看模型上線、跨部門排程及成本責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "operations-research-analysts.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9755,7 +9921,17 @@
           }
         ]
       },
-      "definition_block": "運籌分析師把排班、路徑和庫存問題寫成目標、變數與限制，核解是否可行並交營運複核。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "operations-research-analysts.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "operations-research-analysts.sources.faq-block.1",
@@ -9899,7 +10075,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "operations-research-analysts.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10133,9 +10319,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "和營運建立目標函數、決策變數及可行解，必要時用 Python、OR-Tools 或 Gurobi。",
-        "按分班、產能、交期和庫存資料做整數規劃，判讀可行性、最佳界和求解時間。",
-        "用靈敏度分析比較資源或需求變化，留模型限制、人工例外、估算及正式驗收說明。"
+        {
+          "$join": [
+            {
+              "$item": "operations-research-analysts.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "operations-research-analysts.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "operations-research-analysts.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你喜歡找需求中不明說的規則，能把資料與營運責任寫成可驗模型。",
@@ -10169,7 +10385,17 @@
           }
         ]
       },
-      "work_context_block": "物流需求會隨時間、路段與人員改變；製造排程還要查換線和材料。結果交付前須確認實際責任人。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "operations-research-analysts.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10403,7 +10629,7 @@
       "text": "運籌分析師怎麼解排班？模型、限制和薪資"
     }
   },
-  "source_content_sha256": "226d5539332001ea789f521d57794a86c7765a3b6972b7a3b725cd1ee75c305d",
+  "source_content_sha256": "00c0a158ad1e0ce5ce684cedd1d63e8c1e3b6c6f1d4a19da4805b8c7e0df90fc",
   "subject": {
     "canonical_slug": "operations-research-analysts",
     "name": "運籌最佳化分析師",

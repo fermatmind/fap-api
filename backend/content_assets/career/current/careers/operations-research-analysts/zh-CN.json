@@ -191,6 +191,33 @@
       "item:operations-research-analysts.profile.responsibilities-block.2": {
         "status": "mapped"
       },
+      "item:operations-research-analysts.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:operations-research-analysts.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:operations-research-analysts.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:operations-research-analysts.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:operations-research-analysts.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:operations-research-analysts.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:operations-research-analysts.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:operations-research-analysts.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:operations-research-analysts.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:operations-research-analysts.profile.work-context-block.3": {
         "status": "mapped"
       },
@@ -12105,6 +12132,114 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "运筹分析师把业务限制写成可求解模型。排班常用 CP-SAT，配送可建整数规划；交件时要列可行方案、目标值和不能推掉的约束。"
+            ]
+          },
+          "id": "operations-research-analysts.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "零售配送催的是履约时效，工厂关心换线及原料，运营部门希望班表能解释。顾问往往跨多个现场，方案签署前须明确修改权归属。"
+            ]
+          },
+          "id": "operations-research-analysts.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "手写硬约束和「软约束」，对齐工时、资格与覆盖。用 OR-Tools 的 CP-SAT 或 Gurobi 的 MIP 解模型；在 CP-SAT 中记录状态、目标值和界；Gurobi MIP 另读 MIPGap。"
+            ]
+          },
+          "id": "operations-research-analysts.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "需求不稳先跑情景对照。线性规划中才按适用条件解读「影子价格」；整数模型用重新求解比较增减一项限制。"
+            ]
+          },
+          "id": "operations-research-analysts.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "交付约束字典、不可行分析 IIS、运营班表及业务例外审批。路径组还要复核实际卸货和服务时窗。"
+            ]
+          },
+          "id": "operations-research-analysts.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "先交约束字典和可执行班表，注明资格、硬规则和未满足的偏好，再由现场责任人签验收单。"
+            ]
+          },
+          "id": "operations-research-analysts.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "operations-research-analysts.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "operations-research-analysts.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "O*NET 15-2031.00：运筹分析师"
+            ]
+          },
+          "id": "operations-research-analysts.profile.wave2-onet-basis",
+          "title": "职业定义",
+          "type": "prose"
         }
       ]
     },
@@ -14408,7 +14543,17 @@
         "heading": "运筹分析师：任务、能力与资格",
         "items": [
           {
-            "answer": "先交约束字典和可执行班表，注明资格、硬规则和未满足的偏好，再由现场责任人签验收单。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "operations-research-analysts.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -14423,7 +14568,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "operations-research-analysts.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -14438,7 +14593,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "operations-research-analysts.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -14899,7 +15064,17 @@
           }
         ]
       },
-      "definition_block": "运筹分析师把业务限制写成可求解模型。排班常用 CP-SAT，配送可建整数规划；交件时要列可行方案、目标值和不能推掉的约束。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "operations-research-analysts.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "operations-research-analysts.sources.faq-block.1",
@@ -15097,7 +15272,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "O*NET 15-2031.00：运筹分析师",
+        "heading": {
+          "$join": [
+            {
+              "$item": "operations-research-analysts.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -15377,9 +15562,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "手写硬约束和「软约束」，对齐工时、资格与覆盖。用 OR-Tools 的 CP-SAT 或 Gurobi 的 MIP 解模型；在 CP-SAT 中记录状态、目标值和界；Gurobi MIP 另读 MIPGap。",
-        "需求不稳先跑情景对照。线性规划中才按适用条件解读「影子价格」；整数模型用重新求解比较增减一项限制。",
-        "交付约束字典、不可行分析 IIS、运营班表及业务例外审批。路径组还要复核实际卸货和服务时窗。"
+        {
+          "$join": [
+            {
+              "$item": "operations-research-analysts.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "operations-research-analysts.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "operations-research-analysts.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "反思自己是否喜欢数学问题探索和有序的数据工作，实际学习进步与项目反馈另核。",
@@ -15453,7 +15668,17 @@
           }
         ]
       },
-      "work_context_block": "零售配送催的是履约时效，工厂关心换线及原料，运营部门希望班表能解释。顾问往往跨多个现场，方案签署前须明确修改权归属。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "operations-research-analysts.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -15691,7 +15916,7 @@
       "text": "运筹分析师每天都在算什么？排班优化与落地"
     }
   },
-  "source_content_sha256": "1282bf6b3abdbbf3d58db7aa2a0126e1b3b76683a3a12f319b89bf0342f31f70",
+  "source_content_sha256": "2c00e56a75869e676319faf4ee0985f4a60523ff77b000ab1853c57e3d7a0190",
   "subject": {
     "canonical_slug": "operations-research-analysts",
     "name": "运筹与算法优化分析师",

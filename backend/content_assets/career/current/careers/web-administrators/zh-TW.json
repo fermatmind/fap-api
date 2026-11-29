@@ -38,6 +38,33 @@
       "item:web-administrators.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:web-administrators.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:web-administrators.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:web-administrators.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:web-administrators.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:web-administrators.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:web-administrators.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:web-administrators.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:web-administrators.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:web-administrators.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:web-administrators.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -9250,11 +9277,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "網站維運管理員照顧網站入口、憑證、CDN 和監控。驗證時要從 HTTP 回應走到實際頁面功能。"
+            ]
+          },
+          "id": "web-administrators.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "資訊站要控制快取和發布；電商要聯絡金流及行銷；共用入口有跨團隊變更門檻。"
+            ]
+          },
+          "id": "web-administrators.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "查 Nginx、CDN 和 HTTPS 憑證有效性，管 DNS、發布版及快取內容。"
+            ]
+          },
+          "id": "web-administrators.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以 WAF 事件、HTTP 狀態、錯誤率及服務狀態找範圍。用 SLO 交代異常是否超過期望。"
+            ]
+          },
+          "id": "web-administrators.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "看 Core Web Vitals 的 LCP、INP 及 CLS，區分多裝置資料及實驗室測量。安排回復及版本驗收。"
+            ]
+          },
+          "id": "web-administrators.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "網站維運管理員照顧網站入口、憑證、CDN 和監控。驗證時要從 HTTP 回應走到實際頁面功能。"
+            ]
+          },
+          "id": "web-administrators.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用自建測試站練版本、快取及憑證檢查。記同一版出錯及回復時的核心功能，再交人能讀懂的監控紀錄。"
+            ]
+          },
+          "id": "web-administrators.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部資訊管理及維護技術員可作相鄰參考。網站輪值、憑證與大型活動可用性責任須另外談。"
+            ]
+          },
+          "id": "web-administrators.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "web-administrators.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10189,7 +10325,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "網站維運管理員照顧網站入口、憑證、CDN 和監控。驗證時要從 HTTP 回應走到實際頁面功能。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "web-administrators.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10204,7 +10350,17 @@
             }
           },
           {
-            "answer": "用自建測試站練版本、快取及憑證檢查。記同一版出錯及回復時的核心功能，再交人能讀懂的監控紀錄。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "web-administrators.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10219,7 +10375,17 @@
             }
           },
           {
-            "answer": "勞動部資訊管理及維護技術員可作相鄰參考。網站輪值、憑證與大型活動可用性責任須另外談。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "web-administrators.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10548,7 +10714,17 @@
           }
         ]
       },
-      "definition_block": "網站維運管理員照顧網站入口、憑證、CDN 和監控。驗證時要從 HTTP 回應走到實際頁面功能。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "web-administrators.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "web-administrators.sources.faq.1",
@@ -10692,7 +10868,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "web-administrators.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10926,9 +11112,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "查 Nginx、CDN 和 HTTPS 憑證有效性，管 DNS、發布版及快取內容。",
-        "以 WAF 事件、HTTP 狀態、錯誤率及服務狀態找範圍。用 SLO 交代異常是否超過期望。",
-        "看 Core Web Vitals 的 LCP、INP 及 CLS，區分多裝置資料及實驗室測量。安排回復及版本驗收。"
+        {
+          "$join": [
+            {
+              "$item": "web-administrators.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "web-administrators.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "web-administrators.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你願意追證照到期、快取版本和路由失誤，也會在出事時先保留可回復的交件狀態。",
@@ -10962,7 +11178,17 @@
           }
         ]
       },
-      "work_context_block": "資訊站要控制快取和發布；電商要聯絡金流及行銷；共用入口有跨團隊變更門檻。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "web-administrators.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11209,7 +11435,7 @@
       "text": "網站維運怎麼確認真的恢復？憑證、監控和輪值"
     }
   },
-  "source_content_sha256": "9d49ba0f5c6719e60ab784d1f5f0ae5ea62f122d8400f202ad4a8409a5b5ee72",
+  "source_content_sha256": "811d725471cc5cba744aa8a6e0e35a574b9a4c7a2627e8b47095b4a5138a3e48",
   "subject": {
     "canonical_slug": "web-administrators",
     "name": "網站維運管理員",

@@ -65,6 +65,33 @@
       "item:business-continuity-planners.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:business-continuity-planners.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:business-continuity-planners.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9670,11 +9697,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Business continuity planners identify critical activities, assess impacts as disruptions continue and coordinate plans, exercises and recovery decisions with business owners. A recovery time target applies to the business activity the plan defines. Confirm actual restart with a test case and carry any remaining component or supplier gap into the exercise record."
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "A financial services continuity planner may track shared systems and external providers. Manufacturing and healthcare settings may emphasize site dependencies and alternate service capacity. Visio can document dependency maps, and Excel or an approved continuity platform can track actions and test evidence."
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Run a business impact analysis using system, people and supplier information. Document maximum tolerable disruption, recovery time objective and recovery point objective where relevant."
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Maintain a continuity plan, dependency map and call tree. Connect business workarounds to disaster recovery plans and third-party commitments."
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Design a tabletop exercise, record timestamps and verify recovery criteria. Use an after-action report and corrective action list with actual owners and dates."
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Dependencies and impact priorities is one common deliverable."
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10630,7 +10766,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Dependencies and impact priorities is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-continuity-planners.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10645,7 +10791,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-continuity-planners.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10660,7 +10816,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-continuity-planners.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10923,7 +11089,17 @@
           }
         ]
       },
-      "definition_block": "Business continuity planners identify critical activities, assess impacts as disruptions continue and coordinate plans, exercises and recovery decisions with business owners. A recovery time target applies to the business activity the plan defines. Confirm actual restart with a test case and carry any remaining component or supplier gap into the exercise record.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "business-continuity-planners.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "business-continuity-planners.sources.faq.1",
@@ -11070,7 +11246,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "business-continuity-planners.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11318,9 +11504,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Run a business impact analysis using system, people and supplier information. Document maximum tolerable disruption, recovery time objective and recovery point objective where relevant.",
-        "Maintain a continuity plan, dependency map and call tree. Connect business workarounds to disaster recovery plans and third-party commitments.",
-        "Design a tabletop exercise, record timestamps and verify recovery criteria. Use an after-action report and corrective action list with actual owners and dates."
+        {
+          "$join": [
+            {
+              "$item": "business-continuity-planners.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "business-continuity-planners.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "business-continuity-planners.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11379,7 +11595,17 @@
           }
         ]
       },
-      "work_context_block": "A financial services continuity planner may track shared systems and external providers. Manufacturing and healthcare settings may emphasize site dependencies and alternate service capacity. Visio can document dependency maps, and Excel or an approved continuity platform can track actions and test evidence."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "business-continuity-planners.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11605,7 +11831,7 @@
       "text": "Business Continuity Planning: Recovery Tests and Pay"
     }
   },
-  "source_content_sha256": "371062f1bd151c7870d4d97571f1d4a665576fd4bd854a46913d55d2687a9f4a",
+  "source_content_sha256": "c2a2554f44e0c8eefe9aad02b1bd31bf2a03a27b55f55725dc0e734fb4069b01",
   "subject": {
     "canonical_slug": "business-continuity-planners",
     "name": "Business continuity planners",

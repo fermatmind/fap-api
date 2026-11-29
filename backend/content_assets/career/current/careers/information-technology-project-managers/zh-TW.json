@@ -38,6 +38,33 @@
       "item:information-technology-project-managers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:information-technology-project-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:information-technology-project-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:information-technology-project-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:information-technology-project-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:information-technology-project-managers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:information-technology-project-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:information-technology-project-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:information-technology-project-managers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:information-technology-project-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:information-technology-project-managers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -7019,11 +7046,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "資訊專案經理要讀懂 API、權限、測試及上線依賴，工程團隊負責估工及實作。PM 整理範圍、差異和允收。"
+            ]
+          },
+          "id": "information-technology-project-managers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "同一個新欄位，預測式交付先比基準、工期及許可；敏捷式先排待辦及迭代目標；混合式保留階段驗收，讓開發團隊分期做。"
+            ]
+          },
+          "id": "information-technology-project-managers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 WBS 或 Jira 管交件及依賴，甘特圖追時間窗；敏捷團隊按迭代和待辦確認範圍。"
+            ]
+          },
+          "id": "information-technology-project-managers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "維護風險登錄、需求變更單和責任表，要求工程、資安及資料人員明定驗收。"
+            ]
+          },
+          "id": "information-technology-project-managers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按 SOW、UAT 及契約交付，採購案要查工作規範、變更依據和驗收報告。"
+            ]
+          },
+          "id": "information-technology-project-managers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "資訊專案經理要讀懂 API、權限、測試及上線依賴，工程團隊負責估工及實作。PM 整理範圍、差異和允收。"
+            ]
+          },
+          "id": "information-technology-project-managers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "帶一張有 WBS、先後關係、風險及簽核的作品。附一件變更如何改寫驗收和時程的紀錄。"
+            ]
+          },
+          "id": "information-technology-project-managers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部專案管理師合列管理顧問，沒有獨立 IT 專案經理列。談薪查預算、供應商、驗收和跨組責任。"
+            ]
+          },
+          "id": "information-technology-project-managers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "information-technology-project-managers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -8019,7 +8155,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "資訊專案經理要讀懂 API、權限、測試及上線依賴，工程團隊負責估工及實作。PM 整理範圍、差異和允收。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "information-technology-project-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -8034,7 +8180,17 @@
             }
           },
           {
-            "answer": "帶一張有 WBS、先後關係、風險及簽核的作品。附一件變更如何改寫驗收和時程的紀錄。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "information-technology-project-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -8049,7 +8205,17 @@
             }
           },
           {
-            "answer": "勞動部專案管理師合列管理顧問，沒有獨立 IT 專案經理列。談薪查預算、供應商、驗收和跨組責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "information-technology-project-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -8378,7 +8544,17 @@
           }
         ]
       },
-      "definition_block": "資訊專案經理要讀懂 API、權限、測試及上線依賴，工程團隊負責估工及實作。PM 整理範圍、差異和允收。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "information-technology-project-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "information-technology-project-managers.sources.faq.1",
@@ -8522,7 +8698,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "information-technology-project-managers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -8756,9 +8942,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 WBS 或 Jira 管交件及依賴，甘特圖追時間窗；敏捷團隊按迭代和待辦確認範圍。",
-        "維護風險登錄、需求變更單和責任表，要求工程、資安及資料人員明定驗收。",
-        "按 SOW、UAT 及契約交付，採購案要查工作規範、變更依據和驗收報告。"
+        {
+          "$join": [
+            {
+              "$item": "information-technology-project-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "information-technology-project-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "information-technology-project-managers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "看到變動會主動問誰批准、允收怎麼寫、延期會影響誰，而不是急著改甘特圖。",
@@ -8792,7 +9008,17 @@
           }
         ]
       },
-      "work_context_block": "同一個新欄位，預測式交付先比基準、工期及許可；敏捷式先排待辦及迭代目標；混合式保留階段驗收，讓開發團隊分期做。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "information-technology-project-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -9026,7 +9252,7 @@
       "text": "IT 專案經理要懂技術嗎？範圍、交期與薪資"
     }
   },
-  "source_content_sha256": "3dce17e21cbbe5c3644b304579297f571e7c7b988fddc5f8133d6364392a8df1",
+  "source_content_sha256": "50ea97f9de15e9305131487c680ea8e8e806e4aca79f4c6209b4c5fbe3fa9418",
   "subject": {
     "canonical_slug": "information-technology-project-managers",
     "name": "資訊專案經理",

@@ -200,6 +200,30 @@
       "item:logisticians.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
+      "item:logisticians.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:logisticians.profile.work-context-block.5": {
         "status": "pending_mapping"
       },
@@ -7454,6 +7478,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "物流专员协调仓储、运输、库存和签收，核运输时窗及交接单，控制经手成本、交付承诺和异常。"
+            ]
+          },
+          "id": "logisticians.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "工厂、零售、第三方物流和电商各有时窗及峰值。办公室链路和站点现场责任及排班差异明显。"
+            ]
+          },
+          "id": "logisticians.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 WMS、TMS、ERP 及「电子运单」对库存、车辆容量、「收货预约」和放行状态。支持货运安排的证据按适用运输规则登记。"
+            ]
+          },
+          "id": "logisticians.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "上手 Excel、条码和「电子签收」，核「拣货波次」、在途件和补货，优化 OTIF、「装载率」及「单位物流成本」。"
+            ]
+          },
+          "id": "logisticians.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "交订单交付记录、异常单、到货时窗和供应商跟进表，将可确认签收和预计到达分开。"
+            ]
+          },
+          "id": "logisticians.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交库存、预约及拣货批次。"
+            ]
+          },
+          "id": "logisticians.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "logisticians.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "logisticians.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -9511,7 +9631,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交库存、预约及拣货批次。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "logisticians.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -9526,7 +9656,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "logisticians.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -9541,7 +9681,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "logisticians.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -10005,7 +10155,17 @@
           }
         ]
       },
-      "definition_block": "物流专员协调仓储、运输、库存和签收，核运输时窗及交接单，控制经手成本、交付承诺和异常。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "logisticians.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "logisticians.sources.faq.1",
@@ -10603,9 +10763,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 WMS、TMS、ERP 及「电子运单」对库存、车辆容量、「收货预约」和放行状态。支持货运安排的证据按适用运输规则登记。",
-        "上手 Excel、条码和「电子签收」，核「拣货波次」、在途件和补货，优化 OTIF、「装载率」及「单位物流成本」。",
-        "交订单交付记录、异常单、到货时窗和供应商跟进表，将可确认签收和预计到达分开。"
+        {
+          "$join": [
+            {
+              "$item": "logisticians.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "logisticians.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "logisticians.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "活动偏好只能帮助设计试验，不能判断资格或表现。",
@@ -10651,7 +10841,17 @@
           }
         ]
       },
-      "work_context_block": "工厂、零售、第三方物流和电商各有时窗及峰值。办公室链路和站点现场责任及排班差异明显。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "logisticians.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "locale": "zh-CN",
@@ -10923,7 +11123,7 @@
       "text": "物流管理每天在追什么？库存、时效和异常签收"
     }
   },
-  "source_content_sha256": "b9620a18d4242c16ec4b0be69c0c31f2e951905af7f5a82e03d0ecfde50695fe",
+  "source_content_sha256": "56d18d448047dd5fbe5484192079ca0d919c899bd24e674316556047922e0046",
   "subject": {
     "canonical_slug": "logisticians",
     "name": "物流专员（物流师）",

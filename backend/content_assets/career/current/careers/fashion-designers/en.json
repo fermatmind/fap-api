@@ -53,6 +53,33 @@
       "item:fashion-designers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:fashion-designers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:fashion-designers.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9730,11 +9757,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Fashion designers develop garments or accessories for a market and production context. They translate a concept into fit, materials and construction, then guide a sample through checks before manufacturing or presentation. A tech pack converts an apparel concept into construction, material and fit requirements a supplier can review. It also connects the approved sample to size, fabric and label records. The final image cannot establish fiber content or show how a garment fit in use."
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "A brand team works around seasonal assortments, price and fit data. An independent studio owns fitting and supplier costs. Wholesale or manufacturer roles may specialize in product categories and larger runs."
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use Adobe Illustrator or CLO 3D to sketch garment flats, fit and material variants. Build a tech pack with construction notes and points of measure."
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Review pattern grading, drape, tolerance and a BOM with pattern makers and suppliers. Fit samples and document changes in a PLM system."
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Check fiber content, country of origin and care information against the records needed under FTC rules. Confirm which sample and label revision is approved."
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Range plan, flats and tech packs is one common deliverable."
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and editorial notes"
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10654,7 +10790,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Range plan, flats and tech packs is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fashion-designers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10669,7 +10815,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fashion-designers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10684,7 +10840,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fashion-designers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10947,7 +11113,17 @@
           }
         ]
       },
-      "definition_block": "Fashion designers develop garments or accessories for a market and production context. They translate a concept into fit, materials and construction, then guide a sample through checks before manufacturing or presentation. A tech pack converts an apparel concept into construction, material and fit requirements a supplier can review. It also connects the approved sample to size, fabric and label records. The final image cannot establish fiber content or show how a garment fit in use.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "fashion-designers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "fashion-designers.sources.faq.1",
@@ -11142,7 +11318,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and editorial notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "fashion-designers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11390,9 +11576,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use Adobe Illustrator or CLO 3D to sketch garment flats, fit and material variants. Build a tech pack with construction notes and points of measure.",
-        "Review pattern grading, drape, tolerance and a BOM with pattern makers and suppliers. Fit samples and document changes in a PLM system.",
-        "Check fiber content, country of origin and care information against the records needed under FTC rules. Confirm which sample and label revision is approved."
+        {
+          "$join": [
+            {
+              "$item": "fashion-designers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "fashion-designers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "fashion-designers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11451,7 +11667,17 @@
           }
         ]
       },
-      "work_context_block": "A brand team works around seasonal assortments, price and fit data. An independent studio owns fitting and supplier costs. Wholesale or manufacturer roles may specialize in product categories and larger runs."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "fashion-designers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11625,7 +11851,7 @@
       "text": "Fashion Design Careers From Sketch to Approved Sample"
     }
   },
-  "source_content_sha256": "c719d2ad132357778b817a470586c9711a308c17b05b53afdeff3e7265d2e569",
+  "source_content_sha256": "27b19b7c1403d7a9af4884f9ada896b405db93b42c24fd65ca7e947a404b9e76",
   "subject": {
     "canonical_slug": "fashion-designers",
     "name": "Fashion Designers",

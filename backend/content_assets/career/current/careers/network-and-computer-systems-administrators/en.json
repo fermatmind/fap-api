@@ -41,6 +41,36 @@
       "item:network-and-computer-systems-administrators.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:network-and-computer-systems-administrators.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-responsibility-4": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:network-and-computer-systems-administrators.quick-decision.fit-decision-checklist.1": {
         "status": "pending_mapping"
       },
@@ -8608,11 +8638,132 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Network and computer systems administrators look after hosts, operating systems, access and core services. They install and maintain software, watch performance and keep a working rollback for the changes they make. Systems administrators keep changes within the capacity the fleet can tolerate. Ansible batches can preserve service while hosts receive updates, but the next group depends on successful health checks. Keep the dependency, failure conditions and application ownership in the same change record."
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "University and public-sector roles may emphasize compliance and cutover scheduling. A cloud platform team handles more fleet automation; a managed-service provider also tracks customer windows and service terms."
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use Linux, systemd and journald to inspect service health, or Windows Server, Event Viewer and PowerShell for host and account management."
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use Ansible or other configuration management with Git and an inventory. Check a canary, then move through approved maintenance batches."
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use Prometheus, restore rehearsals and documented uptime checks to set escalation and preserve service during patching."
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "For LAN and WAN administration, maintain switch and router configurations, monitor access and record which changes affect users or core services."
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-responsibility-4",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "systemd, journald and shell scripts is one common deliverable."
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "The occupation profile and decision boundaries of network and computer systems administrators"
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9458,7 +9609,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "systemd, journald and shell scripts is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "network-and-computer-systems-administrators.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -9473,7 +9634,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "network-and-computer-systems-administrators.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -9488,7 +9659,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "network-and-computer-systems-administrators.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -9751,7 +9932,17 @@
           }
         ]
       },
-      "definition_block": "Network and computer systems administrators look after hosts, operating systems, access and core services. They install and maintain software, watch performance and keep a working rollback for the changes they make. Systems administrators keep changes within the capacity the fleet can tolerate. Ansible batches can preserve service while hosts receive updates, but the next group depends on successful health checks. Keep the dependency, failure conditions and application ownership in the same change record.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "network-and-computer-systems-administrators.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "network-and-computer-systems-administrators.sources.faq-block.1",
@@ -9946,7 +10137,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "The occupation profile and decision boundaries of network and computer systems administrators",
+        "heading": {
+          "$join": [
+            {
+              "$item": "network-and-computer-systems-administrators.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10192,10 +10393,50 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use Linux, systemd and journald to inspect service health, or Windows Server, Event Viewer and PowerShell for host and account management.",
-        "Use Ansible or other configuration management with Git and an inventory. Check a canary, then move through approved maintenance batches.",
-        "Use Prometheus, restore rehearsals and documented uptime checks to set escalation and preserve service during patching.",
-        "For LAN and WAN administration, maintain switch and router configurations, monitor access and record which changes affect users or core services."
+        {
+          "$join": [
+            {
+              "$item": "network-and-computer-systems-administrators.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "network-and-computer-systems-administrators.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "network-and-computer-systems-administrators.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "network-and-computer-systems-administrators.profile.wave2-responsibility-4",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "Compare interest signals with real experience: whether you are willing to maintain lists and records over the long term, execute per change approval, verify hypotheses item by item with logs, and stay responsive outside working hours, rather than looking only at interest scores or self-labels.",
@@ -10234,7 +10475,17 @@
           }
         ]
       },
-      "work_context_block": "University and public-sector roles may emphasize compliance and cutover scheduling. A cloud platform team handles more fleet automation; a managed-service provider also tracks customer windows and service terms."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "network-and-computer-systems-administrators.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10408,7 +10659,7 @@
       "text": "What Systems Administrators Keep Running After Hours"
     }
   },
-  "source_content_sha256": "5eb64112b00dc41be3315ef427ec971e0dbf59f3193b1b3c684a46f212c40ec9",
+  "source_content_sha256": "a397d267c39cc3322a026d3c5aebc72626c3ded1c924f75b134a40b3a52f4e03",
   "subject": {
     "canonical_slug": "network-and-computer-systems-administrators",
     "name": "Network and computer systems administrators",

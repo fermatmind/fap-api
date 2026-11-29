@@ -38,6 +38,33 @@
       "item:broadcast-and-sound-engineering-technicians.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:broadcast-and-sound-engineering-technicians.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8672,11 +8699,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "廣播與聲音技術員處理收音、混音、分軌和播送前品質檢查，依合約交響度、真峰值、聲道和版次記錄。"
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "臺內直播按節目錶快速切換，後期要一份份處理退回的聲道、響度及分軌。"
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用無線麥克風和錄音機收對白，監看增益及聲道並記時間碼。"
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "將對白、音樂、效果分軌，用 LUFS 和 dBTP 量成品，核 PCM、取樣率、位元深度。"
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "對播送表及回放，逐項核前導、正片、播出檔及節目交接。"
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "廣播與聲音技術員處理收音、混音、分軌和播送前品質檢查，依合約交響度、真峰值、聲道和版次記錄。"
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用允許素材做聲音剪輯，把 Pro Tools 或 Audition 轉成可讀回的成品，附 EBU R128 響度、真峰值和聲道表。"
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "表3與表12皆合列廣播、視聽及放映，沒有獨立錄音師薪資。比較棚錄、正職值班與案計音訊後期要分開看。"
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9618,7 +9754,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "廣播與聲音技術員處理收音、混音、分軌和播送前品質檢查，依合約交響度、真峰值、聲道和版次記錄。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9633,7 +9779,17 @@
             }
           },
           {
-            "answer": "用允許素材做聲音剪輯，把 Pro Tools 或 Audition 轉成可讀回的成品，附 EBU R128 響度、真峰值和聲道表。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9648,7 +9804,17 @@
             }
           },
           {
-            "answer": "表3與表12皆合列廣播、視聽及放映，沒有獨立錄音師薪資。比較棚錄、正職值班與案計音訊後期要分開看。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9977,7 +10143,17 @@
           }
         ]
       },
-      "definition_block": "廣播與聲音技術員處理收音、混音、分軌和播送前品質檢查，依合約交響度、真峰值、聲道和版次記錄。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "broadcast-and-sound-engineering-technicians.sources.faq.1",
@@ -10121,7 +10297,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10355,9 +10541,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用無線麥克風和錄音機收對白，監看增益及聲道並記時間碼。",
-        "將對白、音樂、效果分軌，用 LUFS 和 dBTP 量成品，核 PCM、取樣率、位元深度。",
-        "對播送表及回放，逐項核前導、正片、播出檔及節目交接。"
+        {
+          "$join": [
+            {
+              "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡辨認細微音質差異，也願意把軌道、版本和時間碼對到可回聽的證據。",
@@ -10391,7 +10607,17 @@
           }
         ]
       },
-      "work_context_block": "臺內直播按節目錶快速切換，後期要一份份處理退回的聲道、響度及分軌。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10625,7 +10851,7 @@
       "text": "錄音混得好還會退件？廣播聲音技術門檻與薪資"
     }
   },
-  "source_content_sha256": "79a7ea991c8b58f9d095da61edfa96c610badad444cabc1230daa6fc5115949b",
+  "source_content_sha256": "d1a43cc05666b60a97eed8e668b272b180a767f2986f0840ddcd3080cbd31b8d",
   "subject": {
     "canonical_slug": "broadcast-and-sound-engineering-technicians",
     "name": "廣播與聲音工程技術員",

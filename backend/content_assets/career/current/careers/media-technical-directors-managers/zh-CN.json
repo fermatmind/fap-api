@@ -182,6 +182,30 @@
       "item:media-technical-directors-managers.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
+      "item:media-technical-directors-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:media-technical-directors-managers.profile.work-context-block.5": {
         "status": "pending_mapping"
       },
@@ -7438,6 +7462,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "媒体技术总监统筹摄像、音频、「切换台」和输出链路。核心交件是获批的技术方案、彩排日志及主备恢复证据。"
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "台内要守安全播出，商业活动要守合同及现场进度，直播服务商须协调平台与客户的责任分界。"
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "从 Rundown 和 cue 表映射机位、音频路由与字幕，接 SDI、Dante 或 IP 后核「返送」、「时钟」和同步。"
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "导播台用切换台、多画面监看、「波形监视器」与联络通话，先演主备，再记对点和延迟。"
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "复核播出权限与事故通知，按适用《广播电视「安全播出」管理规定》留预案、切换执行和复位的时间线。"
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交切换预设、机位表与 cue。"
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -9611,7 +9731,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交切换预设、机位表与 cue。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "media-technical-directors-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -9626,7 +9756,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "media-technical-directors-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -9641,7 +9781,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "media-technical-directors-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -10140,7 +10290,17 @@
           }
         ]
       },
-      "definition_block": "媒体技术总监统筹摄像、音频、「切换台」和输出链路。核心交件是获批的技术方案、彩排日志及主备恢复证据。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "media-technical-directors-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "media-technical-directors-managers.sources.faq.1",
@@ -10639,9 +10799,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "从 Rundown 和 cue 表映射机位、音频路由与字幕，接 SDI、Dante 或 IP 后核「返送」、「时钟」和同步。",
-        "导播台用切换台、多画面监看、「波形监视器」与联络通话，先演主备，再记对点和延迟。",
-        "复核播出权限与事故通知，按适用《广播电视「安全播出」管理规定》留预案、切换执行和复位的时间线。"
+        {
+          "$join": [
+            {
+              "$item": "media-technical-directors-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "media-technical-directors-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "media-technical-directors-managers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "活动偏好只能帮助设计试验，不能判断资格或表现。",
@@ -10687,7 +10877,17 @@
           }
         ]
       },
-      "work_context_block": "台内要守安全播出，商业活动要守合同及现场进度，直播服务商须协调平台与客户的责任分界。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "media-technical-directors-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10879,7 +11079,7 @@
       "text": "直播技术总监管哪几道关？导播、主备和权限"
     }
   },
-  "source_content_sha256": "aa025ec4ef039192c23826b5482833316b8c0402b4d918384fbae0dcfb5576bc",
+  "source_content_sha256": "b495d3dc5912e6984be0df53355226eb4c9247ade490b922bdcb004f9799adb9",
   "subject": {
     "canonical_slug": "media-technical-directors-managers",
     "name": "媒体技术导播与主管",

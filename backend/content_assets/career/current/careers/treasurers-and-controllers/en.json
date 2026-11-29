@@ -86,6 +86,33 @@
       "item:treasurers-and-controllers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:treasurers-and-controllers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:treasurers-and-controllers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:treasurers-and-controllers.quick-decision.fit-decision-checklist.1": {
         "status": "pending_mapping"
       },
@@ -10108,11 +10135,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Controllers own accounting records, reporting and financial controls. Treasurers manage cash, funding and banking exposures. A smaller company may combine the teams, while separating authorization duties and records. Both need reliable sources, but matching an accounting balance answers a different question from availability at the bank. Keep the two approval paths readable."
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Corporate treasury has deadlines in bank time zones and debt markets. Controllers work around close, audit and reporting dates. A smaller team may ask a manager to coordinate both."
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use a treasury management system to monitor bank balances, a cash forecast, debt covenants and payment dates. Keep wires and restricted cash inside approved limits."
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use an ERP and general ledger to close reporting periods under GAAP where applicable. Check the bank reconciliation, journal approval and supporting accounts."
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Confirm separation of duties and signoff for any released payment. Report unusual timing, differences and evidence to the CFO or delegated owners."
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Cash forecast and funding plan is one common deliverable."
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "treasurers-and-controllers.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -11229,7 +11365,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Cash forecast and funding plan is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "treasurers-and-controllers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -11244,7 +11390,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "treasurers-and-controllers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -11259,7 +11415,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "treasurers-and-controllers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -11537,7 +11703,17 @@
           }
         ]
       },
-      "definition_block": "Controllers own accounting records, reporting and financial controls. Treasurers manage cash, funding and banking exposures. A smaller company may combine the teams, while separating authorization duties and records. Both need reliable sources, but matching an accounting balance answers a different question from availability at the bank. Keep the two approval paths readable.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "treasurers-and-controllers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "treasurers-and-controllers.sources.faq.1",
@@ -11684,7 +11860,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "treasurers-and-controllers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11967,9 +12153,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use a treasury management system to monitor bank balances, a cash forecast, debt covenants and payment dates. Keep wires and restricted cash inside approved limits.",
-        "Use an ERP and general ledger to close reporting periods under GAAP where applicable. Check the bank reconciliation, journal approval and supporting accounts.",
-        "Confirm separation of duties and signoff for any released payment. Report unusual timing, differences and evidence to the CFO or delegated owners."
+        {
+          "$join": [
+            {
+              "$item": "treasurers-and-controllers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "treasurers-and-controllers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "treasurers-and-controllers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -12028,7 +12244,17 @@
           }
         ]
       },
-      "work_context_block": "Corporate treasury has deadlines in bank time zones and debt markets. Controllers work around close, audit and reporting dates. A smaller team may ask a manager to coordinate both."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "treasurers-and-controllers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -12283,7 +12509,7 @@
       "text": "Treasurer vs. Controller: Cash, Close and Career Pay"
     }
   },
-  "source_content_sha256": "d7bc977bf0524398e4095756981955050d564299d1e66cef1769ba8beeebf585",
+  "source_content_sha256": "42eaf93756fbe100f475c24ac069101c06c0a4941a6a9f6c90d19725e9d9fe9c",
   "subject": {
     "canonical_slug": "treasurers-and-controllers",
     "name": "Treasurers and controllers",

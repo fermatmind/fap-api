@@ -43,6 +43,33 @@
       },
       "item:court-reporters.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
       }
     },
     "module_order": [
@@ -9089,11 +9116,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "臺灣法庭筆錄由書記官等依程序記載，錄音可供核對，音檔使用或筆錄更正仍由有權機關處理。"
+            ]
+          },
+          "id": "court-reporters.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "書記官按庭期工作，臨時庭訊、逐卷核對及文件送達會打斷排程。民間逐字稿以音長、交期及改稿驗收；兩者都須守授權。"
+            ]
+          },
+          "id": "court-reporters.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按庭期、案號、發言人、時間碼與證物記庭訊，維護正式筆錄及相關文書。"
+            ]
+          },
+          "id": "court-reporters.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "保留法庭錄音、逐字稿、版本差異及聽不清標記，按核對程序交主管。"
+            ]
+          },
+          "id": "court-reporters.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "依聲請、許可裁定和應保存範圍交付錄音，保護案件與個資。"
+            ]
+          },
+          "id": "court-reporters.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "臺灣法庭筆錄由書記官等依程序記載，錄音可供核對，音檔使用或筆錄更正仍由有權機關處理。"
+            ]
+          },
+          "id": "court-reporters.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "找司法院筆錄記載及錄音說明，以虛擬逐字稿練時間碼、說話者、待核及更正紀錄並讓同事再查。"
+            ]
+          },
+          "id": "court-reporters.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "民間紀錄和專業秘書只是旁證。法院書記官的俸給、年資及任用須查考試及機關公告。"
+            ]
+          },
+          "id": "court-reporters.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "court-reporters.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10016,7 +10152,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "臺灣法庭筆錄由書記官等依程序記載，錄音可供核對，音檔使用或筆錄更正仍由有權機關處理。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "court-reporters.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10031,7 +10177,17 @@
             }
           },
           {
-            "answer": "找司法院筆錄記載及錄音說明，以虛擬逐字稿練時間碼、說話者、待核及更正紀錄並讓同事再查。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "court-reporters.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10046,7 +10202,17 @@
             }
           },
           {
-            "answer": "民間紀錄和專業秘書只是旁證。法院書記官的俸給、年資及任用須查考試及機關公告。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "court-reporters.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10372,7 +10538,17 @@
           }
         ]
       },
-      "definition_block": "臺灣法庭筆錄由書記官等依程序記載，錄音可供核對，音檔使用或筆錄更正仍由有權機關處理。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "court-reporters.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -10516,7 +10692,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "court-reporters.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10750,9 +10936,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "按庭期、案號、發言人、時間碼與證物記庭訊，維護正式筆錄及相關文書。",
-        "保留法庭錄音、逐字稿、版本差異及聽不清標記，按核對程序交主管。",
-        "依聲請、許可裁定和應保存範圍交付錄音，保護案件與個資。"
+        {
+          "$join": [
+            {
+              "$item": "court-reporters.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "court-reporters.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "court-reporters.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "長時間維持專注，敢標聽不清及證據不足。",
@@ -10786,7 +11002,17 @@
           }
         ]
       },
-      "work_context_block": "書記官按庭期工作，臨時庭訊、逐卷核對及文件送達會打斷排程。民間逐字稿以音長、交期及改稿驗收；兩者都須守授權。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "court-reporters.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11033,7 +11259,7 @@
       "text": "法庭筆錄誰負責？臺灣書記官、錄音與待遇"
     }
   },
-  "source_content_sha256": "abb471295e2f33f791af7b9d3d518a810f94af5cb0feb2db8af97c94fef08e92",
+  "source_content_sha256": "d0bf5c20c9d53b0142f8bbe3f5ee2d91da778594a1171fe8bc75436193d1fc58",
   "subject": {
     "canonical_slug": "court-reporters",
     "name": "法庭紀錄與筆錄人員",

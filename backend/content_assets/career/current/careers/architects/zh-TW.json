@@ -38,6 +38,33 @@
       "item:architects.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:architects.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:architects.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8681,11 +8708,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "建築師以基地、使用、構造及法規整合建築設計。依執業範圍處理請照、圖說和監造責任。"
+            ]
+          },
+          "id": "architects.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "事務所按案件分階段，計畫與施工需要不同工作。法定專業判斷有時需其他技師共同複核。"
+            ]
+          },
+          "id": "architects.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 AutoCAD、Revit、BIM 做基地、平面、立面及剖面。查建築師法、建築法和適用的建築技術規則。"
+            ]
+          },
+          "id": "architects.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "找結構與機電技師做協調，控制圖說、送審、變更及材料。依資格和契約明定簽章及現場責任。"
+            ]
+          },
+          "id": "architects.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "配合預算、工程期程及監造，維護查驗紀錄、詳圖及變更單，交依法授權的人員。"
+            ]
+          },
+          "id": "architects.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "建築師以基地、使用、構造及法規整合建築設計。依執業範圍處理請照、圖說和監造責任。"
+            ]
+          },
+          "id": "architects.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "做一組基地、平面和剖面作品，附外部顧問意見、設計替代及法規待核，整理簽章前的版次清單。"
+            ]
+          },
+          "id": "architects.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部建築工程師合列建築師。應徵要查設計、請照、監造和簽章，開業收入依案另算。"
+            ]
+          },
+          "id": "architects.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "architects.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9619,7 +9755,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "建築師以基地、使用、構造及法規整合建築設計。依執業範圍處理請照、圖說和監造責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "architects.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9634,7 +9780,17 @@
             }
           },
           {
-            "answer": "做一組基地、平面和剖面作品，附外部顧問意見、設計替代及法規待核，整理簽章前的版次清單。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "architects.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9649,7 +9805,17 @@
             }
           },
           {
-            "answer": "勞動部建築工程師合列建築師。應徵要查設計、請照、監造和簽章，開業收入依案另算。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "architects.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9978,7 +10144,17 @@
           }
         ]
       },
-      "definition_block": "建築師以基地、使用、構造及法規整合建築設計。依執業範圍處理請照、圖說和監造責任。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "architects.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "architects.sources.faq.1",
@@ -10122,7 +10298,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "architects.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10356,9 +10542,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 AutoCAD、Revit、BIM 做基地、平面、立面及剖面。查建築師法、建築法和適用的建築技術規則。",
-        "找結構與機電技師做協調，控制圖說、送審、變更及材料。依資格和契約明定簽章及現場責任。",
-        "配合預算、工程期程及監造，維護查驗紀錄、詳圖及變更單，交依法授權的人員。"
+        {
+          "$join": [
+            {
+              "$item": "architects.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "architects.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "architects.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你願意把概念和現場條件、預算、圖說及法律責任對齊，能持續接受修改。",
@@ -10392,7 +10608,17 @@
           }
         ]
       },
-      "work_context_block": "事務所按案件分階段，計畫與施工需要不同工作。法定專業判斷有時需其他技師共同複核。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "architects.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10626,7 +10852,7 @@
       "text": "想當建築師先懂哪些責任？設計、執業和薪資"
     }
   },
-  "source_content_sha256": "00f267c25cb952ae25eee9ac686cb3be1f650c88c5f21ee5e06e6e45159b4895",
+  "source_content_sha256": "aaa02db1b92e943b424785c246b72719bb3e080724f749e647c5bffdebe802d6",
   "subject": {
     "canonical_slug": "architects",
     "name": "建築師",

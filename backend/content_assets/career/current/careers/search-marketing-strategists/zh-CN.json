@@ -1376,6 +1376,30 @@
       "item:search-marketing-strategists.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:search-marketing-strategists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:search-marketing-strategists.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -21300,6 +21324,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "SEO 策略师把搜索意图与页面分工对齐，用 GSC、百度搜索资源平台、抓取日志和 Core Web Vitals 找到能复验的改进。"
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "甲方长期管产品落地与数据，乙方跨不同站点把检验写进交付单。独立顾问要事先说明谁有发布权限及谁负责跟踪，不用保排名签约。"
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "先按品牌、比较、信息和交易意图分组。GSC 看查询、页面、曝光和点击，百度搜索资源平台看对应的站点入口，Ahrefs 或 Semrush 提供外部估计；指标来源和窗口分列。"
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "技术 SEO 查站点地图、canonical、robots.txt、301 和渲染，变更先列 URL 范围。抓取预算主要对大站或变动量大的站点有意义，用日志判断，无需所有站都追预算。"
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "结构化数据与真实可见内容核对。Core Web Vitals 用实际数据和实验室测试分工。GEO 要把原创段落、方法和原件写清，引用和排名留待观察。"
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "搜索策略师先把查询按意图分组，给每组指定页面。改动后用 GSC 点击、服务器日志和业务线索核对结果。"
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "大陆行业工资表按企业主业公布受雇者的年均工资。比较 SEO 报价还要拆合同保证月数、归因奖金和独立顾问费。"
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "入行作品可以从一个明确地址开始，记录 canonical、URL 检查和页面意图，再附改前与改后同口径复测。"
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -30514,7 +30634,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "搜索策略师先把查询按意图分组，给每组指定页面。改动后用 GSC 点击、服务器日志和业务线索核对结果。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "search-marketing-strategists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "这个岗位每天交付什么？",
             "table": {
@@ -30529,7 +30659,17 @@
             }
           },
           {
-            "answer": "大陆行业工资表按企业主业公布受雇者的年均工资。比较 SEO 报价还要拆合同保证月数、归因奖金和独立顾问费。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "search-marketing-strategists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "大陆 SEO 工资比较什么？",
             "table": {
@@ -30544,7 +30684,17 @@
             }
           },
           {
-            "answer": "入行作品可以从一个明确地址开始，记录 canonical、URL 检查和页面意图，再附改前与改后同口径复测。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "search-marketing-strategists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "怎样开始学技术 SEO？",
             "table": {
@@ -31200,7 +31350,17 @@
           }
         ]
       },
-      "definition_block": "SEO 策略师把搜索意图与页面分工对齐，用 GSC、百度搜索资源平台、抓取日志和 Core Web Vitals 找到能复验的改进。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "search-marketing-strategists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "search-marketing-strategists.sources.faq.1",
@@ -32164,9 +32324,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "先按品牌、比较、信息和交易意图分组。GSC 看查询、页面、曝光和点击，百度搜索资源平台看对应的站点入口，Ahrefs 或 Semrush 提供外部估计；指标来源和窗口分列。",
-        "技术 SEO 查站点地图、canonical、robots.txt、301 和渲染，变更先列 URL 范围。抓取预算主要对大站或变动量大的站点有意义，用日志判断，无需所有站都追预算。",
-        "结构化数据与真实可见内容核对。Core Web Vitals 用实际数据和实验室测试分工。GEO 要把原创段落、方法和原件写清，引用和排名留待观察。"
+        {
+          "$join": [
+            {
+              "$item": "search-marketing-strategists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "search-marketing-strategists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "search-marketing-strategists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -32634,7 +32824,17 @@
           }
         ]
       },
-      "work_context_block": "甲方长期管产品落地与数据，乙方跨不同站点把检验写进交付单。独立顾问要事先说明谁有发布权限及谁负责跟踪，不用保排名签约。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "search-marketing-strategists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -33031,7 +33231,7 @@
       "text": "SEO策略师真实工作：收录、流量与AI搜索怎么做"
     }
   },
-  "source_content_sha256": "b0222cd40d141f1e7fa540ed3eadee309e4e38160ac25dd54636d5b206b9549c",
+  "source_content_sha256": "66c4d618d78e988700d57fe843ce6eacfd2f3d813de90059dab9057d997b17aa",
   "subject": {
     "canonical_slug": "search-marketing-strategists",
     "name": "搜索营销策略师",

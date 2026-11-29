@@ -53,6 +53,33 @@
       "item:search-marketing-strategists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:search-marketing-strategists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:search-marketing-strategists.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -9753,11 +9780,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Search marketing strategists improve how people find and use a site. They connect query intent, content usefulness, crawl and indexing evidence and measurable business outcomes. Search marketing strategists connect query intent to a page, its indexing and a measured outcome. Google Search Console shows Google search impressions and clicks. GA4 provides separate visit and conversion reporting. Check source, date range and attribution settings before combining metrics."
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "A technical SEO role works on indexing and diagnosis. An editorial strategist maps reader needs and evidence. An agency may own reporting and client handoffs across several sites."
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use Google Search Console for query, page and indexing data. Combine GA4 sessions and events with a defined attribution scope and reporting window."
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use Screaming Frog, a server log and a validated sitemap to investigate crawl paths. Review canonical tags, structured data markup and Core Web Vitals."
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Group search intent with Ahrefs or Semrush and brief original information. For AI search, track cited pages and verifiable claims without treating mentions as guaranteed traffic."
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Crawl diagnostics and indexing changes is one common deliverable."
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "O*NET structured fields"
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10686,7 +10822,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Crawl diagnostics and indexing changes is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "search-marketing-strategists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10701,7 +10847,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "search-marketing-strategists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10716,7 +10872,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "search-marketing-strategists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10979,7 +11145,17 @@
           }
         ]
       },
-      "definition_block": "Search marketing strategists improve how people find and use a site. They connect query intent, content usefulness, crawl and indexing evidence and measurable business outcomes. Search marketing strategists connect query intent to a page, its indexing and a measured outcome. Google Search Console shows Google search impressions and clicks. GA4 provides separate visit and conversion reporting. Check source, date range and attribution settings before combining metrics.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "search-marketing-strategists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "search-marketing-strategists.sources.faq.1",
@@ -11159,7 +11335,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "O*NET structured fields",
+        "heading": {
+          "$join": [
+            {
+              "$item": "search-marketing-strategists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11407,9 +11593,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use Google Search Console for query, page and indexing data. Combine GA4 sessions and events with a defined attribution scope and reporting window.",
-        "Use Screaming Frog, a server log and a validated sitemap to investigate crawl paths. Review canonical tags, structured data markup and Core Web Vitals.",
-        "Group search intent with Ahrefs or Semrush and brief original information. For AI search, track cited pages and verifiable claims without treating mentions as guaranteed traffic."
+        {
+          "$join": [
+            {
+              "$item": "search-marketing-strategists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "search-marketing-strategists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "search-marketing-strategists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11468,7 +11684,17 @@
           }
         ]
       },
-      "work_context_block": "A technical SEO role works on indexing and diagnosis. An editorial strategist maps reader needs and evidence. An agency may own reporting and client handoffs across several sites."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "search-marketing-strategists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11642,7 +11868,7 @@
       "text": "SEO Careers in the AI Search Era: Work, Pay and Proof"
     }
   },
-  "source_content_sha256": "4c75bfd6268ff268ae371fc7fd978edc602324979e5e7902a8b6b267280a0615",
+  "source_content_sha256": "428497ce790ec550bdb4bb64e3e5482b023e05c9dc51d782bf6b01f654e37b1d",
   "subject": {
     "canonical_slug": "search-marketing-strategists",
     "name": "Search marketing strategists",

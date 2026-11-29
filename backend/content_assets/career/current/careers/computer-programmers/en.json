@@ -125,6 +125,33 @@
       "item:computer-programmers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:computer-programmers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-programmers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-programmers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-programmers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:computer-programmers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:computer-programmers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-programmers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-programmers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-programmers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:computer-programmers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -11384,11 +11411,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Programmers turn specifications into code that can be tested and maintained. On a release they connect Git history, the pull request, unit tests, CI results and an observable failure trail. Release readiness also depends on proving that retries, errors and old clients still behave as intended."
+            ]
+          },
+          "id": "computer-programmers.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Internal legacy teams can spend a week narrowing one failure. A small SaaS team may hand you both an API ticket and the pager."
+            ]
+          },
+          "id": "computer-programmers.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Start from the ticket, check constraints and track a small change in Git. Review the pull request against intended behavior and preserve a reproducible test fixture."
+            ]
+          },
+          "id": "computer-programmers.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Follow deploy gates in CI/CD. Use pytest or JUnit, a staging environment, server logs, a feature flag and a rollback plan to keep release decisions reversible."
+            ]
+          },
+          "id": "computer-programmers.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "In browser work use DevTools and accessibility checks. In a service trace use OpenTelemetry to localize errors before changing assumptions."
+            ]
+          },
+          "id": "computer-programmers.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Browser state, accessibility checks and rendering tests is one common deliverable."
+            ]
+          },
+          "id": "computer-programmers.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "computer-programmers.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "computer-programmers.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Professional basis and usage boundaries"
+            ]
+          },
+          "id": "computer-programmers.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -12678,7 +12814,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Browser state, accessibility checks and rendering tests is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-programmers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -12693,7 +12839,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-programmers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -12708,7 +12864,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-programmers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -12971,7 +13137,17 @@
           }
         ]
       },
-      "definition_block": "Programmers turn specifications into code that can be tested and maintained. On a release they connect Git history, the pull request, unit tests, CI results and an observable failure trail. Release readiness also depends on proving that retries, errors and old clients still behave as intended.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "computer-programmers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "computer-programmers.sources.faq.1",
@@ -13151,7 +13327,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Professional basis and usage boundaries",
+        "heading": {
+          "$join": [
+            {
+              "$item": "computer-programmers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -13429,9 +13615,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Start from the ticket, check constraints and track a small change in Git. Review the pull request against intended behavior and preserve a reproducible test fixture.",
-        "Follow deploy gates in CI/CD. Use pytest or JUnit, a staging environment, server logs, a feature flag and a rollback plan to keep release decisions reversible.",
-        "In browser work use DevTools and accessibility checks. In a service trace use OpenTelemetry to localize errors before changing assumptions."
+        {
+          "$join": [
+            {
+              "$item": "computer-programmers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-programmers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-programmers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -13490,7 +13706,17 @@
           }
         ]
       },
-      "work_context_block": "Internal legacy teams can spend a week narrowing one failure. A small SaaS team may hand you both an API ticket and the pager."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "computer-programmers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -13890,7 +14116,7 @@
       "text": "Will AI Replace Programmers? What You Still Own"
     }
   },
-  "source_content_sha256": "1b287be6b65f312223f9abf273b39584db48ca77576747660a62b259b9a1f548",
+  "source_content_sha256": "98da2a56ac05f121a1a7830b08f4e2d5dd0bc1fabc8d3cd9ed84341d48c4cdac",
   "subject": {
     "canonical_slug": "computer-programmers",
     "name": "Computer programmer",

@@ -1634,6 +1634,24 @@
       "item:business-intelligence-analysts.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:business-intelligence-analysts.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:business-intelligence-analysts.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:business-intelligence-analysts.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:business-intelligence-analysts.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:business-intelligence-analysts.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:business-intelligence-analysts.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
       "item:business-intelligence-analysts.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22578,6 +22596,78 @@
             "details-current"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "接需求先画一条业务链，从下单到支付、退款，再到财务过账。和使用部门约定每个指标何时刷新、按哪类客户分组。"
+            ]
+          },
+          "id": "business-intelligence-analysts.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 SQL 查「事实表」，按「星型模型」组织维度，再在 Power BI 写 DAX 度量或在 Tableau 建关系模型。核对与财务台账的差额，留 dbt 测试或等效数据检查说明。"
+            ]
+          },
+          "id": "business-intelligence-analysts.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "交付以后记录刷新延迟、数据血缘及指标版本。遇到敏感维度，RLS 要用正反两种账户验；权限失败先限制共享，再查角色。"
+            ]
+          },
+          "id": "business-intelligence-analysts.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "先检查需求里的失败条件，再决定用哪类交付物证明工作完成。"
+            ]
+          },
+          "id": "business-intelligence-analysts.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "结果要能交给同事重复检查，也能说清什么时候不能用。"
+            ]
+          },
+          "id": "business-intelligence-analysts.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "先做一个范围小、有可重放失败的项目，保留第二版的改动理由。"
+            ]
+          },
+          "id": "business-intelligence-analysts.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32006,7 +32096,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "先检查需求里的失败条件，再决定用哪类交付物证明工作完成。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-intelligence-analysts.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天交付什么？",
             "table": {
@@ -32021,7 +32121,17 @@
             }
           },
           {
-            "answer": "结果要能交给同事重复检查，也能说清什么时候不能用。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-intelligence-analysts.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "工作做到什么程度才算合格？",
             "table": {
@@ -32036,7 +32146,17 @@
             }
           },
           {
-            "answer": "先做一个范围小、有可重放失败的项目，保留第二版的改动理由。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-intelligence-analysts.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "从哪个小项目起步？",
             "table": {
@@ -34462,9 +34582,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "接需求先画一条业务链，从下单到支付、退款，再到财务过账。和使用部门约定每个指标何时刷新、按哪类客户分组。",
-        "用 SQL 查「事实表」，按「星型模型」组织维度，再在 Power BI 写 DAX 度量或在 Tableau 建关系模型。核对与财务台账的差额，留 dbt 测试或等效数据检查说明。",
-        "交付以后记录刷新延迟、数据血缘及指标版本。遇到敏感维度，RLS 要用正反两种账户验；权限失败先限制共享，再查角色。"
+        {
+          "$join": [
+            {
+              "$item": "business-intelligence-analysts.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "business-intelligence-analysts.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "business-intelligence-analysts.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -35389,7 +35539,7 @@
       "text": "BI分析师真实日常与薪资：从取数到经营决策"
     }
   },
-  "source_content_sha256": "dbf1a1b5ecc9667e8815cec9f2b94bd8cc31d029cf87ef19784785e463956e12",
+  "source_content_sha256": "c67501972b52c3100dcc796d45733dfdcdb7c51c891a4b65d216c46d5e906506",
   "subject": {
     "canonical_slug": "business-intelligence-analysts",
     "name": "商业智能分析师",

@@ -1592,6 +1592,30 @@
       "item:computer-hardware-engineers.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:computer-hardware-engineers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:computer-hardware-engineers.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22860,6 +22884,102 @@
           "id": "computer-hardware-engineers.profile.work-context-block.1",
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "计算机硬件工程师从原理图做到多层 PCB 和整机联调。信号完整性、电源裕量、EMC 预扫和量产良率，各用对应的现场证据放行。"
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "原厂设计岗有选器件与改版权，ODM 常随客户冻结排期，工厂端更关注良率和供应商异常。证据缺失时说明谁要补测、谁批准留风险。"
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在 Altium Designer 或 Cadence 画原理图、PCB 和堆叠，核阻抗与回流，再把 SI、PI 约束交给版图。"
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用示波器、「逻辑分析仪」和电子负载记录冷启动、掉压和时序；按实测量程、探头和接地点标明场景。"
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "与采购和代工厂核 BOM、Gerber、DFM 与 EVT/DVT 样机，处理改版单；按认监委 CCC 目录和适用 EMC 项逐型号确认。"
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选料成本、板层和返工时间会冲突。"
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31409,7 +31529,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "选料成本、板层和返工时间会冲突。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-hardware-engineers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31424,7 +31554,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-hardware-engineers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31439,7 +31579,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-hardware-engineers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32222,7 +32372,17 @@
           }
         ]
       },
-      "definition_block": "计算机硬件工程师从原理图做到多层 PCB 和整机联调。信号完整性、电源裕量、EMC 预扫和量产良率，各用对应的现场证据放行。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "computer-hardware-engineers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "computer-hardware-engineers.sources.faq.1",
@@ -33273,9 +33433,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "在 Altium Designer 或 Cadence 画原理图、PCB 和堆叠，核阻抗与回流，再把 SI、PI 约束交给版图。",
-        "用示波器、「逻辑分析仪」和电子负载记录冷启动、掉压和时序；按实测量程、探头和接地点标明场景。",
-        "与采购和代工厂核 BOM、Gerber、DFM 与 EVT/DVT 样机，处理改版单；按认监委 CCC 目录和适用 EMC 项逐型号确认。"
+        {
+          "$join": [
+            {
+              "$item": "computer-hardware-engineers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-hardware-engineers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-hardware-engineers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33647,7 +33837,17 @@
           }
         ]
       },
-      "work_context_block": "原厂设计岗有选器件与改版权，ODM 常随客户冻结排期，工厂端更关注良率和供应商异常。证据缺失时说明谁要补测、谁批准留风险。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "computer-hardware-engineers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34123,7 +34323,7 @@
       "text": "硬件工程师的薪资看什么？样板联调到量产"
     }
   },
-  "source_content_sha256": "0130ffa5943eaf7254f68c2b3e93b75aa72ac28601bd6977813c5c65e4fe68cb",
+  "source_content_sha256": "22cdba509355345e1a3afc6fc353f84a17689462bec9365eb3cee3d6a0ba11c7",
   "subject": {
     "canonical_slug": "computer-hardware-engineers",
     "name": "计算机硬件工程师",

@@ -53,6 +53,33 @@
       "item:computer-network-support-specialists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:computer-network-support-specialists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-support-specialists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-support-specialists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-support-specialists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-support-specialists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-support-specialists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-support-specialists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-support-specialists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-support-specialists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:computer-network-support-specialists.quick-decision.fit-decision-checklist.1": {
         "status": "pending_mapping"
       },
@@ -9742,11 +9769,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Computer network support specialists investigate network access problems, record their scope and restore service within assigned authority. They test connectivity, distinguish local symptoms from wider incidents and hand off evidence when another team owns the fix. Network support means defining an outage’s scope before deciding where to send it. A monitoring failure or a missed ping gives a clue. A useful ticket adds a source, timestamp, device and reported symptom, then applies the SLA clock to decide escalation."
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Enterprise help desks route by business service; carrier support also tracks circuit status and customer SLA. On-site teams may handle switch or Wi-Fi hardware replacement after diagnosis."
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Record site, device, timestamp and exact error in Jira Service Management or ServiceNow. Classify scope with SLA and escalation rules."
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use an authorized ping, traceroute, DNS lookup or read-only monitoring. A missing response can reflect policy as well as failure."
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "A cleared Wireshark capture, Cisco Catalyst Center health view or VPN log can help a specialist attach evidence without forwarding unrelated user data."
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Ticket intake and service ownership is one common deliverable."
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Professional basis and usage boundaries"
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10685,7 +10821,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Ticket intake and service ownership is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-network-support-specialists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10700,7 +10846,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-network-support-specialists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10715,7 +10871,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-network-support-specialists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10978,7 +11144,17 @@
           }
         ]
       },
-      "definition_block": "Computer network support specialists investigate network access problems, record their scope and restore service within assigned authority. They test connectivity, distinguish local symptoms from wider incidents and hand off evidence when another team owns the fix. Network support means defining an outage’s scope before deciding where to send it. A monitoring failure or a missed ping gives a clue. A useful ticket adds a source, timestamp, device and reported symptom, then applies the SLA clock to decide escalation.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "computer-network-support-specialists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "computer-network-support-specialists.sources.faq.1",
@@ -11173,7 +11349,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Professional basis and usage boundaries",
+        "heading": {
+          "$join": [
+            {
+              "$item": "computer-network-support-specialists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11421,9 +11607,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Record site, device, timestamp and exact error in Jira Service Management or ServiceNow. Classify scope with SLA and escalation rules.",
-        "Use an authorized ping, traceroute, DNS lookup or read-only monitoring. A missing response can reflect policy as well as failure.",
-        "A cleared Wireshark capture, Cisco Catalyst Center health view or VPN log can help a specialist attach evidence without forwarding unrelated user data."
+        {
+          "$join": [
+            {
+              "$item": "computer-network-support-specialists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-network-support-specialists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-network-support-specialists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11482,7 +11698,17 @@
           }
         ]
       },
-      "work_context_block": "Enterprise help desks route by business service; carrier support also tracks circuit status and customer SLA. On-site teams may handle switch or Wi-Fi hardware replacement after diagnosis."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "computer-network-support-specialists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11656,7 +11882,7 @@
       "text": "Network Support Jobs: Troubleshooting Under an SLA"
     }
   },
-  "source_content_sha256": "f92dcfb380c05bc69b2edac223f4ff439c84d0ef8b31f41df39f85f58fb22161",
+  "source_content_sha256": "35d809953ea1a909e54dbd8104a2b471127dad94353826e64396df65b56e8d1d",
   "subject": {
     "canonical_slug": "computer-network-support-specialists",
     "name": "Computer network support specialist",

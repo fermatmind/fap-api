@@ -41,6 +41,33 @@
       "item:economists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:economists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:economists.quick-decision.fit-decision-checklist.1": {
         "status": "pending_mapping"
       },
@@ -7090,11 +7117,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Economists study behavior, markets and policies using theory and data. They develop a question, select a method and report the evidence, limitations and decisions it can inform. A change in an index can be a number of points or a percent of the first value. An economist checks the period and series before writing the claim."
+            ]
+          },
+          "id": "economists.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "In government, economists may work around release and policy cycles. Financial firms use market evidence and scenario results. Consulting tends to focus on a client question and report, while research teams may allow a longer peer review cycle."
+            ]
+          },
+          "id": "economists.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use R, Stata or Python to organize a panel or time series. Check series identifiers, release vintages, base periods and missing observations."
+            ]
+          },
+          "id": "economists.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Separate descriptive analysis from a causal inference question. Use regression, suitable research designs and sensitivity checks, then document assumptions."
+            ]
+          },
+          "id": "economists.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Read BLS CPI or BEA GDP definitions and other primary series. Link a policy memo to a reproducible analysis, original tables and named uncertainty."
+            ]
+          },
+          "id": "economists.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Impact memo and evidence review is one common deliverable."
+            ]
+          },
+          "id": "economists.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "economists.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "economists.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "economists.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -8039,7 +8175,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Impact memo and evidence review is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "economists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -8054,7 +8200,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "economists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -8069,7 +8225,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "economists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -8337,7 +8503,17 @@
           }
         ]
       },
-      "definition_block": "Economists study behavior, markets and policies using theory and data. They develop a question, select a method and report the evidence, limitations and decisions it can inform. A change in an index can be a number of points or a percent of the first value. An economist checks the period and series before writing the claim.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "economists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "economists.sources.faq.1",
@@ -8480,7 +8656,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "economists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -8725,9 +8911,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use R, Stata or Python to organize a panel or time series. Check series identifiers, release vintages, base periods and missing observations.",
-        "Separate descriptive analysis from a causal inference question. Use regression, suitable research designs and sensitivity checks, then document assumptions.",
-        "Read BLS CPI or BEA GDP definitions and other primary series. Link a policy memo to a reproducible analysis, original tables and named uncertainty."
+        {
+          "$join": [
+            {
+              "$item": "economists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "economists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "economists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "Interests only indicate directions for exploration; actual fit is verified through a verifiable analysis portfolio and shadowing observation.",
@@ -8761,7 +8977,17 @@
           }
         ]
       },
-      "work_context_block": "In government, economists may work around release and policy cycles. Financial firms use market evidence and scenario results. Consulting tends to focus on a client question and report, while research teams may allow a longer peer review cycle."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "economists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "locale": "en",
@@ -8927,7 +9153,7 @@
       "text": "Economist Careers: What the Data Can Actually Say"
     }
   },
-  "source_content_sha256": "6782cf925a7614abed2ada5ae46a47d0578ffa2cd9106e3d443b91e04a5c592d",
+  "source_content_sha256": "f227896bfe4b9129b05538751abc17e3d962f2fa12e1588c1d6e3b27e8eb4196",
   "subject": {
     "canonical_slug": "economists",
     "name": "Economists",

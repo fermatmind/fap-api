@@ -1720,6 +1720,30 @@
       },
       "item:craft-artists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
       }
     },
     "module_order": [
@@ -22924,6 +22948,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "手工艺师把图样落到可制作的小批实物。陶艺过窑后查收缩和裂纹，木作核接合与含水情况，接单还要留批次与验收记录。"
+            ]
+          },
+          "id": "craft-artists.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "工作室要兼顾创作、采购及销售，小批生产侧在良率、复制成本与工位安排上耗时，教课更依赖材料准备与现场带领。"
+            ]
+          },
+          "id": "craft-artists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用泥料、釉料、小样和烧成记录复查陶艺批次；木作用「含水率仪」和「卡尺」，制样时把榫接和表面处理写进工时卡。"
+            ]
+          },
+          "id": "craft-artists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "纤维看经纬、针距及「色牢度」。用 Illustrator 或 Procreate 留图样，以 BOM、工艺卡与合格品编号交接生产。"
+            ]
+          },
+          "id": "craft-artists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "完成报价单、授权、包装和维护说明；传统技艺、图样和委托作品使用权回读《传统工艺美术保护条例》和合同条款。"
+            ]
+          },
+          "id": "craft-artists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交釉色样板、烧成记录和批次验收。"
+            ]
+          },
+          "id": "craft-artists.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "craft-artists.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "craft-artists.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31871,7 +31991,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "主要交釉色样板、烧成记录和批次验收。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "craft-artists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31886,7 +32016,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "craft-artists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31901,7 +32041,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "craft-artists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32523,7 +32673,17 @@
           }
         ]
       },
-      "definition_block": "手工艺师把图样落到可制作的小批实物。陶艺过窑后查收缩和裂纹，木作核接合与含水情况，接单还要留批次与验收记录。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "craft-artists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -33499,9 +33659,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用泥料、釉料、小样和烧成记录复查陶艺批次；木作用「含水率仪」和「卡尺」，制样时把榫接和表面处理写进工时卡。",
-        "纤维看经纬、针距及「色牢度」。用 Illustrator 或 Procreate 留图样，以 BOM、工艺卡与合格品编号交接生产。",
-        "完成报价单、授权、包装和维护说明；传统技艺、图样和委托作品使用权回读《传统工艺美术保护条例》和合同条款。"
+        {
+          "$join": [
+            {
+              "$item": "craft-artists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "craft-artists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "craft-artists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33621,7 +33811,17 @@
           }
         ]
       },
-      "work_context_block": "工作室要兼顾创作、采购及销售，小批生产侧在良率、复制成本与工位安排上耗时，教课更依赖材料准备与现场带领。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "craft-artists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34138,7 +34338,7 @@
       "text": "手工艺能靠接单养活自己吗？从小样到交付"
     }
   },
-  "source_content_sha256": "552ff208999f1267285cd43e0286e5a0d1fb2049aef2a3ecfa270c99f954a4b7",
+  "source_content_sha256": "28b466fcda87f85ff86c95b408a1f92ba4c2de028ce2ef2c6135c24af21d8ad2",
   "subject": {
     "canonical_slug": "craft-artists",
     "name": "工艺艺术家",

@@ -38,6 +38,33 @@
       "item:poets-lyricists-and-creative-writers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:poets-lyricists-and-creative-writers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:poets-lyricists-and-creative-writers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:poets-lyricists-and-creative-writers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:poets-lyricists-and-creative-writers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:poets-lyricists-and-creative-writers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:poets-lyricists-and-creative-writers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:poets-lyricists-and-creative-writers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:poets-lyricists-and-creative-writers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:poets-lyricists-and-creative-writers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:poets-lyricists-and-creative-writers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8736,11 +8763,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "詩人與詞作者從文字、節拍、聲韻或敘事限制發展作品，交可追版本、署名、稿酬與授權清單。"
+            ]
+          },
+          "id": "poets-lyricists-and-creative-writers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "詩刊多按截稿與審閱，流行音樂按製作期，廣告另有使用期及地域。"
+            ]
+          },
+          "id": "poets-lyricists-and-creative-writers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "調整敘事角度、語序、韻腳和節奏，交原稿及修訂對照。"
+            ]
+          },
+          "id": "poets-lyricists-and-creative-writers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "詞在試唱時聽重音與可唱性，和作曲者、製作人對換詞版本、署名。"
+            ]
+          },
+          "id": "poets-lyricists-and-creative-writers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "查著作財產權、詞曲與錄音著作分工，按媒介、期間和地域記授權，分開查重製與公開傳輸。"
+            ]
+          },
+          "id": "poets-lyricists-and-creative-writers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "詩人與詞作者從文字、節拍、聲韻或敘事限制發展作品，交可追版本、署名、稿酬與授權清單。"
+            ]
+          },
+          "id": "poets-lyricists-and-creative-writers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "拿兩份可公開稿件呈現改稿理由，附版本、素材出處、聲韻或試唱回饋，另寫可授權用途。"
+            ]
+          },
+          "id": "poets-lyricists-and-creative-writers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部表3與表12合列受僱編輯及撰稿。詩、詞接案要分稿酬、使用費、版稅和實際拆帳。"
+            ]
+          },
+          "id": "poets-lyricists-and-creative-writers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "poets-lyricists-and-creative-writers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9689,7 +9825,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "詩人與詞作者從文字、節拍、聲韻或敘事限制發展作品，交可追版本、署名、稿酬與授權清單。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "poets-lyricists-and-creative-writers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9704,7 +9850,17 @@
             }
           },
           {
-            "answer": "拿兩份可公開稿件呈現改稿理由，附版本、素材出處、聲韻或試唱回饋，另寫可授權用途。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "poets-lyricists-and-creative-writers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9719,7 +9875,17 @@
             }
           },
           {
-            "answer": "勞動部表3與表12合列受僱編輯及撰稿。詩、詞接案要分稿酬、使用費、版稅和實際拆帳。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "poets-lyricists-and-creative-writers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10048,7 +10214,17 @@
           }
         ]
       },
-      "definition_block": "詩人與詞作者從文字、節拍、聲韻或敘事限制發展作品，交可追版本、署名、稿酬與授權清單。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "poets-lyricists-and-creative-writers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "poets-lyricists-and-creative-writers.sources.faq.1",
@@ -10192,7 +10368,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "poets-lyricists-and-creative-writers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10426,9 +10612,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "調整敘事角度、語序、韻腳和節奏，交原稿及修訂對照。",
-        "詞在試唱時聽重音與可唱性，和作曲者、製作人對換詞版本、署名。",
-        "查著作財產權、詞曲與錄音著作分工，按媒介、期間和地域記授權，分開查重製與公開傳輸。"
+        {
+          "$join": [
+            {
+              "$item": "poets-lyricists-and-creative-writers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "poets-lyricists-and-creative-writers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "poets-lyricists-and-creative-writers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "願意把一句話改幾版，也能保留原稿和署名，說清楚自己要保留哪些使用方式。",
@@ -10462,7 +10678,17 @@
           }
         ]
       },
-      "work_context_block": "詩刊多按截稿與審閱，流行音樂按製作期，廣告另有使用期及地域。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "poets-lyricists-and-creative-writers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10696,7 +10922,7 @@
       "text": "寫詩填詞怎麼收費？稿酬、署名和授權拆帳"
     }
   },
-  "source_content_sha256": "2aff56b825d463e7b5cddfbc917b9127c06c75560e4dfcc01709d7e941ab1f88",
+  "source_content_sha256": "dbb16bd7906158540e65a711a7ad19ff0b7afa43339c3765a5fc0a33cdc13c69",
   "subject": {
     "canonical_slug": "poets-lyricists-and-creative-writers",
     "name": "詩人、詞作者與創意寫作者",

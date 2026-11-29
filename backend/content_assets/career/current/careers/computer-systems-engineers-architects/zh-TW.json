@@ -38,6 +38,33 @@
       "item:computer-systems-engineers-architects.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:computer-systems-engineers-architects.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-systems-engineers-architects.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-systems-engineers-architects.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-systems-engineers-architects.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:computer-systems-engineers-architects.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:computer-systems-engineers-architects.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-systems-engineers-architects.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-systems-engineers-architects.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-systems-engineers-architects.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:computer-systems-engineers-architects.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8645,11 +8672,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "系統架構師以容量、延遲、可用性和成本選方案。架構圖、SLO、壓力測試和災難復原演練共同決定變更何時能安全上線。"
+            ]
+          },
+          "id": "computer-systems-engineers-architects.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "銀行系統常面對變更窗口和資安複核。電商較在意尖峰風險，系統整合案要查客戶驗收和維運責任到底在哪。"
+            ]
+          },
+          "id": "computer-systems-engineers-architects.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 ADR 、C4 圖和成本估算說明選擇。查 Kubernetes、微服務、訊息佇列及資料服務的相依。"
+            ]
+          },
+          "id": "computer-systems-engineers-architects.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以 k6 或 JMeter 做負載量測，讀 p95 延遲、錯誤率和 Prometheus 指標。先確認測試是否能代表尖峰。"
+            ]
+          },
+          "id": "computer-systems-engineers-architects.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 SLO、RTO 和 RPO 寫備援及復原目標。演練時要分辨可達容量、資料一致性和誰批准切換。"
+            ]
+          },
+          "id": "computer-systems-engineers-architects.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "系統架構師以容量、延遲、可用性和成本選方案。架構圖、SLO、壓力測試和災難復原演練共同決定變更何時能安全上線。"
+            ]
+          },
+          "id": "computer-systems-engineers-architects.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "先選一個服務，交一頁 ADR，列方案、延遲門檻、故障情境和回退。再拿一份壓力測試結果證明替代方案有邊界。"
+            ]
+          },
+          "id": "computer-systems-engineers-architects.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "薪資調查把架構和其他資訊專業合併。談薪時問清服務數、預算、待命及重大事故決策，才能比較不同公司的架構職級。"
+            ]
+          },
+          "id": "computer-systems-engineers-architects.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "computer-systems-engineers-architects.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9612,7 +9748,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "系統架構師以容量、延遲、可用性和成本選方案。架構圖、SLO、壓力測試和災難復原演練共同決定變更何時能安全上線。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-systems-engineers-architects.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9627,7 +9773,17 @@
             }
           },
           {
-            "answer": "先選一個服務，交一頁 ADR，列方案、延遲門檻、故障情境和回退。再拿一份壓力測試結果證明替代方案有邊界。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-systems-engineers-architects.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9642,7 +9798,17 @@
             }
           },
           {
-            "answer": "薪資調查把架構和其他資訊專業合併。談薪時問清服務數、預算、待命及重大事故決策，才能比較不同公司的架構職級。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-systems-engineers-architects.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9971,7 +10137,17 @@
           }
         ]
       },
-      "definition_block": "系統架構師以容量、延遲、可用性和成本選方案。架構圖、SLO、壓力測試和災難復原演練共同決定變更何時能安全上線。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "computer-systems-engineers-architects.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "computer-systems-engineers-architects.sources.faq.1",
@@ -10099,7 +10275,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "computer-systems-engineers-architects.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10333,9 +10519,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 ADR 、C4 圖和成本估算說明選擇。查 Kubernetes、微服務、訊息佇列及資料服務的相依。",
-        "以 k6 或 JMeter 做負載量測，讀 p95 延遲、錯誤率和 Prometheus 指標。先確認測試是否能代表尖峰。",
-        "用 SLO、RTO 和 RPO 寫備援及復原目標。演練時要分辨可達容量、資料一致性和誰批准切換。"
+        {
+          "$join": [
+            {
+              "$item": "computer-systems-engineers-architects.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-systems-engineers-architects.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-systems-engineers-architects.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你能接受花時間辯證方案，願意用壓力測試和可核資料說服不同團隊。",
@@ -10369,7 +10585,17 @@
           }
         ]
       },
-      "work_context_block": "銀行系統常面對變更窗口和資安複核。電商較在意尖峰風險，系統整合案要查客戶驗收和維運責任到底在哪。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "computer-systems-engineers-architects.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10603,7 +10829,7 @@
       "text": "系統架構師值得轉嗎？容量、災難復原及責任"
     }
   },
-  "source_content_sha256": "623180656ae5189878fc2311a102d3bf5e8c3812167ef41d68c6b89deb52a9f8",
+  "source_content_sha256": "de0012d1bd8bfd9027ff629a6c948a0dd0670df633a57cad863f6d991faa5d6b",
   "subject": {
     "canonical_slug": "computer-systems-engineers-architects",
     "name": "系統架構師",

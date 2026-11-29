@@ -38,6 +38,33 @@
       "item:insurance-claims-and-policy-processing-clerks.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:insurance-claims-and-policy-processing-clerks.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -7019,11 +7046,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "保單與理賠作業人員核申請書、給付項目、批單與附件，留到件日和補件紀錄，再把完整案件轉交審核。"
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "受理、齊件、審核、給付是不同狀態。收件端可以說明補件，應由有權人做核賠判斷。"
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以保單管理系統對保單號碼、被保險人、險別、契約有效性和申請書版本。"
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "使用 OCR 分欄索引，核應備文件檢核表、補件通知、批單及簽名是否匹配。"
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "追案件佇列、到件時間戳、影像索引、SLA 和雙人覆核，保留申訴或退件原因。"
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "保單與理賠作業人員核申請書、給付項目、批單與附件，留到件日和補件紀錄，再把完整案件轉交審核。"
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "照公開理賠應備文件檢核表做一份虛擬收件和補件單，標記給付項目、版本、到件時點與送審條件。"
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部事務職類合併統計、財務、證券和保險。談保單作業要看案件數、複核、輪值與處理權限。"
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -8004,7 +8140,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "保單與理賠作業人員核申請書、給付項目、批單與附件，留到件日和補件紀錄，再把完整案件轉交審核。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -8019,7 +8165,17 @@
             }
           },
           {
-            "answer": "照公開理賠應備文件檢核表做一份虛擬收件和補件單，標記給付項目、版本、到件時點與送審條件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -8034,7 +8190,17 @@
             }
           },
           {
-            "answer": "勞動部事務職類合併統計、財務、證券和保險。談保單作業要看案件數、複核、輪值與處理權限。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -8360,7 +8526,17 @@
           }
         ]
       },
-      "definition_block": "保單與理賠作業人員核申請書、給付項目、批單與附件，留到件日和補件紀錄，再把完整案件轉交審核。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "insurance-claims-and-policy-processing-clerks.sources.faq.1",
@@ -8504,7 +8680,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -8738,9 +8924,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "以保單管理系統對保單號碼、被保險人、險別、契約有效性和申請書版本。",
-        "使用 OCR 分欄索引，核應備文件檢核表、補件通知、批單及簽名是否匹配。",
-        "追案件佇列、到件時間戳、影像索引、SLA 和雙人覆核，保留申訴或退件原因。"
+        {
+          "$join": [
+            {
+              "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡按欄位和版本查文件，能用容易理解的方式要求補件。",
@@ -8774,7 +8990,17 @@
           }
         ]
       },
-      "work_context_block": "受理、齊件、審核、給付是不同狀態。收件端可以說明補件，應由有權人做核賠判斷。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -9008,7 +9234,7 @@
       "text": "保單作業需要外勤嗎？理賠收件、保全與薪資"
     }
   },
-  "source_content_sha256": "dc6f5067f289217bafb238008d39b8388cb1794d41eac2298593f5de7797f0e4",
+  "source_content_sha256": "99ff287a20e4589afcbf8d798c62905dcd769555b100a8e4670f379e1b246731",
   "subject": {
     "canonical_slug": "insurance-claims-and-policy-processing-clerks",
     "name": "保單與理賠作業人員",

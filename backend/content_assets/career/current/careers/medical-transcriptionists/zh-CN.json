@@ -188,6 +188,33 @@
       "item:medical-transcriptionists.profile.responsibilities-block.2": {
         "status": "mapped"
       },
+      "item:medical-transcriptionists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:medical-transcriptionists.profile.work-context-block.3": {
         "status": "mapped"
       },
@@ -11986,6 +12013,114 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "医疗转录人员把经授权的口述转成可审校文本，标同音、否定和未确认段落，交内容负责人员核签。"
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "大陆岗位可能使用报告录入、医学文档校对或语音质检名称，职责和权限随机构变化。美国职业统计单列 Medical Transcriptionists。"
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用数字录音、ASR 自动语音识别、时间码、「转写脚踏板」和「术语库」准备初稿，按模板保留原音映射。"
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在 EMR 或批准审校平台逐句核否定词、数字、单位和说话人，维护「差异表」、「待核标记」及「转录版本」。"
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按电子病历应用管理规范核身份权限和修改追溯，保留「回听记录」与「签审状态」。临床判断和确认交内容责任人。"
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交按音频起稿和标记。"
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "O*NET 结构化字段"
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-onet-basis",
+          "title": "职业定义",
+          "type": "prose"
         }
       ]
     },
@@ -14244,7 +14379,17 @@
         "heading": "医疗文书转录员快速回答",
         "items": [
           {
-            "answer": "主要交按音频起稿和标记。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "medical-transcriptionists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -14259,7 +14404,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "medical-transcriptionists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -14274,7 +14429,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "medical-transcriptionists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -14678,7 +14843,17 @@
           }
         ]
       },
-      "definition_block": "医疗转录人员把经授权的口述转成可审校文本，标同音、否定和未确认段落，交内容负责人员核签。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "medical-transcriptionists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "medical-transcriptionists.sources.faq-block.1",
@@ -14867,7 +15042,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "O*NET 结构化字段",
+        "heading": {
+          "$join": [
+            {
+              "$item": "medical-transcriptionists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -15145,9 +15330,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用数字录音、ASR 自动语音识别、时间码、「转写脚踏板」和「术语库」准备初稿，按模板保留原音映射。",
-        "在 EMR 或批准审校平台逐句核否定词、数字、单位和说话人，维护「差异表」、「待核标记」及「转录版本」。",
-        "按电子病历应用管理规范核身份权限和修改追溯，保留「回听记录」与「签审状态」。临床判断和确认交内容责任人。"
+        {
+          "$join": [
+            {
+              "$item": "medical-transcriptionists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "medical-transcriptionists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "medical-transcriptionists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "活动偏好只能帮助设计试验，不能判断资格或表现。",
@@ -15226,7 +15441,17 @@
           }
         ]
       },
-      "work_context_block": "大陆岗位可能使用报告录入、医学文档校对或语音质检名称，职责和权限随机构变化。美国职业统计单列 Medical Transcriptionists。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "medical-transcriptionists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -15464,7 +15689,7 @@
       "text": "医疗转录员还有活吗？语音识别后的复核日常"
     }
   },
-  "source_content_sha256": "13384285997ea421cde319a71561a0aa572b2cfbc95abb7da3014717bdc983b3",
+  "source_content_sha256": "80ed4afb3f799182320c795c3fa3b21c61da72d91039a1071cb5d23c898c5701",
   "subject": {
     "canonical_slug": "medical-transcriptionists",
     "name": "医疗文书转录员",

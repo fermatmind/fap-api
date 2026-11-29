@@ -38,6 +38,33 @@
       "item:fashion-designers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:fashion-designers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:fashion-designers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8564,11 +8591,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "服裝設計師把款式、布料和版型做成可生產的成衣。交尺碼、洗後量測、試穿及樣衣簽核。"
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "季節開發要配購料和展示；OEM 接客戶規格，版次不同要追認同和重打樣。"
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Illustrator 起技術圖，做色票、BOM、尺碼表和 tech pack；試穿時追穿著行為及修改。"
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "和版師核打版、放碼、縫份、布向及車縫，測洗後縮率和手感再叫樣。"
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 CLO 試視覺及材質方向，交真實樣衣、試穿和檢查表給採購、工廠或品質。"
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "服裝設計師把款式、布料和版型做成可生產的成衣。交尺碼、洗後量測、試穿及樣衣簽核。"
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "交技術圖、規格表及樣衣版次。附量測位置、布料批號和改版前後的尺寸，讓工廠可以照原規格重做。"
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部把服裝及產品設計合列。表5成衣製造分欄平均43,907元，屬同一混合職類，品牌聘書及接案另算。"
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9484,7 +9620,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "服裝設計師把款式、布料和版型做成可生產的成衣。交尺碼、洗後量測、試穿及樣衣簽核。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fashion-designers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9499,7 +9645,17 @@
             }
           },
           {
-            "answer": "交技術圖、規格表及樣衣版次。附量測位置、布料批號和改版前後的尺寸，讓工廠可以照原規格重做。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fashion-designers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9514,7 +9670,17 @@
             }
           },
           {
-            "answer": "勞動部把服裝及產品設計合列。表5成衣製造分欄平均43,907元，屬同一混合職類，品牌聘書及接案另算。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fashion-designers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9843,7 +10009,17 @@
           }
         ]
       },
-      "definition_block": "服裝設計師把款式、布料和版型做成可生產的成衣。交尺碼、洗後量測、試穿及樣衣簽核。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "fashion-designers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "fashion-designers.sources.faq.1",
@@ -9987,7 +10163,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "fashion-designers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10221,9 +10407,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 Illustrator 起技術圖，做色票、BOM、尺碼表和 tech pack；試穿時追穿著行為及修改。",
-        "和版師核打版、放碼、縫份、布向及車縫，測洗後縮率和手感再叫樣。",
-        "用 CLO 試視覺及材質方向，交真實樣衣、試穿和檢查表給採購、工廠或品質。"
+        {
+          "$join": [
+            {
+              "$item": "fashion-designers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "fashion-designers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "fashion-designers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡材料、剪裁和穿著感，能用試穿詳記問題而非只收照片。",
@@ -10257,7 +10473,17 @@
           }
         ]
       },
-      "work_context_block": "季節開發要配購料和展示；OEM 接客戶規格，版次不同要追認同和重打樣。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "fashion-designers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10491,7 +10717,7 @@
       "text": "服裝設計師只畫款式嗎？打版和臺灣薪資比較"
     }
   },
-  "source_content_sha256": "592d47d7a05db6d7157e5b29283d2d06c7703cd09b6a21b96ba9d2ba6fd52311",
+  "source_content_sha256": "eca2fc7ae934715b43963e9242ced0a1482c885840e697f3e855617b0e1548a6",
   "subject": {
     "canonical_slug": "fashion-designers",
     "name": "服裝設計師",

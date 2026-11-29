@@ -1412,6 +1412,30 @@
       "item:sales-engineers.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:sales-engineers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:sales-engineers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:sales-engineers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:sales-engineers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:sales-engineers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:sales-engineers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:sales-engineers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:sales-engineers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:sales-engineers.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22745,6 +22769,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "销售工程师在采购与交付前澄清技术需求，做验证、配置和验收矩阵，技术承诺按研发及商务授权。"
+            ]
+          },
+          "id": "sales-engineers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "软件厂商看标准产品适配；系统集成追系统兼容；工业设备需现场条件。商务报价与技术可行性各由授权人员核。"
+            ]
+          },
+          "id": "sales-engineers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 CRM、需求矩阵、RFP 和 SOW 抽取必需、可选与计划项，记产品版本、硬件规格和 API 原件。"
+            ]
+          },
+          "id": "sales-engineers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在隔离测试环境做 PoC、「演示脚本」和「测试用例」，标限制、失败日志及负载假设。"
+            ]
+          },
+          "id": "sales-engineers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "给商务和交付传「配置清单」、验收标准、交接书及「风险登记」。涉及客户个人资料用授权且必要的脱敏数据。"
+            ]
+          },
+          "id": "sales-engineers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交演示、接口版本与技术解释。"
+            ]
+          },
+          "id": "sales-engineers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "sales-engineers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "sales-engineers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32230,7 +32350,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交演示、接口版本与技术解释。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "sales-engineers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32245,7 +32375,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "sales-engineers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32260,7 +32400,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "sales-engineers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32933,7 +33083,17 @@
           }
         ]
       },
-      "definition_block": "销售工程师在采购与交付前澄清技术需求，做验证、配置和验收矩阵，技术承诺按研发及商务授权。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "sales-engineers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "sales-engineers.sources.faq.1",
@@ -33990,9 +34150,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 CRM、需求矩阵、RFP 和 SOW 抽取必需、可选与计划项，记产品版本、硬件规格和 API 原件。",
-        "在隔离测试环境做 PoC、「演示脚本」和「测试用例」，标限制、失败日志及负载假设。",
-        "给商务和交付传「配置清单」、验收标准、交接书及「风险登记」。涉及客户个人资料用授权且必要的脱敏数据。"
+        {
+          "$join": [
+            {
+              "$item": "sales-engineers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "sales-engineers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "sales-engineers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34364,7 +34554,17 @@
           }
         ]
       },
-      "work_context_block": "软件厂商看标准产品适配；系统集成追系统兼容；工业设备需现场条件。商务报价与技术可行性各由授权人员核。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "sales-engineers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34758,7 +34958,7 @@
       "text": "销售工程师和销售差在哪？需求、演示和验收"
     }
   },
-  "source_content_sha256": "fe7a8186e676463071ee078d66ba47bd5a32463e6626d4ad4caed919717d4989",
+  "source_content_sha256": "1f7790b1351fada377aee120bc7c5ba8931e8239167b94e5209c8966cc2c5511",
   "subject": {
     "canonical_slug": "sales-engineers",
     "name": "销售工程师",

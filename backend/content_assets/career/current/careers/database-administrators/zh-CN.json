@@ -1738,6 +1738,27 @@
       },
       "item:database-administrators.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
       }
     },
     "module_order": [
@@ -22837,6 +22858,90 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "数据库管理员负责数据库运行、权限、备份和恢复。MySQL 查慢 SQL 与 binlog，PostgreSQL 查锁和 WAL，Oracle 用 RMAN。"
+            ]
+          },
+          "id": "database-administrators.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "甲方 DBA 值守交易或业务平台，外包实施多做迁移和交接，云平台团队还需对齐备份服务范围。面谈时核值班、调休和发布权限。"
+            ]
+          },
+          "id": "database-administrators.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "监控先看连接、锁等待、复制延迟与磁盘。慢 SQL 用 EXPLAIN 和 pg_stat_statements 找执行差异，再核扫描行数、写放大、变更窗口。"
+            ]
+          },
+          "id": "database-administrators.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "备份可读要另证，先恢复到隔离环境，再核 WAL 或 binlog 的连续性、RPO、RTO 及业务抽样。"
+            ]
+          },
+          "id": "database-administrators.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "变更要服务连续和可撤销。"
+            ]
+          },
+          "id": "database-administrators.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "database-administrators.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "database-administrators.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32024,7 +32129,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "变更要服务连续和可撤销。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "database-administrators.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32039,7 +32154,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "database-administrators.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32054,7 +32179,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "database-administrators.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32742,7 +32877,17 @@
           }
         ]
       },
-      "definition_block": "数据库管理员负责数据库运行、权限、备份和恢复。MySQL 查慢 SQL 与 binlog，PostgreSQL 查锁和 WAL，Oracle 用 RMAN。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "database-administrators.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -33883,8 +34028,28 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "监控先看连接、锁等待、复制延迟与磁盘。慢 SQL 用 EXPLAIN 和 pg_stat_statements 找执行差异，再核扫描行数、写放大、变更窗口。",
-        "备份可读要另证，先恢复到隔离环境，再核 WAL 或 binlog 的连续性、RPO、RTO 及业务抽样。"
+        {
+          "$join": [
+            {
+              "$item": "database-administrators.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "database-administrators.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33943,7 +34108,17 @@
           }
         ]
       },
-      "work_context_block": "甲方 DBA 值守交易或业务平台，外包实施多做迁移和交接，云平台团队还需对齐备份服务范围。面谈时核值班、调休和发布权限。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "database-administrators.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34519,7 +34694,7 @@
       "text": "数据库管理员值班做什么？从慢查询到恢复演练"
     }
   },
-  "source_content_sha256": "909a3ed0af9db9719914692aebc2de719d0c75d888e295cb1758b410311d0987",
+  "source_content_sha256": "d3d2bc2e09e1098d9d1ce465a39ec93ddda8cca80106479fc8b8e31515bb33f7",
   "subject": {
     "canonical_slug": "database-administrators",
     "name": "数据库管理员",

@@ -1610,6 +1610,30 @@
       "item:business-teachers-postsecondary.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:business-teachers-postsecondary.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:business-teachers-postsecondary.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22974,6 +22998,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "高校商科教师讲授管理、财会、营销或商务课程，用案例、数据和评分标准训练判断，兼顾课程研究及学生指导。"
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "高校财会、管理和市场方向的聘任各不相同。应用型课程常用企业案例，研究教学岗位还看论文与项目。"
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按「课程大纲」、LMS、「案例教学」和「课堂讨论」设计教学，用公开财务报表、行业资料和 Excel 验算。"
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "做「评分量规」、商业模拟、项目汇报与反馈。分开利润、现金流、会计口径和建议约束。"
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "协调实习、校企项目及毕业论文，核素材许可、考试诚信、「学术规范」和学生隐私。按院校规程给学业评定。"
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交财务报表、报酬及控制。"
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32174,7 +32294,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交财务报表、报酬及控制。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-teachers-postsecondary.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32189,7 +32319,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-teachers-postsecondary.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32204,7 +32344,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-teachers-postsecondary.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32867,7 +33017,17 @@
           }
         ]
       },
-      "definition_block": "高校商科教师讲授管理、财会、营销或商务课程，用案例、数据和评分标准训练判断，兼顾课程研究及学生指导。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "business-teachers-postsecondary.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "business-teachers-postsecondary.sources.faq.1",
@@ -33882,9 +34042,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "按「课程大纲」、LMS、「案例教学」和「课堂讨论」设计教学，用公开财务报表、行业资料和 Excel 验算。",
-        "做「评分量规」、商业模拟、项目汇报与反馈。分开利润、现金流、会计口径和建议约束。",
-        "协调实习、校企项目及毕业论文，核素材许可、考试诚信、「学术规范」和学生隐私。按院校规程给学业评定。"
+        {
+          "$join": [
+            {
+              "$item": "business-teachers-postsecondary.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "business-teachers-postsecondary.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "business-teachers-postsecondary.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34256,7 +34446,17 @@
           }
         ]
       },
-      "work_context_block": "高校财会、管理和市场方向的聘任各不相同。应用型课程常用企业案例，研究教学岗位还看论文与项目。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "business-teachers-postsecondary.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34791,7 +34991,7 @@
       "text": "高校商科教师如何上案例课？评分与行业经验"
     }
   },
-  "source_content_sha256": "f1f38e702715ba8b2b65c4cb05865f16b4477f4b685a3e362b6c230a941195c6",
+  "source_content_sha256": "ccc79d9d72191fc00bbb357274f646e3b92f510eaeed0aef819371d7b1e5b622",
   "subject": {
     "canonical_slug": "business-teachers-postsecondary",
     "name": "商学教师（高等教育）",

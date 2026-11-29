@@ -1619,6 +1619,30 @@
       "item:camera-operators-television-video-and-film.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:camera-operators-television-video-and-film.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:camera-operators-television-video-and-film.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22700,6 +22724,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "摄影摄像师把分镜转换成可信的机位、焦距和曝光。拍完交现场日志、时码与双份素材，后期仍需核实原片。"
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "剧组常按天与转场，演播室随节目班次，广告摄像需核客户修改和素材使用范围。问清设备与保险由谁支付。"
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按分镜、镜头表与通告走机位。通过焦距、景深、ISO、「白平衡」与 「ND 滤镜」控制镜头，使用波形监视器或斑马纹核曝光。"
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "多机拍摄核时间码、SDI 回传和监看；与跟焦员、DIT 协同做卡号、校验和与独立备份。"
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "纪录或新闻记录保留真实时点和原片；用 Premiere 或 DaVinci Resolve 做初看和素材状态，录制及传播按合同确认授权。"
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交镜头表、机位和取景交接。"
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32060,7 +32180,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交镜头表、机位和取景交接。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "camera-operators-television-video-and-film.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32075,7 +32205,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "camera-operators-television-video-and-film.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32090,7 +32230,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "camera-operators-television-video-and-film.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32860,7 +33010,17 @@
           }
         ]
       },
-      "definition_block": "摄影摄像师把分镜转换成可信的机位、焦距和曝光。拍完交现场日志、时码与双份素材，后期仍需核实原片。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "camera-operators-television-video-and-film.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "camera-operators-television-video-and-film.sources.faq.1",
@@ -33886,9 +34046,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "按分镜、镜头表与通告走机位。通过焦距、景深、ISO、「白平衡」与 「ND 滤镜」控制镜头，使用波形监视器或斑马纹核曝光。",
-        "多机拍摄核时间码、SDI 回传和监看；与跟焦员、DIT 协同做卡号、校验和与独立备份。",
-        "纪录或新闻记录保留真实时点和原片；用 Premiere 或 DaVinci Resolve 做初看和素材状态，录制及传播按合同确认授权。"
+        {
+          "$join": [
+            {
+              "$item": "camera-operators-television-video-and-film.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "camera-operators-television-video-and-film.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "camera-operators-television-video-and-film.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34246,7 +34436,17 @@
           }
         ]
       },
-      "work_context_block": "剧组常按天与转场，演播室随节目班次，广告摄像需核客户修改和素材使用范围。问清设备与保险由谁支付。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "camera-operators-television-video-and-film.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34801,7 +35001,7 @@
       "text": "摄影摄像进组后做什么？机位、素材和工时"
     }
   },
-  "source_content_sha256": "26571832ef3c12907f042c87acb97f87260185a81a61c0573c1a4439c241e739",
+  "source_content_sha256": "2104fc704a40766ddd4a2f1c740f92655ac4a3ebba8ca4b1f9ee9b7cd6fd1ed3",
   "subject": {
     "canonical_slug": "camera-operators-television-video-and-film",
     "name": "摄像师",

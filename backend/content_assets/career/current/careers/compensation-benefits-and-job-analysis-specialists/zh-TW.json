@@ -38,6 +38,33 @@
       "item:compensation-benefits-and-job-analysis-specialists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:compensation-benefits-and-job-analysis-specialists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:compensation-benefits-and-job-analysis-specialists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:compensation-benefits-and-job-analysis-specialists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:compensation-benefits-and-job-analysis-specialists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:compensation-benefits-and-job-analysis-specialists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:compensation-benefits-and-job-analysis-specialists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:compensation-benefits-and-job-analysis-specialists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:compensation-benefits-and-job-analysis-specialists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:compensation-benefits-and-job-analysis-specialists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:compensation-benefits-and-job-analysis-specialists.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8672,11 +8699,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "薪酬福利分析人員做職務評價、薪資帶、給付規則及調薪方案，讓同一職等的比較有一致條件。"
+            ]
+          },
+          "id": "compensation-benefits-and-job-analysis-specialists.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "先對同職等和工時計算基礎，再談外部市場與人才保留，不拿一次性給付墊高固定薪。"
+            ]
+          },
+          "id": "compensation-benefits-and-job-analysis-specialists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "讀職務說明書與職責跨度，做職務評價、職等、薪資帶與職等矩陣。"
+            ]
+          },
+          "id": "compensation-benefits-and-job-analysis-specialists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "從 HRIS 取受控資料，用 Excel Power Query 對工資明細、固定津貼、績效與福利。"
+            ]
+          },
+          "id": "compensation-benefits-and-job-analysis-specialists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "交調薪預算、薪酬比較表、帶內位置與例外簽核，並覆核同工同值。"
+            ]
+          },
+          "id": "compensation-benefits-and-job-analysis-specialists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "薪酬福利分析人員做職務評價、薪資帶、給付規則及調薪方案，讓同一職等的比較有一致條件。"
+            ]
+          },
+          "id": "compensation-benefits-and-job-analysis-specialists.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用勞發署薪酬職能基準的薪酬分析報告，拿公開薪資群和虛擬職等做比較；標明樣本及不適用條件。"
+            ]
+          },
+          "id": "compensation-benefits-and-job-analysis-specialists.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部人力資源管理師含多職能。談薪要比職級設計、調薪覆核、福利預算和跨地責任。"
+            ]
+          },
+          "id": "compensation-benefits-and-job-analysis-specialists.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "compensation-benefits-and-job-analysis-specialists.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9627,7 +9763,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "薪酬福利分析人員做職務評價、薪資帶、給付規則及調薪方案，讓同一職等的比較有一致條件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "compensation-benefits-and-job-analysis-specialists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9642,7 +9788,17 @@
             }
           },
           {
-            "answer": "用勞發署薪酬職能基準的薪酬分析報告，拿公開薪資群和虛擬職等做比較；標明樣本及不適用條件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "compensation-benefits-and-job-analysis-specialists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9657,7 +9813,17 @@
             }
           },
           {
-            "answer": "勞動部人力資源管理師含多職能。談薪要比職級設計、調薪覆核、福利預算和跨地責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "compensation-benefits-and-job-analysis-specialists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9983,7 +10149,17 @@
           }
         ]
       },
-      "definition_block": "薪酬福利分析人員做職務評價、薪資帶、給付規則及調薪方案，讓同一職等的比較有一致條件。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "compensation-benefits-and-job-analysis-specialists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "compensation-benefits-and-job-analysis-specialists.sources.faq.1",
@@ -10127,7 +10303,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "compensation-benefits-and-job-analysis-specialists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10361,9 +10547,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "讀職務說明書與職責跨度，做職務評價、職等、薪資帶與職等矩陣。",
-        "從 HRIS 取受控資料，用 Excel Power Query 對工資明細、固定津貼、績效與福利。",
-        "交調薪預算、薪酬比較表、帶內位置與例外簽核，並覆核同工同值。"
+        {
+          "$join": [
+            {
+              "$item": "compensation-benefits-and-job-analysis-specialists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "compensation-benefits-and-job-analysis-specialists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "compensation-benefits-and-job-analysis-specialists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "對表格和給付定義敏感，也能向主管解釋等級差異。",
@@ -10397,7 +10613,17 @@
           }
         ]
       },
-      "work_context_block": "先對同職等和工時計算基礎，再談外部市場與人才保留，不拿一次性給付墊高固定薪。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "compensation-benefits-and-job-analysis-specialists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10631,7 +10857,7 @@
       "text": "薪酬分析師如何定級？職等、福利與調薪實務"
     }
   },
-  "source_content_sha256": "5dd79aa59be10618f0c859980fcebd50c2f8bfb1e8aec59f1412fca4fedca3fd",
+  "source_content_sha256": "c8292427963654aa6c5ab906c8b9845399fbcaefc213ac3c0c5481200d004ba9",
   "subject": {
     "canonical_slug": "compensation-benefits-and-job-analysis-specialists",
     "name": "薪酬福利與職務分析人員",

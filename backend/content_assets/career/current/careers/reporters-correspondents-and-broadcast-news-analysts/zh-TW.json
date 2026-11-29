@@ -38,6 +38,33 @@
       "item:reporters-correspondents-and-broadcast-news-analysts.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:reporters-correspondents-and-broadcast-news-analysts.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:reporters-correspondents-and-broadcast-news-analysts.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:reporters-correspondents-and-broadcast-news-analysts.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:reporters-correspondents-and-broadcast-news-analysts.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:reporters-correspondents-and-broadcast-news-analysts.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:reporters-correspondents-and-broadcast-news-analysts.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:reporters-correspondents-and-broadcast-news-analysts.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:reporters-correspondents-and-broadcast-news-analysts.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:reporters-correspondents-and-broadcast-news-analysts.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:reporters-correspondents-and-broadcast-news-analysts.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8736,11 +8763,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "記者採訪、交叉查證及發稿；評論可提出觀點；報導及評論採用的每一項事實都應能回查原件。"
+            ]
+          },
+          "id": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "媒體可分採訪、攝影、編審及社群；自由撰稿要自己排查證、外勤、稿費及授權。"
+            ]
+          },
+          "id": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "依新聞線索追一手信源、公告和採訪錄音，在查證表列時間、地點及背景。"
+            ]
+          },
+          "id": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "與編輯核標題、逐字引語、新聞畫面和字幕。CMS 上稿後同步查推播、首頁及更正。"
+            ]
+          },
+          "id": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "資料報導查原表、分母與期間；直播先說明已核事實。評論標示觀點和事實基礎。"
+            ]
+          },
+          "id": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "記者採訪、交叉查證及發稿；評論可提出觀點；報導及評論採用的每一項事實都應能回查原件。"
+            ]
+          },
+          "id": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "做一篇可核的短報導，附原件、採訪過程和更正方案，再以時間戳記交代資料如何取得和更新。"
+            ]
+          },
+          "id": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部新聞記者列可對照受僱收入。評論、自由撰稿、外勤和夜班則要另核聘用條件。"
+            ]
+          },
+          "id": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9690,7 +9826,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "記者採訪、交叉查證及發稿；評論可提出觀點；報導及評論採用的每一項事實都應能回查原件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9705,7 +9851,17 @@
             }
           },
           {
-            "answer": "做一篇可核的短報導，附原件、採訪過程和更正方案，再以時間戳記交代資料如何取得和更新。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9720,7 +9876,17 @@
             }
           },
           {
-            "answer": "勞動部新聞記者列可對照受僱收入。評論、自由撰稿、外勤和夜班則要另核聘用條件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10049,7 +10215,17 @@
           }
         ]
       },
-      "definition_block": "記者採訪、交叉查證及發稿；評論可提出觀點；報導及評論採用的每一項事實都應能回查原件。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "reporters-correspondents-and-broadcast-news-analysts.sources.faq.1",
@@ -10193,7 +10369,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10427,9 +10613,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "依新聞線索追一手信源、公告和採訪錄音，在查證表列時間、地點及背景。",
-        "與編輯核標題、逐字引語、新聞畫面和字幕。CMS 上稿後同步查推播、首頁及更正。",
-        "資料報導查原表、分母與期間；直播先說明已核事實。評論標示觀點和事實基礎。"
+        {
+          "$join": [
+            {
+              "$item": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你會找原公告、記發布時間，對上互相矛盾的說法再動筆。",
@@ -10463,7 +10679,17 @@
           }
         ]
       },
-      "work_context_block": "媒體可分採訪、攝影、編審及社群；自由撰稿要自己排查證、外勤、稿費及授權。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10697,7 +10923,7 @@
       "text": "記者如何查證消息？採訪日常、薪資及轉行現實"
     }
   },
-  "source_content_sha256": "88d8c2551df9c0fbc9dea69e5ae017380b3f920847efe0016452d877ae953fbb",
+  "source_content_sha256": "8eb0101f5b02eeedb6e9de47ba79c2318b5e4aa5f5364af6a17a340fd31de4dc",
   "subject": {
     "canonical_slug": "reporters-correspondents-and-broadcast-news-analysts",
     "name": "記者與新聞評論人員",

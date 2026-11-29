@@ -38,6 +38,33 @@
       "item:blockchain-engineers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:blockchain-engineers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:blockchain-engineers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:blockchain-engineers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:blockchain-engineers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:blockchain-engineers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:blockchain-engineers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:blockchain-engineers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:blockchain-engineers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:blockchain-engineers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:blockchain-engineers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8736,11 +8763,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "區塊鏈工程師設計共識、身分及智能合約，讓多機構能核對帳本狀態、欄位可見性和節點交接責任。"
+            ]
+          },
+          "id": "blockchain-engineers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "聯盟鏈可用於跨機構流程和稽存；金融服務牽涉客戶款項和監理。兩路的 on-call、稽查和權限都不同。"
+            ]
+          },
+          "id": "blockchain-engineers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在 Hyperledger Fabric 用 MSP、通道、背書政策和 Private Data 檢查各組織權限。"
+            ]
+          },
+          "id": "blockchain-engineers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核共識、身分憑證、節點管理、鏈上事件與鏈下資料。牽涉 EVM、Solidity 時另做合約驗收、版本與回復。"
+            ]
+          },
+          "id": "blockchain-engineers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "依業務需求比共用資料庫和分散式帳本，交角色矩陣、合約變更、維運及合規界線。"
+            ]
+          },
+          "id": "blockchain-engineers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "區塊鏈工程師設計共識、身分及智能合約，讓多機構能核對帳本狀態、欄位可見性和節點交接責任。"
+            ]
+          },
+          "id": "blockchain-engineers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用角色矩陣、事件紀錄及合約變更清單做作品。說清多組織為何要共用狀態，以及哪項資料僅指定組織可讀。"
+            ]
+          },
+          "id": "blockchain-engineers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部無區塊鏈工程師單列。用資訊職類參考後，另問節點輪值、合約驗收及代幣給付條件。"
+            ]
+          },
+          "id": "blockchain-engineers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "blockchain-engineers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9726,7 +9862,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "區塊鏈工程師設計共識、身分及智能合約，讓多機構能核對帳本狀態、欄位可見性和節點交接責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "blockchain-engineers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9741,7 +9887,17 @@
             }
           },
           {
-            "answer": "用角色矩陣、事件紀錄及合約變更清單做作品。說清多組織為何要共用狀態，以及哪項資料僅指定組織可讀。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "blockchain-engineers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9756,7 +9912,17 @@
             }
           },
           {
-            "answer": "勞動部無區塊鏈工程師單列。用資訊職類參考後，另問節點輪值、合約驗收及代幣給付條件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "blockchain-engineers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10085,7 +10251,17 @@
           }
         ]
       },
-      "definition_block": "區塊鏈工程師設計共識、身分及智能合約，讓多機構能核對帳本狀態、欄位可見性和節點交接責任。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "blockchain-engineers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "blockchain-engineers.sources.faq.1",
@@ -10229,7 +10405,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "blockchain-engineers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10463,9 +10649,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "在 Hyperledger Fabric 用 MSP、通道、背書政策和 Private Data 檢查各組織權限。",
-        "核共識、身分憑證、節點管理、鏈上事件與鏈下資料。牽涉 EVM、Solidity 時另做合約驗收、版本與回復。",
-        "依業務需求比共用資料庫和分散式帳本，交角色矩陣、合約變更、維運及合規界線。"
+        {
+          "$join": [
+            {
+              "$item": "blockchain-engineers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "blockchain-engineers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "blockchain-engineers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡釐清資料在幾家機構間怎麼流，也在意異動有沒有可追記錄。",
@@ -10499,7 +10715,17 @@
           }
         ]
       },
-      "work_context_block": "聯盟鏈可用於跨機構流程和稽存；金融服務牽涉客戶款項和監理。兩路的 on-call、稽查和權限都不同。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "blockchain-engineers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10733,7 +10959,7 @@
       "text": "區塊鏈工程師只做交易嗎？聯盟鏈、法域和入行"
     }
   },
-  "source_content_sha256": "b136f1451ee6421239ca9542f4b94c81d9e897a55719d128f38a5dcbe47399b9",
+  "source_content_sha256": "89e2da832ccf6d0cb8af141ba519bc013d36940966c840ed4b15538bb9e418b4",
   "subject": {
     "canonical_slug": "blockchain-engineers",
     "name": "區塊鏈工程師",

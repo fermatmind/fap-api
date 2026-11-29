@@ -137,6 +137,33 @@
       "item:computer-systems-engineers-architects.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:computer-systems-engineers-architects.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-systems-engineers-architects.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-systems-engineers-architects.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-systems-engineers-architects.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:computer-systems-engineers-architects.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:computer-systems-engineers-architects.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-systems-engineers-architects.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-systems-engineers-architects.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-systems-engineers-architects.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:computer-systems-engineers-architects.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -11460,11 +11487,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Systems architects turn availability, latency and cost constraints into a design teams can run and recover. They document dependencies, review tradeoffs and submit measured capacity and recovery evidence. The job includes deciding whether evidence justifies the cost, operational effort and remaining service risk."
+            ]
+          },
+          "id": "computer-systems-engineers-architects.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Enterprise architecture weighs migrations and procurement. Platform architecture weighs paved roads and service ownership. Critical systems add independence of failure modes and tighter handoff evidence."
+            ]
+          },
+          "id": "computer-systems-engineers-architects.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Draw C4 views and pick service boundaries. Record an ADR for storage, API gateways, Kafka, Kubernetes, identity and isolation choices."
+            ]
+          },
+          "id": "computer-systems-engineers-architects.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Set SLOs and error budgets with engineering and product. Use OpenTelemetry, capacity testing and a load model to check p95 latency and saturation."
+            ]
+          },
+          "id": "computer-systems-engineers-architects.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Lead a recovery exercise with RTO, RPO, runbooks and rollback conditions. Give reviewers measured gaps and residual risk."
+            ]
+          },
+          "id": "computer-systems-engineers-architects.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Shared compute, pipelines and rollout strategy is one common deliverable."
+            ]
+          },
+          "id": "computer-systems-engineers-architects.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "computer-systems-engineers-architects.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "computer-systems-engineers-architects.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Professional Evidence and Usage Boundaries"
+            ]
+          },
+          "id": "computer-systems-engineers-architects.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -12822,7 +12958,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Shared compute, pipelines and rollout strategy is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-systems-engineers-architects.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -12837,7 +12983,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-systems-engineers-architects.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -12852,7 +13008,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-systems-engineers-architects.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -13115,7 +13281,17 @@
           }
         ]
       },
-      "definition_block": "Systems architects turn availability, latency and cost constraints into a design teams can run and recover. They document dependencies, review tradeoffs and submit measured capacity and recovery evidence. The job includes deciding whether evidence justifies the cost, operational effort and remaining service risk.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "computer-systems-engineers-architects.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "computer-systems-engineers-architects.sources.faq.1",
@@ -13295,7 +13471,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Professional Evidence and Usage Boundaries",
+        "heading": {
+          "$join": [
+            {
+              "$item": "computer-systems-engineers-architects.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -13573,9 +13759,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Draw C4 views and pick service boundaries. Record an ADR for storage, API gateways, Kafka, Kubernetes, identity and isolation choices.",
-        "Set SLOs and error budgets with engineering and product. Use OpenTelemetry, capacity testing and a load model to check p95 latency and saturation.",
-        "Lead a recovery exercise with RTO, RPO, runbooks and rollback conditions. Give reviewers measured gaps and residual risk."
+        {
+          "$join": [
+            {
+              "$item": "computer-systems-engineers-architects.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-systems-engineers-architects.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-systems-engineers-architects.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -13634,7 +13850,17 @@
           }
         ]
       },
-      "work_context_block": "Enterprise architecture weighs migrations and procurement. Platform architecture weighs paved roads and service ownership. Critical systems add independence of failure modes and tighter handoff evidence."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "computer-systems-engineers-architects.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -14073,7 +14299,7 @@
       "text": "Systems Architect Work Beyond the Design Diagram"
     }
   },
-  "source_content_sha256": "9c36a9681bc69dc44e07bc581ef7843a7f27614359223f33c4d0d35f9a160375",
+  "source_content_sha256": "3b6b3f651d7c5039c58738f65bebda71d9b6494ce63b8bf0902ce92432f78946",
   "subject": {
     "canonical_slug": "computer-systems-engineers-architects",
     "name": "Computer Systems Engineers and Architects",

@@ -38,6 +38,33 @@
       "item:claims-adjusters-appraisers-examiners-and-investigators.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:claims-adjusters-appraisers-examiners-and-investigators.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8736,11 +8763,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "保險理賠查勘把出險通知、查勘照片、報價及保單約定連成估損依據，再交有核決權的人確認賠付。"
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "查勘、獨立公證和保險公司核決各有責任；照片本身也不能證明傷害何時發生。"
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "收出險通知、查勘照片、修復估價單和工單，記事故時間及可識別證據。"
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "先做分項估損、保單除外與自負額對照，將殘值、重複報價和舊損列明。"
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "交查勘報告、核賠建議及未決賠款線索，保留保單條款版本、簽核層級與申訴資料。"
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "保險理賠查勘把出險通知、查勘照片、報價及保單約定連成估損依據，再交有核決權的人確認賠付。"
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "拿公共理賠或公證原件做報價分項及待證表，示範如何區分現場觀察、估損、因果爭議及有權核決。"
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部財物及損失鑑價人員涵蓋多個業別。查勘聘書另比外勤補貼、案件深度和核決額度。"
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9721,7 +9857,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "保險理賠查勘把出險通知、查勘照片、報價及保單約定連成估損依據，再交有核決權的人確認賠付。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9736,7 +9882,17 @@
             }
           },
           {
-            "answer": "拿公共理賠或公證原件做報價分項及待證表，示範如何區分現場觀察、估損、因果爭議及有權核決。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9751,7 +9907,17 @@
             }
           },
           {
-            "answer": "勞動部財物及損失鑑價人員涵蓋多個業別。查勘聘書另比外勤補貼、案件深度和核決額度。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10077,7 +10243,17 @@
           }
         ]
       },
-      "definition_block": "保險理賠查勘把出險通知、查勘照片、報價及保單約定連成估損依據，再交有核決權的人確認賠付。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "claims-adjusters-appraisers-examiners-and-investigators.sources.faq.1",
@@ -10221,7 +10397,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10455,9 +10641,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "收出險通知、查勘照片、修復估價單和工單，記事故時間及可識別證據。",
-        "先做分項估損、保單除外與自負額對照，將殘值、重複報價和舊損列明。",
-        "交查勘報告、核賠建議及未決賠款線索，保留保單條款版本、簽核層級與申訴資料。"
+        {
+          "$join": [
+            {
+              "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "願意查現場、讀保單和問有爭議的時間順序，能清楚記錄暫時無法認定的部分。",
@@ -10491,7 +10707,17 @@
           }
         ]
       },
-      "work_context_block": "查勘、獨立公證和保險公司核決各有責任；照片本身也不能證明傷害何時發生。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10725,7 +10951,7 @@
       "text": "保險理賠怎麼查勘？估損職責、待遇及公證路徑"
     }
   },
-  "source_content_sha256": "25a24eac46f25679f1c43c7b3e922c41f598002f3c080a2a9d5ebd5572771d04",
+  "source_content_sha256": "b0928d94dc27c7a5659a16b39fdbc813b52cb82c0fdda7a32031948a8c132ee6",
   "subject": {
     "canonical_slug": "claims-adjusters-appraisers-examiners-and-investigators",
     "name": "保險理賠查勘與審核人員",

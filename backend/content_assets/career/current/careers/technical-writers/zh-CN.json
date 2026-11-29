@@ -1589,6 +1589,30 @@
       "item:technical-writers.path.recruitment-sample.1": {
         "status": "pending_mapping"
       },
+      "item:technical-writers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:technical-writers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:technical-writers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:technical-writers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:technical-writers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:technical-writers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:technical-writers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:technical-writers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:technical-writers.profile.work-context-block.1": {
         "status": "pending_mapping"
       },
@@ -22166,6 +22190,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "技术文档工程师把软件行为写成可以执行的说明。用 Markdown、Git 和 OpenAPI 管变更，靠 SDK 实测及版本表验证每一步。"
+            ]
+          },
+          "id": "technical-writers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "甲方研发团队会跟产品迭代和支持知识库，方案交付方按合同接入场景写部署文档。独立项目须先锁接口数量、示例语言和版本维护费用。"
+            ]
+          },
+          "id": "technical-writers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "先看目标读者是第一次接入、定位错误还是找 API 字段。用快速开始解决第一条请求，参考文档列参数与响应，排错页收录能复现的失败。"
+            ]
+          },
+          "id": "technical-writers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Docs-as-Code 用 Markdown、Git、PR 和 CI 文档检查管理版本，OpenAPI 可生成 Swagger UI 参考入口。调用要在授权沙箱真实执行，响应体与例子对齐。"
+            ]
+          },
+          "id": "technical-writers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "SDK 文档应有安装版本、语言环境、最小示例和错误处理。遇到限流核实 Retry-After 的单位和读者下一步。发布说明用 changelog 说明兼容性，旧分支、示例测试和发布日期一起维护。"
+            ]
+          },
+          "id": "technical-writers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "每段示例有运行条件。"
+            ]
+          },
+          "id": "technical-writers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "technical-writers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "technical-writers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -30799,7 +30919,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "每段示例有运行条件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "technical-writers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -30814,7 +30944,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "technical-writers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -30829,7 +30969,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "technical-writers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -31448,7 +31598,17 @@
           }
         ]
       },
-      "definition_block": "技术文档工程师把软件行为写成可以执行的说明。用 Markdown、Git 和 OpenAPI 管变更，靠 SDK 实测及版本表验证每一步。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "technical-writers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "technical-writers.sources.faq.1",
@@ -32350,9 +32510,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "先看目标读者是第一次接入、定位错误还是找 API 字段。用快速开始解决第一条请求，参考文档列参数与响应，排错页收录能复现的失败。",
-        "Docs-as-Code 用 Markdown、Git、PR 和 CI 文档检查管理版本，OpenAPI 可生成 Swagger UI 参考入口。调用要在授权沙箱真实执行，响应体与例子对齐。",
-        "SDK 文档应有安装版本、语言环境、最小示例和错误处理。遇到限流核实 Retry-After 的单位和读者下一步。发布说明用 changelog 说明兼容性，旧分支、示例测试和发布日期一起维护。"
+        {
+          "$join": [
+            {
+              "$item": "technical-writers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "technical-writers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "technical-writers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -32472,7 +32662,17 @@
           }
         ]
       },
-      "work_context_block": "甲方研发团队会跟产品迭代和支持知识库，方案交付方按合同接入场景写部署文档。独立项目须先锁接口数量、示例语言和版本维护费用。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "technical-writers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -32914,7 +33114,7 @@
       "text": "技术文档工程师怎么入行？从接口实测到版本交付"
     }
   },
-  "source_content_sha256": "ecd9136f3f0e48ff849e2206ece9c208fbd9d0407ec88861aa45141d3218c5b0",
+  "source_content_sha256": "44bfa30aa2e8304b712af45f9653566fb80d9695bb9613f45c736b1cf4799259",
   "subject": {
     "canonical_slug": "technical-writers",
     "name": "技术写作者",

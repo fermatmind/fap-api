@@ -1412,6 +1412,30 @@
       "item:reservation-and-transportation-ticket-agents-and-travel-clerks.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:reservation-and-transportation-ticket-agents-and-travel-clerks.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22748,6 +22772,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "票务与出行预订人员核预订、出票、改期、退票和异常转办，按运输条款、渠道范围及旅客资料处理。"
+            ]
+          },
+          "id": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "航司柜台、销售代理和企业差旅的权限不同；团队会分出票、异常和客服交接，航班高峰常需要临时支援。"
+            ]
+          },
+          "id": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用「订座系统」、PNR、「电子客票号」及订单看航段、舱位、「客票使用条件」和销售渠道。"
+            ]
+          },
+          "id": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按民航条款核自愿与「非自愿退改」、承运状态、代理权限，铁路及其他交通另查自身规则。"
+            ]
+          },
+          "id": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "交「退改工单」、通知状态、「退款回执」和乘客沟通记录。个人证件和联系方式按必要授权保存。"
+            ]
+          },
+          "id": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交预订、出票、航段和舱位。"
+            ]
+          },
+          "id": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32309,7 +32429,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交预订、出票、航段和舱位。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32324,7 +32454,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32339,7 +32479,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33012,7 +33162,17 @@
           }
         ]
       },
-      "definition_block": "票务与出行预订人员核预订、出票、改期、退票和异常转办，按运输条款、渠道范围及旅客资料处理。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "reservation-and-transportation-ticket-agents-and-travel-clerks.sources.faq.1",
@@ -34063,9 +34223,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用「订座系统」、PNR、「电子客票号」及订单看航段、舱位、「客票使用条件」和销售渠道。",
-        "按民航条款核自愿与「非自愿退改」、承运状态、代理权限，铁路及其他交通另查自身规则。",
-        "交「退改工单」、通知状态、「退款回执」和乘客沟通记录。个人证件和联系方式按必要授权保存。"
+        {
+          "$join": [
+            {
+              "$item": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34437,7 +34627,17 @@
           }
         ]
       },
-      "work_context_block": "航司柜台、销售代理和企业差旅的权限不同；团队会分出票、异常和客服交接，航班高峰常需要临时支援。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34835,7 +35035,7 @@
       "text": "订票员会被平台替代吗？退改和异常行程怎么查"
     }
   },
-  "source_content_sha256": "7ee26f4c78f192e019288dcf2a803649ca97eeed5599ae73324d7b4c97ca0dd0",
+  "source_content_sha256": "26fa289fa849afdebb0addd6ee6b81e96e794590a55957846bf76d4bc3b8f3b7",
   "subject": {
     "canonical_slug": "reservation-and-transportation-ticket-agents-and-travel-clerks",
     "name": "运输票务旅行文员",

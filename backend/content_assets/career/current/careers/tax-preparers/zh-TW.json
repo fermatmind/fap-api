@@ -38,6 +38,33 @@
       "item:tax-preparers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:tax-preparers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:tax-preparers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:tax-preparers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:tax-preparers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:tax-preparers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:tax-preparers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:tax-preparers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:tax-preparers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:tax-preparers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:tax-preparers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -9250,11 +9277,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "報稅支援人員整理銷售額、發票、折讓和申報附件，按適用程序交企業自辦或有權受任人，保留可回查紀錄。"
+            ]
+          },
+          "id": "tax-preparers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "企業與事務所的客群、旺季和資料權限不同，不能用自家申報權替他人送件。"
+            ]
+          },
+          "id": "tax-preparers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核401、營業稅、銷售額、折讓、稅額及統一發票紀錄。"
+            ]
+          },
+          "id": "tax-preparers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "將營所稅帳稅差異、各類所得扣繳對照及期間憑證分表，追電子申報回執。"
+            ]
+          },
+          "id": "tax-preparers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "依記帳士法、受委任書和申報者權限交件，釐清何種服務是企業內自辦。"
+            ]
+          },
+          "id": "tax-preparers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "報稅支援人員整理銷售額、發票、折讓和申報附件，按適用程序交企業自辦或有權受任人，保留可回查紀錄。"
+            ]
+          },
+          "id": "tax-preparers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用公開401申報書填寫說明做欄位表，標來源、期間、未核證據、案件覆核及實際送件權限。"
+            ]
+          },
+          "id": "tax-preparers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部會計人員僅為相鄰受僱參考。報稅另問旺季、申報權、案件類和證照責任。"
+            ]
+          },
+          "id": "tax-preparers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "tax-preparers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10174,7 +10310,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "報稅支援人員整理銷售額、發票、折讓和申報附件，按適用程序交企業自辦或有權受任人，保留可回查紀錄。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "tax-preparers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10189,7 +10335,17 @@
             }
           },
           {
-            "answer": "用公開401申報書填寫說明做欄位表，標來源、期間、未核證據、案件覆核及實際送件權限。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "tax-preparers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10204,7 +10360,17 @@
             }
           },
           {
-            "answer": "勞動部會計人員僅為相鄰受僱參考。報稅另問旺季、申報權、案件類和證照責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "tax-preparers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10530,7 +10696,17 @@
           }
         ]
       },
-      "definition_block": "報稅支援人員整理銷售額、發票、折讓和申報附件，按適用程序交企業自辦或有權受任人，保留可回查紀錄。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "tax-preparers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "tax-preparers.sources.faq.1",
@@ -10674,7 +10850,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "tax-preparers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10908,9 +11094,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "核401、營業稅、銷售額、折讓、稅額及統一發票紀錄。",
-        "將營所稅帳稅差異、各類所得扣繳對照及期間憑證分表，追電子申報回執。",
-        "依記帳士法、受委任書和申報者權限交件，釐清何種服務是企業內自辦。"
+        {
+          "$join": [
+            {
+              "$item": "tax-preparers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "tax-preparers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "tax-preparers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "願意依版本和年度找原件，能告訴同事何時只是整理、何時需具職權者確認。",
@@ -10944,7 +11160,17 @@
           }
         ]
       },
-      "work_context_block": "企業與事務所的客群、旺季和資料權限不同，不能用自家申報權替他人送件。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "tax-preparers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11191,7 +11417,7 @@
       "text": "報稅專員和記帳士差在哪？申報權、日常與薪資"
     }
   },
-  "source_content_sha256": "af12d3bbccff0bde8e2268fbab49738afcac2aa675a0cfe33e1f0bd052334a63",
+  "source_content_sha256": "32c85f0a06c9cd0b26935096cd31d3bc960faa7fadd5ad8c5f150657dc2755f1",
   "subject": {
     "canonical_slug": "tax-preparers",
     "name": "報稅與申報支援人員",

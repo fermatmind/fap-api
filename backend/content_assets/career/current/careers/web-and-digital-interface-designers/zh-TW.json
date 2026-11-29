@@ -38,6 +38,33 @@
       "item:web-and-digital-interface-designers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:web-and-digital-interface-designers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:web-and-digital-interface-designers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:web-and-digital-interface-designers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:web-and-digital-interface-designers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:web-and-digital-interface-designers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:web-and-digital-interface-designers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:web-and-digital-interface-designers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:web-and-digital-interface-designers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:web-and-digital-interface-designers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:web-and-digital-interface-designers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -9250,11 +9277,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "數位介面設計師用原型呈現流程，再寫清輸入限制、等待、錯誤和焦點。交付時拿實際網頁逐筆核對。"
+            ]
+          },
+          "id": "web-and-digital-interface-designers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "內部設計系統常要維護元件向下相容；接案則先確認交付原型、易用性研究和開發後複查是否各自計價。"
+            ]
+          },
+          "id": "web-and-digital-interface-designers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在 Figma 用元件、變體及 Design Tokens 管理字級、間距與狀態；建可互動原型後安排可用性測試。"
+            ]
+          },
+          "id": "web-and-digital-interface-designers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "依 iOS、Android 或 Web 的行為差異做響應式設計。交付時附狀態圖、錯誤提示和鍵盤焦點順序。"
+            ]
+          },
+          "id": "web-and-digital-interface-designers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 WCAG 的成功準則查對比與焦點；實際版本再看 DOM、螢幕閱讀器及手機縮放，追工程修正。"
+            ]
+          },
+          "id": "web-and-digital-interface-designers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "數位介面設計師用原型呈現流程，再寫清輸入限制、等待、錯誤和焦點。交付時拿實際網頁逐筆核對。"
+            ]
+          },
+          "id": "web-and-digital-interface-designers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "作品至少示範一個可驗證的任務、兩種例外及修改來由。附原型、測試觀察和工程交接條件。"
+            ]
+          },
+          "id": "web-and-digital-interface-designers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部平面及多媒體設計類可供相鄰比較，UI 細分須看職務和公司。談薪先查研究、元件庫及交付權責。"
+            ]
+          },
+          "id": "web-and-digital-interface-designers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "web-and-digital-interface-designers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10190,7 +10326,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "數位介面設計師用原型呈現流程，再寫清輸入限制、等待、錯誤和焦點。交付時拿實際網頁逐筆核對。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "web-and-digital-interface-designers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10205,7 +10351,17 @@
             }
           },
           {
-            "answer": "作品至少示範一個可驗證的任務、兩種例外及修改來由。附原型、測試觀察和工程交接條件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "web-and-digital-interface-designers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10220,7 +10376,17 @@
             }
           },
           {
-            "answer": "勞動部平面及多媒體設計類可供相鄰比較，UI 細分須看職務和公司。談薪先查研究、元件庫及交付權責。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "web-and-digital-interface-designers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10549,7 +10715,17 @@
           }
         ]
       },
-      "definition_block": "數位介面設計師用原型呈現流程，再寫清輸入限制、等待、錯誤和焦點。交付時拿實際網頁逐筆核對。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "web-and-digital-interface-designers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "web-and-digital-interface-designers.sources.faq.1",
@@ -10693,7 +10869,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "web-and-digital-interface-designers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10927,9 +11113,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "在 Figma 用元件、變體及 Design Tokens 管理字級、間距與狀態；建可互動原型後安排可用性測試。",
-        "依 iOS、Android 或 Web 的行為差異做響應式設計。交付時附狀態圖、錯誤提示和鍵盤焦點順序。",
-        "用 WCAG 的成功準則查對比與焦點；實際版本再看 DOM、螢幕閱讀器及手機縮放，追工程修正。"
+        {
+          "$join": [
+            {
+              "$item": "web-and-digital-interface-designers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "web-and-digital-interface-designers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "web-and-digital-interface-designers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "遇到流程卡住，你會追問誰看見提示、怎麼回去以及資料最後去哪。",
@@ -10963,7 +11179,17 @@
           }
         ]
       },
-      "work_context_block": "內部設計系統常要維護元件向下相容；接案則先確認交付原型、易用性研究和開發後複查是否各自計價。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "web-and-digital-interface-designers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11210,7 +11436,7 @@
       "text": "UI UX 設計值得轉行嗎？拆開原型、測試和研發交接"
     }
   },
-  "source_content_sha256": "74597826f71a6f036aec979c42bfcc04d2086bf61fdddb0a652a7d054ee54634",
+  "source_content_sha256": "f8f073c18e230eeb3bccba6eaf295fa846a03c15500cfa3e33df4d733b0a8e4c",
   "subject": {
     "canonical_slug": "web-and-digital-interface-designers",
     "name": "數位介面設計師",

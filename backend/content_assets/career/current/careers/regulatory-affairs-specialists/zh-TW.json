@@ -38,6 +38,33 @@
       "item:regulatory-affairs-specialists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:regulatory-affairs-specialists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:regulatory-affairs-specialists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:regulatory-affairs-specialists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:regulatory-affairs-specialists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:regulatory-affairs-specialists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:regulatory-affairs-specialists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:regulatory-affairs-specialists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:regulatory-affairs-specialists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:regulatory-affairs-specialists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:regulatory-affairs-specialists.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8736,11 +8763,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "產品法規事務確認分類、查驗登記、許可證與變更，維護說明書、證據及各市場有效版本。"
+            ]
+          },
+          "id": "regulatory-affairs-specialists.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "外觀修改與改效能應分案。工程驗證、主管機關接受及放行是不同證據。"
+            ]
+          },
+          "id": "regulatory-affairs-specialists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以 TFDA 規範及原件確認產品分類、許可證、查驗登記與適用變更。"
+            ]
+          },
+          "id": "regulatory-affairs-specialists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "對 IFU、標籤、包裝、版次、中文名稱、效能和用途，與研發及品質管理系統取得一致證據。"
+            ]
+          },
+          "id": "regulatory-affairs-specialists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "擬差異評估、送件清單、變更紀錄、核准證明及上市後追蹤，標各市場界線。"
+            ]
+          },
+          "id": "regulatory-affairs-specialists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "產品法規事務確認分類、查驗登記、許可證與變更，維護說明書、證據及各市場有效版本。"
+            ]
+          },
+          "id": "regulatory-affairs-specialists.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "拿食藥署醫療器材附表及變更問答做前後對照，註明產品、分類、影響、資料缺口與審查人。"
+            ]
+          },
+          "id": "regulatory-affairs-specialists.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部專案管理師是相鄰職類。醫材、藥品、食品及實際送審權責須另查薪酬。"
+            ]
+          },
+          "id": "regulatory-affairs-specialists.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "regulatory-affairs-specialists.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9701,7 +9837,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "產品法規事務確認分類、查驗登記、許可證與變更，維護說明書、證據及各市場有效版本。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "regulatory-affairs-specialists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9716,7 +9862,17 @@
             }
           },
           {
-            "answer": "拿食藥署醫療器材附表及變更問答做前後對照，註明產品、分類、影響、資料缺口與審查人。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "regulatory-affairs-specialists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9731,7 +9887,17 @@
             }
           },
           {
-            "answer": "勞動部專案管理師是相鄰職類。醫材、藥品、食品及實際送審權責須另查薪酬。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "regulatory-affairs-specialists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10057,7 +10223,17 @@
           }
         ]
       },
-      "definition_block": "產品法規事務確認分類、查驗登記、許可證與變更，維護說明書、證據及各市場有效版本。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "regulatory-affairs-specialists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "regulatory-affairs-specialists.sources.faq.1",
@@ -10201,7 +10377,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "regulatory-affairs-specialists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10435,9 +10621,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "以 TFDA 規範及原件確認產品分類、許可證、查驗登記與適用變更。",
-        "對 IFU、標籤、包裝、版次、中文名稱、效能和用途，與研發及品質管理系統取得一致證據。",
-        "擬差異評估、送件清單、變更紀錄、核准證明及上市後追蹤，標各市場界線。"
+        {
+          "$join": [
+            {
+              "$item": "regulatory-affairs-specialists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "regulatory-affairs-specialists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "regulatory-affairs-specialists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "能耐心比版本、查官方文件並向研發、品質及行銷解釋。",
@@ -10471,7 +10687,17 @@
           }
         ]
       },
-      "work_context_block": "外觀修改與改效能應分案。工程驗證、主管機關接受及放行是不同證據。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "regulatory-affairs-specialists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10705,7 +10931,7 @@
       "text": "醫材法規專員做什麼？查驗登記、變更與薪資"
     }
   },
-  "source_content_sha256": "d64d2926525db2c6e89572e63f734f5634e22263845406f9c6c7795a46d4ccdc",
+  "source_content_sha256": "a21b540b930ca10bcb2fb8a56359e9bf4951fe173c31368b3627520eaf2b7438",
   "subject": {
     "canonical_slug": "regulatory-affairs-specialists",
     "name": "產品法規事務專員",

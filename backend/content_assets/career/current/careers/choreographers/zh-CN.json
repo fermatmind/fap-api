@@ -1589,6 +1589,30 @@
       "item:choreographers.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:choreographers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:choreographers.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -23001,6 +23025,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "编舞师设计动作、空间和过渡，并把作品排到别人能复演。动作谱、八拍、走位图和 cue 表要对上音乐与实际舞台。"
+            ]
+          },
+          "id": "choreographers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "驻团排练固定与演出集中，活动编舞使用快，短内容常反复改镜头。实际排练人数、排期和替身都要入报价。"
+            ]
+          },
+          "id": "choreographers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用八拍、BPM、镜面或编号走位图做动作记录；长排练可用视频回放与「拉班舞谱」，按需要输出可交接的 cue 表。"
+            ]
+          },
+          "id": "choreographers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "舞剧按段落调人物和空间，商业演出受舞台尺寸、灯光与进退场，短内容还要核镜头与发布范围。"
+            ]
+          },
+          "id": "choreographers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "现场核地面、最小安全间隔和翻跳条件，带助排复演。按「营业性演出」规则及合同核举办安排、音乐与编舞使用权。"
+            ]
+          },
+          "id": "choreographers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交动作谱、走位图和 cue 表。"
+            ]
+          },
+          "id": "choreographers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "choreographers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "choreographers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31731,7 +31851,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "主要交动作谱、走位图和 cue 表。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "choreographers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31746,7 +31876,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "choreographers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31761,7 +31901,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "choreographers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32575,7 +32725,17 @@
           }
         ]
       },
-      "definition_block": "编舞师设计动作、空间和过渡，并把作品排到别人能复演。动作谱、八拍、走位图和 cue 表要对上音乐与实际舞台。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "choreographers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "choreographers.sources.faq.1",
@@ -33626,9 +33786,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用八拍、BPM、镜面或编号走位图做动作记录；长排练可用视频回放与「拉班舞谱」，按需要输出可交接的 cue 表。",
-        "舞剧按段落调人物和空间，商业演出受舞台尺寸、灯光与进退场，短内容还要核镜头与发布范围。",
-        "现场核地面、最小安全间隔和翻跳条件，带助排复演。按「营业性演出」规则及合同核举办安排、音乐与编舞使用权。"
+        {
+          "$join": [
+            {
+              "$item": "choreographers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "choreographers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "choreographers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34000,7 +34190,17 @@
           }
         ]
       },
-      "work_context_block": "驻团排练固定与演出集中，活动编舞使用快，短内容常反复改镜头。实际排练人数、排期和替身都要入报价。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "choreographers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34443,7 +34643,7 @@
       "text": "编舞师除了编动作还管什么？排练与舞台交付"
     }
   },
-  "source_content_sha256": "84807d2f0823e07a6db29ee2640ec5dfab917f40585a1773c9b9ef284e9e2c2d",
+  "source_content_sha256": "de40c3f7621652297ef98fda15424bbbb1fe934871c7218f9e01962768d7b4e4",
   "subject": {
     "canonical_slug": "choreographers",
     "name": "编舞师",

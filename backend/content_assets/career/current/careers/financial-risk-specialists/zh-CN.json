@@ -1412,6 +1412,30 @@
       "item:financial-risk-specialists.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:financial-risk-specialists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:financial-risk-specialists.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22465,6 +22489,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "金融风险专员识别、测量和跟踪敞口。银行和券商使用压力测试、风险限额和异常报告，风险接受由具权人批准。"
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "银行看资本、信用及流动性，资产管理更关注风险敞口，模型验证由相对独立团队复算。预警、日终与报送窗口影响强度。"
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 SQL、Python、Excel 拉头寸和交易对手，把信用、市场、流动性与模型风险分开。信贷常见 PD、LGD、EAD 与「迁徙矩阵」。"
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 VaR、回撤、「风险加权资产」及压力情景看边界；核风险限额、数据时点和预警升级。"
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核风控报告、回执和缺证复核，留测试限制与审批。"
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交限额报告、头寸和压力结果。"
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31564,7 +31684,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交限额报告、头寸和压力结果。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-risk-specialists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31579,7 +31709,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-risk-specialists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31594,7 +31734,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-risk-specialists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32247,7 +32397,17 @@
           }
         ]
       },
-      "definition_block": "金融风险专员识别、测量和跟踪敞口。银行和券商使用压力测试、风险限额和异常报告，风险接受由具权人批准。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "financial-risk-specialists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "financial-risk-specialists.sources.faq.1",
@@ -33253,9 +33413,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 SQL、Python、Excel 拉头寸和交易对手，把信用、市场、流动性与模型风险分开。信贷常见 PD、LGD、EAD 与「迁徙矩阵」。",
-        "用 VaR、回撤、「风险加权资产」及压力情景看边界；核风险限额、数据时点和预警升级。",
-        "核风控报告、回执和缺证复核，留测试限制与审批。"
+        {
+          "$join": [
+            {
+              "$item": "financial-risk-specialists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-risk-specialists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-risk-specialists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33627,7 +33817,17 @@
           }
         ]
       },
-      "work_context_block": "银行看资本、信用及流动性，资产管理更关注风险敞口，模型验证由相对独立团队复算。预警、日终与报送窗口影响强度。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "financial-risk-specialists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34022,7 +34222,7 @@
       "text": "金融风控每天看什么？限额、压力测试与薪资"
     }
   },
-  "source_content_sha256": "9d10ae58abab3c0e3a19c0b2b086764c880560468587145c307b182f2cfc56df",
+  "source_content_sha256": "3c90f239fd8b7db0d546b9fe8416cea5623d2a95176165c264e3d3a856efb382",
   "subject": {
     "canonical_slug": "financial-risk-specialists",
     "name": "金融风险专家",

@@ -1427,6 +1427,30 @@
       "item:audio-and-video-technicians.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:audio-and-video-technicians.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:audio-and-video-technicians.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22278,6 +22302,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "音视频技术员管话筒、调音台、投屏和直播链路。返送、同步、音量和备份必须在彩排按实际输出路径复核。"
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "会务经常在临时场地搭线，剧场依 cue 点逐场走，直播会守推流和返看。晚班与搬运要事先确认。"
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "画「信号链」与通道表，接 XLR、HDMI、SDI 和 Dante，按需要处理 DI 盒、返送及摄像输入。"
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用调音台、耳机、波形监视器和 OBS 核音画同步、LUFS、真峰值和推流，按目标平台要求设量测窗。"
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "彩排时确认会务流程单、cue 点、备线和交接；现场只让授权技术负责人切备份，结束交录制和故障报告。"
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交话筒通道、投屏设置和现场签收。"
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32049,7 +32169,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交话筒通道、投屏设置和现场签收。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "audio-and-video-technicians.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32064,7 +32194,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "audio-and-video-technicians.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32079,7 +32219,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "audio-and-video-technicians.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32849,7 +32999,17 @@
           }
         ]
       },
-      "definition_block": "音视频技术员管话筒、调音台、投屏和直播链路。返送、同步、音量和备份必须在彩排按实际输出路径复核。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "audio-and-video-technicians.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "audio-and-video-technicians.sources.faq.1",
@@ -33895,9 +34055,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "画「信号链」与通道表，接 XLR、HDMI、SDI 和 Dante，按需要处理 DI 盒、返送及摄像输入。",
-        "用调音台、耳机、波形监视器和 OBS 核音画同步、LUFS、真峰值和推流，按目标平台要求设量测窗。",
-        "彩排时确认会务流程单、cue 点、备线和交接；现场只让授权技术负责人切备份，结束交录制和故障报告。"
+        {
+          "$join": [
+            {
+              "$item": "audio-and-video-technicians.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "audio-and-video-technicians.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "audio-and-video-technicians.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34269,7 +34459,17 @@
           }
         ]
       },
-      "work_context_block": "会务经常在临时场地搭线，剧场依 cue 点逐场走，直播会守推流和返看。晚班与搬运要事先确认。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "audio-and-video-technicians.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34724,7 +34924,7 @@
       "text": "音视频技术员辛苦在哪？接线、彩排与现场备份"
     }
   },
-  "source_content_sha256": "7a0388e2cccb09a9f854c976b78706f4bda856a3d949ca49248088447e8cc20a",
+  "source_content_sha256": "0beb8322ec4951adbfecd2f85e1e5ddf918b2f399f1d5b83060ac035694e1ef0",
   "subject": {
     "canonical_slug": "audio-and-video-technicians",
     "name": "音频视频技术员",

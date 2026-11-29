@@ -65,6 +65,33 @@
       "item:human-resources-managers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:human-resources-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:human-resources-managers.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -10145,11 +10172,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Human resources managers oversee employee programs, staffing and workplace processes. They guide managers, coordinate experts and keep approvals and records reliable across decisions that affect people. A hiring score can become a workplace decision only through a documented process. Verify what happened, whether required review still keeps it open, and who owns the next action."
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Manufacturing HR may coordinate shift staffing and manager escalations. Healthcare teams may face round-the-clock staffing needs; professional services teams may emphasize recruiting and workforce planning. Confidential case duties can interrupt scheduled work across those settings."
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use a Workday HRIS or approved system to maintain headcount and employee workflows. Track talent acquisition, requisitions and approved ATS records."
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Design an interview rubric with role-related evidence. Work with the responsible team on reasonable accommodation, relevant EEOC guidance and accessible assessment processes."
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Coordinate employee relations, labor questions and independent review when needed. Keep case records, role-based access, escalation owners and workforce planning decisions clear."
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Workforce plan and manager decisions is one common deliverable."
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -11096,7 +11232,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Workforce plan and manager decisions is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "human-resources-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -11111,7 +11257,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "human-resources-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -11126,7 +11282,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "human-resources-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -11389,7 +11555,17 @@
           }
         ]
       },
-      "definition_block": "Human resources managers oversee employee programs, staffing and workplace processes. They guide managers, coordinate experts and keep approvals and records reliable across decisions that affect people. A hiring score can become a workplace decision only through a documented process. Verify what happened, whether required review still keeps it open, and who owns the next action.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "human-resources-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "human-resources-managers.sources.faq.1",
@@ -11536,7 +11712,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "human-resources-managers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11784,9 +11970,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use a Workday HRIS or approved system to maintain headcount and employee workflows. Track talent acquisition, requisitions and approved ATS records.",
-        "Design an interview rubric with role-related evidence. Work with the responsible team on reasonable accommodation, relevant EEOC guidance and accessible assessment processes.",
-        "Coordinate employee relations, labor questions and independent review when needed. Keep case records, role-based access, escalation owners and workforce planning decisions clear."
+        {
+          "$join": [
+            {
+              "$item": "human-resources-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "human-resources-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "human-resources-managers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11845,7 +12061,17 @@
           }
         ]
       },
-      "work_context_block": "Manufacturing HR may coordinate shift staffing and manager escalations. Healthcare teams may face round-the-clock staffing needs; professional services teams may emphasize recruiting and workforce planning. Confidential case duties can interrupt scheduled work across those settings."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "human-resources-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -12140,7 +12366,7 @@
       "text": "HR Manager Jobs: Hiring, Escalations and Pay Decisions"
     }
   },
-  "source_content_sha256": "0a4fb19ee928bac864de74d7d1afe23efb34f2a0e65691c2cc7df676587a3aee",
+  "source_content_sha256": "ad820e63d744b3d60217cd5ac44b8636f14722c78be57832db95c31f49e80c25",
   "subject": {
     "canonical_slug": "human-resources-managers",
     "name": "Human Resources Manager",

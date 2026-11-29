@@ -1379,6 +1379,30 @@
       "item:industrial-organizational-psychologists.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:industrial-organizational-psychologists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:industrial-organizational-psychologists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:industrial-organizational-psychologists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:industrial-organizational-psychologists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:industrial-organizational-psychologists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:industrial-organizational-psychologists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:industrial-organizational-psychologists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:industrial-organizational-psychologists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:industrial-organizational-psychologists.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -23299,6 +23323,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "工业与组织心理工作者用岗位分析、结构化测评和组织调查解决人员与工作设计问题，并验证结果的效度、公平和用途。"
+            ]
+          },
+          "id": "industrial-organizational-psychologists.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "国内岗位常放在人才测评、组织发展、员工体验或研究院。岗位分析与临床诊疗或心理治疗的职责不同。"
+            ]
+          },
+          "id": "industrial-organizational-psychologists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用岗位分析、「关键事件访谈」和「胜任力模型」界定行为，设计「结构化面试」、工作样本和「行为锚定评分」。"
+            ]
+          },
+          "id": "industrial-organizational-psychologists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 R 或 SPSS 做「信度」、「预测效度」和分组结果复核，写样本边界、「置信区间」及可重复脚本。"
+            ]
+          },
+          "id": "industrial-organizational-psychologists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "交岗位说明、评分手册、「验证报告」和用途说明，核个人信息保护及复核渠道。"
+            ]
+          },
+          "id": "industrial-organizational-psychologists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交岗位任务、面试和工作样本。"
+            ]
+          },
+          "id": "industrial-organizational-psychologists.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "industrial-organizational-psychologists.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "industrial-organizational-psychologists.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32536,7 +32656,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交岗位任务、面试和工作样本。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "industrial-organizational-psychologists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32551,7 +32681,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "industrial-organizational-psychologists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32566,7 +32706,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "industrial-organizational-psychologists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33251,7 +33401,17 @@
           }
         ]
       },
-      "definition_block": "工业与组织心理工作者用岗位分析、结构化测评和组织调查解决人员与工作设计问题，并验证结果的效度、公平和用途。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "industrial-organizational-psychologists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "industrial-organizational-psychologists.sources.faq.1",
@@ -34320,9 +34480,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用岗位分析、「关键事件访谈」和「胜任力模型」界定行为，设计「结构化面试」、工作样本和「行为锚定评分」。",
-        "用 R 或 SPSS 做「信度」、「预测效度」和分组结果复核，写样本边界、「置信区间」及可重复脚本。",
-        "交岗位说明、评分手册、「验证报告」和用途说明，核个人信息保护及复核渠道。"
+        {
+          "$join": [
+            {
+              "$item": "industrial-organizational-psychologists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "industrial-organizational-psychologists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "industrial-organizational-psychologists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34694,7 +34884,17 @@
           }
         ]
       },
-      "work_context_block": "国内岗位常放在人才测评、组织发展、员工体验或研究院。岗位分析与临床诊疗或心理治疗的职责不同。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "industrial-organizational-psychologists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -35027,7 +35227,7 @@
       "text": "组织心理学如何进入企业？从测评到岗位决策"
     }
   },
-  "source_content_sha256": "b9a3ecd91a315a23d47cf0a0e26f3afb2af0e1cabd35c96e6dfd9f0c97e660fb",
+  "source_content_sha256": "18e4a472c4d8eb7a0d5ce131a169ec107684169da20ee66b9c02e3405af1ce73",
   "subject": {
     "canonical_slug": "industrial-organizational-psychologists",
     "name": "工业与组织心理学工作者",

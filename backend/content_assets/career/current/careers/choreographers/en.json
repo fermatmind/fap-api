@@ -53,6 +53,33 @@
       "item:choreographers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:choreographers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:choreographers.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9658,11 +9685,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Choreographers create and organize movement for performance, screen or education. They develop sequences, adapt them to performers and spaces and document the version a cast will present. Choreographers build movement that performers can repeat in a space and sequence. Counts, blocking and cues let another cast rehearse a controlled version. Before restaging, check who can authorize changes and performance, and which safety issues remain in the documented version."
+            ]
+          },
+          "id": "choreographers.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "In a theater, the stage manager keeps cues and the dance captain helps maintain approved movement across shows. Screen work can require rehearsals, shooting and editing notes; agree on choreography credit and postproduction duties in that project’s terms. Be prepared for late rehearsals and variable bookings."
+            ]
+          },
+          "id": "choreographers.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Create a movement phrase, music cue and counts. Use floor plans, a spacing chart, blocking and rehearsal video to retain the sequence."
+            ]
+          },
+          "id": "choreographers.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Lead rehearsal with a dance captain or rehearsal director. Verify transitions, fatigue and practical space, and work with stage management on cue timing."
+            ]
+          },
+          "id": "choreographers.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Keep a choreographic score or notation, rehearsal version and permission record. Written terms for recording, restaging and music need separate review."
+            ]
+          },
+          "id": "choreographers.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Movement score and rehearsal documentation is one common deliverable."
+            ]
+          },
+          "id": "choreographers.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "choreographers.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "choreographers.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "choreographers.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10609,7 +10745,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Movement score and rehearsal documentation is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "choreographers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10624,7 +10770,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "choreographers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10639,7 +10795,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "choreographers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10902,7 +11068,17 @@
           }
         ]
       },
-      "definition_block": "Choreographers create and organize movement for performance, screen or education. They develop sequences, adapt them to performers and spaces and document the version a cast will present. Choreographers build movement that performers can repeat in a space and sequence. Counts, blocking and cues let another cast rehearse a controlled version. Before restaging, check who can authorize changes and performance, and which safety issues remain in the documented version.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "choreographers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "choreographers.sources.faq.1",
@@ -11049,7 +11225,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "choreographers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11297,9 +11483,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Create a movement phrase, music cue and counts. Use floor plans, a spacing chart, blocking and rehearsal video to retain the sequence.",
-        "Lead rehearsal with a dance captain or rehearsal director. Verify transitions, fatigue and practical space, and work with stage management on cue timing.",
-        "Keep a choreographic score or notation, rehearsal version and permission record. Written terms for recording, restaging and music need separate review."
+        {
+          "$join": [
+            {
+              "$item": "choreographers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "choreographers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "choreographers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11358,7 +11574,17 @@
           }
         ]
       },
-      "work_context_block": "In a theater, the stage manager keeps cues and the dance captain helps maintain approved movement across shows. Screen work can require rehearsals, shooting and editing notes; agree on choreography credit and postproduction duties in that project’s terms. Be prepared for late rehearsals and variable bookings."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "choreographers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11532,7 +11758,7 @@
       "text": "How Choreographers Take a Movement Idea to Rehearsal"
     }
   },
-  "source_content_sha256": "cf623cbfd5c346a7b7781144b49512f0bebcf1e5081d9e3928d63d5d502e3be3",
+  "source_content_sha256": "eb8a333a7ae71608825c5eee719bc5a8c280ddd4e5fb556bae694b520807ece1",
   "subject": {
     "canonical_slug": "choreographers",
     "name": "Choreographers",

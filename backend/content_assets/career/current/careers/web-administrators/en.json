@@ -89,6 +89,30 @@
       "item:web-administrators.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:web-administrators.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:web-administrators.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:web-administrators.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:web-administrators.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:web-administrators.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:web-administrators.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:web-administrators.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:web-administrators.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:web-administrators.quick-decision.fit-decision-checklist.1": {
         "status": "pending_mapping"
       },
@@ -10299,6 +10323,102 @@
             "wave2-en-role"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Web administrators maintain the systems that serve a website. They monitor origin and edge behavior, certificates, performance and updates, and verify that a fix changes what real visitors experience. Web administrators track why a website can look healthy while a transaction route fails. A CDN hit can serve cached content even when an origin is impaired. Compare status, forwarding behavior and upstream data for the affected route before declaring recovery."
+            ]
+          },
+          "id": "web-administrators.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Small sites may combine CMS upkeep and hosting. A platform operations team manages edge, origins and SLOs; an agency may have many domains, certificate owners and SLAs."
+            ]
+          },
+          "id": "web-administrators.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Review Nginx and HTTPS/TLS through certificates, SNI and expiry monitoring. Use curl and approved synthetic checks to compare origin behavior with CDN responses."
+            ]
+          },
+          "id": "web-administrators.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Track CDN cache headers, status codes, WAF decisions and application health. Keep observability for uncached as well as cached routes."
+            ]
+          },
+          "id": "web-administrators.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Watch LCP, INP and CLS separately from server uptime. Document the impact, rollback and approved verification before a change closes."
+            ]
+          },
+          "id": "web-administrators.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "CMS, certificates and release notes is one common deliverable."
+            ]
+          },
+          "id": "web-administrators.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "web-administrators.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "web-administrators.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
         }
       ]
     },
@@ -11384,7 +11504,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "CMS, certificates and release notes is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "web-administrators.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -11399,7 +11529,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "web-administrators.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -11414,7 +11554,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "web-administrators.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -11692,7 +11842,17 @@
           }
         ]
       },
-      "definition_block": "Web administrators maintain the systems that serve a website. They monitor origin and edge behavior, certificates, performance and updates, and verify that a fix changes what real visitors experience. Web administrators track why a website can look healthy while a transaction route fails. A CDN hit can serve cached content even when an origin is impaired. Compare status, forwarding behavior and upstream data for the affected route before declaring recovery.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "web-administrators.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "web-administrators.sources.faq.1",
@@ -12175,9 +12335,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Review Nginx and HTTPS/TLS through certificates, SNI and expiry monitoring. Use curl and approved synthetic checks to compare origin behavior with CDN responses.",
-        "Track CDN cache headers, status codes, WAF decisions and application health. Keep observability for uncached as well as cached routes.",
-        "Watch LCP, INP and CLS separately from server uptime. Document the impact, rollback and approved verification before a change closes."
+        {
+          "$join": [
+            {
+              "$item": "web-administrators.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "web-administrators.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "web-administrators.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -12236,7 +12426,17 @@
           }
         ]
       },
-      "work_context_block": "Small sites may combine CMS upkeep and hosting. A platform operations team manages edge, origins and SLOs; an agency may have many domains, certificate owners and SLAs."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "web-administrators.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -12491,7 +12691,7 @@
       "text": "Web Administration Jobs Beyond Keeping a Site Online"
     }
   },
-  "source_content_sha256": "82a373f24410570e3eaaceb907f718857f3d5f764395292d022242ee723e488b",
+  "source_content_sha256": "db3754564dba74f94c6dd7b112d32509340f2d794e382da8e2d711f4845ad2ac",
   "subject": {
     "canonical_slug": "web-administrators",
     "name": "Web administrators",

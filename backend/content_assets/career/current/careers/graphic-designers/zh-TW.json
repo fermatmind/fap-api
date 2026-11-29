@@ -38,6 +38,33 @@
       "item:graphic-designers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:graphic-designers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:graphic-designers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -9259,11 +9286,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "平面設計師把訊息排成能辨識也能生產的視覺。印件交付前驗裁切、字型及色彩，數位稿要按實際版位檢查。"
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "品牌端要處理舊檔與通路變體；印刷設計可能常跑打樣；接案除了設計還負擔催資料、估價和請款。"
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Illustrator 調刀模及向量圖、Photoshop 處理照片，InDesign 管理多頁版面、段落樣式和連結。"
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "依品牌識別維護字級、留白與色票。用 CMYK 色彩、出血及 PDF/X 預檢，完成打樣後保留客戶簽樣。"
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按平臺和印刷要求各輸出一版；素材清冊記字型授權、圖像用途、供應商和交件尺寸。"
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "平面設計師把訊息排成能辨識也能生產的視覺。印件交付前驗裁切、字型及色彩，數位稿要按實際版位檢查。"
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "做一個含原稿、品牌規範和輸出版本的作品。商用字型權限及印件規格要能在作品集逐項說清楚。"
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部合併平面及多媒體設計師。接案請把打樣、備稿、改版和購買素材的時間及成本分開列入報價。"
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10212,7 +10348,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "平面設計師把訊息排成能辨識也能生產的視覺。印件交付前驗裁切、字型及色彩，數位稿要按實際版位檢查。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "graphic-designers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10227,7 +10373,17 @@
             }
           },
           {
-            "answer": "做一個含原稿、品牌規範和輸出版本的作品。商用字型權限及印件規格要能在作品集逐項說清楚。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "graphic-designers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10242,7 +10398,17 @@
             }
           },
           {
-            "answer": "勞動部合併平面及多媒體設計師。接案請把打樣、備稿、改版和購買素材的時間及成本分開列入報價。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "graphic-designers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10571,7 +10737,17 @@
           }
         ]
       },
-      "definition_block": "平面設計師把訊息排成能辨識也能生產的視覺。印件交付前驗裁切、字型及色彩，數位稿要按實際版位檢查。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "graphic-designers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "graphic-designers.sources.faq.1",
@@ -10715,7 +10891,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "graphic-designers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10949,9 +11135,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 Illustrator 調刀模及向量圖、Photoshop 處理照片，InDesign 管理多頁版面、段落樣式和連結。",
-        "依品牌識別維護字級、留白與色票。用 CMYK 色彩、出血及 PDF/X 預檢，完成打樣後保留客戶簽樣。",
-        "按平臺和印刷要求各輸出一版；素材清冊記字型授權、圖像用途、供應商和交件尺寸。"
+        {
+          "$join": [
+            {
+              "$item": "graphic-designers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "graphic-designers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "graphic-designers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你喜歡把抽象偏好改成可核對的版面，願意從圖像到印廠完稿逐步簽樣。",
@@ -10985,7 +11201,17 @@
           }
         ]
       },
-      "work_context_block": "品牌端要處理舊檔與通路變體；印刷設計可能常跑打樣；接案除了設計還負擔催資料、估價和請款。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "graphic-designers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11220,7 +11446,7 @@
       "text": "平面設計師如何從提案做到印刷？入行與接案工作"
     }
   },
-  "source_content_sha256": "b290e5b82f3e624f2760c5f0351aeb8adeec50379ab0a5a0617b7359b6d988e3",
+  "source_content_sha256": "6cecf016f1c7e360e34c615d1b0409fb1c70e47ab70cc3fe47b5467af39e0ba7",
   "subject": {
     "canonical_slug": "graphic-designers",
     "name": "平面設計師",

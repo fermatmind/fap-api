@@ -53,6 +53,33 @@
       "item:claims-adjusters-appraisers-examiners-and-investigators.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:claims-adjusters-appraisers-examiners-and-investigators.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9658,11 +9685,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Claims adjusters review losses, policy terms and evidence. Examiners may verify files or decisions, and investigators pursue inconsistencies. An appraisal can estimate damage or value without deciding coverage. An estimate, evidence of damage and policy coverage answer different questions. The adjuster can record a conditional amount while a policy endorsement remains under review."
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Carrier staff can specialize in property, auto or liability. Independent adjusters take assignments under contract. Texas publishes adjuster licensing and claim handling information, with requirements that depend on role and claim."
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Open a claim in Guidewire ClaimCenter or the authorized system. Check date of loss, policy declarations, coverage, deductible and recorded statements."
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Inspect evidence, contractor estimates or an Xactimate estimate where applicable. Verify the repair scope, inspection notes and missing documents."
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "In carrier or independent adjusting work, a claims platform such as Guidewire ClaimCenter stores files and decisions. An estimating tool such as Xactimate can help itemize repairs. The adjuster verifies the estimate, policy terms and authority to communicate a decision. Any change to reserves follows the assigned review process."
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Claims file and coverage analysis is one common deliverable."
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10670,7 +10806,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Claims file and coverage analysis is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10685,7 +10831,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10700,7 +10856,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10963,7 +11129,17 @@
           }
         ]
       },
-      "definition_block": "Claims adjusters review losses, policy terms and evidence. Examiners may verify files or decisions, and investigators pursue inconsistencies. An appraisal can estimate damage or value without deciding coverage. An estimate, evidence of damage and policy coverage answer different questions. The adjuster can record a conditional amount while a policy endorsement remains under review.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "claims-adjusters-appraisers-examiners-and-investigators.sources.faq.1",
@@ -11110,7 +11286,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11358,9 +11544,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Open a claim in Guidewire ClaimCenter or the authorized system. Check date of loss, policy declarations, coverage, deductible and recorded statements.",
-        "Inspect evidence, contractor estimates or an Xactimate estimate where applicable. Verify the repair scope, inspection notes and missing documents.",
-        "In carrier or independent adjusting work, a claims platform such as Guidewire ClaimCenter stores files and decisions. An estimating tool such as Xactimate can help itemize repairs. The adjuster verifies the estimate, policy terms and authority to communicate a decision. Any change to reserves follows the assigned review process."
+        {
+          "$join": [
+            {
+              "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11419,7 +11635,17 @@
           }
         ]
       },
-      "work_context_block": "Carrier staff can specialize in property, auto or liability. Independent adjusters take assignments under contract. Texas publishes adjuster licensing and claim handling information, with requirements that depend on role and claim."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11593,7 +11819,7 @@
       "text": "Insurance Adjuster Jobs: Coverage, Evidence and Pay"
     }
   },
-  "source_content_sha256": "1fdc74e33d409ba9ab0ee4c58a0db9b74eff156e7228eb8e07372e01872cf8f5",
+  "source_content_sha256": "897df2b50e828f3651bffc296bdf457d040056d200d19f78e3219a14ed7f3a04",
   "subject": {
     "canonical_slug": "claims-adjusters-appraisers-examiners-and-investigators",
     "name": "Claims adjusters, examiners and investigators",

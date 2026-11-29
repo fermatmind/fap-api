@@ -398,6 +398,30 @@
       "item:lawyers.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
+      "item:lawyers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:lawyers.profile.work-context-block.5": {
         "status": "pending_mapping"
       },
@@ -9505,6 +9529,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "律师依法取得执业证书后，依律师事务所受理的委托或指定提供法律服务，核事实、规则、程序和利益冲突。"
+            ]
+          },
+          "id": "lawyers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "诉讼跟程序和举证，交易尽调重协作版本，合规咨询要查实施条件。不同团队可收费、计件或阶段结算。"
+            ]
+          },
+          "id": "lawyers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按律师法、「委托协议」和「利益冲突检查」确认主体、服务范围及保密要求。保合同原件、签字盖章、版本和交件清单。"
+            ]
+          },
+          "id": "lawyers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在「国家法律法规数据库」、「人民法院案例库」检索，逐条核公布机关、效力、时点及裁判关联。用「证据目录」、「争点清单」和「类案报告」留取证据链。"
+            ]
+          },
+          "id": "lawyers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "整理「法律意见书」、诉讼材料或「合同修订稿」，由执业律师按流程复核签发。未经确认不对外保证结果。"
+            ]
+          },
+          "id": "lawyers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交事实、证据与程序文件。"
+            ]
+          },
+          "id": "lawyers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "lawyers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "lawyers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -13263,7 +13383,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交事实、证据与程序文件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "lawyers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -13278,7 +13408,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "lawyers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -13293,7 +13433,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "lawyers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -13750,7 +13900,17 @@
           }
         ]
       },
-      "definition_block": "律师依法取得执业证书后，依律师事务所受理的委托或指定提供法律服务，核事实、规则、程序和利益冲突。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "lawyers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "lawyers.sources.faq.1",
@@ -14533,9 +14693,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "按律师法、「委托协议」和「利益冲突检查」确认主体、服务范围及保密要求。保合同原件、签字盖章、版本和交件清单。",
-        "在「国家法律法规数据库」、「人民法院案例库」检索，逐条核公布机关、效力、时点及裁判关联。用「证据目录」、「争点清单」和「类案报告」留取证据链。",
-        "整理「法律意见书」、诉讼材料或「合同修订稿」，由执业律师按流程复核签发。未经确认不对外保证结果。"
+        {
+          "$join": [
+            {
+              "$item": "lawyers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "lawyers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "lawyers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "先用教学设定合同完成时间线和问题树，观察是否愿意协商表达、逐条核对并持续研究。",
@@ -14581,7 +14771,17 @@
           }
         ]
       },
-      "work_context_block": "诉讼跟程序和举证，交易尽调重协作版本，合规咨询要查实施条件。不同团队可收费、计件或阶段结算。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "lawyers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -14920,7 +15120,7 @@
       "text": "律师会被人工智能取代吗？接案、复核与签字责任"
     }
   },
-  "source_content_sha256": "8b998db69c38e5796a14d5ee84e75f85f8bb6da2f99b4ab765b8ad52937727db",
+  "source_content_sha256": "62aa72a1da9423b5badaaa98d6b7519da52a0fa4afba6a8f1f4e5380a484a8de",
   "subject": {
     "canonical_slug": "lawyers",
     "name": "律师",

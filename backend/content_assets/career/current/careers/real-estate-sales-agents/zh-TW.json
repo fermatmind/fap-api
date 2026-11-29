@@ -38,6 +38,33 @@
       "item:real-estate-sales-agents.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:real-estate-sales-agents.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:real-estate-sales-agents.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8791,11 +8818,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "不動產仲介用委託書、現場勘查、產權、實價登錄與說明書協助雙方理解標的、條件及風險。"
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "便宜或熱門不能替代查證。資料不同版本時先留時間、權屬、現況及範圍的差異。"
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "查委託書、建物與土地謄本、格局、實價登錄和屋主提供的資料。"
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "做帶看、點交、標的現況調查與不動產說明書，把尚無文件的說法列待核。"
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "跟進斡旋、要約書、交易履約與交屋，讓經紀人按規定確認相關書件。"
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "不動產仲介用委託書、現場勘查、產權、實價登錄與說明書協助雙方理解標的、條件及風險。"
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "以內政部說明書應記載事項練文件和實勘兩種來源，標產權、現況、待查資料及誰能簽章。"
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部不動產經紀人含房屋仲介。固定薪、成交佣金、分店分潤及案件成本須分開折算。"
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9762,7 +9898,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "不動產仲介用委託書、現場勘查、產權、實價登錄與說明書協助雙方理解標的、條件及風險。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "real-estate-sales-agents.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9777,7 +9923,17 @@
             }
           },
           {
-            "answer": "以內政部說明書應記載事項練文件和實勘兩種來源，標產權、現況、待查資料及誰能簽章。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "real-estate-sales-agents.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9792,7 +9948,17 @@
             }
           },
           {
-            "answer": "勞動部不動產經紀人含房屋仲介。固定薪、成交佣金、分店分潤及案件成本須分開折算。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "real-estate-sales-agents.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10118,7 +10284,17 @@
           }
         ]
       },
-      "definition_block": "不動產仲介用委託書、現場勘查、產權、實價登錄與說明書協助雙方理解標的、條件及風險。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "real-estate-sales-agents.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "real-estate-sales-agents.sources.faq.1",
@@ -10262,7 +10438,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "real-estate-sales-agents.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10496,9 +10682,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "查委託書、建物與土地謄本、格局、實價登錄和屋主提供的資料。",
-        "做帶看、點交、標的現況調查與不動產說明書，把尚無文件的說法列待核。",
-        "跟進斡旋、要約書、交易履約與交屋，讓經紀人按規定確認相關書件。"
+        {
+          "$join": [
+            {
+              "$item": "real-estate-sales-agents.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "real-estate-sales-agents.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "real-estate-sales-agents.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "能問難問的問題，也願意比書面、現場及權利資料。",
@@ -10532,7 +10748,17 @@
           }
         ]
       },
-      "work_context_block": "便宜或熱門不能替代查證。資料不同版本時先留時間、權屬、現況及範圍的差異。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "real-estate-sales-agents.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10766,7 +10992,7 @@
       "text": "房仲入行先考什麼？實勘、佣金與揭露責任"
     }
   },
-  "source_content_sha256": "46bd8d844cafef17e424e7da8be148d82d20b25bad847cee050d7314f1b14836",
+  "source_content_sha256": "13a73d39b83e02e846b170e4fe8caf02228862d7690b6709c38fd25543e1c7cf",
   "subject": {
     "canonical_slug": "real-estate-sales-agents",
     "name": "不動產仲介與經紀營業員",

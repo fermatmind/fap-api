@@ -1589,6 +1589,30 @@
       "item:computer-science-teachers-postsecondary.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:computer-science-teachers-postsecondary.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-science-teachers-postsecondary.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-science-teachers-postsecondary.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-science-teachers-postsecondary.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:computer-science-teachers-postsecondary.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-science-teachers-postsecondary.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-science-teachers-postsecondary.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-science-teachers-postsecondary.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:computer-science-teachers-postsecondary.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22434,6 +22458,102 @@
           "id": "computer-science-teachers-postsecondary.profile.work-context-block.1",
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "高校计算机教师讲授计算机课程、设计实验与编程评估，指导项目或科研，按院校制度履行教学及学术责任。"
+            ]
+          },
+          "id": "computer-science-teachers-postsecondary.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "研究型大学同时看课与科研；应用型院校关注工程实践，职业教育重可独立完成实际任务。聘任条件逐校查看。"
+            ]
+          },
+          "id": "computer-science-teachers-postsecondary.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用「课程大纲」、讲义、LMS、Git 和 Jupyter 安排课、实验和提交。按算法、系统或工程实际确定前置知识。"
+            ]
+          },
+          "id": "computer-science-teachers-postsecondary.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用单元测试、自动评测、Docker 隔离作业环境及「评分量规」验可重复结果，保人工答疑和申诉环节。"
+            ]
+          },
+          "id": "computer-science-teachers-postsecondary.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在教研、毕业项目和论文指导中留代码、实验日志、查重和伦理审批记录。学生个人数据按学校授权。"
+            ]
+          },
+          "id": "computer-science-teachers-postsecondary.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交算法、数据结构与实验。"
+            ]
+          },
+          "id": "computer-science-teachers-postsecondary.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "computer-science-teachers-postsecondary.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "computer-science-teachers-postsecondary.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31040,7 +31160,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "主要交算法、数据结构与实验。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-science-teachers-postsecondary.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31055,7 +31185,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-science-teachers-postsecondary.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31070,7 +31210,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-science-teachers-postsecondary.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -31760,7 +31910,17 @@
           }
         ]
       },
-      "definition_block": "高校计算机教师讲授计算机课程、设计实验与编程评估，指导项目或科研，按院校制度履行教学及学术责任。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "computer-science-teachers-postsecondary.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "computer-science-teachers-postsecondary.sources.faq.1",
@@ -32801,9 +32961,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用「课程大纲」、讲义、LMS、Git 和 Jupyter 安排课、实验和提交。按算法、系统或工程实际确定前置知识。",
-        "用单元测试、自动评测、Docker 隔离作业环境及「评分量规」验可重复结果，保人工答疑和申诉环节。",
-        "在教研、毕业项目和论文指导中留代码、实验日志、查重和伦理审批记录。学生个人数据按学校授权。"
+        {
+          "$join": [
+            {
+              "$item": "computer-science-teachers-postsecondary.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-science-teachers-postsecondary.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-science-teachers-postsecondary.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33175,7 +33365,17 @@
           }
         ]
       },
-      "work_context_block": "研究型大学同时看课与科研；应用型院校关注工程实践，职业教育重可独立完成实际任务。聘任条件逐校查看。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "computer-science-teachers-postsecondary.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -33633,7 +33833,7 @@
       "text": "高校计算机教师教什么？代码作业与科研压力"
     }
   },
-  "source_content_sha256": "d2ac66a954ab764f34ae4f0f12802dc0fa299a13e3a3acd5914afb603c281cb8",
+  "source_content_sha256": "98ed7246a55c251767cfa7b9472265d24e1c3c1bab7e9c65b69c8a84c526eb06",
   "subject": {
     "canonical_slug": "computer-science-teachers-postsecondary",
     "name": "高校计算机教师",

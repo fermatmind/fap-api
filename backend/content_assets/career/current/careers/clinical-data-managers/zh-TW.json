@@ -38,6 +38,33 @@
       "item:clinical-data-managers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:clinical-data-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:clinical-data-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:clinical-data-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:clinical-data-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:clinical-data-managers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:clinical-data-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:clinical-data-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:clinical-data-managers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:clinical-data-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:clinical-data-managers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8810,11 +8837,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "臨床試驗資料管理師維護個案報告表、電子資料收集與檢查規則。關閉疑義或鎖庫前，會核對更正來源、日期、理由和授權紀錄。"
+            ]
+          },
+          "id": "clinical-data-managers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "醫院研究團隊多接中心資料，受託研究機構跨中心追疑義，委託者要驗收跨專案範圍、版本及標準化。"
+            ]
+          },
+          "id": "clinical-data-managers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 EDC 維護 eCRF、欄位字典、檢核規則和試驗計畫書的一致性。記錄需求版本和 UAT 結果。"
+            ]
+          },
+          "id": "clinical-data-managers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "執行資料疑義管理及跨表勾稽，保存 audit trail。檢查外部實驗室資料、中心回覆和日期。"
+            ]
+          },
+          "id": "clinical-data-managers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "與 CRA、統計師、試驗主持人及資料擁有者配合鎖庫。查清 GCP、CDISC 與實際專案標準各用在哪一段。"
+            ]
+          },
+          "id": "clinical-data-managers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "臨床試驗資料管理師維護個案報告表、電子資料收集與檢查規則。關閉疑義或鎖庫前，會核對更正來源、日期、理由和授權紀錄。"
+            ]
+          },
+          "id": "clinical-data-managers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用三筆模擬資料交 eCRF 欄位字典、資料疑義及覆核軌跡。說得出哪些更正要交試驗主持人或經授權人員。"
+            ]
+          },
+          "id": "clinical-data-managers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部只提供可參照的生命科學大類。談薪應比較負責中心數、鎖庫權限，以及專案獎金是否取決於特定里程碑。"
+            ]
+          },
+          "id": "clinical-data-managers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "clinical-data-managers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9828,7 +9964,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "臨床試驗資料管理師維護個案報告表、電子資料收集與檢查規則。關閉疑義或鎖庫前，會核對更正來源、日期、理由和授權紀錄。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "clinical-data-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9843,7 +9989,17 @@
             }
           },
           {
-            "answer": "用三筆模擬資料交 eCRF 欄位字典、資料疑義及覆核軌跡。說得出哪些更正要交試驗主持人或經授權人員。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "clinical-data-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9858,7 +10014,17 @@
             }
           },
           {
-            "answer": "勞動部只提供可參照的生命科學大類。談薪應比較負責中心數、鎖庫權限，以及專案獎金是否取決於特定里程碑。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "clinical-data-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10187,7 +10353,17 @@
           }
         ]
       },
-      "definition_block": "臨床試驗資料管理師維護個案報告表、電子資料收集與檢查規則。關閉疑義或鎖庫前，會核對更正來源、日期、理由和授權紀錄。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "clinical-data-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "clinical-data-managers.sources.faq.1",
@@ -10315,7 +10491,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "clinical-data-managers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10549,9 +10735,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 EDC 維護 eCRF、欄位字典、檢核規則和試驗計畫書的一致性。記錄需求版本和 UAT 結果。",
-        "執行資料疑義管理及跨表勾稽，保存 audit trail。檢查外部實驗室資料、中心回覆和日期。",
-        "與 CRA、統計師、試驗主持人及資料擁有者配合鎖庫。查清 GCP、CDISC 與實際專案標準各用在哪一段。"
+        {
+          "$join": [
+            {
+              "$item": "clinical-data-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "clinical-data-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "clinical-data-managers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你願意逐欄查證、追溯版本，並能在截止前禮貌地追問研究團隊。",
@@ -10585,7 +10801,17 @@
           }
         ]
       },
-      "work_context_block": "醫院研究團隊多接中心資料，受託研究機構跨中心追疑義，委託者要驗收跨專案範圍、版本及標準化。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "clinical-data-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10819,7 +11045,7 @@
       "text": "臨床資料管理師在忙什麼？鎖庫前的檢查日常"
     }
   },
-  "source_content_sha256": "7bbe93075a05f5ca93fc65dde6871051bc5cdbbcd7c5ab69f18eb4c9fd30cbaa",
+  "source_content_sha256": "8c8349e60136c9d6f70f88f36d4f26a8359abdb1b1c5013cbe74bf37ea854eaa",
   "subject": {
     "canonical_slug": "clinical-data-managers",
     "name": "臨床試驗資料管理師",

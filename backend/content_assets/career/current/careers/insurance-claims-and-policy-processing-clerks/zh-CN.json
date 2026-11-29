@@ -188,6 +188,30 @@
       "item:insurance-claims-and-policy-processing-clerks.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:insurance-claims-and-policy-processing-clerks.profile.work-context-block.5": {
         "status": "pending_mapping"
       },
@@ -7443,6 +7467,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "保单和理赔处理文员接收报案、变更或赔付资料，校验后登记队列，跟踪补正并交有权限的理赔人员。"
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "寿险保全、财险案件受理和中后台质检不同。问公司时核是否轮班、渠道量和复杂案件转办。"
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以 CRM、报案编号、保单号、「受理时间」和证据目录核记录，按权限查「保单批单」及状态。"
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "追一次补件通知、「工单时限」及收发回执，区分客户未交、系统未入和核赔未判。涉及原件需登记存放。"
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Excel、「保单管理系统」交资料清单、接案回执、「状态日志」和「异常升级单」；经授权流程回复客户。"
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交批改、变更与电子回执。"
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -9504,7 +9624,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交批改、变更与电子回执。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -9519,7 +9649,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -9534,7 +9674,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -9998,7 +10148,17 @@
           }
         ]
       },
-      "definition_block": "保单和理赔处理文员接收报案、变更或赔付资料，校验后登记队列，跟踪补正并交有权限的理赔人员。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "insurance-claims-and-policy-processing-clerks.sources.faq.1",
@@ -10703,9 +10863,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "以 CRM、报案编号、保单号、「受理时间」和证据目录核记录，按权限查「保单批单」及状态。",
-        "追一次补件通知、「工单时限」及收发回执，区分客户未交、系统未入和核赔未判。涉及原件需登记存放。",
-        "用 Excel、「保单管理系统」交资料清单、接案回执、「状态日志」和「异常升级单」；经授权流程回复客户。"
+        {
+          "$join": [
+            {
+              "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "活动偏好只能帮助设计试验，不能判断资格或表现。",
@@ -10751,7 +10941,17 @@
           }
         ]
       },
-      "work_context_block": "寿险保全、财险案件受理和中后台质检不同。问公司时核是否轮班、渠道量和复杂案件转办。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "insurance-claims-and-policy-processing-clerks.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "locale": "zh-CN",
@@ -10975,7 +11175,7 @@
       "text": "保单理赔文员做什么？从收件到交接的真实日常"
     }
   },
-  "source_content_sha256": "0b1fd77736b4c5d5f4d5b06337714b311db676e9acfed5c5681d250862bb5d46",
+  "source_content_sha256": "fc5d39c27eac909625dec5a26ebad520416610f31fd4231766cb687b8cf323ec",
   "subject": {
     "canonical_slug": "insurance-claims-and-policy-processing-clerks",
     "name": "保险理赔与保单处理文员",

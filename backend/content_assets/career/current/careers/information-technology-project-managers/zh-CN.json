@@ -194,6 +194,27 @@
       "item:information-technology-project-managers.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
+      "item:information-technology-project-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:information-technology-project-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:information-technology-project-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:information-technology-project-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:information-technology-project-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:information-technology-project-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:information-technology-project-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:information-technology-project-managers.profile.work-context-block.5": {
         "status": "pending_mapping"
       },
@@ -7449,6 +7470,90 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "IT 项目经理用 WBS、甘特图、「风险台账」和验收书组织交付。范围或日期变更须经相关业务、工程及合同责任人审定。"
+            ]
+          },
+          "id": "information-technology-project-managers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "甲方项目偏跨部门资源和经营上线，乙方实施重客户验收和合同变更，平台项目更看依赖排期。关键是能联系到真实决策人。"
+            ]
+          },
+          "id": "information-technology-project-managers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "启动时厘清交付目标、RACI 和硬依赖，用 WBS 与甘特图形成基线。敏捷迭代用 Scrum 待办、Jira 或看板把未确认项留出来。"
+            ]
+          },
+          "id": "information-technology-project-managers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "风险和变更先核成本、工期、测试范围及验收。对外实施将 UAT、交付件、付款和责任方并列，软考高级「信息系统项目管理师」或 PMP 与批准权限分开。"
+            ]
+          },
+          "id": "information-technology-project-managers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "跨部门推动验收。"
+            ]
+          },
+          "id": "information-technology-project-managers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "information-technology-project-managers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "information-technology-project-managers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -9612,7 +9717,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "跨部门推动验收。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "information-technology-project-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -9627,7 +9742,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "information-technology-project-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -9642,7 +9767,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "information-technology-project-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -10039,7 +10174,17 @@
           }
         ]
       },
-      "definition_block": "IT 项目经理用 WBS、甘特图、「风险台账」和验收书组织交付。范围或日期变更须经相关业务、工程及合同责任人审定。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "information-technology-project-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "information-technology-project-managers.sources.faq.1",
@@ -10710,8 +10855,28 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "启动时厘清交付目标、RACI 和硬依赖，用 WBS 与甘特图形成基线。敏捷迭代用 Scrum 待办、Jira 或看板把未确认项留出来。",
-        "风险和变更先核成本、工期、测试范围及验收。对外实施将 UAT、交付件、付款和责任方并列，软考高级「信息系统项目管理师」或 PMP 与批准权限分开。"
+        {
+          "$join": [
+            {
+              "$item": "information-technology-project-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "information-technology-project-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "活动偏好只能帮助设计试验，不能判断资格或表现。",
@@ -10757,7 +10922,17 @@
           }
         ]
       },
-      "work_context_block": "甲方项目偏跨部门资源和经营上线，乙方实施重客户验收和合同变更，平台项目更看依赖排期。关键是能联系到真实决策人。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "information-technology-project-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "locale": "zh-CN",
@@ -11005,7 +11180,7 @@
       "text": "做IT项目经理累在哪里？需求变更和验收的代价"
     }
   },
-  "source_content_sha256": "897e9d6c76066021c8d3a06250c2c53a7ae63217e1866264001ac526b48f4f37",
+  "source_content_sha256": "c418fd0957d72dec50239b57ccb825df2f233230802ecc02b3a82affb52073f3",
   "subject": {
     "canonical_slug": "information-technology-project-managers",
     "name": "IT项目经理",

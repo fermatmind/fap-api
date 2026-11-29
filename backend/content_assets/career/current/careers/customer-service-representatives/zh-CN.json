@@ -1711,6 +1711,30 @@
       },
       "item:customer-service-representatives.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
+      },
+      "item:customer-service-representatives.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:customer-service-representatives.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:customer-service-representatives.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:customer-service-representatives.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:customer-service-representatives.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:customer-service-representatives.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:customer-service-representatives.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:customer-service-representatives.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
       }
     },
     "module_order": [
@@ -22580,6 +22604,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "客户服务代表接收问题、核订单和资料、给可确认的回复，按时限升级投诉或退款，并留回访及关单记录。"
+            ]
+          },
+          "id": "customer-service-representatives.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "一线坐席按班次轮值、电商大促多催物流，企业支持看合同 SLA，质检更常复盘对话样本和标准。"
+            ]
+          },
+          "id": "customer-service-representatives.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 CRM、工单系统、知识库、SLA 和「订单台账」取信息，核客户身份、承诺时点和关联单据。"
+            ]
+          },
+          "id": "customer-service-representatives.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按售后、投诉及紧急程度分流，用「回访记录」、退款回执、「对话质检」和「升级单」区分已提交与已完成。"
+            ]
+          },
+          "id": "customer-service-representatives.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "复核一解率 FCR、客户满意度 CSAT 及平均处理时长 AHT。不能为了指标提前关单或给越权退款。"
+            ]
+          },
+          "id": "customer-service-representatives.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交退换、订单、物流与退款。"
+            ]
+          },
+          "id": "customer-service-representatives.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "customer-service-representatives.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "customer-service-representatives.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31600,7 +31720,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "主要交退换、订单、物流与退款。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "customer-service-representatives.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31615,7 +31745,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "customer-service-representatives.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31630,7 +31770,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "customer-service-representatives.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32273,7 +32423,17 @@
           }
         ]
       },
-      "definition_block": "客户服务代表接收问题、核订单和资料、给可确认的回复，按时限升级投诉或退款，并留回访及关单记录。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "customer-service-representatives.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -33270,9 +33430,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 CRM、工单系统、知识库、SLA 和「订单台账」取信息，核客户身份、承诺时点和关联单据。",
-        "按售后、投诉及紧急程度分流，用「回访记录」、退款回执、「对话质检」和「升级单」区分已提交与已完成。",
-        "复核一解率 FCR、客户满意度 CSAT 及平均处理时长 AHT。不能为了指标提前关单或给越权退款。"
+        {
+          "$join": [
+            {
+              "$item": "customer-service-representatives.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "customer-service-representatives.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "customer-service-representatives.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33392,7 +33582,17 @@
           }
         ]
       },
-      "work_context_block": "一线坐席按班次轮值、电商大促多催物流，企业支持看合同 SLA，质检更常复盘对话样本和标准。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "customer-service-representatives.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -33869,7 +34069,7 @@
       "text": "客服会变成只管投诉吗？自动回复之后的日常"
     }
   },
-  "source_content_sha256": "a8a7f071963756de2d89ea6ee6ea09704f81968fc7fc0f713a8f8b29fb873d6e",
+  "source_content_sha256": "dd95f86f6316dfbcf15a34fcdceac68cfcd7126e1ab679789d847d9eb132d215",
   "subject": {
     "canonical_slug": "customer-service-representatives",
     "name": "客户服务代表",

@@ -38,6 +38,33 @@
       "item:network-and-computer-systems-administrators.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:network-and-computer-systems-administrators.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:network-and-computer-systems-administrators.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8370,11 +8397,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "系統管理員負責主機、權限、更新和可用性。交班前需交代告警狀態、變更範圍與能回復的證據。"
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "同組十臺主機可能有兩臺還支援舊版登入。安排更新時要量讀回與套件相依，先請應用組指定可隔離的測試站；若使用者回不去，就依已認可的版本切回，保留當班異常時間。"
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "查 Linux 與 Windows Server 的版本、日誌及服務。Managed Active Directory 或本地 AD 需按權限名單交接帳號。"
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Ansible、Shell 或 PowerShell 管例行任務，先用測試站讀回服務、備份及配置。"
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "根據監控告警、事件單及補丁政策安排輪班，保留維護窗口、回復點和交班記錄。"
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "系統管理員負責主機、權限、更新和可用性。交班前需交代告警狀態、變更範圍與能回復的證據。"
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用授權環境練三臺樣本主機。交更新前後登入和監控證據、所需時間、出錯回復及下一班待處理事項。"
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部資訊及通訊專業人員合併職類可供參考，未單列系統管理師。再查主機量、待命和復原決策權。"
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9289,7 +9425,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "系統管理員負責主機、權限、更新和可用性。交班前需交代告警狀態、變更範圍與能回復的證據。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "network-and-computer-systems-administrators.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9304,7 +9450,17 @@
             }
           },
           {
-            "answer": "用授權環境練三臺樣本主機。交更新前後登入和監控證據、所需時間、出錯回復及下一班待處理事項。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "network-and-computer-systems-administrators.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9319,7 +9475,17 @@
             }
           },
           {
-            "answer": "勞動部資訊及通訊專業人員合併職類可供參考，未單列系統管理師。再查主機量、待命和復原決策權。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "network-and-computer-systems-administrators.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9648,7 +9814,17 @@
           }
         ]
       },
-      "definition_block": "系統管理員負責主機、權限、更新和可用性。交班前需交代告警狀態、變更範圍與能回復的證據。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "network-and-computer-systems-administrators.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "network-and-computer-systems-administrators.sources.faq-block.1",
@@ -9792,7 +9968,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "network-and-computer-systems-administrators.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10026,9 +10212,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "查 Linux 與 Windows Server 的版本、日誌及服務。Managed Active Directory 或本地 AD 需按權限名單交接帳號。",
-        "用 Ansible、Shell 或 PowerShell 管例行任務，先用測試站讀回服務、備份及配置。",
-        "根據監控告警、事件單及補丁政策安排輪班，保留維護窗口、回復點和交班記錄。"
+        {
+          "$join": [
+            {
+              "$item": "network-and-computer-systems-administrators.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "network-and-computer-systems-administrators.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "network-and-computer-systems-administrators.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "凌晨主機能登入、共享磁碟卻沒掛回來。你願意將磁碟、版本和接班待查寫成紀錄，反覆核對到服務這一層才交班。",
@@ -10062,7 +10278,17 @@
           }
         ]
       },
-      "work_context_block": "同組十臺主機可能有兩臺還支援舊版登入。安排更新時要量讀回與套件相依，先請應用組指定可隔離的測試站；若使用者回不去，就依已認可的版本切回，保留當班異常時間。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "network-and-computer-systems-administrators.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10296,7 +10522,7 @@
       "text": "系統管理員值班都在查什麼？從告警到更新回復"
     }
   },
-  "source_content_sha256": "349ca594ce46f991ef3ddec3fe9295717382bfcdea2e295c438fb8b676911a65",
+  "source_content_sha256": "ad19eb0240998127bfc9092c1ce5e7dbacc3ac88a5666412e6c1ac35f47a2eeb",
   "subject": {
     "canonical_slug": "network-and-computer-systems-administrators",
     "name": "網路與系統管理員",

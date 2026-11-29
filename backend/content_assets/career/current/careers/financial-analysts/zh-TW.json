@@ -38,6 +38,33 @@
       "item:financial-analysts.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:financial-analysts.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-analysts.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-analysts.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-analysts.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:financial-analysts.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:financial-analysts.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-analysts.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-analysts.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-analysts.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:financial-analysts.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8564,11 +8591,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "企業財務分析師做預算、滾動預測和實績差異，解釋收入、成本及現金變化，交決策與覆核表。"
+            ]
+          },
+          "id": "financial-analysts.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "大企業內部分工較細，較小團隊可能要兼帳務對接、匯率或收款。看實際預算權。"
+            ]
+          },
+          "id": "financial-analysts.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Excel、Power Query 或 Power BI 回讀 ERP，建立預算、實績和價格量差。"
+            ]
+          },
+          "id": "financial-analysts.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核 IFRS 綜合損益表、現金流量表、應收帳款及回款時間。"
+            ]
+          },
+          "id": "financial-analysts.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按管理節奏做滾動預測、敏感度與決策備忘，保留口徑和會議異動。"
+            ]
+          },
+          "id": "financial-analysts.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "企業財務分析師做預算、滾動預測和實績差異，解釋收入、成本及現金變化，交決策與覆核表。"
+            ]
+          },
+          "id": "financial-analysts.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "以公開損益表做預算差異表，再加納同一期間的現金觀察。附單位、版本、公式和指標所影響的決策。"
+            ]
+          },
+          "id": "financial-analysts.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "臺灣公表將財務與投資規劃合列。企業定級另看預算覆核、部門支援和盤點差異。"
+            ]
+          },
+          "id": "financial-analysts.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "financial-analysts.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9484,7 +9620,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "企業財務分析師做預算、滾動預測和實績差異，解釋收入、成本及現金變化，交決策與覆核表。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-analysts.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9499,7 +9645,17 @@
             }
           },
           {
-            "answer": "以公開損益表做預算差異表，再加納同一期間的現金觀察。附單位、版本、公式和指標所影響的決策。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-analysts.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9514,7 +9670,17 @@
             }
           },
           {
-            "answer": "臺灣公表將財務與投資規劃合列。企業定級另看預算覆核、部門支援和盤點差異。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-analysts.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9843,7 +10009,17 @@
           }
         ]
       },
-      "definition_block": "企業財務分析師做預算、滾動預測和實績差異，解釋收入、成本及現金變化，交決策與覆核表。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "financial-analysts.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "financial-analysts.sources.faq.1",
@@ -9987,7 +10163,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "financial-analysts.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10221,9 +10407,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 Excel、Power Query 或 Power BI 回讀 ERP，建立預算、實績和價格量差。",
-        "核 IFRS 綜合損益表、現金流量表、應收帳款及回款時間。",
-        "按管理節奏做滾動預測、敏感度與決策備忘，保留口徑和會議異動。"
+        {
+          "$join": [
+            {
+              "$item": "financial-analysts.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-analysts.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-analysts.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡追差異及資料期間，能把營運影響說成財務與採購都可驗的表。",
@@ -10257,7 +10473,17 @@
           }
         ]
       },
-      "work_context_block": "大企業內部分工較細，較小團隊可能要兼帳務對接、匯率或收款。看實際預算權。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "financial-analysts.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10491,7 +10717,7 @@
       "text": "企業財務分析師在做什麼？預算、現金流及薪資"
     }
   },
-  "source_content_sha256": "703da541f32f59b8ab1ee41b19a4e283b79d23c9ce4d8407a08f7dbbaf99b875",
+  "source_content_sha256": "b1a7d9333eef092143f245ce53f00a055cbd9f69f6edc192cdbc26b4bad032b9",
   "subject": {
     "canonical_slug": "financial-analysts",
     "name": "企業財務分析師",

@@ -1448,6 +1448,30 @@
       "item:billing-and-posting-clerks.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:billing-and-posting-clerks.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:billing-and-posting-clerks.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22780,6 +22804,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "开票和过账文员按合同、交付及授权核开票指令，确认名称、金额和账上状态，留回执与异常交接。"
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "大型共享中心按标准工单流转；小型制造和服务团队多跟客户、应收和销售同时核。权限和忙峰因雇主而异。"
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "看 ERP、CRM、「交付验收单」和「销售合同」，用内部「开票申请」核申报主体、税号与票种。"
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "根据权限用「电子税务局」或「数电票平台」查票号、「红字信息确认」及作废状态，核是否已开和是否重复。"
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "给「应收账款」负责人交 Excel 对账表、开票回执、回款匹配凭据、冲红复核单和未开票清单。"
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交出库验收和批量开票。"
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32564,7 +32684,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交出库验收和批量开票。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "billing-and-posting-clerks.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32579,7 +32709,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "billing-and-posting-clerks.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32594,7 +32734,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "billing-and-posting-clerks.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33297,7 +33447,17 @@
           }
         ]
       },
-      "definition_block": "开票和过账文员按合同、交付及授权核开票指令，确认名称、金额和账上状态，留回执与异常交接。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "billing-and-posting-clerks.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "billing-and-posting-clerks.sources.faq.1",
@@ -34263,9 +34423,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "看 ERP、CRM、「交付验收单」和「销售合同」，用内部「开票申请」核申报主体、税号与票种。",
-        "根据权限用「电子税务局」或「数电票平台」查票号、「红字信息确认」及作废状态，核是否已开和是否重复。",
-        "给「应收账款」负责人交 Excel 对账表、开票回执、回款匹配凭据、冲红复核单和未开票清单。"
+        {
+          "$join": [
+            {
+              "$item": "billing-and-posting-clerks.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "billing-and-posting-clerks.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "billing-and-posting-clerks.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34616,7 +34806,17 @@
           }
         ]
       },
-      "work_context_block": "大型共享中心按标准工单流转；小型制造和服务团队多跟客户、应收和销售同时核。权限和忙峰因雇主而异。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "billing-and-posting-clerks.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -35143,7 +35343,7 @@
       "text": "开票文员和会计差在哪？对账、冲红到催回款"
     }
   },
-  "source_content_sha256": "8cafe9e11ef22c81ad559c0714be8cfb1ec5353097bfe0993354760c1883d9be",
+  "source_content_sha256": "32e0882e71ededff60f9aaa907725771160810d1d095996e0c9ca8b16ee49513",
   "subject": {
     "canonical_slug": "billing-and-posting-clerks",
     "name": "账单过账文员",

@@ -1439,6 +1439,30 @@
       "item:regulatory-affairs-specialists.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:regulatory-affairs-specialists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:regulatory-affairs-specialists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:regulatory-affairs-specialists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:regulatory-affairs-specialists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:regulatory-affairs-specialists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:regulatory-affairs-specialists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:regulatory-affairs-specialists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:regulatory-affairs-specialists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:regulatory-affairs-specialists.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22564,6 +22588,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "法规事务专员跟产品分类、申报资料、变更和补正，协调技术证据与适用要求。监管部门依法作出审批决定。"
+            ]
+          },
+          "id": "regulatory-affairs-specialists.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "产品注册按监管行业及产品分类，器械示例只解释资料控制。药品和其他行业另核法规和雇主分工。"
+            ]
+          },
+          "id": "regulatory-affairs-specialists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "查国家药监局、法规版本、注册适用范围及变更影响，维护型号、「注册资料清单」和技术审评问答。"
+            ]
+          },
+          "id": "regulatory-affairs-specialists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "对「产品技术要求」、产品检验报告、风险管理报告、说明书和标签查版本一致，和「质量管理体系」记录互证。"
+            ]
+          },
+          "id": "regulatory-affairs-specialists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用「受控文件」系统维护申报台账、「交叉引用矩阵」和「补正回执」。发布或提交由责任人签，注册人与备案人责任分别核。"
+            ]
+          },
+          "id": "regulatory-affairs-specialists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交分类、质量文件和技术资料。"
+            ]
+          },
+          "id": "regulatory-affairs-specialists.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "regulatory-affairs-specialists.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "regulatory-affairs-specialists.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32225,7 +32345,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交分类、质量文件和技术资料。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "regulatory-affairs-specialists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32240,7 +32370,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "regulatory-affairs-specialists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32255,7 +32395,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "regulatory-affairs-specialists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32928,7 +33078,17 @@
           }
         ]
       },
-      "definition_block": "法规事务专员跟产品分类、申报资料、变更和补正，协调技术证据与适用要求。监管部门依法作出审批决定。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "regulatory-affairs-specialists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "regulatory-affairs-specialists.sources.faq.1",
@@ -33979,9 +34139,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "查国家药监局、法规版本、注册适用范围及变更影响，维护型号、「注册资料清单」和技术审评问答。",
-        "对「产品技术要求」、产品检验报告、风险管理报告、说明书和标签查版本一致，和「质量管理体系」记录互证。",
-        "用「受控文件」系统维护申报台账、「交叉引用矩阵」和「补正回执」。发布或提交由责任人签，注册人与备案人责任分别核。"
+        {
+          "$join": [
+            {
+              "$item": "regulatory-affairs-specialists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "regulatory-affairs-specialists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "regulatory-affairs-specialists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34353,7 +34543,17 @@
           }
         ]
       },
-      "work_context_block": "产品注册按监管行业及产品分类，器械示例只解释资料控制。药品和其他行业另核法规和雇主分工。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "regulatory-affairs-specialists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34855,7 +35055,7 @@
       "text": "法规事务专员怎样做注册？资料、版本与补正"
     }
   },
-  "source_content_sha256": "6a048174a1f0cf0018e57b6cc4fda40e6804693866cc48a8c77e37d4cdf76288",
+  "source_content_sha256": "2f2004bba56a59e582c22038247f51908cf0c868ddd280af383bb78651468e24",
   "subject": {
     "canonical_slug": "regulatory-affairs-specialists",
     "name": "法规事务专员",

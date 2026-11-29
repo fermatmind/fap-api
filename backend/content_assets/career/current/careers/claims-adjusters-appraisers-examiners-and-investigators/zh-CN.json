@@ -1631,6 +1631,30 @@
       "item:claims-adjusters-appraisers-examiners-and-investigators.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:claims-adjusters-appraisers-examiners-and-investigators.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22967,6 +22991,102 @@
           "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.work-context-block.1",
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "理赔查勘和核损人员整理事故事实、测算损失并写意见，核赔人按合同、证据和权限作出或审核核定。"
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "查勘需看地域、班次、夜间出车与交通支持；后台核赔重证据链和时限。公估项目按委托书定范围和成果。"
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "对「报案时间」、保单生效、查勘记录、照片版本和报案人信息做核对。到场前按机构授权明确范围。"
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按「维修工单」、定损单、报价和「免责条款」逐项核保障范围。OCR 可起材料索引，人工查事故新损、旧损和照片不足分别对应哪一项。"
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "提交「核损底稿」、一次性补充资料通知所需清单及「复核日志」。授权核赔人员按《保险法》和合同确认对外通知。"
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交事故照片、现场记录和维修量价。"
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32151,7 +32271,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "主要交事故照片、现场记录和维修量价。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32166,7 +32296,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32181,7 +32321,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32827,7 +32977,17 @@
           }
         ]
       },
-      "definition_block": "理赔查勘和核损人员整理事故事实、测算损失并写意见，核赔人按合同、证据和权限作出或审核核定。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "claims-adjusters-appraisers-examiners-and-investigators.sources.faq.1",
@@ -33853,9 +34013,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "对「报案时间」、保单生效、查勘记录、照片版本和报案人信息做核对。到场前按机构授权明确范围。",
-        "按「维修工单」、定损单、报价和「免责条款」逐项核保障范围。OCR 可起材料索引，人工查事故新损、旧损和照片不足分别对应哪一项。",
-        "提交「核损底稿」、一次性补充资料通知所需清单及「复核日志」。授权核赔人员按《保险法》和合同确认对外通知。"
+        {
+          "$join": [
+            {
+              "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34227,7 +34417,17 @@
           }
         ]
       },
-      "work_context_block": "查勘需看地域、班次、夜间出车与交通支持；后台核赔重证据链和时限。公估项目按委托书定范围和成果。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "claims-adjusters-appraisers-examiners-and-investigators.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34838,7 +35038,7 @@
       "text": "保险理赔员怎么定损？查勘、核损和审批三道关"
     }
   },
-  "source_content_sha256": "0b943711be3cf66ea0c5e64bb68ea55ffc085978fe56d00b5d3970f593db99da",
+  "source_content_sha256": "362b1ec343461eff9ba928362fc75f454728e80ee04486eb918f2204e154ec7b",
   "subject": {
     "canonical_slug": "claims-adjusters-appraisers-examiners-and-investigators",
     "name": "理赔核损员、审查员与调查员",

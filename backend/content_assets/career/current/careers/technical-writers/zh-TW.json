@@ -38,6 +38,33 @@
       "item:technical-writers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:technical-writers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:technical-writers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:technical-writers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:technical-writers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:technical-writers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:technical-writers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:technical-writers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:technical-writers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:technical-writers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:technical-writers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -9250,11 +9277,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "技術文件工程師記錄產品如何安裝、使用和排錯。範例要跟現行 API 及 SDK 版本，失敗也要能重現。"
+            ]
+          },
+          "id": "technical-writers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "開發者文件往往要同時支援兩個版號。跟維運確認哪個舊端點仍開放，讓頁面選單、下載的 SDK 和測試結果對上；外包文件另要確認可否讀發布分支及維護到哪一天。"
+            ]
+          },
+          "id": "technical-writers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以 Markdown 和 Git 維護 Docs-as-Code；對 OpenAPI、Swagger UI、SDK 及實際回應。"
+            ]
+          },
+          "id": "technical-writers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在 CI 查失效連結、範例及文件建置，再核 Changelog、版本矩陣及遷移路徑。"
+            ]
+          },
+          "id": "technical-writers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按工單重新排資訊架構，將入門、API 參考和排錯分開。附回應碼和最小重現交支援。"
+            ]
+          },
+          "id": "technical-writers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "技術文件工程師記錄產品如何安裝、使用和排錯。範例要跟現行 API 及 SDK 版本，失敗也要能重現。"
+            ]
+          },
+          "id": "technical-writers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用 Git 提交一篇含版號、最小可行命令、失敗案例和已核回應的文件。請另一位讀者依原件重現。"
+            ]
+          },
+          "id": "technical-writers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部把作家和撰稿等合列，技術文件只有相鄰參考。談薪還要問獨立測 API、管理版次和支援發版。"
+            ]
+          },
+          "id": "technical-writers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "technical-writers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10174,7 +10310,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "技術文件工程師記錄產品如何安裝、使用和排錯。範例要跟現行 API 及 SDK 版本，失敗也要能重現。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "technical-writers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10189,7 +10335,17 @@
             }
           },
           {
-            "answer": "用 Git 提交一篇含版號、最小可行命令、失敗案例和已核回應的文件。請另一位讀者依原件重現。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "technical-writers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10204,7 +10360,17 @@
             }
           },
           {
-            "answer": "勞動部把作家和撰稿等合列，技術文件只有相鄰參考。談薪還要問獨立測 API、管理版次和支援發版。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "technical-writers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10533,7 +10699,17 @@
           }
         ]
       },
-      "definition_block": "技術文件工程師記錄產品如何安裝、使用和排錯。範例要跟現行 API 及 SDK 版本，失敗也要能重現。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "technical-writers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "technical-writers.sources.faq.1",
@@ -10677,7 +10853,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "technical-writers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10911,9 +11097,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "以 Markdown 和 Git 維護 Docs-as-Code；對 OpenAPI、Swagger UI、SDK 及實際回應。",
-        "在 CI 查失效連結、範例及文件建置，再核 Changelog、版本矩陣及遷移路徑。",
-        "按工單重新排資訊架構，將入門、API 參考和排錯分開。附回應碼和最小重現交支援。"
+        {
+          "$join": [
+            {
+              "$item": "technical-writers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "technical-writers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "technical-writers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "願意跑最小範例，也喜歡把工程假設改成讀者看得懂的步驟。",
@@ -10947,7 +11163,17 @@
           }
         ]
       },
-      "work_context_block": "開發者文件往往要同時支援兩個版號。跟維運確認哪個舊端點仍開放，讓頁面選單、下載的 SDK 和測試結果對上；外包文件另要確認可否讀發布分支及維護到哪一天。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "technical-writers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11194,7 +11420,7 @@
       "text": "技術寫作會寫稿就夠嗎？用 API 文件看入行門檻"
     }
   },
-  "source_content_sha256": "5649d67f3aa894332ede94aaeb147056de5ff21262c0ab2d990e4b9f495a67f7",
+  "source_content_sha256": "a3c82b718d0cf21e009b064db6e0d6d6ae01b0e293edcff96f5e9077e8da3f75",
   "subject": {
     "canonical_slug": "technical-writers",
     "name": "技術文件工程師",

@@ -38,6 +38,33 @@
       "item:mechanical-drafters.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:mechanical-drafters.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:mechanical-drafters.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:mechanical-drafters.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:mechanical-drafters.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:mechanical-drafters.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:mechanical-drafters.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:mechanical-drafters.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:mechanical-drafters.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:mechanical-drafters.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:mechanical-drafters.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -7019,11 +7046,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "機械製圖員依工程要求交零件圖、組立圖及更版資料，讓製造端驗尺寸、公差和對應料號。"
+            ]
+          },
+          "id": "mechanical-drafters.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "零件才一個數字錯都可能影響裝配。產線手上有舊圖時，出圖仍需撤舊與停單規則。"
+            ]
+          },
+          "id": "mechanical-drafters.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 SolidWorks、AutoCAD 或 Inventor 建立零件、組立圖和 BOM。關聯料號、材料、表面處理。"
+            ]
+          },
+          "id": "mechanical-drafters.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按工程要求標尺寸、公差、基準及 GD&T。查投影、剖視和加工可達性再出圖。"
+            ]
+          },
+          "id": "mechanical-drafters.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 PDM、工程變更單及修訂表同步採購、製造和品質。打樣後附量測及處置。"
+            ]
+          },
+          "id": "mechanical-drafters.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "機械製圖員依工程要求交零件圖、組立圖及更版資料，讓製造端驗尺寸、公差和對應料號。"
+            ]
+          },
+          "id": "mechanical-drafters.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "做一組零件、組立圖、BOM 和工程變更。附工件尺寸、基準、量測方法及如何讓品管重驗版本。"
+            ]
+          },
+          "id": "mechanical-drafters.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部以製圖員合列。談薪額外核設備產線、裝配公差、工程變更、試產及供應商往返。"
+            ]
+          },
+          "id": "mechanical-drafters.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "mechanical-drafters.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -8003,7 +8139,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "機械製圖員依工程要求交零件圖、組立圖及更版資料，讓製造端驗尺寸、公差和對應料號。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "mechanical-drafters.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -8018,7 +8164,17 @@
             }
           },
           {
-            "answer": "做一組零件、組立圖、BOM 和工程變更。附工件尺寸、基準、量測方法及如何讓品管重驗版本。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "mechanical-drafters.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -8033,7 +8189,17 @@
             }
           },
           {
-            "answer": "勞動部以製圖員合列。談薪額外核設備產線、裝配公差、工程變更、試產及供應商往返。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "mechanical-drafters.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -8362,7 +8528,17 @@
           }
         ]
       },
-      "definition_block": "機械製圖員依工程要求交零件圖、組立圖及更版資料，讓製造端驗尺寸、公差和對應料號。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "mechanical-drafters.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "mechanical-drafters.sources.faq.1",
@@ -8506,7 +8682,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "mechanical-drafters.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -8740,9 +8926,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 SolidWorks、AutoCAD 或 Inventor 建立零件、組立圖和 BOM。關聯料號、材料、表面處理。",
-        "按工程要求標尺寸、公差、基準及 GD&T。查投影、剖視和加工可達性再出圖。",
-        "用 PDM、工程變更單及修訂表同步採購、製造和品質。打樣後附量測及處置。"
+        {
+          "$join": [
+            {
+              "$item": "mechanical-drafters.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "mechanical-drafters.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "mechanical-drafters.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你願意花時間核尺寸、加工及版號，樂於把工程想法翻成現場看得懂的圖。",
@@ -8776,7 +8992,17 @@
           }
         ]
       },
-      "work_context_block": "零件才一個數字錯都可能影響裝配。產線手上有舊圖時，出圖仍需撤舊與停單規則。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "mechanical-drafters.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -9010,7 +9236,7 @@
       "text": "機械製圖員要會公差嗎？入行、圖面和薪資"
     }
   },
-  "source_content_sha256": "7be5e27f8e2b6876559f802b02b2d10e4f0aaabe729332305fdfececb7c371d3",
+  "source_content_sha256": "608330cf430b0946b35bf62782a895e4abe1298259f7b07fd2480778f6a98683",
   "subject": {
     "canonical_slug": "mechanical-drafters",
     "name": "機械製圖員",

@@ -53,6 +53,33 @@
       "item:audio-and-video-technicians.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:audio-and-video-technicians.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:audio-and-video-technicians.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9712,11 +9739,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Audio and video technicians assemble and operate event or recording systems. They check input and output paths, adjust levels and verify the audience, stream and record destinations that were promised. An AV technician checks each destination, from the room and remote participants to the recorder. A workable signal path and an equipment inventory help reproduce the setup. A spoken check and a playback record show what actually reached each destination before release."
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Corporate AV and campus teams work across rooms. Event crews load and strike gear on irregular schedules. An installation group documents a more permanent system."
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Build a patch and signal-flow sheet. Route microphones through XLR and a mixer, and check the PA, monitors or a recording bus separately."
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Verify video routes through HDMI or SDI to a switcher, projection and capture. Check format, resolution and the destination display."
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use a rundown, multiview and audio meters at rehearsal. Record the fault, workaround and owner, and check that the full recording plays back."
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Signal flow and room setup is one common deliverable."
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10680,7 +10816,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Signal flow and room setup is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "audio-and-video-technicians.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10695,7 +10841,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "audio-and-video-technicians.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10710,7 +10866,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "audio-and-video-technicians.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10973,7 +11139,17 @@
           }
         ]
       },
-      "definition_block": "Audio and video technicians assemble and operate event or recording systems. They check input and output paths, adjust levels and verify the audience, stream and record destinations that were promised. An AV technician checks each destination, from the room and remote participants to the recorder. A workable signal path and an equipment inventory help reproduce the setup. A spoken check and a playback record show what actually reached each destination before release.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "audio-and-video-technicians.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "audio-and-video-technicians.sources.faq.1",
@@ -11128,7 +11304,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "audio-and-video-technicians.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11376,9 +11562,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Build a patch and signal-flow sheet. Route microphones through XLR and a mixer, and check the PA, monitors or a recording bus separately.",
-        "Verify video routes through HDMI or SDI to a switcher, projection and capture. Check format, resolution and the destination display.",
-        "Use a rundown, multiview and audio meters at rehearsal. Record the fault, workaround and owner, and check that the full recording plays back."
+        {
+          "$join": [
+            {
+              "$item": "audio-and-video-technicians.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "audio-and-video-technicians.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "audio-and-video-technicians.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11437,7 +11653,17 @@
           }
         ]
       },
-      "work_context_block": "Corporate AV and campus teams work across rooms. Event crews load and strike gear on irregular schedules. An installation group documents a more permanent system."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "audio-and-video-technicians.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11612,7 +11838,7 @@
       "text": "Audio and Video Technician Work Before the Room Opens"
     }
   },
-  "source_content_sha256": "76a775c58c709885e0ccb598f05bf76a5ef830701dd6b90cb2ba113fec866a57",
+  "source_content_sha256": "2e1f7a2e17c6ca58d415477b5b24c041db0eca4be005d9d95c56d15047f1d2fd",
   "subject": {
     "canonical_slug": "audio-and-video-technicians",
     "name": "Audio and Video Technicians",

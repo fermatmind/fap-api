@@ -53,6 +53,33 @@
       "item:camera-operators-television-video-and-film.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:camera-operators-television-video-and-film.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:camera-operators-television-video-and-film.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9676,11 +9703,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Camera operators capture moving images aligned with a production’s intended framing and timing. They prepare equipment, coordinate with other crew and ensure the captured media is correctly identified for review and editing. Camera operators capture the requested coverage and help identify the selected file afterward. Scripted, field and live work use different cues, but the handoff still needs matching take notes, frame rate and timecode. Postproduction uses those records to avoid importing the wrong material."
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Studio crews coordinate with control room and other cameras. Field crews may carry equipment and respond to changing conditions. Film production splits camera, focus, lighting and data roles."
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Read the shot list and camera report. Set lens, exposure, focus and framing under the cinematographer or director’s instructions."
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use appropriate tools such as waveform, peaking, ND filters and a stable mount. In live work, follow tally and return communication through an intercom."
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Log slate, timecode, frame rate and clip identity. Review playback and hand recorded media to the authorized data or postproduction owner."
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Tally, camera moves and intercom cues is one common deliverable."
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10610,7 +10746,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Tally, camera moves and intercom cues is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "camera-operators-television-video-and-film.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10625,7 +10771,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "camera-operators-television-video-and-film.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10640,7 +10796,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "camera-operators-television-video-and-film.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10903,7 +11069,17 @@
           }
         ]
       },
-      "definition_block": "Camera operators capture moving images aligned with a production’s intended framing and timing. They prepare equipment, coordinate with other crew and ensure the captured media is correctly identified for review and editing. Camera operators capture the requested coverage and help identify the selected file afterward. Scripted, field and live work use different cues, but the handoff still needs matching take notes, frame rate and timecode. Postproduction uses those records to avoid importing the wrong material.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "camera-operators-television-video-and-film.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "camera-operators-television-video-and-film.sources.faq.1",
@@ -11058,7 +11234,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "camera-operators-television-video-and-film.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11306,9 +11492,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Read the shot list and camera report. Set lens, exposure, focus and framing under the cinematographer or director’s instructions.",
-        "Use appropriate tools such as waveform, peaking, ND filters and a stable mount. In live work, follow tally and return communication through an intercom.",
-        "Log slate, timecode, frame rate and clip identity. Review playback and hand recorded media to the authorized data or postproduction owner."
+        {
+          "$join": [
+            {
+              "$item": "camera-operators-television-video-and-film.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "camera-operators-television-video-and-film.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "camera-operators-television-video-and-film.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11367,7 +11583,17 @@
           }
         ]
       },
-      "work_context_block": "Studio crews coordinate with control room and other cameras. Field crews may carry equipment and respond to changing conditions. Film production splits camera, focus, lighting and data roles."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "camera-operators-television-video-and-film.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11541,7 +11767,7 @@
       "text": "What Camera Operators Check Before the Edit Handoff"
     }
   },
-  "source_content_sha256": "3821530ffdef1cb100b4e93a7f54825eec9a754aef5a1738ca110d8fc3e4dc13",
+  "source_content_sha256": "a3af7f8556981298ae4a07633227566435de9509c52cd0d59533b029d53d7071",
   "subject": {
     "canonical_slug": "camera-operators-television-video-and-film",
     "name": "Camera Operators",

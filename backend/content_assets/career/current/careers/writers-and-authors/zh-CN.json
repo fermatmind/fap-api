@@ -1526,6 +1526,30 @@
       "item:writers-and-authors.path.recruitment-sample.1": {
         "status": "pending_mapping"
       },
+      "item:writers-and-authors.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:writers-and-authors.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:writers-and-authors.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:writers-and-authors.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:writers-and-authors.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:writers-and-authors.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:writers-and-authors.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:writers-and-authors.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:writers-and-authors.profile.work-context-block.1": {
         "status": "pending_mapping"
       },
@@ -22378,6 +22402,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "作家和自媒体作者把观察写成有观点、有证据的稿件。公众号长文、小红书笔记、知乎专栏和图书各有读完路径与商业约定。"
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "团队作者有编辑、商业与法务协作；自媒体往往同时管选题、拍摄、沟通和回款。写书还要面对编辑周期、出版合同和销售结算，迭代节奏不同。"
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "做选题表先写读者此刻要解决的事，接着去实测、访谈或读原件，留原图、时间戳和反例。公众号长文靠段落推进，小红书笔记靠图文顺序，知乎常要把结论及论据放前面。"
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "写长文把冲突、材料和判断分开。「完读率」按平台定义及同批读者比较，追加更正到原稿和分发版本。来源原文、原创照片与特定转载素材分列。"
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "变现可由品牌商单、专栏订阅、稿费或图书版税来。合作价考虑试用成本、排他周期、修改轮次、账期和转载权限。"
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "长文要用事实支撑阅读进程。"
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31150,7 +31270,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "长文要用事实支撑阅读进程。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "writers-and-authors.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31165,7 +31295,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "writers-and-authors.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31180,7 +31320,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "writers-and-authors.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -31830,7 +31980,17 @@
           }
         ]
       },
-      "definition_block": "作家和自媒体作者把观察写成有观点、有证据的稿件。公众号长文、小红书笔记、知乎专栏和图书各有读完路径与商业约定。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "writers-and-authors.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "writers-and-authors.sources.faq.1",
@@ -32824,9 +32984,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "做选题表先写读者此刻要解决的事，接着去实测、访谈或读原件，留原图、时间戳和反例。公众号长文靠段落推进，小红书笔记靠图文顺序，知乎常要把结论及论据放前面。",
-        "写长文把冲突、材料和判断分开。「完读率」按平台定义及同批读者比较，追加更正到原稿和分发版本。来源原文、原创照片与特定转载素材分列。",
-        "变现可由品牌商单、专栏订阅、稿费或图书版税来。合作价考虑试用成本、排他周期、修改轮次、账期和转载权限。"
+        {
+          "$join": [
+            {
+              "$item": "writers-and-authors.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "writers-and-authors.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "writers-and-authors.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -32946,7 +33136,17 @@
           }
         ]
       },
-      "work_context_block": "团队作者有编辑、商业与法务协作；自媒体往往同时管选题、拍摄、沟通和回款。写书还要面对编辑周期、出版合同和销售结算，迭代节奏不同。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "writers-and-authors.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -33375,7 +33575,7 @@
       "text": "做自媒体作者能赚钱吗？写作、商单与原创成本"
     }
   },
-  "source_content_sha256": "1f5d4a5c8d8ee8c9bfa3ecc6aa66ad70847ef1edfff349ef092a9e9c4b646b84",
+  "source_content_sha256": "d9a1df8e626c9c53233ba53f29e4a2fa93c82c24314f37b31d40b4699e5fdfc9",
   "subject": {
     "canonical_slug": "writers-and-authors",
     "name": "作家与作者",

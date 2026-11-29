@@ -104,6 +104,33 @@
       "item:court-reporters.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:court-reporters.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:court-reporters.quick-decision.fit-decision-checklist.1": {
         "status": "pending_mapping"
       },
@@ -10061,11 +10088,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Court reporters and simultaneous captioners produce accurate written records of speech using authorized methods. Court proceedings, depositions and captioning use different procedures for verification, release and assignment. Realtime output can help a reader follow speech. Certification depends on the applicable record, review and authorized release process for the specific assignment."
+            ]
+          },
+          "id": "court-reporters.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Official reporters can work in courts; freelance depositions depend on assignments and turnaround. Realtime captioning can include classroom, meeting or broadcast work. Schedules and authority vary."
+            ]
+          },
+          "id": "court-reporters.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use a stenotype machine, voice writing or authorized digital recording as allowed. Realtime and computer-aided transcription can display a draft for review."
+            ]
+          },
+          "id": "court-reporters.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Confirm speaker identification, exhibits, timestamps and any interruptions. Check notes or approved recordings for uncertain language before preparing a transcript."
+            ]
+          },
+          "id": "court-reporters.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Build the certified transcript, index and delivery record under the applicable rules. Captioning emphasizes timing, readability and accessibility for a different viewer need."
+            ]
+          },
+          "id": "court-reporters.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Verbatim record and certified transcript is one common deliverable."
+            ]
+          },
+          "id": "court-reporters.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "court-reporters.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "court-reporters.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "court-reporters.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -11231,7 +11367,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Verbatim record and certified transcript is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "court-reporters.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -11246,7 +11392,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "court-reporters.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -11261,7 +11417,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "court-reporters.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -11539,7 +11705,17 @@
           }
         ]
       },
-      "definition_block": "Court reporters and simultaneous captioners produce accurate written records of speech using authorized methods. Court proceedings, depositions and captioning use different procedures for verification, release and assignment. Realtime output can help a reader follow speech. Certification depends on the applicable record, review and authorized release process for the specific assignment.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "court-reporters.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -11686,7 +11862,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "court-reporters.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11969,9 +12155,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use a stenotype machine, voice writing or authorized digital recording as allowed. Realtime and computer-aided transcription can display a draft for review.",
-        "Confirm speaker identification, exhibits, timestamps and any interruptions. Check notes or approved recordings for uncertain language before preparing a transcript.",
-        "Build the certified transcript, index and delivery record under the applicable rules. Captioning emphasizes timing, readability and accessibility for a different viewer need."
+        {
+          "$join": [
+            {
+              "$item": "court-reporters.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "court-reporters.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "court-reporters.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -12030,7 +12246,17 @@
           }
         ]
       },
-      "work_context_block": "Official reporters can work in courts; freelance depositions depend on assignments and turnaround. Realtime captioning can include classroom, meeting or broadcast work. Schedules and authority vary."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "court-reporters.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -12337,7 +12563,7 @@
       "text": "Court Reporting Beyond Typing Speed: Transcripts and Pay"
     }
   },
-  "source_content_sha256": "d1a52b05339d22ba7b2bc7d4be9afbee705e48d8c93ca7b5bc5a345a54933fb7",
+  "source_content_sha256": "dd554d138cfe69661b720ea5a404f0becf50eddf2de0d47666224e09f1b1e25f",
   "subject": {
     "canonical_slug": "court-reporters",
     "name": "Court reporters and real-time captioners",

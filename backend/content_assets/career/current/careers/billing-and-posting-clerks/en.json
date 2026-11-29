@@ -53,6 +53,33 @@
       "item:billing-and-posting-clerks.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:billing-and-posting-clerks.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:billing-and-posting-clerks.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9694,11 +9721,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Billing and posting clerks prepare or correct charges and post payments from source records. They match accounts, record adjustments and send unresolved balances to an authorized reviewer. Payment posting records what was paid and what remains open. A contract adjustment cannot automatically be moved to the customer’s balance when the remittance is incomplete."
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Commercial billing centers work from contracts and approved invoices. Health billing teams work with designated payers and codes. Cash application teams focus on matching funds rather than generating a bill."
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Compare the invoice or encounter and the approved charge in the ERP or billing system. Record an invoice number, payment reference and billing period."
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Post cash and adjustments from a remittance advice or customer record. For Medicare work, recognize CO, PR, CARC and RARC in the ERA."
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use reconciliation totals and the accounts receivable aging queue to identify missing payments, duplicate postings and doubtful customer balances."
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Invoice and supporting approval is one common deliverable."
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10624,7 +10760,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Invoice and supporting approval is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "billing-and-posting-clerks.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10639,7 +10785,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "billing-and-posting-clerks.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10654,7 +10810,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "billing-and-posting-clerks.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10917,7 +11083,17 @@
           }
         ]
       },
-      "definition_block": "Billing and posting clerks prepare or correct charges and post payments from source records. They match accounts, record adjustments and send unresolved balances to an authorized reviewer. Payment posting records what was paid and what remains open. A contract adjustment cannot automatically be moved to the customer’s balance when the remittance is incomplete.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "billing-and-posting-clerks.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "billing-and-posting-clerks.sources.faq.1",
@@ -11064,7 +11240,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "billing-and-posting-clerks.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11312,9 +11498,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Compare the invoice or encounter and the approved charge in the ERP or billing system. Record an invoice number, payment reference and billing period.",
-        "Post cash and adjustments from a remittance advice or customer record. For Medicare work, recognize CO, PR, CARC and RARC in the ERA.",
-        "Use reconciliation totals and the accounts receivable aging queue to identify missing payments, duplicate postings and doubtful customer balances."
+        {
+          "$join": [
+            {
+              "$item": "billing-and-posting-clerks.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "billing-and-posting-clerks.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "billing-and-posting-clerks.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11373,7 +11589,17 @@
           }
         ]
       },
-      "work_context_block": "Commercial billing centers work from contracts and approved invoices. Health billing teams work with designated payers and codes. Cash application teams focus on matching funds rather than generating a bill."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "billing-and-posting-clerks.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11548,7 +11774,7 @@
       "text": "Billing Clerk Work Beyond Entering an Invoice"
     }
   },
-  "source_content_sha256": "1832c5563ac7a465e30bee6df1abf436a598d0f871ec8669454c50b376cb139d",
+  "source_content_sha256": "ef0bea9c77ec3c5f538d39dc555450c5d5d900600c57919b0923e19973e017cb",
   "subject": {
     "canonical_slug": "billing-and-posting-clerks",
     "name": "Billing and posting clerk",

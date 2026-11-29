@@ -53,6 +53,33 @@
       "item:sales-managers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:sales-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:sales-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:sales-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:sales-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:sales-managers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:sales-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:sales-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:sales-managers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:sales-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:sales-managers.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9694,11 +9721,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Sales managers staff and coach sales teams, plan territories and check the accuracy of forecasts. They decide which deals need help, manage incentives and communicate what the organization can reasonably expect. Weighted pipeline estimates revenue under assigned probabilities. Commit follows evidence and the organization’s definitions. The numbers can match even while the two measures describe different sets of deals."
+            ]
+          },
+          "id": "sales-managers.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "A distributor may manage regional representatives and travel to accounts. Retail can center on site sales and staffing, with evening or weekend work. Business software teams may organize accounts by territory or segment and spend quarter-end resolving forecast gaps."
+            ]
+          },
+          "id": "sales-managers.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Review Salesforce, HubSpot CRM or an approved platform. Validate opportunity stage, close date, pipeline coverage, conversion rate and linked buyer evidence."
+            ]
+          },
+          "id": "sales-managers.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use account plans, call observations and a coaching log. Review capacity, segmentation and quota rules with sales operations and leadership."
+            ]
+          },
+          "id": "sales-managers.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Prepare a forecast, separate weighted pipeline and commit, and investigate discounts and risks. Review the signed agreement and bookings definition with finance."
+            ]
+          },
+          "id": "sales-managers.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Named accounts and forecast review is one common deliverable."
+            ]
+          },
+          "id": "sales-managers.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "sales-managers.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "sales-managers.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "sales-managers.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10657,7 +10793,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Named accounts and forecast review is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "sales-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10672,7 +10818,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "sales-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10687,7 +10843,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "sales-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10950,7 +11116,17 @@
           }
         ]
       },
-      "definition_block": "Sales managers staff and coach sales teams, plan territories and check the accuracy of forecasts. They decide which deals need help, manage incentives and communicate what the organization can reasonably expect. Weighted pipeline estimates revenue under assigned probabilities. Commit follows evidence and the organization’s definitions. The numbers can match even while the two measures describe different sets of deals.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "sales-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "sales-managers.sources.faq.1",
@@ -11097,7 +11273,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "sales-managers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11345,9 +11531,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Review Salesforce, HubSpot CRM or an approved platform. Validate opportunity stage, close date, pipeline coverage, conversion rate and linked buyer evidence.",
-        "Use account plans, call observations and a coaching log. Review capacity, segmentation and quota rules with sales operations and leadership.",
-        "Prepare a forecast, separate weighted pipeline and commit, and investigate discounts and risks. Review the signed agreement and bookings definition with finance."
+        {
+          "$join": [
+            {
+              "$item": "sales-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "sales-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "sales-managers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11406,7 +11622,17 @@
           }
         ]
       },
-      "work_context_block": "A distributor may manage regional representatives and travel to accounts. Retail can center on site sales and staffing, with evening or weekend work. Business software teams may organize accounts by territory or segment and spend quarter-end resolving forecast gaps."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "sales-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11580,7 +11806,7 @@
       "text": "Sales Manager Work: Forecasts, Coaching and Pay Plans"
     }
   },
-  "source_content_sha256": "fb8482ae61d380555ade0b5c0a9c1dd0d0c93d7c296914431d41f0427676a184",
+  "source_content_sha256": "026db2b237350ea8091b3f5d27e22ee4e07e5a89093b3dbad41b8191f710c453",
   "subject": {
     "canonical_slug": "sales-managers",
     "name": "Sales Managers",

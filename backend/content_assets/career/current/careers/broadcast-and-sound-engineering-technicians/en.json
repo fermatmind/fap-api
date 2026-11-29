@@ -53,6 +53,33 @@
       "item:broadcast-and-sound-engineering-technicians.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:broadcast-and-sound-engineering-technicians.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9676,11 +9703,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Broadcast technicians maintain signals and systems used to transmit programming. Sound engineering technicians record, mix and check audio for production or delivery. A live show can require both specialties with different signoff owners. Broadcast technicians trace the program feed, capture alarms and prepare a transmission log. A sound technician may instead own recording, edits or mix checks. Both jobs need a delivery reference, and station approval requires the actual file and the receiving facility's specification."
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Local stations may mix studio operations and transmission; networks may separate them. Sound work also includes recording, postproduction and live mixing, where specs and crews differ."
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Broadcast work uses SDI, video routers, waveform monitors, multiview and an operations log. Check the selected source, timing and return feed."
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Sound teams use microphones, preamps, a mixing console and a DAW such as Pro Tools. Measure program loudness and true peak on the deliverable."
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use the exact station specification and an appropriate measurement method such as ATSC A/85 for digital television context. Keep the run sheet, file version and checker."
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Program line, alarms and transmission log is one common deliverable."
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10667,7 +10803,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Program line, alarms and transmission log is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10682,7 +10828,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10697,7 +10853,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10960,7 +11126,17 @@
           }
         ]
       },
-      "definition_block": "Broadcast technicians maintain signals and systems used to transmit programming. Sound engineering technicians record, mix and check audio for production or delivery. A live show can require both specialties with different signoff owners. Broadcast technicians trace the program feed, capture alarms and prepare a transmission log. A sound technician may instead own recording, edits or mix checks. Both jobs need a delivery reference, and station approval requires the actual file and the receiving facility's specification.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "broadcast-and-sound-engineering-technicians.sources.faq.1",
@@ -11115,7 +11291,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11363,9 +11549,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Broadcast work uses SDI, video routers, waveform monitors, multiview and an operations log. Check the selected source, timing and return feed.",
-        "Sound teams use microphones, preamps, a mixing console and a DAW such as Pro Tools. Measure program loudness and true peak on the deliverable.",
-        "Use the exact station specification and an appropriate measurement method such as ATSC A/85 for digital television context. Keep the run sheet, file version and checker."
+        {
+          "$join": [
+            {
+              "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11424,7 +11640,17 @@
           }
         ]
       },
-      "work_context_block": "Local stations may mix studio operations and transmission; networks may separate them. Sound work also includes recording, postproduction and live mixing, where specs and crews differ."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11598,7 +11824,7 @@
       "text": "Broadcast and Sound Jobs: What Goes On Air and Why"
     }
   },
-  "source_content_sha256": "2fe7c3707fcd3b48d94ac405ef420cda15cef53148e141cb05cda5d28fee54a9",
+  "source_content_sha256": "90f80bdfb4761efc74486a4df41eef96f6c37519c8a1c09ddb8c237e6692fdd1",
   "subject": {
     "canonical_slug": "broadcast-and-sound-engineering-technicians",
     "name": "Broadcast and Sound Engineering Technicians",

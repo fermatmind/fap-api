@@ -1574,6 +1574,30 @@
       "item:broadcast-announcers-and-radio-disc-jockeys.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:broadcast-announcers-and-radio-disc-jockeys.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-announcers-and-radio-disc-jockeys.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-announcers-and-radio-disc-jockeys.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-announcers-and-radio-disc-jockeys.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-announcers-and-radio-disc-jockeys.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-announcers-and-radio-disc-jockeys.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-announcers-and-radio-disc-jockeys.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-announcers-and-radio-disc-jockeys.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:broadcast-announcers-and-radio-disc-jockeys.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22956,6 +22980,102 @@
           "id": "broadcast-announcers-and-radio-disc-jockeys.profile.work-context-block.1",
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "播音员或电台主持按编播安排读稿、串场和采访。延时、时长和清楚发音需要练，来源与更正由团队实时复核。"
+            ]
+          },
+          "id": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "新闻播音看稿与制作核对，热线节目有实时压力，播客更在乎选题和后期，商业音频要查修改及使用范围。"
+            ]
+          },
+          "id": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "准备「播音稿」、发音表、Rundown、分秒口播表和「采访提纲」。用「话筒」、耳返、推子、气息与「停顿」守读稿时长。"
+            ]
+          },
+          "id": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "电台主持按节目定位串场、处理听众连线及广告提示；播音先核人名、地点和数字后按导播指令。 音乐电台另需排歌、播歌并报曲名与表演者，按片库与播出时码留对照。"
+            ]
+          },
+          "id": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "播客用 Audition 或 Premiere 录制、剪辑和转写；场内按「播前审查」安排，广告及演录使用权走各自审批与署名流程。"
+            ]
+          },
+          "id": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交核稿记录、发音表、出镜或音频。"
+            ]
+          },
+          "id": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32021,7 +32141,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交核稿记录、发音表、出镜或音频。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32036,7 +32166,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32051,7 +32191,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32852,7 +33002,17 @@
           }
         ]
       },
-      "definition_block": "播音员或电台主持按编播安排读稿、串场和采访。延时、时长和清楚发音需要练，来源与更正由团队实时复核。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "broadcast-announcers-and-radio-disc-jockeys.sources.faq.1",
@@ -33898,9 +34058,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "准备「播音稿」、发音表、Rundown、分秒口播表和「采访提纲」。用「话筒」、耳返、推子、气息与「停顿」守读稿时长。",
-        "电台主持按节目定位串场、处理听众连线及广告提示；播音先核人名、地点和数字后按导播指令。 音乐电台另需排歌、播歌并报曲名与表演者，按片库与播出时码留对照。",
-        "播客用 Audition 或 Premiere 录制、剪辑和转写；场内按「播前审查」安排，广告及演录使用权走各自审批与署名流程。"
+        {
+          "$join": [
+            {
+              "$item": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34272,7 +34462,17 @@
           }
         ]
       },
-      "work_context_block": "新闻播音看稿与制作核对，热线节目有实时压力，播客更在乎选题和后期，商业音频要查修改及使用范围。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34666,7 +34866,7 @@
       "text": "播音主持会被AI替换吗？直播口播与应急"
     }
   },
-  "source_content_sha256": "a95360533286d5a267a25502370a06b074b2d3dff05b853f1e79be58888fff53",
+  "source_content_sha256": "2edf4fc2f1ba00e82208d98b1773d77a4300b09cf6e635155f4db79063826d6b",
   "subject": {
     "canonical_slug": "broadcast-announcers-and-radio-disc-jockeys",
     "name": "广播播音员与电台唱片骑师",

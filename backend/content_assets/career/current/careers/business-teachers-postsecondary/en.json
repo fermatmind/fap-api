@@ -65,6 +65,33 @@
       "item:business-teachers-postsecondary.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:business-teachers-postsecondary.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:business-teachers-postsecondary.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9688,11 +9715,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Postsecondary business teachers teach areas such as accounting, finance, management and marketing. They design cases and assessments, and some also advise, conduct research or lead community projects. A case should reward a sound calculation and interpretation. A break-even result depends on contribution margin, fixed costs and documented assumptions about production and sales."
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "A community college can focus on teaching and transfer preparation. A business school may blend research, faculty service and executive programs. Adjuncts should verify guaranteed classes and course preparation expectations."
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Develop a syllabus, case method exercises and learning outcomes. Teach the assumptions behind break-even, working capital or other discipline concepts."
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use Excel, an LMS such as Canvas and a rubric to distinguish arithmetic from business interpretation. Check accessibility, deadlines and grading consistency."
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Coordinate projects, office hours and student advising. In some roles, faculty also publish, apply for research funding or participate in AACSB-related assurance of learning work."
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Practice problems and reconciled answer keys is one common deliverable."
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10710,7 +10846,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Practice problems and reconciled answer keys is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-teachers-postsecondary.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10725,7 +10871,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-teachers-postsecondary.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10740,7 +10896,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-teachers-postsecondary.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -11003,7 +11169,17 @@
           }
         ]
       },
-      "definition_block": "Postsecondary business teachers teach areas such as accounting, finance, management and marketing. They design cases and assessments, and some also advise, conduct research or lead community projects. A case should reward a sound calculation and interpretation. A break-even result depends on contribution margin, fixed costs and documented assumptions about production and sales.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "business-teachers-postsecondary.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "business-teachers-postsecondary.sources.faq.1",
@@ -11150,7 +11326,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "business-teachers-postsecondary.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11398,9 +11584,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Develop a syllabus, case method exercises and learning outcomes. Teach the assumptions behind break-even, working capital or other discipline concepts.",
-        "Use Excel, an LMS such as Canvas and a rubric to distinguish arithmetic from business interpretation. Check accessibility, deadlines and grading consistency.",
-        "Coordinate projects, office hours and student advising. In some roles, faculty also publish, apply for research funding or participate in AACSB-related assurance of learning work."
+        {
+          "$join": [
+            {
+              "$item": "business-teachers-postsecondary.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "business-teachers-postsecondary.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "business-teachers-postsecondary.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11459,7 +11675,17 @@
           }
         ]
       },
-      "work_context_block": "A community college can focus on teaching and transfer preparation. A business school may blend research, faculty service and executive programs. Adjuncts should verify guaranteed classes and course preparation expectations."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "business-teachers-postsecondary.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11685,7 +11911,7 @@
       "text": "What College Business Professors Teach and How They’re Paid"
     }
   },
-  "source_content_sha256": "ef1d7e1597bd77a180f1d3a09c579696156fdbd87714c1c558cb195b017ddc7d",
+  "source_content_sha256": "30f7999703aa964d725fb82651310dfda4782382e12df617ec6d78c17433bbdc",
   "subject": {
     "canonical_slug": "business-teachers-postsecondary",
     "name": "Postsecondary business teachers",

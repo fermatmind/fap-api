@@ -1735,6 +1735,27 @@
       },
       "item:database-architects.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
       }
     },
     "module_order": [
@@ -22828,6 +22849,90 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "数据库架构师用 ERD、分片键、索引和冷热分层处理存储与查询。设计完成后还要给迁移、权限、压测和回退验收。"
+            ]
+          },
+          "id": "database-architects.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "平台甲方交分片选型与运行验收，数据咨询交建模与治理规范。外部实施还要约定数据接触范围、试迁和回退。"
+            ]
+          },
+          "id": "database-architects.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "从 OLTP 的主键、唯一约束和事务出发，先看最大租户、查询条件、热点键与数据倾斜，再讨论分库分表或单库分区。"
+            ]
+          },
+          "id": "database-architects.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "数据仓库交星型模型、ETL、期限和「权限矩阵」。归档层可用对象存储，基于读回时延、数据分级和实际访问频率定政策。"
+            ]
+          },
+          "id": "database-architects.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "重点是热点、唯一约束和跨片对账。"
+            ]
+          },
+          "id": "database-architects.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "database-architects.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "database-architects.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32017,7 +32122,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "重点是热点、唯一约束和跨片对账。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "database-architects.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32032,7 +32147,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "database-architects.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32047,7 +32172,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "database-architects.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32719,7 +32854,17 @@
           }
         ]
       },
-      "definition_block": "数据库架构师用 ERD、分片键、索引和冷热分层处理存储与查询。设计完成后还要给迁移、权限、压测和回退验收。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "database-architects.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -33860,8 +34005,28 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "从 OLTP 的主键、唯一约束和事务出发，先看最大租户、查询条件、热点键与数据倾斜，再讨论分库分表或单库分区。",
-        "数据仓库交星型模型、ETL、期限和「权限矩阵」。归档层可用对象存储，基于读回时延、数据分级和实际访问频率定政策。"
+        {
+          "$join": [
+            {
+              "$item": "database-architects.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "database-architects.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33981,7 +34146,17 @@
           }
         ]
       },
-      "work_context_block": "平台甲方交分片选型与运行验收，数据咨询交建模与治理规范。外部实施还要约定数据接触范围、试迁和回退。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "database-architects.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34560,7 +34735,7 @@
       "text": "数据库架构师如何选分片键？建模、热点和定级"
     }
   },
-  "source_content_sha256": "f1a08109d1b6af570b9a37e4ad211c0ee0b152eecee811c0b550b8992b382ae7",
+  "source_content_sha256": "247edce4b95b35000e7a8e28a51c9fc2a33945777c59b511c781fb3210588478",
   "subject": {
     "canonical_slug": "database-architects",
     "name": "数据库架构师",

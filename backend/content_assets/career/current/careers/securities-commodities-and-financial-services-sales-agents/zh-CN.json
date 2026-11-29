@@ -1415,6 +1415,30 @@
       "item:securities-commodities-and-financial-services-sales-agents.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:securities-commodities-and-financial-services-sales-agents.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22508,6 +22532,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "证券经纪相关岗位开发及服务客户、解释交易规则与费用，依适当性和权限做记录。投资顾问及经纪服务需区分。"
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "券商获批经营经纪业务，可依法委托证券经纪人招揽和服务客户。开户、交易权限和指令处理按证券公司流程；投顾、期货、基金销售另核职责。"
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 CRM、开户材料、客户「风险测评」及「适当性台账」核对象和需求，产品销售走适用的审批程序。"
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按《证券经纪业务管理办法》看授权、交易佣金、风险揭示和「营销话术」，保存电话回访或批准渠道的留档。"
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "交营销合规审核单、费用对照表、「账户权限」状态和需复核的工单；不得在个人工具收客户委托。"
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交账户、费用及服务记录。"
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32053,7 +32173,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交账户、费用及服务记录。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32068,7 +32198,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32083,7 +32223,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32756,7 +32906,17 @@
           }
         ]
       },
-      "definition_block": "证券经纪相关岗位开发及服务客户、解释交易规则与费用，依适当性和权限做记录。投资顾问及经纪服务需区分。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "securities-commodities-and-financial-services-sales-agents.sources.faq.1",
@@ -33807,9 +33967,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 CRM、开户材料、客户「风险测评」及「适当性台账」核对象和需求，产品销售走适用的审批程序。",
-        "按《证券经纪业务管理办法》看授权、交易佣金、风险揭示和「营销话术」，保存电话回访或批准渠道的留档。",
-        "交营销合规审核单、费用对照表、「账户权限」状态和需复核的工单；不得在个人工具收客户委托。"
+        {
+          "$join": [
+            {
+              "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34181,7 +34371,17 @@
           }
         ]
       },
-      "work_context_block": "券商获批经营经纪业务，可依法委托证券经纪人招揽和服务客户。开户、交易权限和指令处理按证券公司流程；投顾、期货、基金销售另核职责。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34587,7 +34787,7 @@
       "text": "证券经纪值得转行吗？客户开发之外还有哪些责任"
     }
   },
-  "source_content_sha256": "b2d25fa8b5adf71bcaee9ef722ba5f8b745f69b48b4440c34d827854d59905aa",
+  "source_content_sha256": "bfa633c03deea0fd3b37156e80bebcbf08f61a637f7b4d001d09fd05f8eae8a9",
   "subject": {
     "canonical_slug": "securities-commodities-and-financial-services-sales-agents",
     "name": "证券、商品与金融服务销售代理",

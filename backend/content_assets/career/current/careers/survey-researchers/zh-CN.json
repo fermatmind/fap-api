@@ -1619,6 +1619,30 @@
       "item:survey-researchers.path.seven-day-trial.1": {
         "status": "mapped"
       },
+      "item:survey-researchers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:survey-researchers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:survey-researchers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:survey-researchers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:survey-researchers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:survey-researchers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:survey-researchers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:survey-researchers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:survey-researchers.profile.work-context-block.1": {
         "status": "pending_mapping"
       },
@@ -23105,6 +23129,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "调查研究员设计抽样、问题与访问流程，核回应质量和权重，交可复算结果并讲清样本代表谁。"
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "市场调查追用户和消费行为，政策研究关注抽样和项目规则，院校调查看方法验证及复现。执行团队负责访问和质控。"
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在抽样框规定总体和排除项，用「分层抽样」、认知访谈、「预调查」和「跳题逻辑」检验问题。"
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用问卷系统、CATI、「回访抽查」及「无应答分析」核渠道、重复和回收，记录访问批次。"
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 R、加权表、「代码簿」和「质量报告」复算，适用统计调查按统计法核制度和披露范围。"
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交抽样框、估计和权重。"
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -33771,7 +33891,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "主要交抽样框、估计和权重。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "survey-researchers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -33786,7 +33916,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "survey-researchers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -33801,7 +33941,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "survey-researchers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -34467,7 +34617,17 @@
           }
         ]
       },
-      "definition_block": "调查研究员设计抽样、问题与访问流程，核回应质量和权重，交可复算结果并讲清样本代表谁。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "survey-researchers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "survey-researchers.sources.faq.1",
@@ -35443,9 +35603,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "在抽样框规定总体和排除项，用「分层抽样」、认知访谈、「预调查」和「跳题逻辑」检验问题。",
-        "用问卷系统、CATI、「回访抽查」及「无应答分析」核渠道、重复和回收，记录访问批次。",
-        "用 R、加权表、「代码簿」和「质量报告」复算，适用统计调查按统计法核制度和披露范围。"
+        {
+          "$join": [
+            {
+              "$item": "survey-researchers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "survey-researchers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "survey-researchers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -35565,7 +35755,17 @@
           }
         ]
       },
-      "work_context_block": "市场调查追用户和消费行为，政策研究关注抽样和项目规则，院校调查看方法验证及复现。执行团队负责访问和质控。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "survey-researchers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -35994,7 +36194,7 @@
       "text": "调查研究员怎样防样本偏？从问卷到回收加权"
     }
   },
-  "source_content_sha256": "537ec6f92e155c6e500f5ff0c4167dd7b5fb756b92450f1a746ce3c8a4ab8481",
+  "source_content_sha256": "522f6d733fbc69710a366454ae768af98271bc265581a11eec543faadcdd42f3",
   "subject": {
     "canonical_slug": "survey-researchers",
     "name": "调查研究员",

@@ -38,6 +38,33 @@
       "item:camera-operators-television-video-and-film.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:camera-operators-television-video-and-film.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:camera-operators-television-video-and-film.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:camera-operators-television-video-and-film.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8681,11 +8708,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "影視攝影人員按分鏡選機位、鏡頭、曝光和運動，交可追到鏡次、時間碼、聲音與媒體備份的拍攝檔。"
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "跟拍要等訪問和場景，廣告要核產品拍法與權利，戲劇排程隨天氣和場地調動。"
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "攝影前確認 shot list、軸線、對焦、曝光與白平衡，有特例先和導演講。"
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "片場按機位和時間碼核鏡次、收音同步、場記與補鏡。"
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用校驗碼核錄影卡副本，交資料管理員和剪輯共用命名、格式及未齊事項。"
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "影視攝影人員按分鏡選機位、鏡頭、曝光和運動，交可追到鏡次、時間碼、聲音與媒體備份的拍攝檔。"
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "拍可公開的一組短鏡頭，交分鏡、場記、鏡頭參數、時間碼標記及雙份素材驗證，附交付給剪輯的索引。"
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "電影、電視攝影歸入勞動部廣播及視聽技術員合併組。跟組還要問工作日、夜戲、器材、交通以及公開使用權。"
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "camera-operators-television-video-and-film.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9645,7 +9781,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "影視攝影人員按分鏡選機位、鏡頭、曝光和運動，交可追到鏡次、時間碼、聲音與媒體備份的拍攝檔。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "camera-operators-television-video-and-film.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9660,7 +9806,17 @@
             }
           },
           {
-            "answer": "拍可公開的一組短鏡頭，交分鏡、場記、鏡頭參數、時間碼標記及雙份素材驗證，附交付給剪輯的索引。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "camera-operators-television-video-and-film.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9675,7 +9831,17 @@
             }
           },
           {
-            "answer": "電影、電視攝影歸入勞動部廣播及視聽技術員合併組。跟組還要問工作日、夜戲、器材、交通以及公開使用權。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "camera-operators-television-video-and-film.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10004,7 +10170,17 @@
           }
         ]
       },
-      "definition_block": "影視攝影人員按分鏡選機位、鏡頭、曝光和運動，交可追到鏡次、時間碼、聲音與媒體備份的拍攝檔。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "camera-operators-television-video-and-film.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "camera-operators-television-video-and-film.sources.faq.1",
@@ -10148,7 +10324,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "camera-operators-television-video-and-film.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10382,9 +10568,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "攝影前確認 shot list、軸線、對焦、曝光與白平衡，有特例先和導演講。",
-        "片場按機位和時間碼核鏡次、收音同步、場記與補鏡。",
-        "用校驗碼核錄影卡副本，交資料管理員和剪輯共用命名、格式及未齊事項。"
+        {
+          "$join": [
+            {
+              "$item": "camera-operators-television-video-and-film.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "camera-operators-television-video-and-film.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "camera-operators-television-video-and-film.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡觀察光線和動作，也能在疲勞後逐張卡確認焦點、聲音同步與備份。",
@@ -10418,7 +10634,17 @@
           }
         ]
       },
-      "work_context_block": "跟拍要等訪問和場景，廣告要核產品拍法與權利，戲劇排程隨天氣和場地調動。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "camera-operators-television-video-and-film.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10652,7 +10878,7 @@
       "text": "當攝影師只要會運鏡嗎？跟組、交帶和臺灣薪資"
     }
   },
-  "source_content_sha256": "e6e6114f7a0c003192c7288449f12da2cbc93ec0711b692d5d2682ed7cfe24ad",
+  "source_content_sha256": "82ab40aa3a6a534c39b15e7b1cb6073ad9baaf4d8f1d96c51f085127c87f6a8a",
   "subject": {
     "canonical_slug": "camera-operators-television-video-and-film",
     "name": "影視攝影與運鏡技術員",

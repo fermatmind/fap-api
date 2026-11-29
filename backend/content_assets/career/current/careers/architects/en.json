@@ -53,6 +53,36 @@
       "item:architects.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:architects.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-responsibility-4": {
+        "status": "pending_mapping"
+      },
+      "item:architects.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:architects.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9730,11 +9760,132 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Building architects turn program needs into coordinated building designs. They develop drawings and specifications, resolve consultant conflicts and handle project decisions within their authorized design responsibilities. A building architect has to keep the design, adopted regulations and construction instructions consistent. An ADA clear width is a measured opening, not a nominal door size. A responsible reviewer checks applicable requirements and the approved detail before issuing a project set."
+            ]
+          },
+          "id": "architects.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Large firms may separate design, technical documentation and construction administration. Small practices often combine these. Employer and project type affect how early someone owns client decisions."
+            ]
+          },
+          "id": "architects.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use Revit or AutoCAD for BIM and documented plans. Coordinate MEP, structural and architectural models, then record a design issue in an approved tracker."
+            ]
+          },
+          "id": "architects.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Review adopted IBC provisions, local amendments and ADA scope with the appropriate professional. Translate decisions into specifications and construction documents."
+            ]
+          },
+          "id": "architects.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Answer RFIs and review submittals under the contract. Track revision clouds, site observations and which licensed professional can sign the design."
+            ]
+          },
+          "id": "architects.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "A team may draft and coordinate documents under supervision. The responsible licensed architect signs or seals required plans and specifications for the jurisdiction and is accountable for those documents."
+            ]
+          },
+          "id": "architects.profile.wave2-responsibility-4",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Concept, program and client alternatives is one common deliverable."
+            ]
+          },
+          "id": "architects.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "architects.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "architects.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and editorial notes"
+            ]
+          },
+          "id": "architects.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10670,7 +10821,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Concept, program and client alternatives is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "architects.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10685,7 +10846,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "architects.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10700,7 +10871,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "architects.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10963,7 +11144,17 @@
           }
         ]
       },
-      "definition_block": "Building architects turn program needs into coordinated building designs. They develop drawings and specifications, resolve consultant conflicts and handle project decisions within their authorized design responsibilities. A building architect has to keep the design, adopted regulations and construction instructions consistent. An ADA clear width is a measured opening, not a nominal door size. A responsible reviewer checks applicable requirements and the approved detail before issuing a project set.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "architects.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "architects.sources.faq.1",
@@ -11126,7 +11317,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and editorial notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "architects.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11374,10 +11575,50 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use Revit or AutoCAD for BIM and documented plans. Coordinate MEP, structural and architectural models, then record a design issue in an approved tracker.",
-        "Review adopted IBC provisions, local amendments and ADA scope with the appropriate professional. Translate decisions into specifications and construction documents.",
-        "Answer RFIs and review submittals under the contract. Track revision clouds, site observations and which licensed professional can sign the design.",
-        "A team may draft and coordinate documents under supervision. The responsible licensed architect signs or seals required plans and specifications for the jurisdiction and is accountable for those documents."
+        {
+          "$join": [
+            {
+              "$item": "architects.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "architects.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "architects.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "architects.profile.wave2-responsibility-4",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11436,7 +11677,17 @@
           }
         ]
       },
-      "work_context_block": "Large firms may separate design, technical documentation and construction administration. Small practices often combine these. Employer and project type affect how early someone owns client decisions."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "architects.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11610,7 +11861,7 @@
       "text": "Architecture Careers: What an Architect Actually Signs"
     }
   },
-  "source_content_sha256": "e610c78154f4fe948e048bc8b2fb35ad899a9d1c23bfd17771b4bd293763259d",
+  "source_content_sha256": "25fcd61083962c3496785a46ca8546b189d8572c432f39103f8db97c0e2ddb59",
   "subject": {
     "canonical_slug": "architects",
     "name": "Building Architects",

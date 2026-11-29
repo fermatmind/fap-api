@@ -38,6 +38,33 @@
       "item:chief-executives.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:chief-executives.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:chief-executives.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8681,11 +8708,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "執行長統籌事業方向、資源與風險，在董事會、章程或授權範圍內推進決策，留下對內對外的一致證據。"
+            ]
+          },
+          "id": "chief-executives.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "代表公司不等於擁有每種批准權。是否須董事會、股東會或另行公告，依章程、法律與適用市場規則。"
+            ]
+          },
+          "id": "chief-executives.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核 P&L、營業現金流和需求情境，將資本支出方案寫入董事會議案。"
+            ]
+          },
+          "id": "chief-executives.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "維護權限矩陣、經營會議、接班計畫與風險登錄表，給預算負責人處理條件。"
+            ]
+          },
+          "id": "chief-executives.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "協調財務、法遵及發言人，對公開資訊觀測站、重大訊息、董事會紀錄做版本和核準確認。"
+            ]
+          },
+          "id": "chief-executives.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "執行長統籌事業方向、資源與風險，在董事會、章程或授權範圍內推進決策，留下對內對外的一致證據。"
+            ]
+          },
+          "id": "chief-executives.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "從帶事業群或損益單位練決策紀錄。準備一頁董事會資料，列現金、替代方案、授權與追蹤點。"
+            ]
+          },
+          "id": "chief-executives.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "合併總經理及總執行長職類只看受僱者。現金、績效、股權歸屬、退出條件要分開比。"
+            ]
+          },
+          "id": "chief-executives.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "chief-executives.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9649,7 +9785,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "執行長統籌事業方向、資源與風險，在董事會、章程或授權範圍內推進決策，留下對內對外的一致證據。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "chief-executives.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9664,7 +9810,17 @@
             }
           },
           {
-            "answer": "從帶事業群或損益單位練決策紀錄。準備一頁董事會資料，列現金、替代方案、授權與追蹤點。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "chief-executives.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9679,7 +9835,17 @@
             }
           },
           {
-            "answer": "合併總經理及總執行長職類只看受僱者。現金、績效、股權歸屬、退出條件要分開比。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "chief-executives.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10005,7 +10171,17 @@
           }
         ]
       },
-      "definition_block": "執行長統籌事業方向、資源與風險，在董事會、章程或授權範圍內推進決策，留下對內對外的一致證據。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "chief-executives.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "chief-executives.sources.faq.1",
@@ -10149,7 +10325,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "chief-executives.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10383,9 +10569,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "核 P&L、營業現金流和需求情境，將資本支出方案寫入董事會議案。",
-        "維護權限矩陣、經營會議、接班計畫與風險登錄表，給預算負責人處理條件。",
-        "協調財務、法遵及發言人，對公開資訊觀測站、重大訊息、董事會紀錄做版本和核準確認。"
+        {
+          "$join": [
+            {
+              "$item": "chief-executives.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "chief-executives.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "chief-executives.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "樂於在證據不完整時承擔取捨，能清楚說出何者應上會與何者可授權。",
@@ -10419,7 +10635,17 @@
           }
         ]
       },
-      "work_context_block": "代表公司不等於擁有每種批准權。是否須董事會、股東會或另行公告，依章程、法律與適用市場規則。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "chief-executives.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10653,7 +10879,7 @@
       "text": "執行長要為誰拍板？董事會權責與臺灣薪酬"
     }
   },
-  "source_content_sha256": "71307419f18a35b4d0acc02c830bd8852599eb206ba2b4563dbf48317177a9be",
+  "source_content_sha256": "21efbd1036b7dca688e1d225afd3cfa72c12b1a8963d5392eeaa584dacc84f49",
   "subject": {
     "canonical_slug": "chief-executives",
     "name": "執行長與總經理",

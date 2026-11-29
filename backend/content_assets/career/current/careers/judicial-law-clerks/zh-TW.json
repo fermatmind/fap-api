@@ -38,6 +38,33 @@
       "item:judicial-law-clerks.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:judicial-law-clerks.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:judicial-law-clerks.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:judicial-law-clerks.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:judicial-law-clerks.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:judicial-law-clerks.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:judicial-law-clerks.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:judicial-law-clerks.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:judicial-law-clerks.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:judicial-law-clerks.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:judicial-law-clerks.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -7019,11 +7046,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "法院法官助理依指示整理卷證、分析爭點及檢索法源，交可回捲的時序或研究初稿供法官核。"
+            ]
+          },
+          "id": "judicial-law-clerks.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "研究備忘服務法院內部，不是裁判。案件事實以能回到原件的記載為準。"
+            ]
+          },
+          "id": "judicial-law-clerks.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按案號、卷頁和關鍵事件建卷證索引、時序與爭點表。"
+            ]
+          },
+          "id": "judicial-law-clerks.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "查司法院裁判及法規資料庫，列具體法律問題、案號、見解與適用條件。"
+            ]
+          },
+          "id": "judicial-law-clerks.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "做研究備忘、證物對照與草稿版本控管，異動交法官覆核。"
+            ]
+          },
+          "id": "judicial-law-clerks.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "法院法官助理依指示整理卷證、分析爭點及檢索法源，交可回捲的時序或研究初稿供法官核。"
+            ]
+          },
+          "id": "judicial-law-clerks.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "讀新北地院115年甄選簡章，依公告準備資格及甄試，再拿公開格式練卷頁、爭點與研究摘要。"
+            ]
+          },
+          "id": "judicial-law-clerks.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "民間法務薪資只作旁證。法官助理以個別法院聘用公告的薪點、聘期、續聘與給付為準。"
+            ]
+          },
+          "id": "judicial-law-clerks.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "judicial-law-clerks.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -7998,7 +8134,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "法院法官助理依指示整理卷證、分析爭點及檢索法源，交可回捲的時序或研究初稿供法官核。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "judicial-law-clerks.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -8013,7 +8159,17 @@
             }
           },
           {
-            "answer": "讀新北地院115年甄選簡章，依公告準備資格及甄試，再拿公開格式練卷頁、爭點與研究摘要。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "judicial-law-clerks.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -8028,7 +8184,17 @@
             }
           },
           {
-            "answer": "民間法務薪資只作旁證。法官助理以個別法院聘用公告的薪點、聘期、續聘與給付為準。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "judicial-law-clerks.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -8354,7 +8520,17 @@
           }
         ]
       },
-      "definition_block": "法院法官助理依指示整理卷證、分析爭點及檢索法源，交可回捲的時序或研究初稿供法官核。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "judicial-law-clerks.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "judicial-law-clerks.sources.faq.1",
@@ -8498,7 +8674,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "judicial-law-clerks.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -8732,9 +8918,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "按案號、卷頁和關鍵事件建卷證索引、時序與爭點表。",
-        "查司法院裁判及法規資料庫，列具體法律問題、案號、見解與適用條件。",
-        "做研究備忘、證物對照與草稿版本控管，異動交法官覆核。"
+        {
+          "$join": [
+            {
+              "$item": "judicial-law-clerks.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "judicial-law-clerks.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "judicial-law-clerks.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "能長時間讀卷、辨別事實與推論，願意依指示修改並守保密。",
@@ -8768,7 +8984,17 @@
           }
         ]
       },
-      "work_context_block": "研究備忘服務法院內部，不是裁判。案件事實以能回到原件的記載為準。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "judicial-law-clerks.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -9002,7 +9228,7 @@
       "text": "法官助理能寫判決嗎？臺灣甄選、工作與待遇"
     }
   },
-  "source_content_sha256": "83bf17f222162854835e1b833e3d474ab536a2861ac9d5d540828a0aa4d755fe",
+  "source_content_sha256": "c100d2732b0110e4d1ba805542696e50d36b96ee14ecb50402d903bcd11eada8",
   "subject": {
     "canonical_slug": "judicial-law-clerks",
     "name": "法院法官助理",

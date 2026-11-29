@@ -38,6 +38,33 @@
       "item:human-factors-engineers-and-ergonomists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:human-factors-engineers-and-ergonomists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:human-factors-engineers-and-ergonomists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:human-factors-engineers-and-ergonomists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:human-factors-engineers-and-ergonomists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:human-factors-engineers-and-ergonomists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:human-factors-engineers-and-ergonomists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:human-factors-engineers-and-ergonomists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:human-factors-engineers-and-ergonomists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:human-factors-engineers-and-ergonomists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:human-factors-engineers-and-ergonomists.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -9259,11 +9286,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "人因工程把人、工具、任務和環境放在同一張觀察表，提出改善，再用動作頻次、姿勢或使用錯誤核實結果。"
+            ]
+          },
+          "id": "human-factors-engineers-and-ergonomists.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "機臺或班別改變時，要分辨人因改善與產品組合改變造成的差異。"
+            ]
+          },
+          "id": "human-factors-engineers-and-ergonomists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在裝配桌做工作抽樣，記伸距、肩部姿勢和施力頻率，再排改善順序。"
+            ]
+          },
+          "id": "human-factors-engineers-and-ergonomists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用訪談、動線和例外事件追產品可用性，記住不同使用者的先備能力，附操作腳本。"
+            ]
+          },
+          "id": "human-factors-engineers-and-ergonomists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "和職安、製造或產品小組試改高度、夾治具及程序，再依等量觀察回測。"
+            ]
+          },
+          "id": "human-factors-engineers-and-ergonomists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "人因工程把人、工具、任務和環境放在同一張觀察表，提出改善，再用動作頻次、姿勢或使用錯誤核實結果。"
+            ]
+          },
+          "id": "human-factors-engineers-and-ergonomists.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "作品集附工位草圖、觀察時間、RULA 或 REBA 選擇理由，以及改善前後同一口徑的抽樣計畫。"
+            ]
+          },
+          "id": "human-factors-engineers-and-ergonomists.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部表3和表5的職安相鄰類別可作受僱對照。定級另看能否設計量測、協調試行與證成改善。"
+            ]
+          },
+          "id": "human-factors-engineers-and-ergonomists.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "human-factors-engineers-and-ergonomists.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10213,7 +10349,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "人因工程把人、工具、任務和環境放在同一張觀察表，提出改善，再用動作頻次、姿勢或使用錯誤核實結果。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "human-factors-engineers-and-ergonomists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10228,7 +10374,17 @@
             }
           },
           {
-            "answer": "作品集附工位草圖、觀察時間、RULA 或 REBA 選擇理由，以及改善前後同一口徑的抽樣計畫。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "human-factors-engineers-and-ergonomists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10243,7 +10399,17 @@
             }
           },
           {
-            "answer": "勞動部表3和表5的職安相鄰類別可作受僱對照。定級另看能否設計量測、協調試行與證成改善。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "human-factors-engineers-and-ergonomists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10572,7 +10738,17 @@
           }
         ]
       },
-      "definition_block": "人因工程把人、工具、任務和環境放在同一張觀察表，提出改善，再用動作頻次、姿勢或使用錯誤核實結果。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "human-factors-engineers-and-ergonomists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "human-factors-engineers-and-ergonomists.sources.faq.1",
@@ -10716,7 +10892,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "human-factors-engineers-and-ergonomists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10950,9 +11136,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "在裝配桌做工作抽樣，記伸距、肩部姿勢和施力頻率，再排改善順序。",
-        "用訪談、動線和例外事件追產品可用性，記住不同使用者的先備能力，附操作腳本。",
-        "和職安、製造或產品小組試改高度、夾治具及程序，再依等量觀察回測。"
+        {
+          "$join": [
+            {
+              "$item": "human-factors-engineers-and-ergonomists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "human-factors-engineers-and-ergonomists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "human-factors-engineers-and-ergonomists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡看人在真實情境如何完成任務，願核員工口述、量測與改善後資料。",
@@ -10986,7 +11202,17 @@
           }
         ]
       },
-      "work_context_block": "機臺或班別改變時，要分辨人因改善與產品組合改變造成的差異。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "human-factors-engineers-and-ergonomists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11221,7 +11447,7 @@
       "text": "人因工程師做什麼？從工作站觀察到改善驗收"
     }
   },
-  "source_content_sha256": "b3344f7e5fe6d113ad97687169a75153fd436c3367cc741bccee27ac3ae90e13",
+  "source_content_sha256": "f739d8dd76a89cf109556d2ff2086a4c20f59d666cffbf4c5c14591ef550f1ee",
   "subject": {
     "canonical_slug": "human-factors-engineers-and-ergonomists",
     "name": "人因工程師",

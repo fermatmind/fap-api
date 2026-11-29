@@ -53,6 +53,33 @@
       "item:fine-artists-including-painters-sculptors-and-illustrators.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:fine-artists-including-painters-sculptors-and-illustrators.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9730,11 +9757,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Fine artists create original visual work in painting, sculpture, illustration and other media. They choose materials and methods, keep records of creation and prepare work for sale, display or licensed reproduction. A fine artist’s work can include a commission, a physical piece or a licensed reproduction. The artist documents creation and the right to use sourced material. A delivered original and permissions for an edition or merchandise can have very different terms."
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "An independent artist combines creation with prospecting and exhibition. A commissioned illustrator balances briefs and revisions. A gallery relationship adds transport, consignment and sales obligations."
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Create a sketch, make a study in a sketchbook, Procreate or Photoshop, then preserve the selected composition with material and edition notes."
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "For physical work, choose the substrate, pigments or casting technique and complete a condition record and a gallery checklist for handling or installation."
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Before release, check rights, record the approved version and then confirm delivery against the signed commission agreement or gallery consignment. Check that the usage license covers reproduction and the intended edition."
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Sketches, studies and condition records is one common deliverable."
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and editorial notes"
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10672,7 +10808,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Sketches, studies and condition records is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10687,7 +10833,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10702,7 +10858,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10965,7 +11131,17 @@
           }
         ]
       },
-      "definition_block": "Fine artists create original visual work in painting, sculpture, illustration and other media. They choose materials and methods, keep records of creation and prepare work for sale, display or licensed reproduction. A fine artist’s work can include a commission, a physical piece or a licensed reproduction. The artist documents creation and the right to use sourced material. A delivered original and permissions for an edition or merchandise can have very different terms.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "fine-artists-including-painters-sculptors-and-illustrators.sources.faq.1",
@@ -11160,7 +11336,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and editorial notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11408,9 +11594,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Create a sketch, make a study in a sketchbook, Procreate or Photoshop, then preserve the selected composition with material and edition notes.",
-        "For physical work, choose the substrate, pigments or casting technique and complete a condition record and a gallery checklist for handling or installation.",
-        "Before release, check rights, record the approved version and then confirm delivery against the signed commission agreement or gallery consignment. Check that the usage license covers reproduction and the intended edition."
+        {
+          "$join": [
+            {
+              "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11469,7 +11685,17 @@
           }
         ]
       },
-      "work_context_block": "An independent artist combines creation with prospecting and exhibition. A commissioned illustrator balances briefs and revisions. A gallery relationship adds transport, consignment and sales obligations."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11643,7 +11869,7 @@
       "text": "Fine Art Careers: Commissions, Rights and AI References"
     }
   },
-  "source_content_sha256": "91e5e6149f7febbd7359c4e15622714ef5dec076916c39fe6d62a53360ee596b",
+  "source_content_sha256": "e7cb563ade2263efec5c758e5b87a99dc5faee20594e4c66f5981d15d339551e",
   "subject": {
     "canonical_slug": "fine-artists-including-painters-sculptors-and-illustrators",
     "name": "Fine Artists, Including Painters, Sculptors, and Illustrators",

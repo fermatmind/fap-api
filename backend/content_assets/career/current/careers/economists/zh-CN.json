@@ -194,6 +194,30 @@
       "item:economists.profile.responsibilities-block.3": {
         "status": "pending_mapping"
       },
+      "item:economists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:economists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:economists.profile.work-context-block.1": {
         "status": "pending_mapping"
       },
@@ -7479,6 +7503,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "经济研究员用统计序列和研究设计回答价格、需求或政策问题，交付可重算的简报、图表底稿及假设说明。"
+            ]
+          },
+          "id": "economists.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "高校、研究机构、券商和实业会使用不同数据。研究对象跨行业，用工条件要按实际团队和报酬制度核对。"
+            ]
+          },
+          "id": "economists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "从国家数据查 GDP、CPI、PPI 等原表，留频率、基期、值单位和初步或最终核算版本。"
+            ]
+          },
+          "id": "economists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Stata、R 或 Python 复算环比和同比；季节调整、「回归分析」和「反事实」假设分别登记，可用替代口径做稳健性检验。"
+            ]
+          },
+          "id": "economists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "给团队交「数据字典」、可运行脚本、序列图和「修订日志」；企业销售代理变量和政策因果证据各自陈述。"
+            ]
+          },
+          "id": "economists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交价格、增长与周期简报。"
+            ]
+          },
+          "id": "economists.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "economists.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "economists.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -9833,7 +9953,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交价格、增长与周期简报。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "economists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -9848,7 +9978,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "economists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -9863,7 +10003,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "economists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -10358,7 +10508,17 @@
           }
         ]
       },
-      "definition_block": "经济研究员用统计序列和研究设计回答价格、需求或政策问题，交付可重算的简报、图表底稿及假设说明。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "economists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "economists.sources.faq.1",
@@ -10865,9 +11025,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "从国家数据查 GDP、CPI、PPI 等原表，留频率、基期、值单位和初步或最终核算版本。",
-        "用 Stata、R 或 Python 复算环比和同比；季节调整、「回归分析」和「反事实」假设分别登记，可用替代口径做稳健性检验。",
-        "给团队交「数据字典」、可运行脚本、序列图和「修订日志」；企业销售代理变量和政策因果证据各自陈述。"
+        {
+          "$join": [
+            {
+              "$item": "economists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "economists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "economists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "兴趣只提示探索方向；实际适配以可复核的分析作品与跟岗观察核验。",
@@ -10976,7 +11166,17 @@
           }
         ]
       },
-      "work_context_block": "高校、研究机构、券商和实业会使用不同数据。研究对象跨行业，用工条件要按实际团队和报酬制度核对。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "economists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "locale": "zh-CN",
@@ -11188,7 +11388,7 @@
       "text": "经济研究员日常：怎样验出增长数字背后的故事"
     }
   },
-  "source_content_sha256": "bee6300599997c68fbcd086ca01e1223c7f6bd815854524b628052e3d6273eac",
+  "source_content_sha256": "525ff8511fc72c0cd608b734928e94f617c44ad975d19e447cd10d8ebbf47735",
   "subject": {
     "canonical_slug": "economists",
     "name": "经济学家",

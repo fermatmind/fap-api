@@ -1577,6 +1577,27 @@
       "item:computer-network-architects.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:computer-network-architects.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-architects.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-architects.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-architects.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-architects.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-architects.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-architects.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:computer-network-architects.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -23114,6 +23135,90 @@
           "id": "computer-network-architects.profile.work-context-block.1",
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "网络架构师交拓扑、路由策略、容量及故障切换验收。BGP 处理自治系统之间的可达性，OSPF 常用于内部路由，云侧还要画 VPC。"
+            ]
+          },
+          "id": "computer-network-architects.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "甲方负责多园区和云网稳定性，集成商常按项目连接与验收；专业服务还会交运营商和设备切换窗口。区分设计批准与配置执行权限。"
+            ]
+          },
+          "id": "computer-network-architects.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "骨干网验 BGP、OSPF、冗余链路、「路由收敛」和故障域，通过 ACL、VRF 或分区定义业务边界。"
+            ]
+          },
+          "id": "computer-network-architects.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "云网融合画 VPC、VPN 或专线及路由表，VPC Flow Logs 用于看流量元数据；零信任验证访问主体，位置和网段不能单独等于授权。"
+            ]
+          },
+          "id": "computer-network-architects.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "依赖物理故障域和回切。"
+            ]
+          },
+          "id": "computer-network-architects.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "computer-network-architects.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "computer-network-architects.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31688,7 +31793,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "依赖物理故障域和回切。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-network-architects.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31703,7 +31818,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-network-architects.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31718,7 +31843,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-network-architects.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32501,7 +32636,17 @@
           }
         ]
       },
-      "definition_block": "网络架构师交拓扑、路由策略、容量及故障切换验收。BGP 处理自治系统之间的可达性，OSPF 常用于内部路由，云侧还要画 VPC。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "computer-network-architects.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "computer-network-architects.sources.faq.1",
@@ -33552,8 +33697,28 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "骨干网验 BGP、OSPF、冗余链路、「路由收敛」和故障域，通过 ACL、VRF 或分区定义业务边界。",
-        "云网融合画 VPC、VPN 或专线及路由表，VPC Flow Logs 用于看流量元数据；零信任验证访问主体，位置和网段不能单独等于授权。"
+        {
+          "$join": [
+            {
+              "$item": "computer-network-architects.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-network-architects.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33925,7 +34090,17 @@
           }
         ]
       },
-      "work_context_block": "甲方负责多园区和云网稳定性，集成商常按项目连接与验收；专业服务还会交运营商和设备切换窗口。区分设计批准与配置执行权限。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "computer-network-architects.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34337,7 +34512,7 @@
       "text": "网络架构师靠什么拿高阶岗位？云网冗余和容量"
     }
   },
-  "source_content_sha256": "6e9f7a48776b5e29d9eb639291370ffbc55ac3a68c776670ec2952779405cdff",
+  "source_content_sha256": "267ac9f0ab18627b220a1ff4eda29c08a99a00cfc333bf0b685d3ba47f6845a9",
   "subject": {
     "canonical_slug": "computer-network-architects",
     "name": "计算机网络架构师",

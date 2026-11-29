@@ -43,6 +43,33 @@
       },
       "item:data-scientists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
       }
     },
     "module_order": [
@@ -9035,11 +9062,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "資料科學家用 SQL、Python 和統計工具回答產品或研究問題。預測工作檢查樣本外誤差，A/B 實驗則要檢查分組、影響和結果的歸因。"
+            ]
+          },
+          "id": "data-scientists.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "零售產品常看轉換及留存，金融團隊重視批准及模型治理，研究團隊要把資料版本和分析紀錄保存供再驗證。"
+            ]
+          },
+          "id": "data-scientists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 SQL 查資料和時間窗，以 Python、pandas 整理缺漏與特徵，避免使用決策時尚未可見的欄位。"
+            ]
+          },
+          "id": "data-scientists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 scikit-learn 或 PyTorch 做模型，以 train/test split 和版本紀錄保存可重跑的結果。上線後查模型漂移與錯誤類型。"
+            ]
+          },
+          "id": "data-scientists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "策劃 A/B 實驗，與產品同事定義主要指標、分組單位、資料看板及邊界。解釋預測結果和效果估計各用了什麼證據。"
+            ]
+          },
+          "id": "data-scientists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "資料科學家用 SQL、Python 和統計工具回答產品或研究問題。預測工作檢查樣本外誤差，A/B 實驗則要檢查分組、影響和結果的歸因。"
+            ]
+          },
+          "id": "data-scientists.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "作品至少交一份用 Python、SQL 重跑的分析，標明資料時間窗、主要指標及停止條件。用另一批資料檢查模型能否泛化。"
+            ]
+          },
+          "id": "data-scientists.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "統計及精算是部分工作相鄰的公表口徑。比較企業聘用時，把固定年薪和條件性獎金分開，確認有沒有負責正式模型成效。"
+            ]
+          },
+          "id": "data-scientists.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "data-scientists.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10000,7 +10136,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "資料科學家用 SQL、Python 和統計工具回答產品或研究問題。預測工作檢查樣本外誤差，A/B 實驗則要檢查分組、影響和結果的歸因。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "data-scientists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10015,7 +10161,17 @@
             }
           },
           {
-            "answer": "作品至少交一份用 Python、SQL 重跑的分析，標明資料時間窗、主要指標及停止條件。用另一批資料檢查模型能否泛化。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "data-scientists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10030,7 +10186,17 @@
             }
           },
           {
-            "answer": "統計及精算是部分工作相鄰的公表口徑。比較企業聘用時，把固定年薪和條件性獎金分開，確認有沒有負責正式模型成效。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "data-scientists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10359,7 +10525,17 @@
           }
         ]
       },
-      "definition_block": "資料科學家用 SQL、Python 和統計工具回答產品或研究問題。預測工作檢查樣本外誤差，A/B 實驗則要檢查分組、影響和結果的歸因。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "data-scientists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -10487,7 +10663,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "data-scientists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10721,9 +10907,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 SQL 查資料和時間窗，以 Python、pandas 整理缺漏與特徵，避免使用決策時尚未可見的欄位。",
-        "用 scikit-learn 或 PyTorch 做模型，以 train/test split 和版本紀錄保存可重跑的結果。上線後查模型漂移與錯誤類型。",
-        "策劃 A/B 實驗，與產品同事定義主要指標、分組單位、資料看板及邊界。解釋預測結果和效果估計各用了什麼證據。"
+        {
+          "$join": [
+            {
+              "$item": "data-scientists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "data-scientists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "data-scientists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你願意花時間追資料在哪裡產生、為何缺件，並能向非技術同事說清楚不同證據回答什麼。",
@@ -10757,7 +10973,17 @@
           }
         ]
       },
-      "work_context_block": "零售產品常看轉換及留存，金融團隊重視批准及模型治理，研究團隊要把資料版本和分析紀錄保存供再驗證。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "data-scientists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11004,7 +11230,7 @@
       "text": "資料科學家每天在做什麼？模型、實驗與薪資"
     }
   },
-  "source_content_sha256": "1ac5058d9ee2f74d40660f2395203082af104b3acec1cbfeb5cd1b8d18a3505c",
+  "source_content_sha256": "efcc72d2a4327a86d158848653cdc5a0d7202e323218d53b16e881ce064f9869",
   "subject": {
     "canonical_slug": "data-scientists",
     "name": "資料科學家",

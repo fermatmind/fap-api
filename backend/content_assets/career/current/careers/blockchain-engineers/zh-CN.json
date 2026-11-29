@@ -1577,6 +1577,27 @@
       "item:blockchain-engineers.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:blockchain-engineers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:blockchain-engineers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:blockchain-engineers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:blockchain-engineers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:blockchain-engineers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:blockchain-engineers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:blockchain-engineers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:blockchain-engineers.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22977,6 +22998,90 @@
           "id": "blockchain-engineers.profile.work-context-block.1",
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "企业联盟链工程师用节点、背书策略和合约测试交付多方记账流程。Fabric 的链上记录、链下数据与审计各有权限。"
+            ]
+          },
+          "id": "blockchain-engineers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "甲方联盟链多接质检、供应链和凭证流程，实施商负责节点部署与交接，安全侧审合约权限。中国大陆产业应用须同虚拟货币相关业务分开审。"
+            ]
+          },
+          "id": "blockchain-engineers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "先确定组织、证书、读写角色和共识需求，Fabric 用 MSP、Peer、排序服务和通道管理成员及交易顺序。背书 Peer 执行链码并签名；排序后由提交节点核背书签名及读集。"
+            ]
+          },
+          "id": "blockchain-engineers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "合约审计查访问控制、幂等和升级流程；集合或链下存储按数据分类管理，私有数据不等于匿名。Go、Java SDK 可配合接口校验和监控。"
+            ]
+          },
+          "id": "blockchain-engineers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要承担网络和身份治理。"
+            ]
+          },
+          "id": "blockchain-engineers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "blockchain-engineers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "blockchain-engineers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32651,7 +32756,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要承担网络和身份治理。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "blockchain-engineers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32666,7 +32781,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "blockchain-engineers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32681,7 +32806,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "blockchain-engineers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33464,7 +33599,17 @@
           }
         ]
       },
-      "definition_block": "企业联盟链工程师用节点、背书策略和合约测试交付多方记账流程。Fabric 的链上记录、链下数据与审计各有权限。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "blockchain-engineers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "blockchain-engineers.sources.faq.1",
@@ -34515,8 +34660,28 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "先确定组织、证书、读写角色和共识需求，Fabric 用 MSP、Peer、排序服务和通道管理成员及交易顺序。背书 Peer 执行链码并签名；排序后由提交节点核背书签名及读集。",
-        "合约审计查访问控制、幂等和升级流程；集合或链下存储按数据分类管理，私有数据不等于匿名。Go、Java SDK 可配合接口校验和监控。"
+        {
+          "$join": [
+            {
+              "$item": "blockchain-engineers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "blockchain-engineers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34888,7 +35053,17 @@
           }
         ]
       },
-      "work_context_block": "甲方联盟链多接质检、供应链和凭证流程，实施商负责节点部署与交接，安全侧审合约权限。中国大陆产业应用须同虚拟货币相关业务分开审。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "blockchain-engineers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -35294,7 +35469,7 @@
       "text": "区块链工程师现在做什么？联盟链、交付与合规"
     }
   },
-  "source_content_sha256": "a0ac11e61e0ed20a63ea553a5a57cead5c19e4ab3049e6445af992f78b5be21b",
+  "source_content_sha256": "207bdc397d7030666466b02006b91c7215360a57d311ac02cb4437ec44b8351c",
   "subject": {
     "canonical_slug": "blockchain-engineers",
     "name": "区块链工程师",

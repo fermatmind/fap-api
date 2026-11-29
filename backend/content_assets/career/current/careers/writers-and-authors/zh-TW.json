@@ -38,6 +38,33 @@
       "item:writers-and-authors.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:writers-and-authors.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:writers-and-authors.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:writers-and-authors.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:writers-and-authors.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:writers-and-authors.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:writers-and-authors.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:writers-and-authors.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:writers-and-authors.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:writers-and-authors.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:writers-and-authors.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -9250,11 +9277,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "作家和內容創作者選題、採集材料、寫作與修訂。自媒體另須經營分發、贊助揭露及讀者留存。"
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "受僱看編輯週期及通路，投稿要等採用和校稿，獨立作者須自行排採證、撰文、接案和售後。"
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在方格子或電子報寫專欄，用訪談筆記與實測日誌補證，校對表留引文及署名。"
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "把刊稿改成 Facebook、Instagram 或 YouTube 貼文和腳本，保留引用連結和版本。"
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用完讀率、訂閱轉換與 UTM 比對分發效果；稿酬、版稅、訂閱和廣告揭露分開處理。"
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "作家和內容創作者選題、採集材料、寫作與修訂。自媒體另須經營分發、贊助揭露及讀者留存。"
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "帶一篇可查原件的作品，附選題和採證過程。面談時用改稿前後的句子說明如何縮小主張。"
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部合列編輯、作家及撰稿人。稿費與版稅另算；實收扣成本後，再把調查、編修及分發計入工作時間。"
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10208,7 +10344,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "作家和內容創作者選題、採集材料、寫作與修訂。自媒體另須經營分發、贊助揭露及讀者留存。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "writers-and-authors.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10223,7 +10369,17 @@
             }
           },
           {
-            "answer": "帶一篇可查原件的作品，附選題和採證過程。面談時用改稿前後的句子說明如何縮小主張。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "writers-and-authors.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10238,7 +10394,17 @@
             }
           },
           {
-            "answer": "勞動部合列編輯、作家及撰稿人。稿費與版稅另算；實收扣成本後，再把調查、編修及分發計入工作時間。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "writers-and-authors.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10567,7 +10733,17 @@
           }
         ]
       },
-      "definition_block": "作家和內容創作者選題、採集材料、寫作與修訂。自媒體另須經營分發、贊助揭露及讀者留存。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "writers-and-authors.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "writers-and-authors.sources.faq.1",
@@ -10711,7 +10887,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "writers-and-authors.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10945,9 +11131,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "在方格子或電子報寫專欄，用訪談筆記與實測日誌補證，校對表留引文及署名。",
-        "把刊稿改成 Facebook、Instagram 或 YouTube 貼文和腳本，保留引用連結和版本。",
-        "用完讀率、訂閱轉換與 UTM 比對分發效果；稿酬、版稅、訂閱和廣告揭露分開處理。"
+        {
+          "$join": [
+            {
+              "$item": "writers-and-authors.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "writers-and-authors.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "writers-and-authors.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡讀原始材料、自己試一次，能把模糊印象改成讀者查得到的文字。",
@@ -10981,7 +11197,17 @@
           }
         ]
       },
-      "work_context_block": "受僱看編輯週期及通路，投稿要等採用和校稿，獨立作者須自行排採證、撰文、接案和售後。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "writers-and-authors.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11228,7 +11454,7 @@
       "text": "自媒體創作怎麼養活自己？從寫稿、接案到版稅"
     }
   },
-  "source_content_sha256": "8a22c5b8e14c5ecb0ae9647698f0965ad068a0ff3bca089672f1eaab6b3696ef",
+  "source_content_sha256": "49d4edafa521ed79d2b4067e6ebccf0c84a163cd2be820fe26ea02781e706f26",
   "subject": {
     "canonical_slug": "writers-and-authors",
     "name": "作家與內容創作者",

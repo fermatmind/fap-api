@@ -38,6 +38,33 @@
       "item:budget-analysts.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:budget-analysts.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:budget-analysts.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:budget-analysts.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:budget-analysts.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:budget-analysts.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:budget-analysts.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:budget-analysts.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:budget-analysts.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:budget-analysts.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:budget-analysts.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8672,11 +8699,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "預算分析人員編列、分配、追蹤及解釋預算，依許可用途、科目、賸餘和差異交決策與會簽證據。"
+            ]
+          },
+          "id": "budget-analysts.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "年度末支出與計畫改期要分開。民間預算另有不同授權及業務責任。"
+            ]
+          },
+          "id": "budget-analysts.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用主計總處預算說明、ERP、Excel 對編列與歲出分配。"
+            ]
+          },
+          "id": "budget-analysts.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核用途別科目、財源、流用、承諾及實支差異。"
+            ]
+          },
+          "id": "budget-analysts.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "交執行率、調整案、會簽及預算責任記錄，非單純算總額。"
+            ]
+          },
+          "id": "budget-analysts.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "預算分析人員編列、分配、追蹤及解釋預算，依許可用途、科目、賸餘和差異交決策與會簽證據。"
+            ]
+          },
+          "id": "budget-analysts.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "交一頁預算原核、實支、承諾與未用額的比較，附適用流用條件、財源、會簽及資料日期。"
+            ]
+          },
+          "id": "budget-analysts.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部財務及投資規劃是相鄰受僱參考。政府機關另用任用與待遇規範，民間看預算權。"
+            ]
+          },
+          "id": "budget-analysts.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "budget-analysts.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9619,7 +9755,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "預算分析人員編列、分配、追蹤及解釋預算，依許可用途、科目、賸餘和差異交決策與會簽證據。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "budget-analysts.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9634,7 +9780,17 @@
             }
           },
           {
-            "answer": "交一頁預算原核、實支、承諾與未用額的比較，附適用流用條件、財源、會簽及資料日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "budget-analysts.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9649,7 +9805,17 @@
             }
           },
           {
-            "answer": "勞動部財務及投資規劃是相鄰受僱參考。政府機關另用任用與待遇規範，民間看預算權。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "budget-analysts.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9975,7 +10141,17 @@
           }
         ]
       },
-      "definition_block": "預算分析人員編列、分配、追蹤及解釋預算，依許可用途、科目、賸餘和差異交決策與會簽證據。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "budget-analysts.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "budget-analysts.sources.faq.1",
@@ -10119,7 +10295,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "budget-analysts.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10353,9 +10539,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用主計總處預算說明、ERP、Excel 對編列與歲出分配。",
-        "核用途別科目、財源、流用、承諾及實支差異。",
-        "交執行率、調整案、會簽及預算責任記錄，非單純算總額。"
+        {
+          "$join": [
+            {
+              "$item": "budget-analysts.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "budget-analysts.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "budget-analysts.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡查科目、憑證與決策時間，能說出為何要拒絕看似合理的合併。",
@@ -10389,7 +10605,17 @@
           }
         ]
       },
-      "work_context_block": "年度末支出與計畫改期要分開。民間預算另有不同授權及業務責任。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "budget-analysts.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10623,7 +10849,7 @@
       "text": "預算分析每天在算什麼？流用、差異及臺灣薪資"
     }
   },
-  "source_content_sha256": "2f60f11359b83304cf799fae3d794211dba96456fbd04de16b830740d90c6298",
+  "source_content_sha256": "4cece1c6ef0fc709f939d2ff20d9fa3a4ec93dc1c8f09e44af5c859ec460f706",
   "subject": {
     "canonical_slug": "budget-analysts",
     "name": "預算分析人員",

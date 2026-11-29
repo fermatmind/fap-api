@@ -1412,6 +1412,30 @@
       "item:receptionists-and-information-clerks.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:receptionists-and-information-clerks.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:receptionists-and-information-clerks.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22515,6 +22539,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "前台接待人员核来访、预约与会议，协调内部接待和例外，将访客授权、隐私和通行状态准确交接。"
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "企业对会议室与行政支持需求高；医疗导诊需要区分预约与诊疗，园区要看访客授权和轮值。"
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用「访客管理系统」、预约单、会议日历、「分机」和「来访登记表」核名字、接待人及到达时间。"
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "给已批准来访的人员办访客证、指引和「签到」，维护「门禁授权」或与安全岗转接，按「服务话术」核合适字段。"
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "把「异常登记」、改期通知、接待人确认及「事件交接单」留档。按个人信息保护法控制访问查阅和显示范围。"
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交访客、会议及电话。"
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32140,7 +32260,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交访客、会议及电话。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "receptionists-and-information-clerks.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32155,7 +32285,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "receptionists-and-information-clerks.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32170,7 +32310,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "receptionists-and-information-clerks.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32811,7 +32961,17 @@
           }
         ]
       },
-      "definition_block": "前台接待人员核来访、预约与会议，协调内部接待和例外，将访客授权、隐私和通行状态准确交接。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "receptionists-and-information-clerks.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "receptionists-and-information-clerks.sources.faq.1",
@@ -33862,9 +34022,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用「访客管理系统」、预约单、会议日历、「分机」和「来访登记表」核名字、接待人及到达时间。",
-        "给已批准来访的人员办访客证、指引和「签到」，维护「门禁授权」或与安全岗转接，按「服务话术」核合适字段。",
-        "把「异常登记」、改期通知、接待人确认及「事件交接单」留档。按个人信息保护法控制访问查阅和显示范围。"
+        {
+          "$join": [
+            {
+              "$item": "receptionists-and-information-clerks.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "receptionists-and-information-clerks.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "receptionists-and-information-clerks.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34236,7 +34426,17 @@
           }
         ]
       },
-      "work_context_block": "企业对会议室与行政支持需求高；医疗导诊需要区分预约与诊疗，园区要看访客授权和轮值。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "receptionists-and-information-clerks.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34631,7 +34831,7 @@
       "text": "前台接待每天做什么？来访、预约及权限冲突"
     }
   },
-  "source_content_sha256": "40cbd143d1ff53802309fa72c8a8e2029c981a5677ff6ba4b3edc0a20ea7115b",
+  "source_content_sha256": "d5b8770efa5d972a12049b10f3c8842f339caf3be7a686db8bf17846ac15f650",
   "subject": {
     "canonical_slug": "receptionists-and-information-clerks",
     "name": "前台接待与信息文员",

@@ -53,6 +53,33 @@
       "item:general-and-operations-managers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:general-and-operations-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:general-and-operations-managers.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -10133,11 +10160,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "General and operations managers direct ongoing work across a unit or location. They allocate people and resources, align service targets and track what changed when a process misses its standard. An operations manager measures the limiting step, then checks whether service, staffing and safety can support an approved improvement. A promising capacity number alone cannot clear a change."
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Retail and distribution managers may work through weekends and shortages. At manufacturing sites the handoff often includes safety and production records. ERP systems such as SAP can reconcile inventory or staffing inputs, while the site owner checks the actual shift and the approved procedure. Pair leading safety checks with lagging measures such as incidents."
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use an ERP, staffing schedule and KPI dashboard to track throughput, backlog and cost. Distinguish planned capacity from actual capacity tested across shifts."
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Review an SOP and service-level agreement where applicable. Meet with team leads on defects, bottleneck behavior and escalation."
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Coordinate quality and safety requirements with front-line owners. Verify dashboard measures and use corrective action or an incident review when a process misses a control."
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Staffing plan and shift handoff is one common deliverable."
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -11049,7 +11185,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Staffing plan and shift handoff is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "general-and-operations-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -11064,7 +11210,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "general-and-operations-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -11079,7 +11235,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "general-and-operations-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -11342,7 +11508,17 @@
           }
         ]
       },
-      "definition_block": "General and operations managers direct ongoing work across a unit or location. They allocate people and resources, align service targets and track what changed when a process misses its standard. An operations manager measures the limiting step, then checks whether service, staffing and safety can support an approved improvement. A promising capacity number alone cannot clear a change.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "general-and-operations-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "general-and-operations-managers.sources.faq.1",
@@ -11489,7 +11665,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "general-and-operations-managers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11737,9 +11923,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use an ERP, staffing schedule and KPI dashboard to track throughput, backlog and cost. Distinguish planned capacity from actual capacity tested across shifts.",
-        "Review an SOP and service-level agreement where applicable. Meet with team leads on defects, bottleneck behavior and escalation.",
-        "Coordinate quality and safety requirements with front-line owners. Verify dashboard measures and use corrective action or an incident review when a process misses a control."
+        {
+          "$join": [
+            {
+              "$item": "general-and-operations-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "general-and-operations-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "general-and-operations-managers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11798,7 +12014,17 @@
           }
         ]
       },
-      "work_context_block": "Retail and distribution managers may work through weekends and shortages. At manufacturing sites the handoff often includes safety and production records. ERP systems such as SAP can reconcile inventory or staffing inputs, while the site owner checks the actual shift and the approved procedure. Pair leading safety checks with lagging measures such as incidents."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "general-and-operations-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -12041,7 +12267,7 @@
       "text": "Operations Manager Jobs: Staffing, Throughput and Pay"
     }
   },
-  "source_content_sha256": "f2db8f3f4515f8fde1076e9da924ade7b928589f327ebc5bad2f3e522796f89e",
+  "source_content_sha256": "291587cc00dc4a31b8401f285d36f1b54c2981944b6a98bdec74a68231d42c4d",
   "subject": {
     "canonical_slug": "general-and-operations-managers",
     "name": "General and Operations Managers",

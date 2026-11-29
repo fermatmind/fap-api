@@ -53,6 +53,33 @@
       "item:financial-and-investment-analysts.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:financial-and-investment-analysts.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-and-investment-analysts.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-and-investment-analysts.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-and-investment-analysts.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:financial-and-investment-analysts.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:financial-and-investment-analysts.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-and-investment-analysts.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-and-investment-analysts.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-and-investment-analysts.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:financial-and-investment-analysts.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9622,11 +9649,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Investment analysts compare issuers, securities and strategies. Their models convert filings and market inputs into an investment thesis, an adverse scenario and a note on what still needs verification.  An investment analyst forms a thesis using issuer filings and a method the next reviewer can audit. Company comparisons fail when reporting dates or debt treatment differ. Keep source data, assumptions and an adverse scenario with the memo so the committee can challenge the view."
+            ]
+          },
+          "id": "financial-and-investment-analysts.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Sell-side research has publication and disclosure review. Buy-side teams may send a recommendation to a portfolio manager, and credit teams compare cash, maturities and downside protection."
+            ]
+          },
+          "id": "financial-and-investment-analysts.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Read a 10-K and 10-Q in EDGAR. Check fiscal dates, company segment notes and historical numbers against the primary filing before updating the model."
+            ]
+          },
+          "id": "financial-and-investment-analysts.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "In Excel, lay out net debt and enterprise value, then check comparable companies and EV/EBITDA. Run a DCF scenario with its own assumptions and explain why it gives another view."
+            ]
+          },
+          "id": "financial-and-investment-analysts.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Keep a CIK, XBRL tag and filing date in the model audit trail. A reviewed investment memo records the thesis, valuation range, catalysts and adverse case."
+            ]
+          },
+          "id": "financial-and-investment-analysts.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Company coverage note and comparable model is one common deliverable."
+            ]
+          },
+          "id": "financial-and-investment-analysts.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "financial-and-investment-analysts.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "financial-and-investment-analysts.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "financial-and-investment-analysts.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10551,7 +10687,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Company coverage note and comparable model is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-and-investment-analysts.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10566,7 +10712,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-and-investment-analysts.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10581,7 +10737,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-and-investment-analysts.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10844,7 +11010,17 @@
           }
         ]
       },
-      "definition_block": "Investment analysts compare issuers, securities and strategies. Their models convert filings and market inputs into an investment thesis, an adverse scenario and a note on what still needs verification.  An investment analyst forms a thesis using issuer filings and a method the next reviewer can audit. Company comparisons fail when reporting dates or debt treatment differ. Keep source data, assumptions and an adverse scenario with the memo so the committee can challenge the view.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "financial-and-investment-analysts.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "financial-and-investment-analysts.sources.faq.1",
@@ -10991,7 +11167,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "financial-and-investment-analysts.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11239,9 +11425,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Read a 10-K and 10-Q in EDGAR. Check fiscal dates, company segment notes and historical numbers against the primary filing before updating the model.",
-        "In Excel, lay out net debt and enterprise value, then check comparable companies and EV/EBITDA. Run a DCF scenario with its own assumptions and explain why it gives another view.",
-        "Keep a CIK, XBRL tag and filing date in the model audit trail. A reviewed investment memo records the thesis, valuation range, catalysts and adverse case."
+        {
+          "$join": [
+            {
+              "$item": "financial-and-investment-analysts.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-and-investment-analysts.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-and-investment-analysts.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11300,7 +11516,17 @@
           }
         ]
       },
-      "work_context_block": "Sell-side research has publication and disclosure review. Buy-side teams may send a recommendation to a portfolio manager, and credit teams compare cash, maturities and downside protection."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "financial-and-investment-analysts.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11474,7 +11700,7 @@
       "text": "Inside Investment Analyst Work: Filings, Models and Pay"
     }
   },
-  "source_content_sha256": "5ad4c7a4fab5911c7b4a80fd064967b6decf0834bb2ce13d0ca8047466d6ae7d",
+  "source_content_sha256": "00aab476f563bb2034f50e00eb001ee383ba7884f82b2f8e34068fe3dc7d82eb",
   "subject": {
     "canonical_slug": "financial-and-investment-analysts",
     "name": "Financial Analysts",

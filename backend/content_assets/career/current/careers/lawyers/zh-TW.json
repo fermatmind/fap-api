@@ -38,6 +38,33 @@
       "item:lawyers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:lawyers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:lawyers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -7044,11 +7071,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "律師在委任範圍做法律檢索、契約審查、證據與程序判斷，並依職業規範對客戶或法院負責。"
+            ]
+          },
+          "id": "lawyers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "要區分當事人陳述與可查文件；模型生成的法條與裁判序號逐件回原文。"
+            ]
+          },
+          "id": "lawyers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "對委任、利益衝突、案件時序、原證、法源及裁判，查是否適用。"
+            ]
+          },
+          "id": "lawyers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以書狀、證物清單、契約紅線和盡職調查紀錄呈現假設、證據及風險。"
+            ]
+          },
+          "id": "lawyers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "查程序期限、送達、授權、保密及卷證版本，向客戶回報跟法院送件的內容分開。"
+            ]
+          },
+          "id": "lawyers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "律師在委任範圍做法律檢索、契約審查、證據與程序判斷，並依職業規範對客戶或法院負責。"
+            ]
+          },
+          "id": "lawyers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "以司法院公開書狀試寫事實與證物對照，再理解考試、職前訓練、證書與執業程序各自的用途。"
+            ]
+          },
+          "id": "lawyers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部律師列只含全時受僱。要另核底薪、保證、計時、案件分配、長工時與合夥條件。"
+            ]
+          },
+          "id": "lawyers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "lawyers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -8040,7 +8176,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "律師在委任範圍做法律檢索、契約審查、證據與程序判斷，並依職業規範對客戶或法院負責。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "lawyers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -8055,7 +8201,17 @@
             }
           },
           {
-            "answer": "以司法院公開書狀試寫事實與證物對照，再理解考試、職前訓練、證書與執業程序各自的用途。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "lawyers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -8070,7 +8226,17 @@
             }
           },
           {
-            "answer": "勞動部律師列只含全時受僱。要另核底薪、保證、計時、案件分配、長工時與合夥條件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "lawyers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -8396,7 +8562,17 @@
           }
         ]
       },
-      "definition_block": "律師在委任範圍做法律檢索、契約審查、證據與程序判斷，並依職業規範對客戶或法院負責。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "lawyers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "lawyers.sources.faq.1",
@@ -8540,7 +8716,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "lawyers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -8774,9 +8960,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "對委任、利益衝突、案件時序、原證、法源及裁判，查是否適用。",
-        "以書狀、證物清單、契約紅線和盡職調查紀錄呈現假設、證據及風險。",
-        "查程序期限、送達、授權、保密及卷證版本，向客戶回報跟法院送件的內容分開。"
+        {
+          "$join": [
+            {
+              "$item": "lawyers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "lawyers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "lawyers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "願讀原件、追版本並能把風險向客戶說明，也能擋下過度承諾。",
@@ -8810,7 +9026,17 @@
           }
         ]
       },
-      "work_context_block": "要區分當事人陳述與可查文件；模型生成的法條與裁判序號逐件回原文。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "lawyers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -9044,7 +9270,7 @@
       "text": "臺灣律師工作與薪資｜考試、案件和入行代價"
     }
   },
-  "source_content_sha256": "cf453f84fe709df60f1a17145cc98361a874425c0b0a7cc1eaf201d5ed14b810",
+  "source_content_sha256": "047862e5aee0471f6a51d9d470b3d5701b504631994e2ddf8be650219b926b0d",
   "subject": {
     "canonical_slug": "lawyers",
     "name": "律師",

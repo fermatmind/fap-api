@@ -43,6 +43,33 @@
       },
       "item:database-administrators.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
       }
     },
     "module_order": [
@@ -9053,11 +9080,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "資料庫管理師維護查詢效能、權限、複寫及備援。工作要能證明備份可還原、延遲已量測，變更可回復。"
+            ]
+          },
+          "id": "database-administrators.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "自管叢集需承擔更新和備份；託管服務仍要查保留期、演練時間和資料權限。值班薪水需跟實際責任一起比較。"
+            ]
+          },
+          "id": "database-administrators.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "維護 MySQL、PostgreSQL 或 Oracle 的帳號、SQL 效能及版本。讀慢查詢日誌，把 EXPLAIN 和實際執行時間放在同一版本核對。"
+            ]
+          },
+          "id": "database-administrators.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "調查複寫延遲與鎖等待，評估索引後確認寫入及儲存負擔。計畫維護窗口與回退條件。"
+            ]
+          },
+          "id": "database-administrators.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在授權環境演練 WAL、PITR 和還原後校驗。分別列 RPO、RTO，保留差異及交接。"
+            ]
+          },
+          "id": "database-administrators.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "資料庫管理師維護查詢效能、權限、複寫及備援。工作要能證明備份可還原、延遲已量測，變更可回復。"
+            ]
+          },
+          "id": "database-administrators.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "在練習環境畫出備份、交易日誌與還原時序，提交可重現讀回。補一份慢查詢的前後量測及回退條件。"
+            ]
+          },
+          "id": "database-administrators.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部把資料庫與多項資訊工作合列。比較 DBA 聘書時，另外問夜間待命、授權範圍和復原決策責任。"
+            ]
+          },
+          "id": "database-administrators.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "database-administrators.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9992,7 +10128,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "資料庫管理師維護查詢效能、權限、複寫及備援。工作要能證明備份可還原、延遲已量測，變更可回復。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "database-administrators.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10007,7 +10153,17 @@
             }
           },
           {
-            "answer": "在練習環境畫出備份、交易日誌與還原時序，提交可重現讀回。補一份慢查詢的前後量測及回退條件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "database-administrators.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10022,7 +10178,17 @@
             }
           },
           {
-            "answer": "勞動部把資料庫與多項資訊工作合列。比較 DBA 聘書時，另外問夜間待命、授權範圍和復原決策責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "database-administrators.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10351,7 +10517,17 @@
           }
         ]
       },
-      "definition_block": "資料庫管理師維護查詢效能、權限、複寫及備援。工作要能證明備份可還原、延遲已量測，變更可回復。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "database-administrators.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -10495,7 +10671,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "database-administrators.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10729,9 +10915,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "維護 MySQL、PostgreSQL 或 Oracle 的帳號、SQL 效能及版本。讀慢查詢日誌，把 EXPLAIN 和實際執行時間放在同一版本核對。",
-        "調查複寫延遲與鎖等待，評估索引後確認寫入及儲存負擔。計畫維護窗口與回退條件。",
-        "在授權環境演練 WAL、PITR 和還原後校驗。分別列 RPO、RTO，保留差異及交接。"
+        {
+          "$join": [
+            {
+              "$item": "database-administrators.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "database-administrators.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "database-administrators.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡追異常發生時間，能在壓力下比對日誌和證據，願意先保資料再做變更。",
@@ -10765,7 +10981,17 @@
           }
         ]
       },
-      "work_context_block": "自管叢集需承擔更新和備份；託管服務仍要查保留期、演練時間和資料權限。值班薪水需跟實際責任一起比較。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "database-administrators.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11012,7 +11238,7 @@
       "text": "資料庫管理師每天忙什麼？備份、排障和待命薪資"
     }
   },
-  "source_content_sha256": "8481396b86509a9914043762868dd8b5d0965d98b157c929b2e539c0789350c4",
+  "source_content_sha256": "50059b8b6af731e313b9456f0b3842fa5fd2dfc536fdf9e5326e76134d6d73b4",
   "subject": {
     "canonical_slug": "database-administrators",
     "name": "資料庫管理師",

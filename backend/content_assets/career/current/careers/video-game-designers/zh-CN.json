@@ -1616,6 +1616,27 @@
       "item:video-game-designers.path.seven-day-trial.1": {
         "status": "mapped"
       },
+      "item:video-game-designers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:video-game-designers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:video-game-designers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:video-game-designers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:video-game-designers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:video-game-designers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:video-game-designers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:video-game-designers.profile.work-context-block.1": {
         "status": "pending_mapping"
       },
@@ -23311,6 +23332,90 @@
             "editorial"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "白盒、表格、会议和试玩交替进行。临近版本冻结，制作人、程序和测试都要看的往往是同一条失败轨迹。入组前核项目阶段、试用验收及上线后谁接运营反馈。"
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "先画「核心循环」：玩家行动，系统反馈，再让玩家决定下一步。用 GDD 写边界，说明规则还能在哪些失败状态继续。"
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在 Unity 的 Prefab 或 Unreal Engine 白盒上看动线，拿 Excel 数值表算奖励与消耗；用 Perforce 或 Git 标出版本。"
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "发给程序、测试和美术以前补验收条件，核对「埋点」，再看漏斗与 D1 留存。看不到某一组数据时，记录测试缺口，别急着改全服。"
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "先检查需求里的失败条件，再决定用哪类交付物证明工作完成。"
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "结果要能交给同事重复检查，也能说清什么时候不能用。"
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "先做一个范围小、有可重放失败的项目，保留第二版的改动理由。"
+            ]
+          },
+          "id": "video-game-designers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32729,7 +32834,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "先检查需求里的失败条件，再决定用哪类交付物证明工作完成。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "video-game-designers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天交付什么？",
             "table": {
@@ -32744,7 +32859,17 @@
             }
           },
           {
-            "answer": "结果要能交给同事重复检查，也能说清什么时候不能用。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "video-game-designers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "工作做到什么程度才算合格？",
             "table": {
@@ -32759,7 +32884,17 @@
             }
           },
           {
-            "answer": "先做一个范围小、有可重放失败的项目，保留第二版的改动理由。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "video-game-designers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "从哪个小项目起步？",
             "table": {
@@ -35018,9 +35153,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "先画「核心循环」：玩家行动，系统反馈，再让玩家决定下一步。用 GDD 写边界，说明规则还能在哪些失败状态继续。",
-        "在 Unity 的 Prefab 或 Unreal Engine 白盒上看动线，拿 Excel 数值表算奖励与消耗；用 Perforce 或 Git 标出版本。",
-        "发给程序、测试和美术以前补验收条件，核对「埋点」，再看漏斗与 D1 留存。看不到某一组数据时，记录测试缺口，别急着改全服。"
+        {
+          "$join": [
+            {
+              "$item": "video-game-designers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "video-game-designers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "video-game-designers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -35089,7 +35254,17 @@
           }
         ]
       },
-      "work_context_block": "白盒、表格、会议和试玩交替进行。临近版本冻结，制作人、程序和测试都要看的往往是同一条失败轨迹。入组前核项目阶段、试用验收及上线后谁接运营反馈。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "video-game-designers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -35575,7 +35750,7 @@
       "text": "想转游戏策划？系统、数值、关卡与薪酬怎么选"
     }
   },
-  "source_content_sha256": "ef2f68694a58a0a013f0718b5096a2086eadf9120684d5d88bc5df3b7de3bef9",
+  "source_content_sha256": "ae80c0f1232aed6efe4ff90bb7df95ff57c98041a85a1a97e00c7ba11681e8f4",
   "subject": {
     "canonical_slug": "video-game-designers",
     "name": "游戏设计师",

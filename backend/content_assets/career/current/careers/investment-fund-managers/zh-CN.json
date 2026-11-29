@@ -185,6 +185,30 @@
       "item:investment-fund-managers.profile.responsibilities-block.2": {
         "status": "mapped"
       },
+      "item:investment-fund-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:investment-fund-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:investment-fund-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:investment-fund-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:investment-fund-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:investment-fund-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:investment-fund-managers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:investment-fund-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:investment-fund-managers.profile.work-context-block.5": {
         "status": "pending_mapping"
       },
@@ -7460,6 +7484,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "基金经理管理组合目标、仓位、流动性与风险。投资案按基金合同、「投委会」或授权链查限额，研究建议须留决策记录。"
+            ]
+          },
+          "id": "investment-fund-managers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "公募、私募和机构委托各有投资范围、披露与授权要求。组合压力、赎回窗口和投委会安排决定工作节奏。"
+            ]
+          },
+          "id": "investment-fund-managers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Wind、Excel 或投研系统核持仓、基准、回撤、资金流和资产敞口。用「归因表」区分配置、标的及费用影响。"
+            ]
+          },
+          "id": "investment-fund-managers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按基金合同、「招募说明书」和投资授权核「集中度」、流动性、限额与赎回，记录调仓意见、投委会和实际执行。"
+            ]
+          },
+          "id": "investment-fund-managers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "和交易员、合规、风控及托管链路核指令、「净值」与异常，合规审查与投资选择留同版证据。"
+            ]
+          },
+          "id": "investment-fund-managers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交持仓、归因表与研究备忘。"
+            ]
+          },
+          "id": "investment-fund-managers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "investment-fund-managers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "investment-fund-managers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -9656,7 +9776,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交持仓、归因表与研究备忘。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "investment-fund-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -9671,7 +9801,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "investment-fund-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -9686,7 +9826,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "investment-fund-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -10164,7 +10314,17 @@
           }
         ]
       },
-      "definition_block": "基金经理管理组合目标、仓位、流动性与风险。投资案按基金合同、「投委会」或授权链查限额，研究建议须留决策记录。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "investment-fund-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "investment-fund-managers.sources.faq.1",
@@ -10671,9 +10831,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 Wind、Excel 或投研系统核持仓、基准、回撤、资金流和资产敞口。用「归因表」区分配置、标的及费用影响。",
-        "按基金合同、「招募说明书」和投资授权核「集中度」、流动性、限额与赎回，记录调仓意见、投委会和实际执行。",
-        "和交易员、合规、风控及托管链路核指令、「净值」与异常，合规审查与投资选择留同版证据。"
+        {
+          "$join": [
+            {
+              "$item": "investment-fund-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "investment-fund-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "investment-fund-managers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "活动偏好只能帮助设计试验，不能判断资格或表现。",
@@ -10719,7 +10909,17 @@
           }
         ]
       },
-      "work_context_block": "公募、私募和机构委托各有投资范围、披露与授权要求。组合压力、赎回窗口和投委会安排决定工作节奏。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "investment-fund-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10961,7 +11161,7 @@
       "text": "基金经理每天怎么决策？组合约束与回撤责任"
     }
   },
-  "source_content_sha256": "81084cb4fefda17e6c2dbc56e7bd3df8ec72d3f9e572858fc3df2e95b16248da",
+  "source_content_sha256": "fea11c10d1605a69fcc50d202a6066d67721c500e0874ad2f5d684e2d55718c2",
   "subject": {
     "canonical_slug": "investment-fund-managers",
     "name": "投资基金经理",

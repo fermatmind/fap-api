@@ -1412,6 +1412,30 @@
       "item:financial-managers.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:financial-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:financial-managers.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22505,6 +22529,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "财务经理管预算、现金流、关账、内控与审计协调。经营数据供取舍，正式付款与报告依复核和授权链放行。"
+            ]
+          },
+          "id": "financial-managers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "集团有专门资金、报告和税务，事业部强调预算与经营效率，小企业可能一人多岗。职级要从权限、资金规模和签审范围看。"
+            ]
+          },
+          "id": "financial-managers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 ERP、SAP 或「用友」核总账和三张表，组织月结、费用分析与经营预算。核「应收账款」、「应付账款」及「现金流预测」。"
+            ]
+          },
+          "id": "financial-managers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "做预算调剂、授信筹措、银行签权和合并报表；按「会计法」与企业内控落实「原始凭证」及审批。"
+            ]
+          },
+          "id": "financial-managers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "带团队跟税务、法务和外审，交审计整改、资金计划及管理层报表，保审批日志与版本。"
+            ]
+          },
+          "id": "financial-managers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交经营预算、预测及月报。"
+            ]
+          },
+          "id": "financial-managers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "financial-managers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "financial-managers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31600,7 +31720,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交经营预算、预测及月报。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31615,7 +31745,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31630,7 +31770,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32287,7 +32437,17 @@
           }
         ]
       },
-      "definition_block": "财务经理管预算、现金流、关账、内控与审计协调。经营数据供取舍，正式付款与报告依复核和授权链放行。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "financial-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "financial-managers.sources.faq.1",
@@ -33293,9 +33453,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 ERP、SAP 或「用友」核总账和三张表，组织月结、费用分析与经营预算。核「应收账款」、「应付账款」及「现金流预测」。",
-        "做预算调剂、授信筹措、银行签权和合并报表；按「会计法」与企业内控落实「原始凭证」及审批。",
-        "带团队跟税务、法务和外审，交审计整改、资金计划及管理层报表，保审批日志与版本。"
+        {
+          "$join": [
+            {
+              "$item": "financial-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-managers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33667,7 +33857,17 @@
           }
         ]
       },
-      "work_context_block": "集团有专门资金、报告和税务，事业部强调预算与经营效率，小企业可能一人多岗。职级要从权限、资金规模和签审范围看。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "financial-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34062,7 +34262,7 @@
       "text": "财务经理值多少钱？现金流、内控和管理责任"
     }
   },
-  "source_content_sha256": "502fda031316305bca0bb3e6e76b76486eb9079263df4299e882cb09028363e1",
+  "source_content_sha256": "c1ba47883d994dca6411f72196d0df0cf8ae2901718f9fda4049009582405e05",
   "subject": {
     "canonical_slug": "financial-managers",
     "name": "财务经理",

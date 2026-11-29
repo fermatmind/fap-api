@@ -191,6 +191,33 @@
       "item:multimedia-artists-and-animators.profile.responsibilities-block.3": {
         "status": "pending_mapping"
       },
+      "item:multimedia-artists-and-animators.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:multimedia-artists-and-animators.profile.work-context-block.4": {
         "status": "mapped"
       },
@@ -11773,6 +11800,114 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "动画师把分镜变成可剪接的镜头，Blender 或 Cinema 4D 做绑定和场景，After Effects 做合成，最后交可追版本的帧序列和审片记录。"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "工作室常交短节点，游戏过场还会等关卡和角色版本，乙方广告镜头围绕提案、初稿和客户签审。渲染资源紧时优先复测影响剪接的帧。"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "分镜定机位和关键动作，Animatic 先跑节奏。Blender 骨骼绑定和权重处理关节变形，Cinema 4D 常用于动态包装；Unreal Sequencer 可预演场景与镜头。"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "镜头进入渲染要锁资产、机位、FPS 和帧范围。用 EXR 序列、AOV 分层和色彩管理把灯光、遮罩、色调带到 After Effects 或 Nuke。"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "审片要同时看单帧和上下镜头接点。帧号、镜头号、资产指纹及重渲范围写入交付单，防止混入旧版本。"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "重心与变形可逐帧复核。"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "特效艺术家与动画师的职业画像与决策边界"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-onet-basis",
+          "title": "职业定义",
+          "type": "prose"
         }
       ]
     },
@@ -13818,7 +13953,17 @@
         "heading": "特效艺术家与动画师的职业画像与决策边界",
         "items": [
           {
-            "answer": "重心与变形可逐帧复核。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "multimedia-artists-and-animators.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -13833,7 +13978,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "multimedia-artists-and-animators.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -13848,7 +14003,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "multimedia-artists-and-animators.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -14293,7 +14458,17 @@
           }
         ]
       },
-      "definition_block": "动画师把分镜变成可剪接的镜头，Blender 或 Cinema 4D 做绑定和场景，After Effects 做合成，最后交可追版本的帧序列和审片记录。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "multimedia-artists-and-animators.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "multimedia-artists-and-animators.sources.faq-block.1",
@@ -14482,7 +14657,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "特效艺术家与动画师的职业画像与决策边界",
+        "heading": {
+          "$join": [
+            {
+              "$item": "multimedia-artists-and-animators.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -14760,9 +14945,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "分镜定机位和关键动作，Animatic 先跑节奏。Blender 骨骼绑定和权重处理关节变形，Cinema 4D 常用于动态包装；Unreal Sequencer 可预演场景与镜头。",
-        "镜头进入渲染要锁资产、机位、FPS 和帧范围。用 EXR 序列、AOV 分层和色彩管理把灯光、遮罩、色调带到 After Effects 或 Nuke。",
-        "审片要同时看单帧和上下镜头接点。帧号、镜头号、资产指纹及重渲范围写入交付单，防止混入旧版本。"
+        {
+          "$join": [
+            {
+              "$item": "multimedia-artists-and-animators.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "multimedia-artists-and-animators.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "multimedia-artists-and-animators.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "兴趣代码 AR 描述活动偏好：偏好原创视觉创作与审美表达，也偏好动手使用设备与软件完成具体制作。",
@@ -14841,7 +15056,17 @@
           }
         ]
       },
-      "work_context_block": "工作室常交短节点，游戏过场还会等关卡和角色版本，乙方广告镜头围绕提案、初稿和客户签审。渲染资源紧时优先复测影响剪接的帧。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "multimedia-artists-and-animators.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -15139,7 +15364,7 @@
       "text": "动画师会被AI视频取代吗？拆开镜头制作和薪资"
     }
   },
-  "source_content_sha256": "0cadba5b68a24b7a9550ea6cd4ed68a3602957f71909b611f7d7836f1d4d0eef",
+  "source_content_sha256": "5b064e861b975dfacf341d14dde8f7be1b8a58b71167c7d181d0987f12a014f5",
   "subject": {
     "canonical_slug": "multimedia-artists-and-animators",
     "name": "特效艺术家与动画师",

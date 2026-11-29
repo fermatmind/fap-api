@@ -1741,6 +1741,27 @@
       },
       "item:data-scientists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
       }
     },
     "module_order": [
@@ -22893,6 +22914,90 @@
             "editor"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "任务可能在会议和 Notebook 之间来回切换。模型上线前要等数据与业务签结论，上线后标签到齐才知道效果。面试时区别探索、交付预测和轮值，核各自占用的时间。"
+            ]
+          },
+          "id": "data-scientists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "先定指标要回答什么。预测流失和解释为什么流失是两件事，前者看样本外表现，后者还需验证干预是否起作用。"
+            ]
+          },
+          "id": "data-scientists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在 Jupyter 里列出特征的生成时点，scikit-learn 的 Pipeline 只用训练集拟合预处理；用 Git 和 MLflow 记版本，保留环境和评估结果。"
+            ]
+          },
+          "id": "data-scientists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "上线后区分三类问题：输入漂移、标签来晚、模型精度下降。先确认采集和标签是否正常，再决定继续收数据、调整阈值还是重新训练。"
+            ]
+          },
+          "id": "data-scientists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "先检查需求里的失败条件，再决定用哪类交付物证明工作完成。"
+            ]
+          },
+          "id": "data-scientists.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "结果要能交给同事重复检查，也能说清什么时候不能用。"
+            ]
+          },
+          "id": "data-scientists.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "先做一个范围小、有可重放失败的项目，保留第二版的改动理由。"
+            ]
+          },
+          "id": "data-scientists.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32123,7 +32228,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "先检查需求里的失败条件，再决定用哪类交付物证明工作完成。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "data-scientists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天交付什么？",
             "table": {
@@ -32138,7 +32253,17 @@
             }
           },
           {
-            "answer": "结果要能交给同事重复检查，也能说清什么时候不能用。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "data-scientists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "工作做到什么程度才算合格？",
             "table": {
@@ -32153,7 +32278,17 @@
             }
           },
           {
-            "answer": "先做一个范围小、有可重放失败的项目，保留第二版的改动理由。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "data-scientists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "从哪个小项目起步？",
             "table": {
@@ -34535,9 +34670,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "先定指标要回答什么。预测流失和解释为什么流失是两件事，前者看样本外表现，后者还需验证干预是否起作用。",
-        "在 Jupyter 里列出特征的生成时点，scikit-learn 的 Pipeline 只用训练集拟合预处理；用 Git 和 MLflow 记版本，保留环境和评估结果。",
-        "上线后区分三类问题：输入漂移、标签来晚、模型精度下降。先确认采集和标签是否正常，再决定继续收数据、调整阈值还是重新训练。"
+        {
+          "$join": [
+            {
+              "$item": "data-scientists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "data-scientists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "data-scientists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34606,7 +34771,17 @@
           }
         ]
       },
-      "work_context_block": "任务可能在会议和 Notebook 之间来回切换。模型上线前要等数据与业务签结论，上线后标签到齐才知道效果。面试时区别探索、交付预测和轮值，核各自占用的时间。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "data-scientists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -35223,7 +35398,7 @@
       "text": "数据科学家一天做什么？实验、建模与薪资"
     }
   },
-  "source_content_sha256": "1259b83e5bc43499291d464be9025b9aecfd8b8f88acbcaf6f4ec156752c569e",
+  "source_content_sha256": "a93cfde6f9f4575bd0ef45710d72d4d478e82b2dfc9f3c0ffa7588b95d6546a6",
   "subject": {
     "canonical_slug": "data-scientists",
     "name": "数据科学家",

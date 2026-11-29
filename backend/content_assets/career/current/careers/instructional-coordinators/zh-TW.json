@@ -29,6 +29,33 @@
       "item:instructional-coordinators.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:instructional-coordinators.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:instructional-coordinators.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:instructional-coordinators.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:instructional-coordinators.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:instructional-coordinators.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:instructional-coordinators.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:instructional-coordinators.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:instructional-coordinators.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:instructional-coordinators.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:instructional-coordinators.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -7010,11 +7037,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "課程統籌讀課綱和學習表現，管理教案、共備、評量規準、教材及課程計畫的改版方向與採用條件。"
+            ]
+          },
+          "id": "instructional-coordinators.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "校內課程送課發會前要安排跨班共備；數位課要預留發佈、測試和改版，時間常卡在同一次驗收。"
+            ]
+          },
+          "id": "instructional-coordinators.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "讀總綱、領域課綱、核心素養、學習表現與學習內容，做課程對應。"
+            ]
+          },
+          "id": "instructional-coordinators.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "排課程計畫、教師共備、教案、評量規準與教材，管理時數和改版。"
+            ]
+          },
+          "id": "instructional-coordinators.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 LMS、教學觀察及形成性評量回收證據，跟教師核能否重用。"
+            ]
+          },
+          "id": "instructional-coordinators.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "課程統籌讀課綱和學習表現，管理教案、共備、評量規準、教材及課程計畫的改版方向與採用條件。"
+            ]
+          },
+          "id": "instructional-coordinators.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用國教院總綱及領域原件，做一頁學習表現、課程活動、評量證據和修改紀錄，再與任教教師共讀。"
+            ]
+          },
+          "id": "instructional-coordinators.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "PSDN未單列課程統籌。要比校內職務、內容團隊或委託案的給付、工作週期及責任。"
+            ]
+          },
+          "id": "instructional-coordinators.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "instructional-coordinators.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -7979,7 +8115,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "課程統籌讀課綱和學習表現，管理教案、共備、評量規準、教材及課程計畫的改版方向與採用條件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "instructional-coordinators.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -7994,7 +8140,17 @@
             }
           },
           {
-            "answer": "用國教院總綱及領域原件，做一頁學習表現、課程活動、評量證據和修改紀錄，再與任教教師共讀。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "instructional-coordinators.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -8009,7 +8165,17 @@
             }
           },
           {
-            "answer": "PSDN未單列課程統籌。要比校內職務、內容團隊或委託案的給付、工作週期及責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "instructional-coordinators.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -8329,7 +8495,17 @@
           }
         ]
       },
-      "definition_block": "課程統籌讀課綱和學習表現，管理教案、共備、評量規準、教材及課程計畫的改版方向與採用條件。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "instructional-coordinators.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "instructional-coordinators.sources.faq.1",
@@ -8473,7 +8649,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "instructional-coordinators.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -8707,9 +8893,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "讀總綱、領域課綱、核心素養、學習表現與學習內容，做課程對應。",
-        "排課程計畫、教師共備、教案、評量規準與教材，管理時數和改版。",
-        "用 LMS、教學觀察及形成性評量回收證據，跟教師核能否重用。"
+        {
+          "$join": [
+            {
+              "$item": "instructional-coordinators.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "instructional-coordinators.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "instructional-coordinators.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "能讀課綱也能聽教師實際困難，願用學習證據校正設計。",
@@ -8743,7 +8959,17 @@
           }
         ]
       },
-      "work_context_block": "校內課程送課發會前要安排跨班共備；數位課要預留發佈、測試和改版，時間常卡在同一次驗收。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "instructional-coordinators.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -8939,7 +9165,7 @@
       "text": "課程統籌每天忙什麼？課綱、評量及入行"
     }
   },
-  "source_content_sha256": "cddf0e17fcf405fc73837e4ef0a7ed6744d1dc4b31c6e6ded955c72d443c2820",
+  "source_content_sha256": "1c429b215d3b50959d43f28c30453277ccb6eb158c26f1da665cbddef2d832dc",
   "subject": {
     "canonical_slug": "instructional-coordinators",
     "name": "課程與教學統籌人員",

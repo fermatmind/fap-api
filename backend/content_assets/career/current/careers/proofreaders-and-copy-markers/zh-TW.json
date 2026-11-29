@@ -38,6 +38,33 @@
       "item:proofreaders-and-copy-markers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:proofreaders-and-copy-markers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:proofreaders-and-copy-markers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8681,11 +8708,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "校對人員把同一版原稿、排版校樣和權威資料逐項比對，交可定位的勘誤、版本與未結疑問。"
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "出版社印前要追付印期限與作者回稿，網站可快改文字但仍應留版本。"
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "對版次和 PDF 校樣，查錯字、頁碼、章節、圖說及標點。"
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Word 追蹤修訂核原稿，用 PDF 批註留頁行、專名對照及疑問，再和作者確認實質更動。"
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "對書名頁、版權頁、ISBN、CIP 及修訂紀錄，復校讓編輯簽核。"
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "校對人員把同一版原稿、排版校樣和權威資料逐項比對，交可定位的勘誤、版本與未結疑問。"
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "準備一張含圖頁、定位、勘誤、證據及處置的紙面校樣。另附風格表和復校前後兩版，讓編輯能按頁行檢驗。"
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部合列編輯、撰稿，沒有單列校對。按字、頁、時或單批報價要算學科難度和改稿輪數。"
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9617,7 +9753,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "校對人員把同一版原稿、排版校樣和權威資料逐項比對，交可定位的勘誤、版本與未結疑問。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "proofreaders-and-copy-markers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9632,7 +9778,17 @@
             }
           },
           {
-            "answer": "準備一張含圖頁、定位、勘誤、證據及處置的紙面校樣。另附風格表和復校前後兩版，讓編輯能按頁行檢驗。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "proofreaders-and-copy-markers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9647,7 +9803,17 @@
             }
           },
           {
-            "answer": "勞動部合列編輯、撰稿，沒有單列校對。按字、頁、時或單批報價要算學科難度和改稿輪數。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "proofreaders-and-copy-markers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9976,7 +10142,17 @@
           }
         ]
       },
-      "definition_block": "校對人員把同一版原稿、排版校樣和權威資料逐項比對，交可定位的勘誤、版本與未結疑問。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "proofreaders-and-copy-markers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "proofreaders-and-copy-markers.sources.faq.1",
@@ -10120,7 +10296,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "proofreaders-and-copy-markers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10354,9 +10540,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "對版次和 PDF 校樣，查錯字、頁碼、章節、圖說及標點。",
-        "用 Word 追蹤修訂核原稿，用 PDF 批註留頁行、專名對照及疑問，再和作者確認實質更動。",
-        "對書名頁、版權頁、ISBN、CIP 及修訂紀錄，復校讓編輯簽核。"
+        {
+          "$join": [
+            {
+              "$item": "proofreaders-and-copy-markers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "proofreaders-and-copy-markers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "proofreaders-and-copy-markers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡看到標點、資料或格式的微小差異，能記下讀者看不到的前版問題。",
@@ -10390,7 +10606,17 @@
           }
         ]
       },
-      "work_context_block": "出版社印前要追付印期限與作者回稿，網站可快改文字但仍應留版本。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "proofreaders-and-copy-markers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10624,7 +10850,7 @@
       "text": "校對不等於改文案：稿件版次、薪資和退稿條件"
     }
   },
-  "source_content_sha256": "26255275fa4dab9370d4d23bf7d5cdbacd290a842d0e2c1ec5c3521617ddddfb",
+  "source_content_sha256": "6e4cc64307365a6737221a12b6eb1b80b20265800d9ebe8264da30786fbe2631",
   "subject": {
     "canonical_slug": "proofreaders-and-copy-markers",
     "name": "校對與出版校稿人員",

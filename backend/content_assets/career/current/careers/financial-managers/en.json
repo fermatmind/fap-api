@@ -53,6 +53,33 @@
       "item:financial-managers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:financial-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:financial-managers.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9622,11 +9649,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Financial managers oversee financial reporting, planning, funding or controls. They translate results for leaders and manage the authority, staffing and evidence needed for financial decisions. Financial managers are responsible for giving leadership a defensible version of the results. Reconciled totals still need the approval on which final reporting depends."
+            ]
+          },
+          "id": "financial-managers.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "A small finance team may combine budgeting, payroll coordination and cash. A corporate division can divide controllership and planning. Multisite and regulated employers may add specialized reporting and signoff."
+            ]
+          },
+          "id": "financial-managers.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Maintain a close calendar and control matrix linked to the ERP and general ledger. Confirm reconciliation, material journal entries and who reviewed each change."
+            ]
+          },
+          "id": "financial-managers.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Build a forecast and working capital view. Coordinate with FP&A, treasury and operations so the board packet uses agreed metrics and reporting dates."
+            ]
+          },
+          "id": "financial-managers.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Assign review of external reporting under relevant GAAP or other employer rules. Use an audit trail with source, authorization and closing evidence. Track corrective action after audit findings."
+            ]
+          },
+          "id": "financial-managers.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Reconciled close and control evidence is one common deliverable."
+            ]
+          },
+          "id": "financial-managers.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "financial-managers.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "financial-managers.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "financial-managers.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10549,7 +10685,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Reconciled close and control evidence is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10564,7 +10710,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10579,7 +10735,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10842,7 +11008,17 @@
           }
         ]
       },
-      "definition_block": "Financial managers oversee financial reporting, planning, funding or controls. They translate results for leaders and manage the authority, staffing and evidence needed for financial decisions. Financial managers are responsible for giving leadership a defensible version of the results. Reconciled totals still need the approval on which final reporting depends.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "financial-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "financial-managers.sources.faq.1",
@@ -10989,7 +11165,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "financial-managers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11237,9 +11423,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Maintain a close calendar and control matrix linked to the ERP and general ledger. Confirm reconciliation, material journal entries and who reviewed each change.",
-        "Build a forecast and working capital view. Coordinate with FP&A, treasury and operations so the board packet uses agreed metrics and reporting dates.",
-        "Assign review of external reporting under relevant GAAP or other employer rules. Use an audit trail with source, authorization and closing evidence. Track corrective action after audit findings."
+        {
+          "$join": [
+            {
+              "$item": "financial-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-managers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11298,7 +11514,17 @@
           }
         ]
       },
-      "work_context_block": "A small finance team may combine budgeting, payroll coordination and cash. A corporate division can divide controllership and planning. Multisite and regulated employers may add specialized reporting and signoff."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "financial-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11472,7 +11698,7 @@
       "text": "Financial Manager Careers Beyond Closing the Books"
     }
   },
-  "source_content_sha256": "a500194688a33c2ef9c5fcd83d1858743d9e882c8f53c4d76d755c3bd39f4269",
+  "source_content_sha256": "7fdf8497fabadb6af32ed35882e01e53b926bfd86c83607c3662ca414d056b24",
   "subject": {
     "canonical_slug": "financial-managers",
     "name": "Financial Managers",

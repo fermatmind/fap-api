@@ -38,6 +38,33 @@
       "item:public-relations-specialists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:public-relations-specialists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:public-relations-specialists.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8791,11 +8818,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "公關向媒體、社群及內部窗口交付已核資訊。危機回應先確認事件範圍、時點與更新承諾。"
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "代理商碰到兩個客戶同時開記者會，得重排媒體邀約和現場人員；企業窗口遇服務事故，先讓客服、官網和社群交換同一版可用資訊，下一輪再核媒體更正及高階主管問答。"
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "追社群聲量、輿情時間線及客服通報，建媒體清單和爭議事實表。"
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "做新聞稿、高管 Q&A、記者會流程與媒體邀請，按權限交法務、營運和發言人。"
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核 KOL 薦證廣告揭露，活動完以 UTM、來源報導及觸及寫復盤。"
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "公關向媒體、社群及內部窗口交付已核資訊。危機回應先確認事件範圍、時點與更新承諾。"
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "作品附發稿事實表、媒體問答及發稿後檢查。證明每個時間或數字可回查、每句話有人許可。"
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部有公關專業人員列。聘書除了固定薪，要問發稿權、電話待命、外勤和獎金核算。"
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9762,7 +9898,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "公關向媒體、社群及內部窗口交付已核資訊。危機回應先確認事件範圍、時點與更新承諾。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "public-relations-specialists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9777,7 +9923,17 @@
             }
           },
           {
-            "answer": "作品附發稿事實表、媒體問答及發稿後檢查。證明每個時間或數字可回查、每句話有人許可。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "public-relations-specialists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9792,7 +9948,17 @@
             }
           },
           {
-            "answer": "勞動部有公關專業人員列。聘書除了固定薪，要問發稿權、電話待命、外勤和獎金核算。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "public-relations-specialists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10121,7 +10287,17 @@
           }
         ]
       },
-      "definition_block": "公關向媒體、社群及內部窗口交付已核資訊。危機回應先確認事件範圍、時點與更新承諾。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "public-relations-specialists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "public-relations-specialists.sources.faq.1",
@@ -10265,7 +10441,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "public-relations-specialists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10499,9 +10685,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "追社群聲量、輿情時間線及客服通報，建媒體清單和爭議事實表。",
-        "做新聞稿、高管 Q&A、記者會流程與媒體邀請，按權限交法務、營運和發言人。",
-        "核 KOL 薦證廣告揭露，活動完以 UTM、來源報導及觸及寫復盤。"
+        {
+          "$join": [
+            {
+              "$item": "public-relations-specialists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "public-relations-specialists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "public-relations-specialists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "訊息未齊時能追原件，清楚告訴同事哪些能講、誰還要認可。",
@@ -10535,7 +10751,17 @@
           }
         ]
       },
-      "work_context_block": "代理商碰到兩個客戶同時開記者會，得重排媒體邀約和現場人員；企業窗口遇服務事故，先讓客服、官網和社群交換同一版可用資訊，下一輪再核媒體更正及高階主管問答。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "public-relations-specialists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10769,7 +10995,7 @@
       "text": "公關如何應對危機？從媒體窗口看工作和薪資"
     }
   },
-  "source_content_sha256": "fead5102253036c1308953be037e826d0a737c10a0906f99eceff4c39d6ec039",
+  "source_content_sha256": "6dbab0f0a97696877873eef3aeeaef47fae3a7b0065356e7c57249e70a92fb28",
   "subject": {
     "canonical_slug": "public-relations-specialists",
     "name": "公關與品牌傳播專員",

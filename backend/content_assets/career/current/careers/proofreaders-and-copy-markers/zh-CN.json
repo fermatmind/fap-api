@@ -1418,6 +1418,30 @@
       "item:proofreaders-and-copy-markers.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:proofreaders-and-copy-markers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:proofreaders-and-copy-markers.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22689,6 +22713,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "校对员逐校复核校样、原稿和体例。专名、图注、数字、引文和页码须保原证；付印前由相关负责人核校次和改动。"
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "出版社校对区分责任校对和外校，内容公司常做跨平台版本，独立接单须约定按千字、按校次或按小时。"
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 「Word 修订」或 Adobe Acrobat PDF 批注对校样，按 GB/T 15834 查标点用法，核 CY/T 的差错判定与计算方法。"
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "通读标题层级、页码、图注、版权页、引文和同名词；按「三校」、清样、付印样留回改记录，遇事实或授权问题向责编发查核单。"
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "统计差错率时用相应出版规定的分母与加权方法，最终签付印另走责任校对和出版流程。"
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交校样、校次、改回单与付印样。"
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32158,7 +32278,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交校样、校次、改回单与付印样。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "proofreaders-and-copy-markers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32173,7 +32303,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "proofreaders-and-copy-markers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32188,7 +32328,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "proofreaders-and-copy-markers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32972,7 +33122,17 @@
           }
         ]
       },
-      "definition_block": "校对员逐校复核校样、原稿和体例。专名、图注、数字、引文和页码须保原证；付印前由相关负责人核校次和改动。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "proofreaders-and-copy-markers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "proofreaders-and-copy-markers.sources.faq.1",
@@ -33965,9 +34125,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 「Word 修订」或 Adobe Acrobat PDF 批注对校样，按 GB/T 15834 查标点用法，核 CY/T 的差错判定与计算方法。",
-        "通读标题层级、页码、图注、版权页、引文和同名词；按「三校」、清样、付印样留回改记录，遇事实或授权问题向责编发查核单。",
-        "统计差错率时用相应出版规定的分母与加权方法，最终签付印另走责任校对和出版流程。"
+        {
+          "$join": [
+            {
+              "$item": "proofreaders-and-copy-markers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "proofreaders-and-copy-markers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "proofreaders-and-copy-markers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34358,7 +34548,17 @@
           }
         ]
       },
-      "work_context_block": "出版社校对区分责任校对和外校，内容公司常做跨平台版本，独立接单须约定按千字、按校次或按小时。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "proofreaders-and-copy-markers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34776,7 +34976,7 @@
       "text": "校对员还值得做吗？从改错字到付印把关"
     }
   },
-  "source_content_sha256": "e9d0137888c30000e15fd1a5fcf600bef84c44dc15c8640f76ea84ffa0267a35",
+  "source_content_sha256": "469960739cdef8eb40d26478d6f898ce897fb72616c49529c6fbb57806467ae7",
   "subject": {
     "canonical_slug": "proofreaders-and-copy-markers",
     "name": "校对员与校样标注员",

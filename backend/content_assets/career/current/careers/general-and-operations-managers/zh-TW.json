@@ -38,6 +38,33 @@
       "item:general-and-operations-managers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:general-and-operations-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:general-and-operations-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:general-and-operations-managers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -9204,11 +9231,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "營運主管用排班、庫存、服務水準和安全檢點管理日常交付，遇需求超量或設備停用要重排。"
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "營運負責持續讓服務運轉，量化要放到每班、每據點和同樣的需求窗。"
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用排班表、ERP、WMS 和庫存周轉查人貨，追缺貨率及補貨。"
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "開日會確認 SLA、服務等待、工單積壓和人員調度，以 SOP 留例外決策。"
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "查職安檢點表、設備停用標記及事故通報；改善後按權限驗證。"
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "營運主管用排班、庫存、服務水準和安全檢點管理日常交付，遇需求超量或設備停用要重排。"
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "做一份虛擬班表、產能和缺口紀錄，明說停用條件、調度方式及告知下一班的時點，寫出誰有權放行設備。"
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "中階主管職類包含多產業。談薪看據點數、輪值、用工調度、損益與店或區域權限。"
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "general-and-operations-managers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10150,7 +10286,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "營運主管用排班、庫存、服務水準和安全檢點管理日常交付，遇需求超量或設備停用要重排。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "general-and-operations-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10165,7 +10311,17 @@
             }
           },
           {
-            "answer": "做一份虛擬班表、產能和缺口紀錄，明說停用條件、調度方式及告知下一班的時點，寫出誰有權放行設備。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "general-and-operations-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10180,7 +10336,17 @@
             }
           },
           {
-            "answer": "中階主管職類包含多產業。談薪看據點數、輪值、用工調度、損益與店或區域權限。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "general-and-operations-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10506,7 +10672,17 @@
           }
         ]
       },
-      "definition_block": "營運主管用排班、庫存、服務水準和安全檢點管理日常交付，遇需求超量或設備停用要重排。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "general-and-operations-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "general-and-operations-managers.sources.faq.1",
@@ -10650,7 +10826,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "general-and-operations-managers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10884,9 +11070,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用排班表、ERP、WMS 和庫存周轉查人貨，追缺貨率及補貨。",
-        "開日會確認 SLA、服務等待、工單積壓和人員調度，以 SOP 留例外決策。",
-        "查職安檢點表、設備停用標記及事故通報；改善後按權限驗證。"
+        {
+          "$join": [
+            {
+              "$item": "general-and-operations-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "general-and-operations-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "general-and-operations-managers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "能在中斷與投訴中排序，願意走現場、說明誰補缺與何時重估。",
@@ -10920,7 +11136,17 @@
           }
         ]
       },
-      "work_context_block": "營運負責持續讓服務運轉，量化要放到每班、每據點和同樣的需求窗。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "general-and-operations-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11155,7 +11381,7 @@
       "text": "營運主管一天怎麼救火？排班、服務和待遇"
     }
   },
-  "source_content_sha256": "34c0a4ce843ba22c40f887968eb68c25912ce32a8d512e77d297bdf6d934c683",
+  "source_content_sha256": "c1aac97613ab453d87b896e605486efdde6e3aabdedee5b4ca72d0d301f526aa",
   "subject": {
     "canonical_slug": "general-and-operations-managers",
     "name": "一般與營運主管",

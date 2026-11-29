@@ -1720,6 +1720,30 @@
       },
       "item:desktop-publishers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
       }
     },
     "module_order": [
@@ -22994,6 +23018,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "桌面排版员把文字与插图做成可印或可发版本。InDesign、PDF/X 和预检负责基础输出，印前样张与字体权利仍需核。"
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "出版方跟几轮校样，企业内刊受多端更新，外包要同时管字体、图片和第三方印厂文件。印前标准由实际项目规范确认。"
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在 InDesign、「方正飞腾」或 Word 建母版、段落样式、字体和网格，把图表链接到同版原件。"
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "检查出血、嵌入字体、有效 PPI、CMYK 和「专色」。按印厂要求导 PDF/X，并检查预检报告、色彩配置与裁切线。"
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "和责编、作者、印厂核清样、回改记录、付印签样和电子版交接。按图书质量规则分别处理编校、装帧和印制结果。"
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交目录、母版、清样与印前文件。"
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32305,7 +32425,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "主要交目录、母版、清样与印前文件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "desktop-publishers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32320,7 +32450,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "desktop-publishers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32335,7 +32475,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "desktop-publishers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32997,7 +33147,17 @@
           }
         ]
       },
-      "definition_block": "桌面排版员把文字与插图做成可印或可发版本。InDesign、PDF/X 和预检负责基础输出，印前样张与字体权利仍需核。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "desktop-publishers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -33966,9 +34126,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "在 InDesign、「方正飞腾」或 Word 建母版、段落样式、字体和网格，把图表链接到同版原件。",
-        "检查出血、嵌入字体、有效 PPI、CMYK 和「专色」。按印厂要求导 PDF/X，并检查预检报告、色彩配置与裁切线。",
-        "和责编、作者、印厂核清样、回改记录、付印签样和电子版交接。按图书质量规则分别处理编校、装帧和印制结果。"
+        {
+          "$join": [
+            {
+              "$item": "desktop-publishers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "desktop-publishers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "desktop-publishers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34088,7 +34278,17 @@
           }
         ]
       },
-      "work_context_block": "出版方跟几轮校样，企业内刊受多端更新，外包要同时管字体、图片和第三方印厂文件。印前标准由实际项目规范确认。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "desktop-publishers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34602,7 +34802,7 @@
       "text": "排版员还值得入行吗？从改版到印前检查"
     }
   },
-  "source_content_sha256": "d13f968c293d1bd2258986f7384dfb9905783805e5eecdf4fc7a410cc3b7229b",
+  "source_content_sha256": "3b398408e511adfb249e2af3bd66ca7ec7e74f6d0cdce2aad7102055fe08591d",
   "subject": {
     "canonical_slug": "desktop-publishers",
     "name": "桌面出版专员",

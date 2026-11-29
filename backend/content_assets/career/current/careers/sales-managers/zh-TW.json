@@ -38,6 +38,33 @@
       "item:sales-managers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:sales-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:sales-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:sales-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:sales-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:sales-managers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:sales-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:sales-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:sales-managers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:sales-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:sales-managers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8681,11 +8708,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "銷售主管管理銷售漏斗、配額、價格例外及獎酬，核有交付能力、合理毛利、清楚條款和可追款項。"
+            ]
+          },
+          "id": "sales-managers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "問清收入是已簽、已出貨還是已回款，並把廣告可承諾數量跟庫存核對。"
+            ]
+          },
+          "id": "sales-managers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "檢查 CRM、銷售漏斗、成交階段、銷售配額及回款，區分有興趣、已報價與已簽。"
+            ]
+          },
+          "id": "sales-managers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用報價單及毛利表核折扣、交期、庫存和核準記錄，追通路退貨或折讓。"
+            ]
+          },
+          "id": "sales-managers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "執行一對一輔導、商機檢討及季度預測，必要時請財務和法遵進例外審核。"
+            ]
+          },
+          "id": "sales-managers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "銷售主管管理銷售漏斗、配額、價格例外及獎酬，核有交付能力、合理毛利、清楚條款和可追款項。"
+            ]
+          },
+          "id": "sales-managers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用虛擬訂單做報價、毛利與庫存勾稽，一頁寫例外授權及客戶說法，附每週商機檢討及尚未履行的訂單承諾。"
+            ]
+          },
+          "id": "sales-managers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部中階主管合併職類。比較底薪和變動獎酬時，查回款或認列條件、退貨追回及能直接管幾個區域。"
+            ]
+          },
+          "id": "sales-managers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "sales-managers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9620,7 +9756,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "銷售主管管理銷售漏斗、配額、價格例外及獎酬，核有交付能力、合理毛利、清楚條款和可追款項。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "sales-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9635,7 +9781,17 @@
             }
           },
           {
-            "answer": "用虛擬訂單做報價、毛利與庫存勾稽，一頁寫例外授權及客戶說法，附每週商機檢討及尚未履行的訂單承諾。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "sales-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9650,7 +9806,17 @@
             }
           },
           {
-            "answer": "勞動部中階主管合併職類。比較底薪和變動獎酬時，查回款或認列條件、退貨追回及能直接管幾個區域。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "sales-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9976,7 +10142,17 @@
           }
         ]
       },
-      "definition_block": "銷售主管管理銷售漏斗、配額、價格例外及獎酬，核有交付能力、合理毛利、清楚條款和可追款項。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "sales-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "sales-managers.sources.faq.1",
@@ -10120,7 +10296,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "sales-managers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10354,9 +10540,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "檢查 CRM、銷售漏斗、成交階段、銷售配額及回款，區分有興趣、已報價與已簽。",
-        "用報價單及毛利表核折扣、交期、庫存和核準記錄，追通路退貨或折讓。",
-        "執行一對一輔導、商機檢討及季度預測，必要時請財務和法遵進例外審核。"
+        {
+          "$join": [
+            {
+              "$item": "sales-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "sales-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "sales-managers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡搭團隊並查原因，願意要求數字可對、條件可交付。",
@@ -10390,7 +10606,17 @@
           }
         ]
       },
-      "work_context_block": "問清收入是已簽、已出貨還是已回款，並把廣告可承諾數量跟庫存核對。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "sales-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10624,7 +10850,7 @@
       "text": "銷售經理只看業績嗎？獎金、管理與升遷"
     }
   },
-  "source_content_sha256": "e62d745637c9cd30fd450ef61cad58c7b4763cb80b9cc7e401e34a2d8bd8bb12",
+  "source_content_sha256": "f33ff59f034b70835dd286beee5e189c4e10986afd70028b1c02a4f2f4e6b384",
   "subject": {
     "canonical_slug": "sales-managers",
     "name": "銷售主管",

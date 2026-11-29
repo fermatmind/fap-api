@@ -1574,6 +1574,30 @@
       "item:broadcast-and-sound-engineering-technicians.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-and-sound-engineering-technicians.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:broadcast-and-sound-engineering-technicians.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -23226,6 +23250,102 @@
           "id": "broadcast-and-sound-engineering-technicians.profile.work-context-block.1",
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "播出与音响工程技术岗负责节目主备链路、音频电平和监听。声道、时间码、审签及回退都要统一到当次播出版本。"
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "播控组按分钟应对播出，混音室按集交件，转播车关键信号要在现场复核；值班制度取决于实际节目安排。"
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以 AES3、Dante、SDI 或 IP 链路接设备，核时间码、路由矩阵、节目单、波形与信号合法化。"
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Pro Tools、数字调音台和监听返送处理同期录音与混音，按 ITU-R BS.1770 看 LUFS 与 dBTP。"
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用播控日志追主备切换、音轨图与回送。按《广播电视管理条例》查机构、节目播前审查及播出责任，技术合格和内容审查须各自通过。"
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交节目单、播控日志和主备验收。"
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32394,7 +32514,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交节目单、播控日志和主备验收。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32409,7 +32539,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32424,7 +32564,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33184,7 +33334,17 @@
           }
         ]
       },
-      "definition_block": "播出与音响工程技术岗负责节目主备链路、音频电平和监听。声道、时间码、审签及回退都要统一到当次播出版本。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "broadcast-and-sound-engineering-technicians.sources.faq.1",
@@ -34155,9 +34315,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "以 AES3、Dante、SDI 或 IP 链路接设备，核时间码、路由矩阵、节目单、波形与信号合法化。",
-        "用 Pro Tools、数字调音台和监听返送处理同期录音与混音，按 ITU-R BS.1770 看 LUFS 与 dBTP。",
-        "用播控日志追主备切换、音轨图与回送。按《广播电视管理条例》查机构、节目播前审查及播出责任，技术合格和内容审查须各自通过。"
+        {
+          "$join": [
+            {
+              "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34529,7 +34719,17 @@
           }
         ]
       },
-      "work_context_block": "播控组按分钟应对播出，混音室按集交件，转播车关键信号要在现场复核；值班制度取决于实际节目安排。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "broadcast-and-sound-engineering-technicians.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34923,7 +35123,7 @@
       "text": "播出与音响工程懂什么？主备、响度和停播线"
     }
   },
-  "source_content_sha256": "7e0fc41f81efb0f6510c1570f15467ac1cb498fd9d578b9a73fbe6d29a8a52e7",
+  "source_content_sha256": "90fb0a1b39e3c882f0f80e8a938631397a91425b27dffd7cfdef453ba733979d",
   "subject": {
     "canonical_slug": "broadcast-and-sound-engineering-technicians",
     "name": "广播与音响工程技术员",

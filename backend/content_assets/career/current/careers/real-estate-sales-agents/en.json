@@ -65,6 +65,33 @@
       "item:real-estate-sales-agents.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:real-estate-sales-agents.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:real-estate-sales-agents.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9733,11 +9760,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Real estate sales agents help clients compare properties, organize offers and get a transaction to closing under a supervising broker. They coordinate evidence with the buyer or seller and their financing and settlement contacts. A provisional figure needs both a source and an owner. Check the lender’s current disclosure before telling the buyer which amount to bring to closing."
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Residential buyer and listing work can require evenings and weekends, with no income guarantee for each showing. Commercial sales or leasing can involve business tenants and longer decision cycles. Broker supervision and how the brokerage provides leads matter in both settings."
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use MLS and a comparative market analysis to compare listed and closed properties. Check location, condition, dates and material listing differences."
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Track offers, contingencies, inspections, earnest money and contact with escrow. Record the action owner and the date the applicable contract uses."
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Compare changes to lender documents such as the Loan Estimate and Closing Disclosure. Refer lending or legal questions to the qualified owner, and verify written communication before sharing."
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Prioritized properties and offer summary is one common deliverable."
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10791,7 +10927,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Prioritized properties and offer summary is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "real-estate-sales-agents.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10806,7 +10952,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "real-estate-sales-agents.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10821,7 +10977,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "real-estate-sales-agents.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -11096,7 +11262,17 @@
           }
         ]
       },
-      "definition_block": "Real estate sales agents help clients compare properties, organize offers and get a transaction to closing under a supervising broker. They coordinate evidence with the buyer or seller and their financing and settlement contacts. A provisional figure needs both a source and an owner. Check the lender’s current disclosure before telling the buyer which amount to bring to closing.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "real-estate-sales-agents.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "real-estate-sales-agents.sources.faq.1",
@@ -11243,7 +11419,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "real-estate-sales-agents.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11491,9 +11677,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use MLS and a comparative market analysis to compare listed and closed properties. Check location, condition, dates and material listing differences.",
-        "Track offers, contingencies, inspections, earnest money and contact with escrow. Record the action owner and the date the applicable contract uses.",
-        "Compare changes to lender documents such as the Loan Estimate and Closing Disclosure. Refer lending or legal questions to the qualified owner, and verify written communication before sharing."
+        {
+          "$join": [
+            {
+              "$item": "real-estate-sales-agents.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "real-estate-sales-agents.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "real-estate-sales-agents.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11552,7 +11768,17 @@
           }
         ]
       },
-      "work_context_block": "Residential buyer and listing work can require evenings and weekends, with no income guarantee for each showing. Commercial sales or leasing can involve business tenants and longer decision cycles. Broker supervision and how the brokerage provides leads matter in both settings."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "real-estate-sales-agents.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11778,7 +12004,7 @@
       "text": "Real Estate Sales Agent Careers: Deals, Licensing and Pay"
     }
   },
-  "source_content_sha256": "92ed3a692c030705ac1025b636e43dbc19ee511aa6aed2c316875b036457b0d2",
+  "source_content_sha256": "77f7e2ff984dd77ed5a9b44cb663f403b75f5deb30cc18bbd70388a1b86ba2dd",
   "subject": {
     "canonical_slug": "real-estate-sales-agents",
     "name": "Real Estate Sales Agents",

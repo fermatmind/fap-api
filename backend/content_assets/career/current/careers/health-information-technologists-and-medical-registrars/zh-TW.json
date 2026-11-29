@@ -38,6 +38,33 @@
       "item:health-information-technologists-and-medical-registrars.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:health-information-technologists-and-medical-registrars.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -9168,11 +9195,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "醫療資訊與病歷管理人員維護病歷流程、疾病分類、資訊系統和資料品質。工作中須確認病歷版本、使用權限及修訂責任。"
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "病歷室多追簽章和完整性，資訊室多處理介接及權限，登錄或申報小組則核對報表定義、期限及資料歸屬。"
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 HIS、EMR 管理病歷流程和版本，確認角色權限、電子簽章及存取紀錄。門診病歷的完成時點及門住診資料對照都要另查，缺件清單會交各科窗口釐清。"
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "疾病分類以 ICD-10-CM 等適用標準核對病歷。紀錄不清時向授權人詢問，不代填臨床內容。"
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "資訊整合可用 HL7 FHIR、CSV、資料驗證及健保申報的專案規格。以資料品質報表追缺件及介接異常。若欄位在端點驗收被拒，區分訊息缺欄、交換格式、資料串接時間及到院後補登。由資訊、病歷與申報三方確認工作分派。"
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "醫療資訊與病歷管理人員維護病歷流程、疾病分類、資訊系統和資料品質。工作中須確認病歷版本、使用權限及修訂責任。"
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "展示一張模擬交件表，包含病歷版本、權限、缺件和交接欄。系統方向可補 HL7 FHIR 欄位及資料驗收。"
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "病歷或資訊專職未必能從公表單獨抽出。面談要看夜班輪值、申報支援、資訊系統維護與專責品質管理的差別。"
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10103,7 +10239,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "醫療資訊與病歷管理人員維護病歷流程、疾病分類、資訊系統和資料品質。工作中須確認病歷版本、使用權限及修訂責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "health-information-technologists-and-medical-registrars.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10118,7 +10264,17 @@
             }
           },
           {
-            "answer": "展示一張模擬交件表，包含病歷版本、權限、缺件和交接欄。系統方向可補 HL7 FHIR 欄位及資料驗收。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "health-information-technologists-and-medical-registrars.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10133,7 +10289,17 @@
             }
           },
           {
-            "answer": "病歷或資訊專職未必能從公表單獨抽出。面談要看夜班輪值、申報支援、資訊系統維護與專責品質管理的差別。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "health-information-technologists-and-medical-registrars.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10462,7 +10628,17 @@
           }
         ]
       },
-      "definition_block": "醫療資訊與病歷管理人員維護病歷流程、疾病分類、資訊系統和資料品質。工作中須確認病歷版本、使用權限及修訂責任。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "health-information-technologists-and-medical-registrars.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "health-information-technologists-and-medical-registrars.sources.faq.1",
@@ -10590,7 +10766,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "health-information-technologists-and-medical-registrars.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10824,9 +11010,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 HIS、EMR 管理病歷流程和版本，確認角色權限、電子簽章及存取紀錄。門診病歷的完成時點及門住診資料對照都要另查，缺件清單會交各科窗口釐清。",
-        "疾病分類以 ICD-10-CM 等適用標準核對病歷。紀錄不清時向授權人詢問，不代填臨床內容。",
-        "資訊整合可用 HL7 FHIR、CSV、資料驗證及健保申報的專案規格。以資料品質報表追缺件及介接異常。若欄位在端點驗收被拒，區分訊息缺欄、交換格式、資料串接時間及到院後補登。由資訊、病歷與申報三方確認工作分派。"
+        {
+          "$join": [
+            {
+              "$item": "health-information-technologists-and-medical-registrars.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "health-information-technologists-and-medical-registrars.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "health-information-technologists-and-medical-registrars.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你能守住病歷權限，也願意逐筆查資料從記載到報表的路徑。",
@@ -10860,7 +11076,17 @@
           }
         ]
       },
-      "work_context_block": "病歷室多追簽章和完整性，資訊室多處理介接及權限，登錄或申報小組則核對報表定義、期限及資料歸屬。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "health-information-technologists-and-medical-registrars.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11095,7 +11321,7 @@
       "text": "醫療資訊和病歷管理怎麼選？工作、薪資與入門"
     }
   },
-  "source_content_sha256": "e5107a7ce06fdd16c28a96c1f9d14e02fe4aaf23fbe38278ab5e7ecf39a924bb",
+  "source_content_sha256": "bf97771ae7489f83a94806166400d82e24b6bd443d62018f66d40c77235c13c0",
   "subject": {
     "canonical_slug": "health-information-technologists-and-medical-registrars",
     "name": "醫療資訊與病歷管理人員",

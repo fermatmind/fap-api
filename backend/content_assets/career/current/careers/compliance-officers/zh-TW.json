@@ -38,6 +38,33 @@
       "item:compliance-officers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:compliance-officers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:compliance-officers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8672,11 +8699,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "法遵專員把外部規則轉成適用矩陣、控制、自評或覆核流程，對缺失追查負責人、時點及改善證據。"
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "產品能賣、操作完成、證據齊備是三個狀態；先核當日有效規則。"
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用法規清單、變更追蹤和適用矩陣，把條文轉成可問責的控制。"
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以 GRC、SOP、自評、內控制度及證據矩陣核執行，區分第一線、法遵和內稽。"
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "留例外、缺失改善單、責任和期限，必要時送法遵主管或相關管理層。"
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "法遵專員把外部規則轉成適用矩陣、控制、自評或覆核流程，對缺失追查負責人、時點及改善證據。"
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "拿金管會法遵辦法做一頁法規變更追蹤，寫生效、適用對象、控制證據及後續負責查證的人。"
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部稽核人員是相鄰旁證。法遵職級應另核產品、授權、法規覆核及管理責任。"
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9621,7 +9757,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "法遵專員把外部規則轉成適用矩陣、控制、自評或覆核流程，對缺失追查負責人、時點及改善證據。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "compliance-officers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9636,7 +9782,17 @@
             }
           },
           {
-            "answer": "拿金管會法遵辦法做一頁法規變更追蹤，寫生效、適用對象、控制證據及後續負責查證的人。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "compliance-officers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9651,7 +9807,17 @@
             }
           },
           {
-            "answer": "勞動部稽核人員是相鄰旁證。法遵職級應另核產品、授權、法規覆核及管理責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "compliance-officers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9977,7 +10143,17 @@
           }
         ]
       },
-      "definition_block": "法遵專員把外部規則轉成適用矩陣、控制、自評或覆核流程，對缺失追查負責人、時點及改善證據。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "compliance-officers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "compliance-officers.sources.faq.1",
@@ -10121,7 +10297,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "compliance-officers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10355,9 +10541,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用法規清單、變更追蹤和適用矩陣，把條文轉成可問責的控制。",
-        "以 GRC、SOP、自評、內控制度及證據矩陣核執行，區分第一線、法遵和內稽。",
-        "留例外、缺失改善單、責任和期限，必要時送法遵主管或相關管理層。"
+        {
+          "$join": [
+            {
+              "$item": "compliance-officers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "compliance-officers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "compliance-officers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "能讀法規也能解釋操作步驟，有耐心追有效版本及改善責任。",
@@ -10391,7 +10607,17 @@
           }
         ]
       },
-      "work_context_block": "產品能賣、操作完成、證據齊備是三個狀態；先核當日有效規則。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "compliance-officers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10625,7 +10851,7 @@
       "text": "法遵要當擋路的人嗎？日常交件、門檻與待遇"
     }
   },
-  "source_content_sha256": "2ac06f416d9990fab3498b744ccfe7b92c7379213ae777dba115fe0709fd12d0",
+  "source_content_sha256": "5eed9b9ffed2897e3babf839efe07e0eb8be04193a2126f10737758b7ae13565",
   "subject": {
     "canonical_slug": "compliance-officers",
     "name": "法令遵循專員",

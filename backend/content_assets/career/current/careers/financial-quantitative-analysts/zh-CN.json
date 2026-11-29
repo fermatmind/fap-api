@@ -1412,6 +1412,30 @@
       "item:financial-quantitative-analysts.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:financial-quantitative-analysts.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:financial-quantitative-analysts.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22665,6 +22689,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "量化分析师用统计模型、样本外验证和交易成本模拟检查策略。原始数据时间戳、估计窗口和实际记录必须能回查。"
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "研究侧写因子和模型，开发侧管行情及执行，风控评估模型极端情景。实盘责任比研究论文更多权限审批和事后追溯。"
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Python、pandas、NumPy、SQL 或 Git 处理数据版本，留时间戳和可用时点。按时间窗口做训练、验证及样本外测试。"
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "复核回测中的未来函数、幸存者偏差、滑点、佣金、成交约束、「回撤」和分市场状态表现。报告清楚哪些结果仍未证明。"
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用研究工单、版本锁和参数清单交模型、风控及技术团队，实际程序化交易按交易场所、机构授权和监管规则分别核。"
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交特征、样本外表和回测日志。"
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31725,7 +31845,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交特征、样本外表和回测日志。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-quantitative-analysts.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31740,7 +31870,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-quantitative-analysts.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31755,7 +31895,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-quantitative-analysts.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32508,7 +32658,17 @@
           }
         ]
       },
-      "definition_block": "量化分析师用统计模型、样本外验证和交易成本模拟检查策略。原始数据时间戳、估计窗口和实际记录必须能回查。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "financial-quantitative-analysts.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "financial-quantitative-analysts.sources.faq.1",
@@ -33494,9 +33654,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 Python、pandas、NumPy、SQL 或 Git 处理数据版本，留时间戳和可用时点。按时间窗口做训练、验证及样本外测试。",
-        "复核回测中的未来函数、幸存者偏差、滑点、佣金、成交约束、「回撤」和分市场状态表现。报告清楚哪些结果仍未证明。",
-        "用研究工单、版本锁和参数清单交模型、风控及技术团队，实际程序化交易按交易场所、机构授权和监管规则分别核。"
+        {
+          "$join": [
+            {
+              "$item": "financial-quantitative-analysts.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-quantitative-analysts.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-quantitative-analysts.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33868,7 +34058,17 @@
           }
         ]
       },
-      "work_context_block": "研究侧写因子和模型，开发侧管行情及执行，风控评估模型极端情景。实盘责任比研究论文更多权限审批和事后追溯。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "financial-quantitative-analysts.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34263,7 +34463,7 @@
       "text": "量化研究要会什么？从回测到样本外验收"
     }
   },
-  "source_content_sha256": "6e132102b8ff4ee76aed673f9c08b6f8ca2aebd17d68d4ba9c8ead10934e2064",
+  "source_content_sha256": "9c90781479a78544b2e8ca305ef06cb143f092f226b3b587b6ef4495dbc77748",
   "subject": {
     "canonical_slug": "financial-quantitative-analysts",
     "name": "金融量化分析师",

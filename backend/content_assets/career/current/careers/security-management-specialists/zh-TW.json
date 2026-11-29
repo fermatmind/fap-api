@@ -38,6 +38,33 @@
       "item:security-management-specialists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:security-management-specialists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:security-management-specialists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:security-management-specialists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:security-management-specialists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:security-management-specialists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:security-management-specialists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:security-management-specialists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:security-management-specialists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:security-management-specialists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:security-management-specialists.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8791,11 +8818,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "企業安全管理評估設施、人員與作業風險，維護門禁、委外及演練。涉及系統和個資，交資訊安全端核法規。"
+            ]
+          },
+          "id": "security-management-specialists.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "納管機關有法定事項及時點，民間另看適用產業法規及契約。證書不等於所有服務均在驗證範圍內。"
+            ]
+          },
+          "id": "security-management-specialists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "盤點門禁、訪客、警報及櫃臺交接，按契約驗通報、設備異常及當班回應，把驗收紀錄交設施管理。資訊部分再和系統組核 ISMS、ISO 27001、適用性聲明及風險登錄。"
+            ]
+          },
+          "id": "security-management-specialists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "查資料分類、個資法、帳號及委外。按組織適用的資通安全管理法及責任等級查主管機關要求。"
+            ]
+          },
+          "id": "security-management-specialists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "做桌上演練，核事故回報、跨組通知及復原期限。依《消防法》第13條，適用建築的管理權人遴用防火管理人訂定消防防護計畫，再由管理權人報請所在地主管機關備查。"
+            ]
+          },
+          "id": "security-management-specialists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "企業安全管理評估設施、人員與作業風險，維護門禁、委外及演練。涉及系統和個資，交資訊安全端核法規。"
+            ]
+          },
+          "id": "security-management-specialists.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "做一份範圍、證據、責任和期限齊全的廠商覆核表。用模擬夜間事件展示如何通報及補件。"
+            ]
+          },
+          "id": "security-management-specialists.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部勞安與衛生管理可作設施安全相鄰對照。談薪還要核場域規模、委外、夜班和事故決策。"
+            ]
+          },
+          "id": "security-management-specialists.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "security-management-specialists.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9771,7 +9907,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "企業安全管理評估設施、人員與作業風險，維護門禁、委外及演練。涉及系統和個資，交資訊安全端核法規。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "security-management-specialists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9786,7 +9932,17 @@
             }
           },
           {
-            "answer": "做一份範圍、證據、責任和期限齊全的廠商覆核表。用模擬夜間事件展示如何通報及補件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "security-management-specialists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9801,7 +9957,17 @@
             }
           },
           {
-            "answer": "勞動部勞安與衛生管理可作設施安全相鄰對照。談薪還要核場域規模、委外、夜班和事故決策。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "security-management-specialists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10130,7 +10296,17 @@
           }
         ]
       },
-      "definition_block": "企業安全管理評估設施、人員與作業風險，維護門禁、委外及演練。涉及系統和個資，交資訊安全端核法規。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "security-management-specialists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "security-management-specialists.sources.faq.1",
@@ -10274,7 +10450,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "security-management-specialists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10508,9 +10694,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "盤點門禁、訪客、警報及櫃臺交接，按契約驗通報、設備異常及當班回應，把驗收紀錄交設施管理。資訊部分再和系統組核 ISMS、ISO 27001、適用性聲明及風險登錄。",
-        "查資料分類、個資法、帳號及委外。按組織適用的資通安全管理法及責任等級查主管機關要求。",
-        "做桌上演練，核事故回報、跨組通知及復原期限。依《消防法》第13條，適用建築的管理權人遴用防火管理人訂定消防防護計畫，再由管理權人報請所在地主管機關備查。"
+        {
+          "$join": [
+            {
+              "$item": "security-management-specialists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "security-management-specialists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "security-management-specialists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡把模糊的事件變成證據清單，願意追誰批准與何時重看。",
@@ -10544,7 +10760,17 @@
           }
         ]
       },
-      "work_context_block": "納管機關有法定事項及時點，民間另看適用產業法規及契約。證書不等於所有服務均在驗證範圍內。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "security-management-specialists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10778,7 +11004,7 @@
       "text": "企業安全管理專員做什麼？從場域演練到委外檢查"
     }
   },
-  "source_content_sha256": "59128a0dea021f92aafaf9c054a06fc68e333b9aad94d32fcb453c18278b69cb",
+  "source_content_sha256": "bc850298192ea5cef1394a495a07fde3b9b6ac2d52ebb4e017df6cb72c98f784",
   "subject": {
     "canonical_slug": "security-management-specialists",
     "name": "企業安全管理專員",

@@ -92,6 +92,33 @@
       "item:desktop-publishers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:desktop-publishers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:desktop-publishers.quick-decision.fit-decision-checklist.1": {
         "status": "pending_mapping"
       },
@@ -10049,11 +10076,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Desktop publishers turn approved copy, art and style rules into production files. They arrange type and imagery, maintain revision control and verify that the exported file matches the destination. A desktop publisher prepares approved words and images for the destination. InDesign can flag overset text and missing links, but the person releasing the document still checks the exported file. A readable screen, print-ready bleed and accessible reading order are distinct requirements."
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Publishers produce books and journals with style and proof cycles. Commercial printers care about prepress and customer handoffs. In-house production often needs repeatable templates for many owners."
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Build layouts in Adobe InDesign with paragraph styles and parent pages. Maintain linked images, fonts and a controlled set of copy revisions."
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Inspect overset text, missing links and effective resolution. For print work verify trim, bleed and the required output settings, including PDF/X if specified."
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use Acrobat Preflight or a publisher's approved PDF profile. Check figures, tags and reading order where the deliverable requires accessibility, then keep the signed proof."
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "InDesign layout and reviewed page proof is one common deliverable."
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -11176,7 +11312,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "InDesign layout and reviewed page proof is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "desktop-publishers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -11191,7 +11337,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "desktop-publishers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -11206,7 +11362,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "desktop-publishers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -11484,7 +11650,17 @@
           }
         ]
       },
-      "definition_block": "Desktop publishers turn approved copy, art and style rules into production files. They arrange type and imagery, maintain revision control and verify that the exported file matches the destination. A desktop publisher prepares approved words and images for the destination. InDesign can flag overset text and missing links, but the person releasing the document still checks the exported file. A readable screen, print-ready bleed and accessible reading order are distinct requirements.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "desktop-publishers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -11631,7 +11807,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "desktop-publishers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11914,9 +12100,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Build layouts in Adobe InDesign with paragraph styles and parent pages. Maintain linked images, fonts and a controlled set of copy revisions.",
-        "Inspect overset text, missing links and effective resolution. For print work verify trim, bleed and the required output settings, including PDF/X if specified.",
-        "Use Acrobat Preflight or a publisher's approved PDF profile. Check figures, tags and reading order where the deliverable requires accessibility, then keep the signed proof."
+        {
+          "$join": [
+            {
+              "$item": "desktop-publishers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "desktop-publishers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "desktop-publishers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11975,7 +12191,17 @@
           }
         ]
       },
-      "work_context_block": "Publishers produce books and journals with style and proof cycles. Commercial printers care about prepress and customer handoffs. In-house production often needs repeatable templates for many owners."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "desktop-publishers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -12230,7 +12456,7 @@
       "text": "Desktop Publishing Work Beyond Laying Out the Page"
     }
   },
-  "source_content_sha256": "99c7358596f6afdf0cc6a88a7abe6c021f369a005a536c751b4b8aff9cebdb62",
+  "source_content_sha256": "4fe1b46869aaf5ff6e6d2509c2ccc72bad405396ae3d5cc287c8cdf34b960aa6",
   "subject": {
     "canonical_slug": "desktop-publishers",
     "name": "Desktop Publishers",

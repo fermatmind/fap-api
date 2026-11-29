@@ -38,6 +38,33 @@
       "item:logisticians.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:logisticians.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:logisticians.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -7019,11 +7046,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "物流規劃管理訂單、庫存、倉位、運能和通關文件，按截單、截關及交付時限作重排並通知接手方。"
+            ]
+          },
+          "id": "logisticians.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "有車、有貨、有文件是三個條件。出貨及交付須各對現場容量和時窗。"
+            ]
+          },
+          "id": "logisticians.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "從 ERP、WMS 讀訂單、庫存、批次，用 TMS 輸出路由和車趟。"
+            ]
+          },
+          "id": "logisticians.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核商業發票、裝箱單、提單、交貨條件 Incoterms 和截關時點。"
+            ]
+          },
+          "id": "logisticians.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 ASN、POD、OTIF 及例外紀錄追承運、報關、轉運和到貨。"
+            ]
+          },
+          "id": "logisticians.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "物流規劃管理訂單、庫存、倉位、運能和通關文件，按截單、截關及交付時限作重排並通知接手方。"
+            ]
+          },
+          "id": "logisticians.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "拿關務署報關文件列表做紙面貨件單，附 WMS、TMS、截止時間、交件人與一個可行備案。"
+            ]
+          },
+          "id": "logisticians.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部運輸事務含調度與航務，涵蓋較廣。比較薪資時核跨境、緊急安排、夜班與服務規模。"
+            ]
+          },
+          "id": "logisticians.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "logisticians.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -7987,7 +8123,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "物流規劃管理訂單、庫存、倉位、運能和通關文件，按截單、截關及交付時限作重排並通知接手方。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "logisticians.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -8002,7 +8148,17 @@
             }
           },
           {
-            "answer": "拿關務署報關文件列表做紙面貨件單，附 WMS、TMS、截止時間、交件人與一個可行備案。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "logisticians.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -8017,7 +8173,17 @@
             }
           },
           {
-            "answer": "勞動部運輸事務含調度與航務，涵蓋較廣。比較薪資時核跨境、緊急安排、夜班與服務規模。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "logisticians.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -8343,7 +8509,17 @@
           }
         ]
       },
-      "definition_block": "物流規劃管理訂單、庫存、倉位、運能和通關文件，按截單、截關及交付時限作重排並通知接手方。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "logisticians.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "logisticians.sources.faq.1",
@@ -8487,7 +8663,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "logisticians.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -8721,9 +8907,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "從 ERP、WMS 讀訂單、庫存、批次，用 TMS 輸出路由和車趟。",
-        "核商業發票、裝箱單、提單、交貨條件 Incoterms 和截關時點。",
-        "用 ASN、POD、OTIF 及例外紀錄追承運、報關、轉運和到貨。"
+        {
+          "$join": [
+            {
+              "$item": "logisticians.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "logisticians.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "logisticians.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "擅長用實際時點排先後、協調倉庫與車隊並安定地處理延誤。",
@@ -8757,7 +8973,17 @@
           }
         ]
       },
-      "work_context_block": "有車、有貨、有文件是三個條件。出貨及交付須各對現場容量和時窗。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "logisticians.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -8991,7 +9217,7 @@
       "text": "物流規劃不只調車｜運能、通關與臺灣薪資"
     }
   },
-  "source_content_sha256": "29e1c618d5858a7f5f678b5a648532c71991d5af08774029b98e7d225d7e1057",
+  "source_content_sha256": "74d6a48521034676f5ecdab0c144630712faf45ec8788cb395f95fc0185ded4f",
   "subject": {
     "canonical_slug": "logisticians",
     "name": "物流與供應鏈規劃人員",

@@ -1619,6 +1619,30 @@
       "item:business-continuity-planners.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:business-continuity-planners.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:business-continuity-planners.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22702,6 +22726,102 @@
           "id": "business-continuity-planners.profile.work-context-block.1",
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "业务连续性规划师做业务影响分析、恢复策略和演练，把恢复时间、数据缺口、切换权限和整改责任写进预案。"
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "银行和大型企业可能有独立连续性岗位；制造、仓储和互联网也会分别按供应链、现场和系统分配责任。真实演练需授权。"
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 BIA 业务影响分析列关键服务、上下游依赖、人员、外部供应商及资源中断影响。"
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "对照 GB/T 30146、ISO 22301 和组织要求，分别定 RTO、RPO、最低可用水平与正式沟通链。"
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "编制 BCP、恢复手册、「联系树」和桌面演练记录。做真实验收要核数据版本、回切、缺项和「整改复测」。"
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交BIA、预案和桌面演练。"
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31826,7 +31946,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交BIA、预案和桌面演练。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-continuity-planners.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31841,7 +31971,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-continuity-planners.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31856,7 +31996,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-continuity-planners.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32560,7 +32710,17 @@
           }
         ]
       },
-      "definition_block": "业务连续性规划师做业务影响分析、恢复策略和演练，把恢复时间、数据缺口、切换权限和整改责任写进预案。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "business-continuity-planners.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "business-continuity-planners.sources.faq.1",
@@ -33550,9 +33710,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 BIA 业务影响分析列关键服务、上下游依赖、人员、外部供应商及资源中断影响。",
-        "对照 GB/T 30146、ISO 22301 和组织要求，分别定 RTO、RPO、最低可用水平与正式沟通链。",
-        "编制 BCP、恢复手册、「联系树」和桌面演练记录。做真实验收要核数据版本、回切、缺项和「整改复测」。"
+        {
+          "$join": [
+            {
+              "$item": "business-continuity-planners.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "business-continuity-planners.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "business-continuity-planners.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33924,7 +34114,17 @@
           }
         ]
       },
-      "work_context_block": "银行和大型企业可能有独立连续性岗位；制造、仓储和互联网也会分别按供应链、现场和系统分配责任。真实演练需授权。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "business-continuity-planners.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34495,7 +34695,7 @@
       "text": "业务连续性规划师如何演练？停摆几小时怎么办"
     }
   },
-  "source_content_sha256": "be0a85048fd3edd5ea6b398da3b3d8c783d44b49ecc6fd23a5c685c12da54c53",
+  "source_content_sha256": "e475cc5b80776bb21288137eb12faf60a42a79552283b6bb7b40197b54635617",
   "subject": {
     "canonical_slug": "business-continuity-planners",
     "name": "业务连续性规划师",

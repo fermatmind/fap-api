@@ -53,6 +53,33 @@
       "item:instructional-coordinators.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:instructional-coordinators.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:instructional-coordinators.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:instructional-coordinators.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:instructional-coordinators.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:instructional-coordinators.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:instructional-coordinators.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:instructional-coordinators.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:instructional-coordinators.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:instructional-coordinators.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:instructional-coordinators.quick-decision.fit-decision-checklist.1": {
         "status": "pending_mapping"
       },
@@ -7086,11 +7113,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Instructional coordinators help schools or programs develop curriculum, evaluate instructional materials and coach educators. They connect learning standards, assessments and professional development with evidence of classroom use. A score change can reflect an assessment change. Confirm comparability and inspect actual classroom work before claiming that a new lesson or curriculum improved performance."
+            ]
+          },
+          "id": "instructional-coordinators.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "A district role can serve multiple schools and require professional learning and travel. Publishing teams emphasize design and review, while an individual school may prioritize direct coaching."
+            ]
+          },
+          "id": "instructional-coordinators.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Map standards to curriculum, scope and sequence and lessons. Check whether the learning task and assessment measure the same skill."
+            ]
+          },
+          "id": "instructional-coordinators.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use an LMS, assessment dashboard or approved workbook to examine item performance. Review the denominator, test format and comparability before attributing a change."
+            ]
+          },
+          "id": "instructional-coordinators.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Lead professional learning, gather classroom observations, and plan a pilot or coaching cycle with teacher teams and school leaders."
+            ]
+          },
+          "id": "instructional-coordinators.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Standards and adoption review is one common deliverable."
+            ]
+          },
+          "id": "instructional-coordinators.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "instructional-coordinators.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "instructional-coordinators.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "instructional-coordinators.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -8131,7 +8267,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Standards and adoption review is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "instructional-coordinators.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -8146,7 +8292,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "instructional-coordinators.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -8161,7 +8317,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "instructional-coordinators.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -8429,7 +8595,17 @@
           }
         ]
       },
-      "definition_block": "Instructional coordinators help schools or programs develop curriculum, evaluate instructional materials and coach educators. They connect learning standards, assessments and professional development with evidence of classroom use. A score change can reflect an assessment change. Confirm comparability and inspect actual classroom work before claiming that a new lesson or curriculum improved performance.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "instructional-coordinators.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "instructional-coordinators.sources.faq.1",
@@ -8572,7 +8748,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "instructional-coordinators.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -8825,9 +9011,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Map standards to curriculum, scope and sequence and lessons. Check whether the learning task and assessment measure the same skill.",
-        "Use an LMS, assessment dashboard or approved workbook to examine item performance. Review the denominator, test format and comparability before attributing a change.",
-        "Lead professional learning, gather classroom observations, and plan a pilot or coaching cycle with teacher teams and school leaders."
+        {
+          "$join": [
+            {
+              "$item": "instructional-coordinators.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "instructional-coordinators.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "instructional-coordinators.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "Activity preferences can only help design experiments and cannot judge qualification or performance.",
@@ -8861,7 +9077,17 @@
           }
         ]
       },
-      "work_context_block": "A district role can serve multiple schools and require professional learning and travel. Publishing teams emphasize design and review, while an individual school may prioritize direct coaching."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "instructional-coordinators.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "locale": "en",
@@ -9079,7 +9305,7 @@
       "text": "Instructional Coordinator Careers Beyond Lesson Plans"
     }
   },
-  "source_content_sha256": "ed1e184e06a25afc7c598165905ceae89dbafb1807fb1cff526eaddedd7cadd3",
+  "source_content_sha256": "7c1390c3943ea24e2bfddabba1b4b8432802fa24d47b326691739d940ecfff3a",
   "subject": {
     "canonical_slug": "instructional-coordinators",
     "name": "Instructional Coordinator",

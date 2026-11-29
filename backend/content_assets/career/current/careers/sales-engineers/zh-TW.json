@@ -38,6 +38,33 @@
       "item:sales-engineers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:sales-engineers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:sales-engineers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:sales-engineers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:sales-engineers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:sales-engineers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:sales-engineers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:sales-engineers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:sales-engineers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:sales-engineers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:sales-engineers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8681,11 +8708,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "業務工程師把 RFP 和現場限制轉成 PoC、驗收條件、報價範疇與交付清單，讓技術承諾有證據。"
+            ]
+          },
+          "id": "sales-engineers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "展示流暢或跑一個正向案例都不代表能承接整份合約；測試要有版本、環境和明確邊界。"
+            ]
+          },
+          "id": "sales-engineers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "把 RFP、需求追蹤矩陣和既有規格逐欄核對，區分標準功能、客製與待澄清。"
+            ]
+          },
+          "id": "sales-engineers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用測試環境驗 API、Modbus TCP 或其他實際介面，留 PoC 成功及失敗紀錄。"
+            ]
+          },
+          "id": "sales-engineers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "維護 BOM、SOW、報價單、驗收門檻及移交名單，和業務及交付主管確認允收。"
+            ]
+          },
+          "id": "sales-engineers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "業務工程師把 RFP 和現場限制轉成 PoC、驗收條件、報價範疇與交付清單，讓技術承諾有證據。"
+            ]
+          },
+          "id": "sales-engineers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "拿工程會公開驗收紀錄練兩條需求的 PoC 接受條件，交測試環境、結果、待補證據和責任人。"
+            ]
+          },
+          "id": "sales-engineers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部工商業銷售代表合列多種職務。售前還要比固定薪、成交獎金、客戶技術責任及差旅。"
+            ]
+          },
+          "id": "sales-engineers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "sales-engineers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9618,7 +9754,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "業務工程師把 RFP 和現場限制轉成 PoC、驗收條件、報價範疇與交付清單，讓技術承諾有證據。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "sales-engineers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9633,7 +9779,17 @@
             }
           },
           {
-            "answer": "拿工程會公開驗收紀錄練兩條需求的 PoC 接受條件，交測試環境、結果、待補證據和責任人。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "sales-engineers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9648,7 +9804,17 @@
             }
           },
           {
-            "answer": "勞動部工商業銷售代表合列多種職務。售前還要比固定薪、成交獎金、客戶技術責任及差旅。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "sales-engineers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9974,7 +10140,17 @@
           }
         ]
       },
-      "definition_block": "業務工程師把 RFP 和現場限制轉成 PoC、驗收條件、報價範疇與交付清單，讓技術承諾有證據。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "sales-engineers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "sales-engineers.sources.faq.1",
@@ -10118,7 +10294,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "sales-engineers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10352,9 +10538,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "把 RFP、需求追蹤矩陣和既有規格逐欄核對，區分標準功能、客製與待澄清。",
-        "用測試環境驗 API、Modbus TCP 或其他實際介面，留 PoC 成功及失敗紀錄。",
-        "維護 BOM、SOW、報價單、驗收門檻及移交名單，和業務及交付主管確認允收。"
+        {
+          "$join": [
+            {
+              "$item": "sales-engineers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "sales-engineers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "sales-engineers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "能和客戶談問題、也願意回技術現場跑失敗情境。",
@@ -10388,7 +10604,17 @@
           }
         ]
       },
-      "work_context_block": "展示流暢或跑一個正向案例都不代表能承接整份合約；測試要有版本、環境和明確邊界。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "sales-engineers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10622,7 +10848,7 @@
       "text": "業務工程師要寫程式嗎？售前、驗收與待遇"
     }
   },
-  "source_content_sha256": "9d2ac66d62ab15dce06a22667934bd9e50570e3e08dd23f4758dde7540e1b17a",
+  "source_content_sha256": "56ddd4fa3db2fdf1ec04cc81e73f0b14d67d5fbe89647b1088e2c1aa1835b939",
   "subject": {
     "canonical_slug": "sales-engineers",
     "name": "售前技術與業務工程師",

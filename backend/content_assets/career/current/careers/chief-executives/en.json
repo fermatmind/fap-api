@@ -53,6 +53,33 @@
       "item:chief-executives.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:chief-executives.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:chief-executives.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:chief-executives.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9658,11 +9685,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Chief executives set goals and strategy, allocate resources, build senior leadership and report to a governing body or owners. They must work within delegated authority and show what evidence supports a material decision. Public proxy pay figures can include grant values and other reported items. Governance reviewers confirm what the disclosure measures before describing pay as cash received."
+            ]
+          },
+          "id": "chief-executives.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "A public-company CEO may juggle board deadlines, scheduled reporting, staffing and unexpected operating issues. A nonprofit director may shift between a finance deadline, funder meeting and service decision. Owner-led companies often bring customer and cash questions directly to the executive."
+            ]
+          },
+          "id": "chief-executives.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Prepare a board packet, strategy plan and capital allocation decision. Track a P&L, operating metrics and material assumptions through named owners."
+            ]
+          },
+          "id": "chief-executives.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Work with the CFO and other leaders on financing, governance, enterprise risk and succession. Keep decisions and authority in board minutes where applicable."
+            ]
+          },
+          "id": "chief-executives.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Read an executive compensation plan and proxy where the organization files one. Separate salary, non-equity incentives, equity grant values and vesting records."
+            ]
+          },
+          "id": "chief-executives.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Strategy, board decisions and disclosures is one common deliverable."
+            ]
+          },
+          "id": "chief-executives.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "chief-executives.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "chief-executives.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "chief-executives.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10571,7 +10707,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Strategy, board decisions and disclosures is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "chief-executives.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10586,7 +10732,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "chief-executives.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10601,7 +10757,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "chief-executives.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10864,7 +11030,17 @@
           }
         ]
       },
-      "definition_block": "Chief executives set goals and strategy, allocate resources, build senior leadership and report to a governing body or owners. They must work within delegated authority and show what evidence supports a material decision. Public proxy pay figures can include grant values and other reported items. Governance reviewers confirm what the disclosure measures before describing pay as cash received.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "chief-executives.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "chief-executives.sources.faq.1",
@@ -11011,7 +11187,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "chief-executives.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11259,9 +11445,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Prepare a board packet, strategy plan and capital allocation decision. Track a P&L, operating metrics and material assumptions through named owners.",
-        "Work with the CFO and other leaders on financing, governance, enterprise risk and succession. Keep decisions and authority in board minutes where applicable.",
-        "Read an executive compensation plan and proxy where the organization files one. Separate salary, non-equity incentives, equity grant values and vesting records."
+        {
+          "$join": [
+            {
+              "$item": "chief-executives.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "chief-executives.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "chief-executives.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11320,7 +11536,17 @@
           }
         ]
       },
-      "work_context_block": "A public-company CEO may juggle board deadlines, scheduled reporting, staffing and unexpected operating issues. A nonprofit director may shift between a finance deadline, funder meeting and service decision. Owner-led companies often bring customer and cash questions directly to the executive."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "chief-executives.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11494,7 +11720,7 @@
       "text": "Chief Executive Careers: Board Decisions, Risk and Pay"
     }
   },
-  "source_content_sha256": "e5af0ad5e8cc87f5dcbfc282ff808b33e8d561a3e17fed8ed72c6a591b866591",
+  "source_content_sha256": "b3b14861a695335f71cbe640fd515dca20c2ce2f856ee827d97be9a27fd38f1e",
   "subject": {
     "canonical_slug": "chief-executives",
     "name": "Chief executive",

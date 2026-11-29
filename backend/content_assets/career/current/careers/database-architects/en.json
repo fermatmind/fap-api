@@ -95,6 +95,30 @@
       "item:database-architects.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:database-architects.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:database-architects.quick-decision.fit-decision-checklist.1": {
         "status": "pending_mapping"
       },
@@ -10204,6 +10228,102 @@
             "wave2-en-role"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Database architects design how data is identified, stored, joined and accessed over time. They turn workload, security and retention requirements into a model and a migration that teams can implement and review. A database architecture review connects an ERD and a schema to access paths and retention. A hot storage decision can improve a common read while leaving old data expensive to recover. Model the expected workload and the cost of retrieving data before deciding."
+            ]
+          },
+          "id": "database-architects.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "An internal enterprise architect coordinates business owners and legacy versions; a platform architect focuses on common tools. Consulting may add multi-client approvals, deliverable boundaries and training."
+            ]
+          },
+          "id": "database-architects.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Document entity relationships in an ERD, choose primary and foreign keys, and decide which transactions require ACID constraints."
+            ]
+          },
+          "id": "database-architects.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Compare PostgreSQL partitioning, read replicas, sharding and an analytical table format such as Apache Iceberg against access patterns, storage cost and consistency needs."
+            ]
+          },
+          "id": "database-architects.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Record classification, row-level security, encryption key ownership, retention and restore timing in a model review and migration plan."
+            ]
+          },
+          "id": "database-architects.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "ERD and transaction boundaries is one common deliverable."
+            ]
+          },
+          "id": "database-architects.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "database-architects.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "database-architects.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
         }
       ]
     },
@@ -11305,7 +11425,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "ERD and transaction boundaries is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "database-architects.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -11320,7 +11450,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "database-architects.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -11335,7 +11475,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "database-architects.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -11613,7 +11763,17 @@
           }
         ]
       },
-      "definition_block": "Database architects design how data is identified, stored, joined and accessed over time. They turn workload, security and retention requirements into a model and a migration that teams can implement and review. A database architecture review connects an ERD and a schema to access paths and retention. A hot storage decision can improve a common read while leaving old data expensive to recover. Model the expected workload and the cost of retrieving data before deciding.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "database-architects.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -12096,9 +12256,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Document entity relationships in an ERD, choose primary and foreign keys, and decide which transactions require ACID constraints.",
-        "Compare PostgreSQL partitioning, read replicas, sharding and an analytical table format such as Apache Iceberg against access patterns, storage cost and consistency needs.",
-        "Record classification, row-level security, encryption key ownership, retention and restore timing in a model review and migration plan."
+        {
+          "$join": [
+            {
+              "$item": "database-architects.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "database-architects.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "database-architects.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -12157,7 +12347,17 @@
           }
         ]
       },
-      "work_context_block": "An internal enterprise architect coordinates business owners and legacy versions; a platform architect focuses on common tools. Consulting may add multi-client approvals, deliverable boundaries and training."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "database-architects.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -12412,7 +12612,7 @@
       "text": "Database Architecture Careers: Models, Scale and Pay"
     }
   },
-  "source_content_sha256": "b9e7988ad07310a66d7a940de987fad4da2e8ba2545922f8eb0cc68ec70f3405",
+  "source_content_sha256": "4cc7d3af055626439115ad27b46a3999adde2f2c587795299c85362774bbb215",
   "subject": {
     "canonical_slug": "database-architects",
     "name": "Database architect",

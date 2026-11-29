@@ -1406,6 +1406,30 @@
       "item:personal-financial-advisors.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:personal-financial-advisors.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:personal-financial-advisors.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:personal-financial-advisors.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:personal-financial-advisors.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:personal-financial-advisors.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:personal-financial-advisors.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:personal-financial-advisors.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:personal-financial-advisors.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:personal-financial-advisors.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22761,6 +22785,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "个人理财顾问先了解需求、资金期限和风险承受。涉及证券期货产品和服务的适当性应按经营机构流程核验并留痕。"
+            ]
+          },
+          "id": "personal-financial-advisors.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "银行客户服务、券商投资顾问和财富团队各看业务许可与雇主流程。产品推荐、销售与付费咨询的职责结构不同。"
+            ]
+          },
+          "id": "personal-financial-advisors.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 CRM 记录客户目标、收入与负担、风险问卷、KYC 资料和沟通时间，按机构规则更新客户画像及紧急用资需求。"
+            ]
+          },
+          "id": "personal-financial-advisors.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核产品「风险等级」、期限、「流动性」和费用，交「风险揭示书」与适当性匹配记录。经营机构有相应职责，个人获授权才做相应服务。"
+            ]
+          },
+          "id": "personal-financial-advisors.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按《证券期货投资者适当性管理办法》和机构流程留回访、投诉、「双录」或其他适用留痕，不把模板表代真实确认。"
+            ]
+          },
+          "id": "personal-financial-advisors.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交客户画像、回访及理解确认。"
+            ]
+          },
+          "id": "personal-financial-advisors.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "personal-financial-advisors.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "personal-financial-advisors.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32710,7 +32830,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交客户画像、回访及理解确认。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "personal-financial-advisors.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32725,7 +32855,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "personal-financial-advisors.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32740,7 +32880,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "personal-financial-advisors.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33419,7 +33569,17 @@
           }
         ]
       },
-      "definition_block": "个人理财顾问先了解需求、资金期限和风险承受。涉及证券期货产品和服务的适当性应按经营机构流程核验并留痕。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "personal-financial-advisors.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "personal-financial-advisors.sources.faq.1",
@@ -34470,9 +34630,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 CRM 记录客户目标、收入与负担、风险问卷、KYC 资料和沟通时间，按机构规则更新客户画像及紧急用资需求。",
-        "核产品「风险等级」、期限、「流动性」和费用，交「风险揭示书」与适当性匹配记录。经营机构有相应职责，个人获授权才做相应服务。",
-        "按《证券期货投资者适当性管理办法》和机构流程留回访、投诉、「双录」或其他适用留痕，不把模板表代真实确认。"
+        {
+          "$join": [
+            {
+              "$item": "personal-financial-advisors.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "personal-financial-advisors.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "personal-financial-advisors.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34844,7 +35034,17 @@
           }
         ]
       },
-      "work_context_block": "银行客户服务、券商投资顾问和财富团队各看业务许可与雇主流程。产品推荐、销售与付费咨询的职责结构不同。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "personal-financial-advisors.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -35214,7 +35414,7 @@
       "text": "个人理财顾问卖产品吗？需求、适当性和提成"
     }
   },
-  "source_content_sha256": "b37ac68b5597a5452babfadb2b8d1fe56eb5d8d502840ee137407885c05be17c",
+  "source_content_sha256": "a0070d81f5efac0c984b0eb95bea236c00a465ddf93442da2aafde98f51e82d8",
   "subject": {
     "canonical_slug": "personal-financial-advisors",
     "name": "个人理财顾问",

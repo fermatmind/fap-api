@@ -38,6 +38,33 @@
       "item:project-management-specialists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:project-management-specialists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:project-management-specialists.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8681,11 +8708,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "專案管理人員維護範疇、時程、風險、變更核准和驗收紀錄，讓跨角色承諾可以照表追蹤。"
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "掌握變更與驗收，才能管理時程；工單被標完成後，還需依約查實際交付。"
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以 WBS、甘特圖、Microsoft Project 或 Jira 建里程碑、要徑與相依關係。"
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "列 RAID、RACI、變更申請和範疇基準，讓不同版本的影響看得見。"
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 UAT 驗收案例、缺陷表和驗收紀錄查准入，必要時退回修正再驗。"
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "專案管理人員維護範疇、時程、風險、變更核准和驗收紀錄，讓跨角色承諾可以照表追蹤。"
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用工程會驗收紀錄做一個小型專案範例，交里程碑、變更申請與兩個通過條件，說清誰能核准。"
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "專案管理師與經營管理顧問合列。職級比較預算權、跨廠協調、驗收責任與同時帶案的數量。"
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9618,7 +9754,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "專案管理人員維護範疇、時程、風險、變更核准和驗收紀錄，讓跨角色承諾可以照表追蹤。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "project-management-specialists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9633,7 +9779,17 @@
             }
           },
           {
-            "answer": "用工程會驗收紀錄做一個小型專案範例，交里程碑、變更申請與兩個通過條件，說清誰能核准。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "project-management-specialists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9648,7 +9804,17 @@
             }
           },
           {
-            "answer": "專案管理師與經營管理顧問合列。職級比較預算權、跨廠協調、驗收責任與同時帶案的數量。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "project-management-specialists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9974,7 +10140,17 @@
           }
         ]
       },
-      "definition_block": "專案管理人員維護範疇、時程、風險、變更核准和驗收紀錄，讓跨角色承諾可以照表追蹤。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "project-management-specialists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "project-management-specialists.sources.faq.1",
@@ -10118,7 +10294,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "project-management-specialists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10352,9 +10538,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "以 WBS、甘特圖、Microsoft Project 或 Jira 建里程碑、要徑與相依關係。",
-        "列 RAID、RACI、變更申請和範疇基準，讓不同版本的影響看得見。",
-        "用 UAT 驗收案例、缺陷表和驗收紀錄查准入，必要時退回修正再驗。"
+        {
+          "$join": [
+            {
+              "$item": "project-management-specialists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "project-management-specialists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "project-management-specialists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡把模糊需求寫成可驗證條件，願意在時程壓力下追權責。",
@@ -10388,7 +10604,17 @@
           }
         ]
       },
-      "work_context_block": "掌握變更與驗收，才能管理時程；工單被標完成後，還需依約查實際交付。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "project-management-specialists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10622,7 +10848,7 @@
       "text": "專案管理師如何擋變更？日常、薪資與轉職"
     }
   },
-  "source_content_sha256": "470be24ce428abe0ef742043e213d2ae838efced57a5a224e5a920d30a1522cf",
+  "source_content_sha256": "44954ac17cca17e93a765052359b845873425134ba65fd75d0a8eebb97c76f2b",
   "subject": {
     "canonical_slug": "project-management-specialists",
     "name": "專案管理人員",

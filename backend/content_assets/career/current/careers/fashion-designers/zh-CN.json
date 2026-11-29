@@ -1406,6 +1406,30 @@
       "item:fashion-designers.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:fashion-designers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:fashion-designers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:fashion-designers.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22458,6 +22482,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "服装设计师把系列概念做成能生产的样衣。CLO 和手绘可展示轮廓，上身、尺码、公差和面料质量仍要用样衣与检验记录确认。"
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "品牌方承担季度系列和上市节奏，版房要做实试穿及纸样调整，外贸开发又受客户规格与交期约束。自由接单先界定含几套样衣。"
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Illustrator、CLO、Gerber 或 Lectra 整款式图、DXF 纸样、样衣包和尺码表。试衣登记肩宽、袖长、开口量及修改版本。"
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "跟版师核放码和缝份，同采购看面料批次、色卡、辅料 BOM 和交期；按适用的 GB 18401-2010 要求核检测。"
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "量产前确认封样、成本、SKU、洗护标和返修处理。IP 图案及第三方素材按《著作权法》和合同查许可。"
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "要把流行趋势落到可卖、可生产的款式。"
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "fashion-designers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31544,7 +31664,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "要把流行趋势落到可卖、可生产的款式。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fashion-designers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31559,7 +31689,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fashion-designers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31574,7 +31714,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fashion-designers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32337,7 +32487,17 @@
           }
         ]
       },
-      "definition_block": "服装设计师把系列概念做成能生产的样衣。CLO 和手绘可展示轮廓，上身、尺码、公差和面料质量仍要用样衣与检验记录确认。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "fashion-designers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "fashion-designers.sources.faq.1",
@@ -33363,9 +33523,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 Illustrator、CLO、Gerber 或 Lectra 整款式图、DXF 纸样、样衣包和尺码表。试衣登记肩宽、袖长、开口量及修改版本。",
-        "跟版师核放码和缝份，同采购看面料批次、色卡、辅料 BOM 和交期；按适用的 GB 18401-2010 要求核检测。",
-        "量产前确认封样、成本、SKU、洗护标和返修处理。IP 图案及第三方素材按《著作权法》和合同查许可。"
+        {
+          "$join": [
+            {
+              "$item": "fashion-designers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "fashion-designers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "fashion-designers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33737,7 +33927,17 @@
           }
         ]
       },
-      "work_context_block": "品牌方承担季度系列和上市节奏，版房要做实试穿及纸样调整，外贸开发又受客户规格与交期约束。自由接单先界定含几套样衣。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "fashion-designers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34108,7 +34308,7 @@
       "text": "服装设计师靠作品拿高薪吗？样衣和成本才是关"
     }
   },
-  "source_content_sha256": "bb20214d5335cd885c189c21ab544f35a1834a1212a90975723cb382f0ed5731",
+  "source_content_sha256": "53ad5eaec5f849acd374917d187b473508421d588bc52e0797eae959b4fb88ff",
   "subject": {
     "canonical_slug": "fashion-designers",
     "name": "时装设计师",

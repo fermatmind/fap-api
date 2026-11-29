@@ -53,6 +53,33 @@
       "item:fundraisers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:fundraisers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:fundraisers.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -10133,11 +10160,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Fundraisers plan appeals and develop relationships that support a nonprofit's work. They research and contact prospects, record restrictions with authorized staff and turn money received into accurate donor acknowledgment. A fundraiser turns an appeal into a documented gift or pledge and hands accurate records to finance. In event work, a payment can cover both a contribution and a benefit. Confirm donor intent, value and required acknowledgments before promising how a gift is treated."
+            ]
+          },
+          "id": "fundraisers.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "University development offices, hospitals and community organizations make different use of annual appeals, grants and major gifts. Events can add evening work and setup coordination. Check which donor relationships, budget and volunteer or staff duties your role actually owns."
+            ]
+          },
+          "id": "fundraisers.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Keep contact permission, donor intent and next actions in a CRM such as Blackbaud Raiser's Edge NXT or Salesforce Nonprofit Cloud."
+            ]
+          },
+          "id": "fundraisers.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Build an annual fund appeal or a grant proposal from a program budget. Record what is restricted, which outcome can be measured and how the organization will report back."
+            ]
+          },
+          "id": "fundraisers.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Compare pledge, gift and cash records with finance. Keep the acknowledgment and fair market value record, and follow IRS rules for a quid pro quo contribution when applicable."
+            ]
+          },
+          "id": "fundraisers.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Campaign calendar and appeal reporting is one common deliverable."
+            ]
+          },
+          "id": "fundraisers.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "fundraisers.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "fundraisers.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "fundraisers.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -11126,7 +11262,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Campaign calendar and appeal reporting is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fundraisers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -11141,7 +11287,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fundraisers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -11156,7 +11312,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fundraisers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -11423,7 +11589,17 @@
           }
         ]
       },
-      "definition_block": "Fundraisers plan appeals and develop relationships that support a nonprofit's work. They research and contact prospects, record restrictions with authorized staff and turn money received into accurate donor acknowledgment. A fundraiser turns an appeal into a documented gift or pledge and hands accurate records to finance. In event work, a payment can cover both a contribution and a benefit. Confirm donor intent, value and required acknowledgments before promising how a gift is treated.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "fundraisers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "fundraisers.sources.faq.1",
@@ -11576,7 +11752,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "fundraisers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11824,9 +12010,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Keep contact permission, donor intent and next actions in a CRM such as Blackbaud Raiser's Edge NXT or Salesforce Nonprofit Cloud.",
-        "Build an annual fund appeal or a grant proposal from a program budget. Record what is restricted, which outcome can be measured and how the organization will report back.",
-        "Compare pledge, gift and cash records with finance. Keep the acknowledgment and fair market value record, and follow IRS rules for a quid pro quo contribution when applicable."
+        {
+          "$join": [
+            {
+              "$item": "fundraisers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "fundraisers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "fundraisers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11885,7 +12101,17 @@
           }
         ]
       },
-      "work_context_block": "University development offices, hospitals and community organizations make different use of annual appeals, grants and major gifts. Events can add evening work and setup coordination. Check which donor relationships, budget and volunteer or staff duties your role actually owns."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "fundraisers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -12128,7 +12354,7 @@
       "text": "Fundraising Jobs: Donor Records, Gifts and Campaign Pay"
     }
   },
-  "source_content_sha256": "6f6ef1f0480be028bdf403e76531aec1ea29fd4ef7837e57609a45945e0effb2",
+  "source_content_sha256": "f476fd38d61563733293066d790276f3920ff9476285735557a6960215c217eb",
   "subject": {
     "canonical_slug": "fundraisers",
     "name": "Fundraiser",

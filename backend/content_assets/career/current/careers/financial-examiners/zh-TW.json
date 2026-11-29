@@ -38,6 +38,33 @@
       "item:financial-examiners.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:financial-examiners.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-examiners.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-examiners.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-examiners.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:financial-examiners.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:financial-examiners.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-examiners.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-examiners.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-examiners.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:financial-examiners.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8564,11 +8591,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "金融檢查查金融業流程、監理要求及證據，整理工作底稿、發現及改善追蹤。內稽另有機構責任。"
+            ]
+          },
+          "id": "financial-examiners.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "監理檢查與內部稽核不同，對外處置依職權及法規。結果可由經核原件重做。"
+            ]
+          },
+          "id": "financial-examiners.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "選定母體和抽樣，以工作底稿記規則、適用期間、證據及覆核。"
+            ]
+          },
+          "id": "financial-examiners.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "機關檢查可對授信檔、風險報表、資產分類及逾放資料，機構內部稽核則依內控測職務分離及授權。"
+            ]
+          },
+          "id": "financial-examiners.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "和法遵、業務及資訊對獨立發現、改善期限及結案再驗。"
+            ]
+          },
+          "id": "financial-examiners.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "金融檢查查金融業流程、監理要求及證據，整理工作底稿、發現及改善追蹤。內稽另有機構責任。"
+            ]
+          },
+          "id": "financial-examiners.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "交抽樣母體、檢查程序、證據位置及覆核期限。分開記已發現的流程衝突、未取得的證據及補件責任。"
+            ]
+          },
+          "id": "financial-examiners.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部金融保險稽核資料是相鄰受僱比較。監理機關任用、職等及待遇以公告看。"
+            ]
+          },
+          "id": "financial-examiners.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "financial-examiners.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9535,7 +9671,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "金融檢查查金融業流程、監理要求及證據，整理工作底稿、發現及改善追蹤。內稽另有機構責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-examiners.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9550,7 +9696,17 @@
             }
           },
           {
-            "answer": "交抽樣母體、檢查程序、證據位置及覆核期限。分開記已發現的流程衝突、未取得的證據及補件責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-examiners.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9565,7 +9721,17 @@
             }
           },
           {
-            "answer": "勞動部金融保險稽核資料是相鄰受僱比較。監理機關任用、職等及待遇以公告看。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-examiners.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9891,7 +10057,17 @@
           }
         ]
       },
-      "definition_block": "金融檢查查金融業流程、監理要求及證據，整理工作底稿、發現及改善追蹤。內稽另有機構責任。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "financial-examiners.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "financial-examiners.sources.faq.1",
@@ -10035,7 +10211,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "financial-examiners.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10269,9 +10455,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "選定母體和抽樣，以工作底稿記規則、適用期間、證據及覆核。",
-        "機關檢查可對授信檔、風險報表、資產分類及逾放資料，機構內部稽核則依內控測職務分離及授權。",
-        "和法遵、業務及資訊對獨立發現、改善期限及結案再驗。"
+        {
+          "$join": [
+            {
+              "$item": "financial-examiners.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-examiners.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-examiners.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "擅長問第二次、區分無證與違規，願意保持查證角色的獨立與紀律。",
@@ -10305,7 +10521,17 @@
           }
         ]
       },
-      "work_context_block": "監理檢查與內部稽核不同，對外處置依職權及法規。結果可由經核原件重做。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "financial-examiners.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10539,7 +10765,7 @@
       "text": "金融檢查人員怎麼抽查？權限、工作底稿與薪資"
     }
   },
-  "source_content_sha256": "ccbe727ad7806facad51360517936663b20493c608d55aa986c175d5dcad68f4",
+  "source_content_sha256": "e7e40f3358138231037044c4447493424a47cc23ae50d9321857385d44288b36",
   "subject": {
     "canonical_slug": "financial-examiners",
     "name": "金融檢查與內部稽核人員",

@@ -224,6 +224,33 @@
       "item:network-and-computer-systems-administrators.profile.responsibilities-block.3": {
         "status": "mapped"
       },
+      "item:network-and-computer-systems-administrators.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:network-and-computer-systems-administrators.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:network-and-computer-systems-administrators.profile.work-context-block.4": {
         "status": "mapped"
       },
@@ -12161,6 +12188,114 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "网络与系统管理员用 Linux、Windows Server 和自动化维护主机。补丁、备份、权限和轮值都要留变更及恢复记录。"
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "内网、云主机和桌面管理流程不同。甲方轮值、驻场 SLA、团队工具维护都要核工时、夜班补贴和恢复权限。"
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Linux 查 systemd、journald、Shell 和磁盘告警；Windows Server 查事件、PowerShell 和维护窗口。"
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Ansible 先小批再扩，脚本要在受控机器验证幂等、服务健康检查和回滚路径；监控用 Prometheus 等核错误率，定事件升级和备份责任。"
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "网络侧另看 LAN/WAN、路由器和交换机。分清接入端口告警与跨站断路，交链路状态表、影响端点及切换回退记录。"
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "故障定位及容量落地。"
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "网络与计算机系统管理员的职业画像与决策边界"
+            ]
+          },
+          "id": "network-and-computer-systems-administrators.profile.wave2-onet-basis",
+          "title": "职业定义",
+          "type": "prose"
         }
       ]
     },
@@ -14477,7 +14612,17 @@
         "heading": "网络与计算机系统管理员的职业画像与决策边界",
         "items": [
           {
-            "answer": "故障定位及容量落地。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "network-and-computer-systems-administrators.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -14492,7 +14637,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "network-and-computer-systems-administrators.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -14507,7 +14662,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "network-and-computer-systems-administrators.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -14952,7 +15117,17 @@
           }
         ]
       },
-      "definition_block": "网络与系统管理员用 Linux、Windows Server 和自动化维护主机。补丁、备份、权限和轮值都要留变更及恢复记录。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "network-and-computer-systems-administrators.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "network-and-computer-systems-administrators.sources.faq-block.1",
@@ -15141,7 +15316,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "网络与计算机系统管理员的职业画像与决策边界",
+        "heading": {
+          "$join": [
+            {
+              "$item": "network-and-computer-systems-administrators.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -15426,9 +15611,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Linux 查 systemd、journald、Shell 和磁盘告警；Windows Server 查事件、PowerShell 和维护窗口。",
-        "Ansible 先小批再扩，脚本要在受控机器验证幂等、服务健康检查和回滚路径；监控用 Prometheus 等核错误率，定事件升级和备份责任。",
-        "网络侧另看 LAN/WAN、路由器和交换机。分清接入端口告警与跨站断路，交链路状态表、影响端点及切换回退记录。"
+        {
+          "$join": [
+            {
+              "$item": "network-and-computer-systems-administrators.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "network-and-computer-systems-administrators.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "network-and-computer-systems-administrators.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "把兴趣信号与真实经历对照：你是否愿意长期维护清单与记录、按变更审批执行、用日志逐项验证假设，并在非工作时间保持响应，而不是只看兴趣分数或自我标签。",
@@ -15507,7 +15722,17 @@
           }
         ]
       },
-      "work_context_block": "内网、云主机和桌面管理流程不同。甲方轮值、驻场 SLA、团队工具维护都要核工时、夜班补贴和恢复权限。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "network-and-computer-systems-administrators.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -15866,7 +16091,7 @@
       "text": "系统管理员夜班在忙什么？补丁、告警与回滚"
     }
   },
-  "source_content_sha256": "bc668258b2ea49b7fdda51988b901f380f4157e1678fe2958310907bd365f254",
+  "source_content_sha256": "14a4fcc5a6d4b815a9e35f01a9014ab929f08171d2f23dba5b49495d92cf7453",
   "subject": {
     "canonical_slug": "network-and-computer-systems-administrators",
     "name": "网络与计算机系统管理员",

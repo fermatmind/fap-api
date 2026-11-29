@@ -29,6 +29,33 @@
       "item:secondary-school-teachers-except-special-and-career-technical-education.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:secondary-school-teachers-except-special-and-career-technical-education.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8672,11 +8699,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "中等學校一般科教師依課綱備課、授課與評量，並負學生輔導、班級經營及親師溝通紀錄。"
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "一般科教師有課堂及班級責任，和純教材製作、特教或技職科任安排不同。"
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "依十二年國教課綱、學習表現與課程計畫備教案、教材和評量。"
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "做形成性評量、教學觀察、補救教學與學生輔導，留成績及理由。"
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "處理班級經營、親師聯絡、導師和共備，掌握校內輔導及通報分工。"
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "中等學校一般科教師依課綱備課、授課與評量，並負學生輔導、班級經營及親師溝通紀錄。"
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "做本頁比例評量試做，能同時核答案、推理及補救，再查師培與甄選。"
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "先比學科、班級、導師與行政分工，再換算正式或代理聘書的固定給付及實際支薪月數。"
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9609,7 +9745,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "中等學校一般科教師依課綱備課、授課與評量，並負學生輔導、班級經營及親師溝通紀錄。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9624,7 +9770,17 @@
             }
           },
           {
-            "answer": "做本頁比例評量試做，能同時核答案、推理及補救，再查師培與甄選。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9639,7 +9795,17 @@
             }
           },
           {
-            "answer": "先比學科、班級、導師與行政分工，再換算正式或代理聘書的固定給付及實際支薪月數。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "中學教職與不同聘期怎麼比？",
             "table": {
@@ -9959,7 +10125,17 @@
           }
         ]
       },
-      "definition_block": "中等學校一般科教師依課綱備課、授課與評量，並負學生輔導、班級經營及親師溝通紀錄。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "secondary-school-teachers-except-special-and-career-technical-education.sources.faq.1",
@@ -10103,7 +10279,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10337,9 +10523,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "依十二年國教課綱、學習表現與課程計畫備教案、教材和評量。",
-        "做形成性評量、教學觀察、補救教學與學生輔導，留成績及理由。",
-        "處理班級經營、親師聯絡、導師和共備，掌握校內輔導及通報分工。"
+        {
+          "$join": [
+            {
+              "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡和青少年工作，肯學班級經營並用學生作品修課。",
@@ -10373,7 +10589,17 @@
           }
         ]
       },
-      "work_context_block": "一般科教師有課堂及班級責任，和純教材製作、特教或技職科任安排不同。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10569,7 +10795,7 @@
       "text": "想當臺灣中學老師？師培、試教和導師日常"
     }
   },
-  "source_content_sha256": "5337ade6168a00742591b73a50a46d9f1a7a04599756cf467fa786aaebfacf0c",
+  "source_content_sha256": "da8ca70946f6d796f2bbd1040f0db8d36cee35ed24f97d979c586788bed428af",
   "subject": {
     "canonical_slug": "secondary-school-teachers-except-special-and-career-technical-education",
     "name": "中等學校一般科教師",

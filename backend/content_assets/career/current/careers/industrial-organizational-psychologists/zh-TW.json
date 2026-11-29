@@ -38,6 +38,33 @@
       "item:industrial-organizational-psychologists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:industrial-organizational-psychologists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:industrial-organizational-psychologists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:industrial-organizational-psychologists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:industrial-organizational-psychologists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:industrial-organizational-psychologists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:industrial-organizational-psychologists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:industrial-organizational-psychologists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:industrial-organizational-psychologists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:industrial-organizational-psychologists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:industrial-organizational-psychologists.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -9223,11 +9250,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "工商與組織心理研究人員研究人與工作如何配合。從職務分析、員工調查到訓練評估，以可核對的證據協助人資和主管決策。"
+            ]
+          },
+          "id": "industrial-organizational-psychologists.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "企業人資有預算與合規限制；顧問要為研究範圍和交付件負責；學術或法人研究可能更重視可再現性及資料規範。"
+            ]
+          },
+          "id": "industrial-organizational-psychologists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用職務分析、能力模型、結構式訪談及評分規準研究選才和訓練需求，核對資料與工作目的的必要性。"
+            ]
+          },
+          "id": "industrial-organizational-psychologists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用問卷、焦點團體和匿名回收研究敬業或留任。以 R、SPSS 檢查信度、效度及缺漏。"
+            ]
+          },
+          "id": "industrial-organizational-psychologists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "設計訓練評估及前後測，和 HR 職務擁有者說清可解讀範圍。個資處理依許可用途及小樣本保護規則。"
+            ]
+          },
+          "id": "industrial-organizational-psychologists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "工商與組織心理研究人員研究人與工作如何配合。從職務分析、員工調查到訓練評估，以可核對的證據協助人資和主管決策。"
+            ]
+          },
+          "id": "industrial-organizational-psychologists.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "做一份員工調查原型，列職務問題、題目、有效分母和使用範圍。以匿名練習資料保留方法和修訂。"
+            ]
+          },
+          "id": "industrial-organizational-psychologists.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "可參照人文社科研究類，面談則看調查範圍與顧問計費。帶出回收及驗證資料，談清你是否負責組織決策建議。"
+            ]
+          },
+          "id": "industrial-organizational-psychologists.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "industrial-organizational-psychologists.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10184,7 +10320,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "工商與組織心理研究人員研究人與工作如何配合。從職務分析、員工調查到訓練評估，以可核對的證據協助人資和主管決策。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "industrial-organizational-psychologists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10199,7 +10345,17 @@
             }
           },
           {
-            "answer": "做一份員工調查原型，列職務問題、題目、有效分母和使用範圍。以匿名練習資料保留方法和修訂。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "industrial-organizational-psychologists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10214,7 +10370,17 @@
             }
           },
           {
-            "answer": "可參照人文社科研究類，面談則看調查範圍與顧問計費。帶出回收及驗證資料，談清你是否負責組織決策建議。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "industrial-organizational-psychologists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10543,7 +10709,17 @@
           }
         ]
       },
-      "definition_block": "工商與組織心理研究人員研究人與工作如何配合。從職務分析、員工調查到訓練評估，以可核對的證據協助人資和主管決策。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "industrial-organizational-psychologists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "industrial-organizational-psychologists.sources.faq.1",
@@ -10671,7 +10847,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "industrial-organizational-psychologists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10905,9 +11091,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用職務分析、能力模型、結構式訪談及評分規準研究選才和訓練需求，核對資料與工作目的的必要性。",
-        "用問卷、焦點團體和匿名回收研究敬業或留任。以 R、SPSS 檢查信度、效度及缺漏。",
-        "設計訓練評估及前後測，和 HR 職務擁有者說清可解讀範圍。個資處理依許可用途及小樣本保護規則。"
+        {
+          "$join": [
+            {
+              "$item": "industrial-organizational-psychologists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "industrial-organizational-psychologists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "industrial-organizational-psychologists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你喜歡把模糊的工作議題化成可測問題，也願意在領導者等結論時保留不確定。",
@@ -10941,7 +11157,17 @@
           }
         ]
       },
-      "work_context_block": "企業人資有預算與合規限制；顧問要為研究範圍和交付件負責；學術或法人研究可能更重視可再現性及資料規範。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "industrial-organizational-psychologists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11176,7 +11402,7 @@
       "text": "工商心理學能做哪些工作？人才研究與薪資"
     }
   },
-  "source_content_sha256": "4cff9a87c020349f4c8046574acc9fb4a974dd1b50c98881b4f9932a569fb91d",
+  "source_content_sha256": "e4423fe3be6680feab548e499332ce77c3857efd5290087e9c298b5e8b266206",
   "subject": {
     "canonical_slug": "industrial-organizational-psychologists",
     "name": "工商與組織心理研究人員",

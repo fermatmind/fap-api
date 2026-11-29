@@ -1385,6 +1385,30 @@
       "item:geographic-information-systems-technologists-and-technicians.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:geographic-information-systems-technologists-and-technicians.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:geographic-information-systems-technologists-and-technicians.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:geographic-information-systems-technologists-and-technicians.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:geographic-information-systems-technologists-and-technicians.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:geographic-information-systems-technologists-and-technicians.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:geographic-information-systems-technologists-and-technicians.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:geographic-information-systems-technologists-and-technicians.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:geographic-information-systems-technologists-and-technicians.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:geographic-information-systems-technologists-and-technicians.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -23629,6 +23653,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "GIS 技术员维护空间数据。ArcGIS 或 QGIS 能做坐标转换和拓扑检查；图层是否适合发出，还取决于来源、公开权限及审图要求。"
+            ]
+          },
+          "id": "geographic-information-systems-technologists-and-technicians.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "测绘项目多跑外业或反复核基准，自然资源应用偏管线及用地，平台侧关注查询性能和发布审批。对外地图范围变化，要先找原审图信息。"
+            ]
+          },
+          "id": "geographic-information-systems-technologists-and-technicians.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核原始 CRS、要素尺度和 CGCS2000 投影带，保存 EPSG 或项目参数、坐标单位及元数据。用 ArcGIS Pro、QGIS、GDAL 或 PostGIS 管流程与版本。"
+            ]
+          },
+          "id": "geographic-information-systems-technologists-and-technicians.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "将无效几何、重叠缝隙及属性缺件列入「拓扑质检」；输出 GeoPackage、GeoJSON 或地图服务前分别测坐标一致性和公开边界。"
+            ]
+          },
+          "id": "geographic-information-systems-technologists-and-technicians.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "大陆按测绘法及地图审核管理规定核资质和适用审核，地图成果的涉密与使用条件由数据责任人及主管流程确认。"
+            ]
+          },
+          "id": "geographic-information-systems-technologists-and-technicians.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "一项未知单位能改变所有距离。"
+            ]
+          },
+          "id": "geographic-information-systems-technologists-and-technicians.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "geographic-information-systems-technologists-and-technicians.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "geographic-information-systems-technologists-and-technicians.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32880,7 +33000,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "一项未知单位能改变所有距离。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "geographic-information-systems-technologists-and-technicians.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32895,7 +33025,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "geographic-information-systems-technologists-and-technicians.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32910,7 +33050,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "geographic-information-systems-technologists-and-technicians.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33684,7 +33834,17 @@
           }
         ]
       },
-      "definition_block": "GIS 技术员维护空间数据。ArcGIS 或 QGIS 能做坐标转换和拓扑检查；图层是否适合发出，还取决于来源、公开权限及审图要求。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "geographic-information-systems-technologists-and-technicians.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "geographic-information-systems-technologists-and-technicians.sources.faq.1",
@@ -34735,9 +34895,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "核原始 CRS、要素尺度和 CGCS2000 投影带，保存 EPSG 或项目参数、坐标单位及元数据。用 ArcGIS Pro、QGIS、GDAL 或 PostGIS 管流程与版本。",
-        "将无效几何、重叠缝隙及属性缺件列入「拓扑质检」；输出 GeoPackage、GeoJSON 或地图服务前分别测坐标一致性和公开边界。",
-        "大陆按测绘法及地图审核管理规定核资质和适用审核，地图成果的涉密与使用条件由数据责任人及主管流程确认。"
+        {
+          "$join": [
+            {
+              "$item": "geographic-information-systems-technologists-and-technicians.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "geographic-information-systems-technologists-and-technicians.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "geographic-information-systems-technologists-and-technicians.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -35067,7 +35257,17 @@
           }
         ]
       },
-      "work_context_block": "测绘项目多跑外业或反复核基准，自然资源应用偏管线及用地，平台侧关注查询性能和发布审批。对外地图范围变化，要先找原审图信息。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "geographic-information-systems-technologists-and-technicians.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -35431,7 +35631,7 @@
       "text": "GIS 技术员靠谱吗？坐标投影、质检和发布"
     }
   },
-  "source_content_sha256": "16a0c66ab76ba69f855ff185d5b665f4cee56c805eb939d9408dea10f693b30c",
+  "source_content_sha256": "914a279de808e5f76cf34fd15c29fe13872e6d48794fbe05259a40d219594a40",
   "subject": {
     "canonical_slug": "geographic-information-systems-technologists-and-technicians",
     "name": "GIS地理信息技术员",

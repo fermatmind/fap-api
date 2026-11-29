@@ -53,6 +53,33 @@
       "item:proofreaders-and-copy-markers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:proofreaders-and-copy-markers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:proofreaders-and-copy-markers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:proofreaders-and-copy-markers.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9694,11 +9721,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Proofreaders and copy markers compare copy with an approved original, verify spelling, punctuation, figures and layout, and record corrections without changing approved meaning. A copy marker verifies the signed source against the PDF proof before release. Proofreaders review the final page, figures, references and layout against the approved source and style rule. Their correction log identifies what can be fixed now and what requires an owner. Disputed evidence stays open until the release version agrees with the source."
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Publishing teams check books and journals. Corporate or regulated materials can involve data and legal-copy review. Freelance proofing may be priced by hour, page or word."
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use the house style guide and approved manuscript. Check final PDF proofs, tables, page numbers, references and version history."
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Mark edits with Acrobat comments, track changes or an agreed notation. Distinguish a confirmed typo from a question the editor must resolve."
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Cross-check corrected proofs, figure labels, headings and cross-references. Keep a correction log by page, revision, owner and final state."
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Page proof, CMoS or house style and cross-references is one common deliverable."
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "proofreaders-and-copy-markers.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10623,7 +10759,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Page proof, CMoS or house style and cross-references is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "proofreaders-and-copy-markers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10638,7 +10784,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "proofreaders-and-copy-markers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10653,7 +10809,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "proofreaders-and-copy-markers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10916,7 +11082,17 @@
           }
         ]
       },
-      "definition_block": "Proofreaders and copy markers compare copy with an approved original, verify spelling, punctuation, figures and layout, and record corrections without changing approved meaning. A copy marker verifies the signed source against the PDF proof before release. Proofreaders review the final page, figures, references and layout against the approved source and style rule. Their correction log identifies what can be fixed now and what requires an owner. Disputed evidence stays open until the release version agrees with the source.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "proofreaders-and-copy-markers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "proofreaders-and-copy-markers.sources.faq.1",
@@ -11063,7 +11239,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "proofreaders-and-copy-markers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11311,9 +11497,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use the house style guide and approved manuscript. Check final PDF proofs, tables, page numbers, references and version history.",
-        "Mark edits with Acrobat comments, track changes or an agreed notation. Distinguish a confirmed typo from a question the editor must resolve.",
-        "Cross-check corrected proofs, figure labels, headings and cross-references. Keep a correction log by page, revision, owner and final state."
+        {
+          "$join": [
+            {
+              "$item": "proofreaders-and-copy-markers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "proofreaders-and-copy-markers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "proofreaders-and-copy-markers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11372,7 +11588,17 @@
           }
         ]
       },
-      "work_context_block": "Publishing teams check books and journals. Corporate or regulated materials can involve data and legal-copy review. Freelance proofing may be priced by hour, page or word."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "proofreaders-and-copy-markers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11546,7 +11772,7 @@
       "text": "Proofreaders at Work: Pay and the Final Proof Check"
     }
   },
-  "source_content_sha256": "7cf2bf52bd5debabf1dabf9221819585a087502cd10db3d36f32c6203db32e95",
+  "source_content_sha256": "5bb70adc4078e6b14be0538051f436fe5608a81a1c0debf0c91f8cfe969ffc6f",
   "subject": {
     "canonical_slug": "proofreaders-and-copy-markers",
     "name": "Proofreaders and copy markers",

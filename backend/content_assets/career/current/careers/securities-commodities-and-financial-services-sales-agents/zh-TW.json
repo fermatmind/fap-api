@@ -38,6 +38,33 @@
       "item:securities-commodities-and-financial-services-sales-agents.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:securities-commodities-and-financial-services-sales-agents.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8846,11 +8873,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "證券期貨與金融業務員維護客戶關係、解說費率和風險，依機構許可、人員登錄及產品範圍承辦業務。"
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "經紀服務、承銷和銀行財管都要讀產品；所屬機構與核定業務決定可承作範圍。"
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在 CRM 整理聯繫與客戶屬性資料，按機構流程做 KYC、功能開通與適合度。"
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "把佣金、手續費、風險預告書、公開說明書與交易服務範圍講清，留書面版本。"
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "對人員登錄、客戶授權紀錄及回訪，遇招攬越權、異常交易或申訴交法遵。"
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "證券期貨與金融業務員維護客戶關係、解說費率和風險，依機構許可、人員登錄及產品範圍承辦業務。"
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "先從金管會證券商、期貨商人員規則定位角色，再找證基會測驗。用虛擬登錄清單演練轉介和拒接。"
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部將經紀、理專、交易及承銷併列。比聘書時另核底薪、獎酬門檻、退傭與客戶歸屬。"
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9836,7 +9972,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "證券期貨與金融業務員維護客戶關係、解說費率和風險，依機構許可、人員登錄及產品範圍承辦業務。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9851,7 +9997,17 @@
             }
           },
           {
-            "answer": "先從金管會證券商、期貨商人員規則定位角色，再找證基會測驗。用虛擬登錄清單演練轉介和拒接。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9866,7 +10022,17 @@
             }
           },
           {
-            "answer": "勞動部將經紀、理專、交易及承銷併列。比聘書時另核底薪、獎酬門檻、退傭與客戶歸屬。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10192,7 +10358,17 @@
           }
         ]
       },
-      "definition_block": "證券期貨與金融業務員維護客戶關係、解說費率和風險，依機構許可、人員登錄及產品範圍承辦業務。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "securities-commodities-and-financial-services-sales-agents.sources.faq.1",
@@ -10336,7 +10512,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10570,9 +10756,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "在 CRM 整理聯繫與客戶屬性資料，按機構流程做 KYC、功能開通與適合度。",
-        "把佣金、手續費、風險預告書、公開說明書與交易服務範圍講清，留書面版本。",
-        "對人員登錄、客戶授權紀錄及回訪，遇招攬越權、異常交易或申訴交法遵。"
+        {
+          "$join": [
+            {
+              "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "能把費率、條件和風險講清楚，也願意在成交前明確擋下不合規的要求。",
@@ -10606,7 +10822,17 @@
           }
         ]
       },
-      "work_context_block": "經紀服務、承銷和銀行財管都要讀產品；所屬機構與核定業務決定可承作範圍。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10840,7 +11066,7 @@
       "text": "證券業務員進哪一行？證照、獎金和招攬界線"
     }
   },
-  "source_content_sha256": "768dd49172998f6697989e8dfef410dc5857d20d24fc41db35132cdb5e0737ea",
+  "source_content_sha256": "4babb8449ecbb6e81dd1c3a9609563a1315d312c1f8b1e2007e3890b318ddc18",
   "subject": {
     "canonical_slug": "securities-commodities-and-financial-services-sales-agents",
     "name": "證券期貨與金融服務業務員",

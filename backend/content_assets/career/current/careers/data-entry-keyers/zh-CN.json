@@ -1732,6 +1732,30 @@
       },
       "item:data-entry-keyers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
       }
     },
     "module_order": [
@@ -22615,6 +22639,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "数据录入员依「数据字典」把单据转成结构化记录，校验主键、格式和重复，明确原值、修订和待核状态。"
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "共享录入以批量下游交付为主，小团队会兼扫描与归档，质检岗更多看复核比和反馈。"
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Excel、CSV、OCR 及「表单系统」录入「订单号」、日期和数量；按必填、数据类型和主键检查。"
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在 ERP 或 CRM 中核原记录，给重复、看不清、缺字段及不合规各标状态，不直接写新值。"
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "给质检交「采样记录」、字段差异表、数据字典与「更正日志」。按个人信息保护与单位权限留必要字段。"
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交文件扫描、字段和单号。"
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31705,7 +31825,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "主要交文件扫描、字段和单号。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "data-entry-keyers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31720,7 +31850,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "data-entry-keyers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31735,7 +31875,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "data-entry-keyers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32373,7 +32523,17 @@
           }
         ]
       },
-      "definition_block": "数据录入员依「数据字典」把单据转成结构化记录，校验主键、格式和重复，明确原值、修订和待核状态。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "data-entry-keyers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -33486,9 +33646,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 Excel、CSV、OCR 及「表单系统」录入「订单号」、日期和数量；按必填、数据类型和主键检查。",
-        "在 ERP 或 CRM 中核原记录，给重复、看不清、缺字段及不合规各标状态，不直接写新值。",
-        "给质检交「采样记录」、字段差异表、数据字典与「更正日志」。按个人信息保护与单位权限留必要字段。"
+        {
+          "$join": [
+            {
+              "$item": "data-entry-keyers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "data-entry-keyers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "data-entry-keyers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33608,7 +33798,17 @@
           }
         ]
       },
-      "work_context_block": "共享录入以批量下游交付为主，小团队会兼扫描与归档，质检岗更多看复核比和反馈。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "data-entry-keyers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34172,7 +34372,7 @@
       "text": "数据录入员真的会消失吗？自动识别后要核什么"
     }
   },
-  "source_content_sha256": "beb4d27fe756487bfabbfecf546a85d1fa5a946292a58ca6dec014171f1c3424",
+  "source_content_sha256": "75fb652564b53ec92d6d14de6b92d42c07d22adc03530464661fede3d9bce36a",
   "subject": {
     "canonical_slug": "data-entry-keyers",
     "name": "数据录入员",

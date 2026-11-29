@@ -1364,6 +1364,33 @@
       "item:graphic-designers.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:graphic-designers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:graphic-designers.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -23146,6 +23173,114 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "平面设计交的是能传播或生产的视觉文件。品牌做 VI 规范，活动做多版位，包装还要交 CMYK 印前稿、刀版核对和签样记录。"
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "提案、改版和交文件常在同一天发生。品牌部有规范维护和跨部门对接，工作室可能要同时接客户、找印厂和催尾款。印前乙方在改字之外还要核后道工艺。"
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "甲方品牌从 VI 规范挑字体、间距和色值，再考虑电商图怎么裁。乙方先确认主视觉由谁定，新增物料和额外改稿由谁付钱。"
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Illustrator 管标志矢量和刀版，Photoshop 处理位图，InDesign 管手册和长版式。Acrobat 预检时看 PDF/X、字体嵌入、叠印和专色；输出前确认印厂 ICC 配置和纸张。"
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "RGB 屏幕样确认视觉方向。纸质样要按生产工艺核 CMYK、出血和深色小字，烫金套位及刀版图层另核。要求客户签的是对应版本的样张。"
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把不同门店和渠道收进同一个视觉体系。"
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "O*NET 结构化字段"
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-onet-basis",
+          "title": "职业定义",
+          "type": "prose"
         }
       ]
     },
@@ -32213,7 +32348,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "把不同门店和渠道收进同一个视觉体系。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "graphic-designers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32228,7 +32373,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "graphic-designers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32243,7 +32398,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "graphic-designers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32955,7 +33120,17 @@
           }
         ]
       },
-      "definition_block": "平面设计交的是能传播或生产的视觉文件。品牌做 VI 规范，活动做多版位，包装还要交 CMYK 印前稿、刀版核对和签样记录。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "graphic-designers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "graphic-designers.sources.faq.1",
@@ -33439,7 +33614,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "O*NET 结构化字段",
+        "heading": {
+          "$join": [
+            {
+              "$item": "graphic-designers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -33931,9 +34116,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "甲方品牌从 VI 规范挑字体、间距和色值，再考虑电商图怎么裁。乙方先确认主视觉由谁定，新增物料和额外改稿由谁付钱。",
-        "Illustrator 管标志矢量和刀版，Photoshop 处理位图，InDesign 管手册和长版式。Acrobat 预检时看 PDF/X、字体嵌入、叠印和专色；输出前确认印厂 ICC 配置和纸张。",
-        "RGB 屏幕样确认视觉方向。纸质样要按生产工艺核 CMYK、出血和深色小字，烫金套位及刀版图层另核。要求客户签的是对应版本的样张。"
+        {
+          "$join": [
+            {
+              "$item": "graphic-designers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "graphic-designers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "graphic-designers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34263,7 +34478,17 @@
           }
         ]
       },
-      "work_context_block": "提案、改版和交文件常在同一天发生。品牌部有规范维护和跨部门对接，工作室可能要同时接客户、找印厂和催尾款。印前乙方在改字之外还要核后道工艺。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "graphic-designers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34620,7 +34845,7 @@
       "text": "平面设计师会被AI取代吗？从接单到印前签样"
     }
   },
-  "source_content_sha256": "01ca9dc64474d841bb89ea5e5e6896abbee5e5f203718c9bb9002e8618f4cb3c",
+  "source_content_sha256": "ff50d0c957cd8469f2083c9e622838c11f4a6f552d787d11f2ed6d3c8defd239",
   "subject": {
     "canonical_slug": "graphic-designers",
     "name": "平面设计师",

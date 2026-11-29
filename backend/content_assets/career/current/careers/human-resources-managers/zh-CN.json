@@ -1376,6 +1376,30 @@
       "item:human-resources-managers.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:human-resources-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:human-resources-managers.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -23525,6 +23549,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "人力资源经理统筹人员计划、招聘、绩效和员工关系，依预算、劳动规范及组织授权安排交付和处理例外。"
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "业务伙伴跑组织；共享运营核规模和时限；专业中心做政策。企业规模和职责拆分决定岗位到底做多少管理。"
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 HRIS、ATS、「编制台账」和「岗位说明书」协调用人，核人员预算、岗级、录用审批和候选流程。"
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在 HRBP、COE 与 SSC 之间交「绩效校准」、薪酬带宽、培训计划及员工关系处置记录。"
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "涉及「劳动合同」、员工资料及考核证据按适用劳动规定、个人信息保护和公司流程核批准，留关键节点记录。"
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交编制、业务需求和人才盘点。"
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32725,7 +32845,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交编制、业务需求和人才盘点。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "human-resources-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32740,7 +32870,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "human-resources-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32755,7 +32895,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "human-resources-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33401,7 +33551,17 @@
           }
         ]
       },
-      "definition_block": "人力资源经理统筹人员计划、招聘、绩效和员工关系，依预算、劳动规范及组织授权安排交付和处理例外。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "human-resources-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "human-resources-managers.sources.faq.1",
@@ -34447,9 +34607,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 HRIS、ATS、「编制台账」和「岗位说明书」协调用人，核人员预算、岗级、录用审批和候选流程。",
-        "在 HRBP、COE 与 SSC 之间交「绩效校准」、薪酬带宽、培训计划及员工关系处置记录。",
-        "涉及「劳动合同」、员工资料及考核证据按适用劳动规定、个人信息保护和公司流程核批准，留关键节点记录。"
+        {
+          "$join": [
+            {
+              "$item": "human-resources-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "human-resources-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "human-resources-managers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34821,7 +35011,17 @@
           }
         ]
       },
-      "work_context_block": "业务伙伴跑组织；共享运营核规模和时限；专业中心做政策。企业规模和职责拆分决定岗位到底做多少管理。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "human-resources-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -35142,7 +35342,7 @@
       "text": "人力资源经理每天忙什么？招聘之外还有难题"
     }
   },
-  "source_content_sha256": "b9700d46318121e62fb33f16319f9980d9a98e28333e011e80e70b92ac4b85bb",
+  "source_content_sha256": "c2293d25458f6eb9a55ad5e0dd2d1e3667070d23e2d038903bf956f7a21eefc3",
   "subject": {
     "canonical_slug": "human-resources-managers",
     "name": "人力资源经理",

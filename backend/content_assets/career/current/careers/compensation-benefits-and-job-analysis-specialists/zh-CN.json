@@ -1619,6 +1619,30 @@
       "item:compensation-benefits-and-job-analysis-specialists.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:compensation-benefits-and-job-analysis-specialists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:compensation-benefits-and-job-analysis-specialists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:compensation-benefits-and-job-analysis-specialists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:compensation-benefits-and-job-analysis-specialists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:compensation-benefits-and-job-analysis-specialists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:compensation-benefits-and-job-analysis-specialists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:compensation-benefits-and-job-analysis-specialists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:compensation-benefits-and-job-analysis-specialists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:compensation-benefits-and-job-analysis-specialists.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22988,6 +23012,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "薪酬福利及岗位分析专员维护岗位评估、薪酬带宽、考勤福利与调薪方案，按预算和权限复核差异。"
+            ]
+          },
+          "id": "compensation-benefits-and-job-analysis-specialists.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "规模较大的企业可分薪酬政策、薪酬运营和福利采购，小团队可能兼岗。福利与社保按地区和合同核。"
+            ]
+          },
+          "id": "compensation-benefits-and-job-analysis-specialists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用「岗位说明书」、岗位评估因素、岗级图谱、「市场薪酬调查」以及组织架构核工作价值。"
+            ]
+          },
+          "id": "compensation-benefits-and-job-analysis-specialists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Excel、Power Query 或 HRIS 比薪酬带宽和「中点比」，计「调薪预算」、固定薪及目标绩效，控制样本可比。"
+            ]
+          },
+          "id": "compensation-benefits-and-job-analysis-specialists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "准备「公平性复核」、offer 核算、「福利方案」及调薪审批；把角色责任、统计资料和个人记录分开授权。"
+            ]
+          },
+          "id": "compensation-benefits-and-job-analysis-specialists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交市场调查、带宽、调薪模型。"
+            ]
+          },
+          "id": "compensation-benefits-and-job-analysis-specialists.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "compensation-benefits-and-job-analysis-specialists.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "compensation-benefits-and-job-analysis-specialists.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32518,7 +32638,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "主要交市场调查、带宽、调薪模型。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "compensation-benefits-and-job-analysis-specialists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32533,7 +32663,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "compensation-benefits-and-job-analysis-specialists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32548,7 +32688,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "compensation-benefits-and-job-analysis-specialists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33223,7 +33373,17 @@
           }
         ]
       },
-      "definition_block": "薪酬福利及岗位分析专员维护岗位评估、薪酬带宽、考勤福利与调薪方案，按预算和权限复核差异。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "compensation-benefits-and-job-analysis-specialists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "compensation-benefits-and-job-analysis-specialists.sources.faq.1",
@@ -34247,9 +34407,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用「岗位说明书」、岗位评估因素、岗级图谱、「市场薪酬调查」以及组织架构核工作价值。",
-        "用 Excel、Power Query 或 HRIS 比薪酬带宽和「中点比」，计「调薪预算」、固定薪及目标绩效，控制样本可比。",
-        "准备「公平性复核」、offer 核算、「福利方案」及调薪审批；把角色责任、统计资料和个人记录分开授权。"
+        {
+          "$join": [
+            {
+              "$item": "compensation-benefits-and-job-analysis-specialists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "compensation-benefits-and-job-analysis-specialists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "compensation-benefits-and-job-analysis-specialists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34628,7 +34818,17 @@
           }
         ]
       },
-      "work_context_block": "规模较大的企业可分薪酬政策、薪酬运营和福利采购，小团队可能兼岗。福利与社保按地区和合同核。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "compensation-benefits-and-job-analysis-specialists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -35204,7 +35404,7 @@
       "text": "薪酬福利专员如何定岗级？带宽、调薪和真实日常"
     }
   },
-  "source_content_sha256": "29cffd6d1a97f27c46c4228f0dc412a5ac2d31d0a03a6c200c37b2fb858849f6",
+  "source_content_sha256": "d4014b8e45493524aa5ff372bcfd5cbae1025c38be7e3f1f4a8b0ec7cd32dafa",
   "subject": {
     "canonical_slug": "compensation-benefits-and-job-analysis-specialists",
     "name": "薪酬、福利与岗位分析专员",

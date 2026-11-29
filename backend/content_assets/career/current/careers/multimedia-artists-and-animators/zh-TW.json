@@ -38,6 +38,33 @@
       "item:multimedia-artists-and-animators.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:multimedia-artists-and-animators.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:multimedia-artists-and-animators.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8425,11 +8452,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "動畫師從分鏡走到可剪鏡頭，管理角色資產、關鍵影格與表演。合成同事依影格規格和渲染通道接手。"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "委託案在交期短且回饋分批到時，須指定可接受改動的最後時點；原創長案重角色資產重用、調版記錄與命名。文策院的產業報告可協助辨識分工。"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "先列分鏡、動態分鏡和鏡號，再在 Blender 或 Cinema 4D 建資產、骨架綁定與動作。"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用關鍵影格調節奏與朝向；Unreal 可做即時預覽。依渲染通道輸出 OpenEXR，再在 After Effects 合成。"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "出片前檢查影格率、色彩管理、動態模糊和聲畫同步。把可核對的鏡頭版本送製片及剪接。"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "動畫師從分鏡走到可剪鏡頭，管理角色資產、關鍵影格與表演。合成同事依影格規格和渲染通道接手。"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "作品放一段成片、分鏡、綁定或渲染通道拆解。清楚標出自己負責的鏡號、交接與修正責任。"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部將平面及多媒體設計合列。動畫開價還要問鏡頭長度、資產能否沿用、重算成本和夜間修正是否另計。"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9361,7 +9497,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "動畫師從分鏡走到可剪鏡頭，管理角色資產、關鍵影格與表演。合成同事依影格規格和渲染通道接手。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "multimedia-artists-and-animators.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9376,7 +9522,17 @@
             }
           },
           {
-            "answer": "作品放一段成片、分鏡、綁定或渲染通道拆解。清楚標出自己負責的鏡號、交接與修正責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "multimedia-artists-and-animators.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9391,7 +9547,17 @@
             }
           },
           {
-            "answer": "勞動部將平面及多媒體設計合列。動畫開價還要問鏡頭長度、資產能否沿用、重算成本和夜間修正是否另計。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "multimedia-artists-and-animators.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9720,7 +9886,17 @@
           }
         ]
       },
-      "definition_block": "動畫師從分鏡走到可剪鏡頭，管理角色資產、關鍵影格與表演。合成同事依影格規格和渲染通道接手。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "multimedia-artists-and-animators.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "multimedia-artists-and-animators.sources.faq-block.1",
@@ -9864,7 +10040,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "multimedia-artists-and-animators.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10098,9 +10284,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "先列分鏡、動態分鏡和鏡號，再在 Blender 或 Cinema 4D 建資產、骨架綁定與動作。",
-        "用關鍵影格調節奏與朝向；Unreal 可做即時預覽。依渲染通道輸出 OpenEXR，再在 After Effects 合成。",
-        "出片前檢查影格率、色彩管理、動態模糊和聲畫同步。把可核對的鏡頭版本送製片及剪接。"
+        {
+          "$join": [
+            {
+              "$item": "multimedia-artists-and-animators.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "multimedia-artists-and-animators.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "multimedia-artists-and-animators.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你願意逐格看動作，也能把「怪怪的」改寫成一項能重做的具體問題。",
@@ -10134,7 +10350,17 @@
           }
         ]
       },
-      "work_context_block": "委託案在交期短且回饋分批到時，須指定可接受改動的最後時點；原創長案重角色資產重用、調版記錄與命名。文策院的產業報告可協助辨識分工。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "multimedia-artists-and-animators.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10368,7 +10594,7 @@
       "text": "動畫師的工作剩下什麼？從生成短片看鏡頭交付"
     }
   },
-  "source_content_sha256": "e8a41650ec5aee6b0ca7421d39b86548a0179dbe7d4cad8619b4d5ad33721e6d",
+  "source_content_sha256": "4dbb9141819abe09aaf088763cfd5c06ab0fa71a9456ccbad14c577e49ff836f",
   "subject": {
     "canonical_slug": "multimedia-artists-and-animators",
     "name": "多媒體藝術與動畫人員",

@@ -38,6 +38,33 @@
       "item:personal-financial-advisors.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:personal-financial-advisors.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:personal-financial-advisors.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:personal-financial-advisors.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:personal-financial-advisors.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:personal-financial-advisors.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:personal-financial-advisors.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:personal-financial-advisors.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:personal-financial-advisors.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:personal-financial-advisors.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:personal-financial-advisors.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8736,11 +8763,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "理財專員釐清客戶的用途、時程和財務條件，再按機構授權查產品適合度、費用揭露與續期服務。"
+            ]
+          },
+          "id": "personal-financial-advisors.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "有些工作以分行客群為主，有些要跟信託、保險和券商團隊交接。先看主管機關規範。"
+            ]
+          },
+          "id": "personal-financial-advisors.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核 KYC 需求，問投資目的、期限、流動性、資產負債及風險承受度。"
+            ]
+          },
+          "id": "personal-financial-advisors.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用產品說明書、費用、風險及適合度表確認可提供範圍。"
+            ]
+          },
+          "id": "personal-financial-advisors.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "交建議、適合度及售後紀錄，追變更、申訴及利益衝突。"
+            ]
+          },
+          "id": "personal-financial-advisors.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "理財專員釐清客戶的用途、時程和財務條件，再按機構授權查產品適合度、費用揭露與續期服務。"
+            ]
+          },
+          "id": "personal-financial-advisors.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "練客戶需求摘要、產品成本與風險表，附一個應暫緩推薦的例子，列需要誰覆核與哪些必要資料。"
+            ]
+          },
+          "id": "personal-financial-advisors.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部合列證券交易與理財專員。固定薪、條件獎金、退傭機制與個人業績壓力要另看書面。"
+            ]
+          },
+          "id": "personal-financial-advisors.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "personal-financial-advisors.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9690,7 +9826,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "理財專員釐清客戶的用途、時程和財務條件，再按機構授權查產品適合度、費用揭露與續期服務。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "personal-financial-advisors.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9705,7 +9851,17 @@
             }
           },
           {
-            "answer": "練客戶需求摘要、產品成本與風險表，附一個應暫緩推薦的例子，列需要誰覆核與哪些必要資料。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "personal-financial-advisors.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9720,7 +9876,17 @@
             }
           },
           {
-            "answer": "勞動部合列證券交易與理財專員。固定薪、條件獎金、退傭機制與個人業績壓力要另看書面。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "personal-financial-advisors.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10046,7 +10212,17 @@
           }
         ]
       },
-      "definition_block": "理財專員釐清客戶的用途、時程和財務條件，再按機構授權查產品適合度、費用揭露與續期服務。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "personal-financial-advisors.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "personal-financial-advisors.sources.faq.1",
@@ -10190,7 +10366,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "personal-financial-advisors.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10424,9 +10610,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "核 KYC 需求，問投資目的、期限、流動性、資產負債及風險承受度。",
-        "用產品說明書、費用、風險及適合度表確認可提供範圍。",
-        "交建議、適合度及售後紀錄，追變更、申訴及利益衝突。"
+        {
+          "$join": [
+            {
+              "$item": "personal-financial-advisors.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "personal-financial-advisors.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "personal-financial-advisors.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "願意詳細問期限、既有承諾及可承受損失，也能接受有些交易應延後。",
@@ -10460,7 +10676,17 @@
           }
         ]
       },
-      "work_context_block": "有些工作以分行客群為主，有些要跟信託、保險和券商團隊交接。先看主管機關規範。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "personal-financial-advisors.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10694,7 +10920,7 @@
       "text": "理財專員只看業績嗎？適合度、證照與薪資"
     }
   },
-  "source_content_sha256": "1e4b7fdd9e5a687a605affe8b85eda944f897097f80080ec378132ccd2503b33",
+  "source_content_sha256": "5eb02c8c93becb0fba5e0347a18cfd1996dcfe7cc491790abd84bed6ae6e14f9",
   "subject": {
     "canonical_slug": "personal-financial-advisors",
     "name": "理財專員與個人財務規劃人員",

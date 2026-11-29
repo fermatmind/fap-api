@@ -38,6 +38,33 @@
       "item:billing-and-posting-clerks.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:billing-and-posting-clerks.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:billing-and-posting-clerks.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:billing-and-posting-clerks.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8672,11 +8699,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "開單帳款經辦把訂單、出貨、統一發票、折讓證明和銀行到帳串成可核對的明細，能說清剩餘應收怎麼來。"
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "跨月底退貨與合併匯款可能落到不同期或不同發票；每項以原證及會計截止日核對。"
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核訂單、出貨單、統一發票號碼與銀行對帳單，用 ERP 或 Excel 按客戶和幣別整理。"
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用電子發票整合服務平臺與 ERP 內的銷貨退回、進貨退出或折讓證明單對照原發票。"
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "維護應收帳款明細、收款沖帳、未沖暫收和帳齡；交差異清單讓會計覆核。"
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "開單帳款經辦把訂單、出貨、統一發票、折讓證明和銀行到帳串成可核對的明細，能說清剩餘應收怎麼來。"
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "拿財政部銷貨退回與折讓欄位做一張訂單到收款的對照表，保留跨期、合併匯款和折讓未核的處理。"
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "職類表含會計助理、簿記和出納。待遇看客戶對帳量、發票責任、折讓權限及關帳支援範圍。"
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "billing-and-posting-clerks.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9601,7 +9737,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "開單帳款經辦把訂單、出貨、統一發票、折讓證明和銀行到帳串成可核對的明細，能說清剩餘應收怎麼來。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "billing-and-posting-clerks.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9616,7 +9762,17 @@
             }
           },
           {
-            "answer": "拿財政部銷貨退回與折讓欄位做一張訂單到收款的對照表，保留跨期、合併匯款和折讓未核的處理。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "billing-and-posting-clerks.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9631,7 +9787,17 @@
             }
           },
           {
-            "answer": "職類表含會計助理、簿記和出納。待遇看客戶對帳量、發票責任、折讓權限及關帳支援範圍。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "billing-and-posting-clerks.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9957,7 +10123,17 @@
           }
         ]
       },
-      "definition_block": "開單帳款經辦把訂單、出貨、統一發票、折讓證明和銀行到帳串成可核對的明細，能說清剩餘應收怎麼來。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "billing-and-posting-clerks.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "billing-and-posting-clerks.sources.faq.1",
@@ -10101,7 +10277,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "billing-and-posting-clerks.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10335,9 +10521,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "核訂單、出貨單、統一發票號碼與銀行對帳單，用 ERP 或 Excel 按客戶和幣別整理。",
-        "用電子發票整合服務平臺與 ERP 內的銷貨退回、進貨退出或折讓證明單對照原發票。",
-        "維護應收帳款明細、收款沖帳、未沖暫收和帳齡；交差異清單讓會計覆核。"
+        {
+          "$join": [
+            {
+              "$item": "billing-and-posting-clerks.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "billing-and-posting-clerks.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "billing-and-posting-clerks.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "有耐心追貨號、發票號碼和到帳日，願意問清楚一筆款項到底沖哪張。",
@@ -10371,7 +10587,17 @@
           }
         ]
       },
-      "work_context_block": "跨月底退貨與合併匯款可能落到不同期或不同發票；每項以原證及會計截止日核對。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "billing-and-posting-clerks.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10605,7 +10831,7 @@
       "text": "開單帳款人員在忙什麼？從電子發票到對帳"
     }
   },
-  "source_content_sha256": "e63b23c2e014b0b8d606104bee755fcfe7d039d4aa0f772287918fc8806c0c14",
+  "source_content_sha256": "fa7df052aeb87f4b22a9e60ea69b3ee70d14c3edf3cdf883f4f7b1f8a41f4dd3",
   "subject": {
     "canonical_slug": "billing-and-posting-clerks",
     "name": "開單與帳款登錄人員",

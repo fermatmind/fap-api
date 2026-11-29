@@ -104,6 +104,33 @@
       "item:data-entry-keyers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:data-entry-keyers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:data-entry-keyers.quick-decision.fit-decision-checklist.1": {
         "status": "pending_mapping"
       },
@@ -10025,11 +10052,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Data entry keyers transfer information from documents or source records into a system. They check field requirements, preserve significant formatting and route ambiguous records for review. An accepted import can still contain an altered identifier or ambiguous date. Validate format and meaning against a declared schema and record the source of each correction."
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Document conversion teams process source files or forms. Order and records teams work inside approved applications. Vendors may set throughput and accuracy goals for repeated batches."
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Read the data dictionary, field type and validation rule before transcribing a CSV or form. Use controlled data where a value has leading zeros or fixed width."
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Check OCR results against the original and validate data with Excel or an approved form. Use a duplicate check and preserve a correction log."
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Record source version, batch ID and exceptions before an authorized import. Sampling and double-entry verification can confirm important or error-prone fields."
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Structured records and exception log is one common deliverable."
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -11117,7 +11253,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Structured records and exception log is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "data-entry-keyers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -11132,7 +11278,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "data-entry-keyers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -11147,7 +11303,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "data-entry-keyers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -11425,7 +11591,17 @@
           }
         ]
       },
-      "definition_block": "Data entry keyers transfer information from documents or source records into a system. They check field requirements, preserve significant formatting and route ambiguous records for review. An accepted import can still contain an altered identifier or ambiguous date. Validate format and meaning against a declared schema and record the source of each correction.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "data-entry-keyers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -11572,7 +11748,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "data-entry-keyers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11855,9 +12041,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Read the data dictionary, field type and validation rule before transcribing a CSV or form. Use controlled data where a value has leading zeros or fixed width.",
-        "Check OCR results against the original and validate data with Excel or an approved form. Use a duplicate check and preserve a correction log.",
-        "Record source version, batch ID and exceptions before an authorized import. Sampling and double-entry verification can confirm important or error-prone fields."
+        {
+          "$join": [
+            {
+              "$item": "data-entry-keyers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "data-entry-keyers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "data-entry-keyers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11916,7 +12132,17 @@
           }
         ]
       },
-      "work_context_block": "Document conversion teams process source files or forms. Order and records teams work inside approved applications. Vendors may set throughput and accuracy goals for repeated batches."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "data-entry-keyers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -12223,7 +12449,7 @@
       "text": "Data Entry Work Beyond Speed: Check Records and Pay"
     }
   },
-  "source_content_sha256": "48e488b1ab07e97679a087673eba7197b15d012ee16dd4231d1839d2a07ab0f1",
+  "source_content_sha256": "4bcade27be631bfa55ff76f12260844b32b308bd67119c91700f9bfb966d9570",
   "subject": {
     "canonical_slug": "data-entry-keyers",
     "name": "Data Entry Keyers",

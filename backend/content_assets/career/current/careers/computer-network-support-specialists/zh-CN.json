@@ -1592,6 +1592,27 @@
       "item:computer-network-support-specialists.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:computer-network-support-specialists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-support-specialists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-support-specialists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-support-specialists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-support-specialists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-support-specialists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-support-specialists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:computer-network-support-specialists.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22824,6 +22845,90 @@
           "id": "computer-network-support-specialists.profile.work-context-block.1",
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "网络技术支持用工单、日志和已授权测量定位现网故障。ping 和 traceroute 观察可达路径；应用能否用，还要看实际响应。"
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "企业内部常见办公网、会议室和 VPN，运营商支持盯线路和客户工单，驻场既走 SLA 又要从业务方取得允许。恢复确认要回到当事人的实际任务。"
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "先记终端、接入网络和时间，再用 DNS、DHCP、ping 和 traceroute 划分范围。不要用一次 ICMP 成功证明业务端口正常。"
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "有授权才用 Wireshark 或 VPC Flow Logs 看流量，按 VLAN、网关和 HTTP 报错交给对应人。记录复现、SLA、替代线路及回访。"
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "重视用户回访和解释。"
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31414,7 +31519,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "重视用户回访和解释。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-network-support-specialists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31429,7 +31544,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-network-support-specialists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31444,7 +31569,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-network-support-specialists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32227,7 +32362,17 @@
           }
         ]
       },
-      "definition_block": "网络技术支持用工单、日志和已授权测量定位现网故障。ping 和 traceroute 观察可达路径；应用能否用，还要看实际响应。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "computer-network-support-specialists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "computer-network-support-specialists.sources.faq.1",
@@ -33278,8 +33423,28 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "先记终端、接入网络和时间，再用 DNS、DHCP、ping 和 traceroute 划分范围。不要用一次 ICMP 成功证明业务端口正常。",
-        "有授权才用 Wireshark 或 VPC Flow Logs 看流量，按 VLAN、网关和 HTTP 报错交给对应人。记录复现、SLA、替代线路及回访。"
+        {
+          "$join": [
+            {
+              "$item": "computer-network-support-specialists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-network-support-specialists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33651,7 +33816,17 @@
           }
         ]
       },
-      "work_context_block": "企业内部常见办公网、会议室和 VPN，运营商支持盯线路和客户工单，驻场既走 SLA 又要从业务方取得允许。恢复确认要回到当事人的实际任务。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "computer-network-support-specialists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34127,7 +34302,7 @@
       "text": "网络技术支持的真实工作：从掉线工单到升级"
     }
   },
-  "source_content_sha256": "eb2e85f574c18334a1afcf712b92a3ec2f10fb961301a24979e6942726de1915",
+  "source_content_sha256": "ad91690d8d516ec5d1d27b2a0a246faaa3ff177f807b1052ba08107ddb2bfc5f",
   "subject": {
     "canonical_slug": "computer-network-support-specialists",
     "name": "网络技术支持专员",

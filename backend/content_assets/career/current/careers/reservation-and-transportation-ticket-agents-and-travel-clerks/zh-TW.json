@@ -38,6 +38,33 @@
       "item:reservation-and-transportation-ticket-agents-and-travel-clerks.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:reservation-and-transportation-ticket-agents-and-travel-clerks.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8736,11 +8763,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "票務人員對訂位代碼、起訖、票種、付款及出票狀態，按承運人及通路票規處理異常、改退或轉接。"
+            ]
+          },
+          "id": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "訂位、付款和取得票券有不同證據。特定票種、承運人和通路的條件以有效原件為準。"
+            ]
+          },
+          "id": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "讀訂位系統、PNR 或訂位代碼及起訖、票種、張數，核客戶意圖。"
+            ]
+          },
+          "id": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "對付款、出票、取票和改退票規，確認服務費、身份核對及適用時點。"
+            ]
+          },
+          "id": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "將異常交客服、站務或供應商，留 GDS 或承運平臺的紀錄編號、工單和告知。"
+            ]
+          },
+          "id": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "票務人員對訂位代碼、起訖、票種、付款及出票狀態，按承運人及通路票規處理異常、改退或轉接。"
+            ]
+          },
+          "id": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "照臺鐵公開取票單核兩筆虛擬訂位，交代核對結果及需要更正的欄位，再查哪些程序須原通路受理。"
+            ]
+          },
+          "id": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部旅遊諮詢含旅行社事務；票務應另問輪班、語言、機場或站點及退改權限。"
+            ]
+          },
+          "id": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9690,7 +9826,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "票務人員對訂位代碼、起訖、票種、付款及出票狀態，按承運人及通路票規處理異常、改退或轉接。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9705,7 +9851,17 @@
             }
           },
           {
-            "answer": "照臺鐵公開取票單核兩筆虛擬訂位，交代核對結果及需要更正的欄位，再查哪些程序須原通路受理。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9720,7 +9876,17 @@
             }
           },
           {
-            "answer": "勞動部旅遊諮詢含旅行社事務；票務應另問輪班、語言、機場或站點及退改權限。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10046,7 +10212,17 @@
           }
         ]
       },
-      "definition_block": "票務人員對訂位代碼、起訖、票種、付款及出票狀態，按承運人及通路票規處理異常、改退或轉接。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "reservation-and-transportation-ticket-agents-and-travel-clerks.sources.faq.1",
@@ -10190,7 +10366,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10424,9 +10610,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "讀訂位系統、PNR 或訂位代碼及起訖、票種、張數，核客戶意圖。",
-        "對付款、出票、取票和改退票規，確認服務費、身份核對及適用時點。",
-        "將異常交客服、站務或供應商，留 GDS 或承運平臺的紀錄編號、工單和告知。"
+        {
+          "$join": [
+            {
+              "$item": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "能在尖峰用清楚短句核條件，對日期、起站到站及費用有紀律。",
@@ -10460,7 +10676,17 @@
           }
         ]
       },
-      "work_context_block": "訂位、付款和取得票券有不同證據。特定票種、承運人和通路的條件以有效原件為準。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "reservation-and-transportation-ticket-agents-and-travel-clerks.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10694,7 +10920,7 @@
       "text": "票務人員怎麼改票？訂位、票規與臺灣待遇"
     }
   },
-  "source_content_sha256": "28be233bf22bf084977b5b98b04d32fedd27d491ddd2f56076d7d1435aacae22",
+  "source_content_sha256": "d952d701ddae21feb810b5163a928b9bf121c1267f0dfe6243c1f443dc36cbb8",
   "subject": {
     "canonical_slug": "reservation-and-transportation-ticket-agents-and-travel-clerks",
     "name": "運輸訂位與票務人員",

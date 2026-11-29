@@ -38,6 +38,33 @@
       "item:medical-transcriptionists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:medical-transcriptionists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:medical-transcriptionists.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8334,11 +8361,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "醫療文書謄錄人員將許可的聽寫資料整理成文字，核對醫學術語、日期及時間碼。難以確定的內容交原作者查證。"
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "在院內，一段聲音可能因背景噪音聽不清楚，需要找原作者約時間回聽。外包則先核清每分鐘是否按音檔長度計費、雙人對話和雜訊怎麼算、退補是否算一件。"
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核對醫學術語、時間碼、說話者、段落及縮寫。用耳機和腳踏控制器重播，或查授權的 ASR 與模板。"
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按院方格式整理醫療文書、保留版本差異及退件原因，不自行補入不確定的臨床詞。"
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "逐筆標出初稿誤聽、確認途徑和最後文字。正式紀錄如需更正，按病歷權限走院所授權流程並保存修訂紀錄，待具適當權限的人員確認後再交接。"
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "醫療文書謄錄人員將許可的聽寫資料整理成文字，核對醫學術語、日期及時間碼。難以確定的內容交原作者查證。"
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用自寫腳本示範一小段語音轉文字、異常標記和回傳流程。註明工具、準確度和作者覆核步驟。"
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "相鄰文書職類能供比較，但不能當作醫療聽打起薪。接案要把回聽、校對和退件時間算進去，才能看真實時薪。"
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9250,7 +9386,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "醫療文書謄錄人員將許可的聽寫資料整理成文字，核對醫學術語、日期及時間碼。難以確定的內容交原作者查證。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "medical-transcriptionists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9265,7 +9411,17 @@
             }
           },
           {
-            "answer": "用自寫腳本示範一小段語音轉文字、異常標記和回傳流程。註明工具、準確度和作者覆核步驟。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "medical-transcriptionists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9280,7 +9436,17 @@
             }
           },
           {
-            "answer": "相鄰文書職類能供比較，但不能當作醫療聽打起薪。接案要把回聽、校對和退件時間算進去，才能看真實時薪。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "medical-transcriptionists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9609,7 +9775,17 @@
           }
         ]
       },
-      "definition_block": "醫療文書謄錄人員將許可的聽寫資料整理成文字，核對醫學術語、日期及時間碼。難以確定的內容交原作者查證。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "medical-transcriptionists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "medical-transcriptionists.sources.faq-block.1",
@@ -9737,7 +9913,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "medical-transcriptionists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -9971,9 +10157,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "核對醫學術語、時間碼、說話者、段落及縮寫。用耳機和腳踏控制器重播，或查授權的 ASR 與模板。",
-        "按院方格式整理醫療文書、保留版本差異及退件原因，不自行補入不確定的臨床詞。",
-        "逐筆標出初稿誤聽、確認途徑和最後文字。正式紀錄如需更正，按病歷權限走院所授權流程並保存修訂紀錄，待具適當權限的人員確認後再交接。"
+        {
+          "$join": [
+            {
+              "$item": "medical-transcriptionists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "medical-transcriptionists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "medical-transcriptionists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "一段八秒錄音回放三次還是聽不明白，你得記下秒數、自動辨識結果和不確定的音節，交原說話者確認。你若願意反覆做這種逐字比對，再用試做判斷是否要投履歷。",
@@ -10007,7 +10223,17 @@
           }
         ]
       },
-      "work_context_block": "在院內，一段聲音可能因背景噪音聽不清楚，需要找原作者約時間回聽。外包則先核清每分鐘是否按音檔長度計費、雙人對話和雜訊怎麼算、退補是否算一件。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "medical-transcriptionists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10241,7 +10467,7 @@
       "text": "醫療聽打會被 AI 取代嗎？從初稿到內容複核"
     }
   },
-  "source_content_sha256": "db8a758e91b8173f0ab3d3cad102b6f4fefa44aadbe13d76ec009ba98f460fef",
+  "source_content_sha256": "a8b8be5c8aeaf5f289ca3396773ae282e392cee40f5d6051936e8d81ac1ef5d8",
   "subject": {
     "canonical_slug": "medical-transcriptionists",
     "name": "醫療文書謄錄人員",

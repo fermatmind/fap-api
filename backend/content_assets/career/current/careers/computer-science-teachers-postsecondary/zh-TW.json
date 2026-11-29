@@ -29,6 +29,33 @@
       "item:computer-science-teachers-postsecondary.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:computer-science-teachers-postsecondary.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-science-teachers-postsecondary.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-science-teachers-postsecondary.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-science-teachers-postsecondary.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:computer-science-teachers-postsecondary.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:computer-science-teachers-postsecondary.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-science-teachers-postsecondary.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-science-teachers-postsecondary.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-science-teachers-postsecondary.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:computer-science-teachers-postsecondary.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8782,11 +8809,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "大專資訊教師管理演算法或系統課程、程式評量、研究和指導，並核課程成績與學生原創證據。"
+            ]
+          },
+          "id": "computer-science-teachers-postsecondary.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "課程含教學、閱卷與答疑。AI 產生的解題不能代考，證據及評量目標優先。"
+            ]
+          },
+          "id": "computer-science-teachers-postsecondary.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Git、Python、單元測試和 LMS 設程式作業，核正向、空值及邊界。"
+            ]
+          },
+          "id": "computer-science-teachers-postsecondary.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "交課程大綱、rubric、學術誠信政策與程式測試紀錄，與助教校正評分。"
+            ]
+          },
+          "id": "computer-science-teachers-postsecondary.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "主持研究、論文、計畫及學生指導，核研究重現、時間及資料權限。"
+            ]
+          },
+          "id": "computer-science-teachers-postsecondary.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "大專資訊教師管理演算法或系統課程、程式評量、研究和指導，並核課程成績與學生原創證據。"
+            ]
+          },
+          "id": "computer-science-teachers-postsecondary.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "準備公開試教、研究計畫、程式作業評量與原創證據，按具名資工系公告及資格審定辦法投件。"
+            ]
+          },
+          "id": "computer-science-teachers-postsecondary.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部表3與表17排除大專校院。待遇依職級、專兼任、聘期、研究及校方給付核。"
+            ]
+          },
+          "id": "computer-science-teachers-postsecondary.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "computer-science-teachers-postsecondary.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9784,7 +9920,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "大專資訊教師管理演算法或系統課程、程式評量、研究和指導，並核課程成績與學生原創證據。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-science-teachers-postsecondary.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9799,7 +9945,17 @@
             }
           },
           {
-            "answer": "準備公開試教、研究計畫、程式作業評量與原創證據，按具名資工系公告及資格審定辦法投件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-science-teachers-postsecondary.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9814,7 +9970,17 @@
             }
           },
           {
-            "answer": "勞動部表3與表17排除大專校院。待遇依職級、專兼任、聘期、研究及校方給付核。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-science-teachers-postsecondary.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10134,7 +10300,17 @@
           }
         ]
       },
-      "definition_block": "大專資訊教師管理演算法或系統課程、程式評量、研究和指導，並核課程成績與學生原創證據。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "computer-science-teachers-postsecondary.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "computer-science-teachers-postsecondary.sources.faq.1",
@@ -10278,7 +10454,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "computer-science-teachers-postsecondary.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10512,9 +10698,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 Git、Python、單元測試和 LMS 設程式作業，核正向、空值及邊界。",
-        "交課程大綱、rubric、學術誠信政策與程式測試紀錄，與助教校正評分。",
-        "主持研究、論文、計畫及學生指導，核研究重現、時間及資料權限。"
+        {
+          "$join": [
+            {
+              "$item": "computer-science-teachers-postsecondary.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-science-teachers-postsecondary.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-science-teachers-postsecondary.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "享受拆解程式、設計課程並長期做研究與指導。",
@@ -10548,7 +10764,17 @@
           }
         ]
       },
-      "work_context_block": "課程含教學、閱卷與答疑。AI 產生的解題不能代考，證據及評量目標優先。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "computer-science-teachers-postsecondary.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10744,7 +10970,7 @@
       "text": "大學資工老師如何入行？試教、研究與待遇"
     }
   },
-  "source_content_sha256": "bc7af0b3222cc9c6de1fd84ab51f8be7043dbc19286083e26e0433f33cae18bd",
+  "source_content_sha256": "5f3d1a777a0321a519496c637b1158a2afc7c9ed4a6b028d1e712266fdb367c0",
   "subject": {
     "canonical_slug": "computer-science-teachers-postsecondary",
     "name": "大專資訊教師",

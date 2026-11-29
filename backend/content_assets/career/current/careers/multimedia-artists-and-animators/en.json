@@ -41,6 +41,33 @@
       "item:multimedia-artists-and-animators.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:multimedia-artists-and-animators.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:multimedia-artists-and-animators.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8574,11 +8601,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Animators and effects artists turn boards into editable shots. They connect rigging, timing, simulation, lighting and composite work so shots cut together and can be revised. Animation teams hand off timed decisions across departments. A shot package can carry a frame range, camera reference, rig version and compositing assets. Continuity checks cover the action around the cut, while the edit owner decides whether the available handles can support a revision."
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Studio work has separate layout, animation and composition owners. Independent work combines roles and needs explicit review limits. Technical art focuses on tools and runtime."
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use storyboards, an animatic and a shot list to plan duration and eyelines. Build rigs and camera motion in Blender, Maya or Cinema 4D."
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use After Effects or Nuke for compositing. Track color management, EXR passes and versioned renders for lighting and effects."
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "For real-time work try Unreal Engine and review assets across shots. Keep a continuity sheet, frame handles, credits and release state."
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Rig, blocking and final poses is one common deliverable."
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupational profile and decision boundaries for special effects artists and animators"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9418,7 +9554,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Rig, blocking and final poses is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "multimedia-artists-and-animators.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -9433,7 +9579,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "multimedia-artists-and-animators.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -9448,7 +9604,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "multimedia-artists-and-animators.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -9711,7 +9877,17 @@
           }
         ]
       },
-      "definition_block": "Animators and effects artists turn boards into editable shots. They connect rigging, timing, simulation, lighting and composite work so shots cut together and can be revised. Animation teams hand off timed decisions across departments. A shot package can carry a frame range, camera reference, rig version and compositing assets. Continuity checks cover the action around the cut, while the edit owner decides whether the available handles can support a revision.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "multimedia-artists-and-animators.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "multimedia-artists-and-animators.sources.faq-block.1",
@@ -9891,7 +10067,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupational profile and decision boundaries for special effects artists and animators",
+        "heading": {
+          "$join": [
+            {
+              "$item": "multimedia-artists-and-animators.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10137,9 +10323,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use storyboards, an animatic and a shot list to plan duration and eyelines. Build rigs and camera motion in Blender, Maya or Cinema 4D.",
-        "Use After Effects or Nuke for compositing. Track color management, EXR passes and versioned renders for lighting and effects.",
-        "For real-time work try Unreal Engine and review assets across shots. Keep a continuity sheet, frame handles, credits and release state."
+        {
+          "$join": [
+            {
+              "$item": "multimedia-artists-and-animators.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "multimedia-artists-and-animators.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "multimedia-artists-and-animators.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "The AR interest code describes activity preferences: original visual creation and aesthetic expression, as well as hands-on use of equipment and software for specific production tasks.",
@@ -10178,7 +10394,17 @@
           }
         ]
       },
-      "work_context_block": "Studio work has separate layout, animation and composition owners. Independent work combines roles and needs explicit review limits. Technical art focuses on tools and runtime."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "multimedia-artists-and-animators.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10352,7 +10578,7 @@
       "text": "Animation Careers After Generative Video Took Off"
     }
   },
-  "source_content_sha256": "5985b5ef229347d43006801a86ed26a517a7b7ace38cd205f9db8b6d3cbc98a8",
+  "source_content_sha256": "45de986c6f5f6c1504f3e2dd01e46c0d7bef25263d3b7aa0cccd0a8d42e6cc95",
   "subject": {
     "canonical_slug": "multimedia-artists-and-animators",
     "name": "Special Effects Artists and Animators",

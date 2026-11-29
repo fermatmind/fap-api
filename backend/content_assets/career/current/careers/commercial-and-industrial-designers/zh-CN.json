@@ -1628,6 +1628,30 @@
       "item:commercial-and-industrial-designers.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:commercial-and-industrial-designers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:commercial-and-industrial-designers.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22244,6 +22268,102 @@
           "id": "commercial-and-industrial-designers.profile.work-context-block.1",
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "工业设计师把外观意图交成供应链可做的产品。Rhino 建曲面，KeyShot 验呈现，SolidWorks 协同结构，手板与 DFM 复核量产。"
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "甲方产品部门常跟完整代际，设计公司多并行提案，模具或整机供应商要解决 DFM 和改模。自由设计需要约定外观专利、模型格式和试产责任。"
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "先调查使用姿势、握持空间和清洁方式，用 Rhino 建曲面并用 STEP 数据对齐接口。KeyShot 检查表面阴影和 CMF 方向，效果图通过后还要实物打样。"
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "CMF 做色板、纹理和实物样。SolidWorks 检查拔模、分型线、装配干涉与 BOM，工艺参数由结构和模厂基于材料及纹理确认。"
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "手板评审核手感、公差、开口对位和维修空间。试模记录不同于手板，最终由项目、品质和供应商签下量产条件。"
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "外观与内部堆叠需要来回协商。"
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31365,7 +31485,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "外观与内部堆叠需要来回协商。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "commercial-and-industrial-designers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31380,7 +31510,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "commercial-and-industrial-designers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31395,7 +31535,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "commercial-and-industrial-designers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -31982,7 +32132,17 @@
           }
         ]
       },
-      "definition_block": "工业设计师把外观意图交成供应链可做的产品。Rhino 建曲面，KeyShot 验呈现，SolidWorks 协同结构，手板与 DFM 复核量产。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "commercial-and-industrial-designers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "commercial-and-industrial-designers.sources.faq.1",
@@ -33028,9 +33188,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "先调查使用姿势、握持空间和清洁方式，用 Rhino 建曲面并用 STEP 数据对齐接口。KeyShot 检查表面阴影和 CMF 方向，效果图通过后还要实物打样。",
-        "CMF 做色板、纹理和实物样。SolidWorks 检查拔模、分型线、装配干涉与 BOM，工艺参数由结构和模厂基于材料及纹理确认。",
-        "手板评审核手感、公差、开口对位和维修空间。试模记录不同于手板，最终由项目、品质和供应商签下量产条件。"
+        {
+          "$join": [
+            {
+              "$item": "commercial-and-industrial-designers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "commercial-and-industrial-designers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "commercial-and-industrial-designers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33477,7 +33667,17 @@
           }
         ]
       },
-      "work_context_block": "甲方产品部门常跟完整代际，设计公司多并行提案，模具或整机供应商要解决 DFM 和改模。自由设计需要约定外观专利、模型格式和试产责任。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "commercial-and-industrial-designers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34141,7 +34341,7 @@
       "text": "工业设计师的日常与薪资：好看的图怎么量产"
     }
   },
-  "source_content_sha256": "2d01b958ad5edc4a1fd3ed9be2ae778f43ff4719752baabe824fc330b1f18270",
+  "source_content_sha256": "3bf6e86a837ac7e948debe398bdd91b0cc8fa32a9ca0e28c9b3579ace644c0da",
   "subject": {
     "canonical_slug": "commercial-and-industrial-designers",
     "name": "商业与工业设计师",

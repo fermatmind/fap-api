@@ -38,6 +38,33 @@
       "item:management-analysts.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:management-analysts.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:management-analysts.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:management-analysts.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:management-analysts.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:management-analysts.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:management-analysts.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:management-analysts.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:management-analysts.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:management-analysts.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:management-analysts.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -7019,11 +7046,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "經營管理分析師用現況流程圖、SIPOC、工單和訪談找瓶頸，再把改善假設寫成可追蹤的試行計畫。"
+            ]
+          },
+          "id": "management-analysts.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "分析改法需跟一線核實；前後工單不是同母體時，先補資料才適合談效果。"
+            ]
+          },
+          "id": "management-analysts.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 SIPOC 和 BPMN 定起點、顧客、交件資格與現況流程圖。"
+            ]
+          },
+          "id": "management-analysts.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "把訪談、Excel Power Query、工單與時間戳核在一起，用問題樹區分排隊、返工及真正工時。"
+            ]
+          },
+          "id": "management-analysts.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Pareto 圖選優先改善項，寫 RACI、試行驗收、KPI 定義與移交清單。"
+            ]
+          },
+          "id": "management-analysts.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "經營管理分析師用現況流程圖、SIPOC、工單和訪談找瓶頸，再把改善假設寫成可追蹤的試行計畫。"
+            ]
+          },
+          "id": "management-analysts.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用可核的工作紀錄畫流程、列管等待與返工，再寫一頁試行驗收。這比只交漂亮簡報更能談轉職。"
+            ]
+          },
+          "id": "management-analysts.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部將專案管理及經營管理顧問合列。比較待遇時問駐點、客戶數、投標或內部改善責任。"
+            ]
+          },
+          "id": "management-analysts.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "management-analysts.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -7962,7 +8098,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "經營管理分析師用現況流程圖、SIPOC、工單和訪談找瓶頸，再把改善假設寫成可追蹤的試行計畫。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "management-analysts.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -7977,7 +8123,17 @@
             }
           },
           {
-            "answer": "用可核的工作紀錄畫流程、列管等待與返工，再寫一頁試行驗收。這比只交漂亮簡報更能談轉職。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "management-analysts.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -7992,7 +8148,17 @@
             }
           },
           {
-            "answer": "勞動部將專案管理及經營管理顧問合列。比較待遇時問駐點、客戶數、投標或內部改善責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "management-analysts.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -8318,7 +8484,17 @@
           }
         ]
       },
-      "definition_block": "經營管理分析師用現況流程圖、SIPOC、工單和訪談找瓶頸，再把改善假設寫成可追蹤的試行計畫。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "management-analysts.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "management-analysts.sources.faq.1",
@@ -8462,7 +8638,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "management-analysts.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -8696,9 +8882,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 SIPOC 和 BPMN 定起點、顧客、交件資格與現況流程圖。",
-        "把訪談、Excel Power Query、工單與時間戳核在一起，用問題樹區分排隊、返工及真正工時。",
-        "用 Pareto 圖選優先改善項，寫 RACI、試行驗收、KPI 定義與移交清單。"
+        {
+          "$join": [
+            {
+              "$item": "management-analysts.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "management-analysts.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "management-analysts.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "會訪談、會質疑數字，也能把爭論改成可驗證的流程和對照。",
@@ -8732,7 +8948,17 @@
           }
         ]
       },
-      "work_context_block": "分析改法需跟一線核實；前後工單不是同母體時，先補資料才適合談效果。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "management-analysts.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -8966,7 +9192,7 @@
       "text": "管理顧問每天做什麼？流程分析、薪資與轉職"
     }
   },
-  "source_content_sha256": "d62fde0ae8fce37c805d992ebe91e0defab4b7036e5ec95ce66e2371fb46e182",
+  "source_content_sha256": "1ee9f1e8f5569087b4c4572fb4fe392dcbfa07e0423d55fc2c274b80c0261d1e",
   "subject": {
     "canonical_slug": "management-analysts",
     "name": "企業經營管理分析師",

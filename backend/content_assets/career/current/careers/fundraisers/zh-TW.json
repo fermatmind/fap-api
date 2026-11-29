@@ -38,6 +38,33 @@
       "item:fundraisers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:fundraisers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:fundraisers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -9259,11 +9286,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "募款專員設計捐款管道、維護捐款人及企業合作，按用途和時點交勸募、收據、徵信及成果紀錄。"
+            ]
+          },
+          "id": "fundraisers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "捐款目標和許可支出是不同問題。活動可熱銷，支出仍需走計畫及財務覆核。"
+            ]
+          },
+          "id": "fundraisers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "校對勸募許可、活動期間、使用計畫、調整及徵信項目。"
+            ]
+          },
+          "id": "fundraisers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 CRM 維護同意、捐款紀錄和收據，依權限核名單。"
+            ]
+          },
+          "id": "fundraisers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "對企業捐助、活動與服務團隊，核指定款、對帳，交有憑證的成果報告。"
+            ]
+          },
+          "id": "fundraisers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "募款專員設計捐款管道、維護捐款人及企業合作，按用途和時點交勸募、收據、徵信及成果紀錄。"
+            ]
+          },
+          "id": "fundraisers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用公開許可或募款成果做一份閱讀表，列活動、使用計畫、期限、對應支出及公開資料範圍。"
+            ]
+          },
+          "id": "fundraisers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部表3和表18的公關專業人員僅為相鄰對照。基金會職務另看固定給付、企業合作和徵信責任。"
+            ]
+          },
+          "id": "fundraisers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "fundraisers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10212,7 +10348,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "募款專員設計捐款管道、維護捐款人及企業合作，按用途和時點交勸募、收據、徵信及成果紀錄。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fundraisers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10227,7 +10373,17 @@
             }
           },
           {
-            "answer": "用公開許可或募款成果做一份閱讀表，列活動、使用計畫、期限、對應支出及公開資料範圍。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fundraisers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10242,7 +10398,17 @@
             }
           },
           {
-            "answer": "勞動部表3和表18的公關專業人員僅為相鄰對照。基金會職務另看固定給付、企業合作和徵信責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fundraisers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10571,7 +10737,17 @@
           }
         ]
       },
-      "definition_block": "募款專員設計捐款管道、維護捐款人及企業合作，按用途和時點交勸募、收據、徵信及成果紀錄。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "fundraisers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "fundraisers.sources.faq.1",
@@ -10715,7 +10891,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "fundraisers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10949,9 +11135,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "校對勸募許可、活動期間、使用計畫、調整及徵信項目。",
-        "用 CRM 維護同意、捐款紀錄和收據，依權限核名單。",
-        "對企業捐助、活動與服務團隊，核指定款、對帳，交有憑證的成果報告。"
+        {
+          "$join": [
+            {
+              "$item": "fundraisers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "fundraisers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "fundraisers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "能跟財務、捐款人和一線服務把用途講清楚，也願意反覆對帳和回報。",
@@ -10985,7 +11201,17 @@
           }
         ]
       },
-      "work_context_block": "捐款目標和許可支出是不同問題。活動可熱銷，支出仍需走計畫及財務覆核。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "fundraisers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11220,7 +11446,7 @@
       "text": "公益募款人員憑什麼獲信任？專款、徵信與薪資"
     }
   },
-  "source_content_sha256": "ac97b539a44daaeb8f60d1f815c5b3b7fe346f149e4b601e1f091d0e8efb47b7",
+  "source_content_sha256": "78648d9cdfb49fd95cd3facc7e17af0113d17b4ea739759af92cc12606b2e809",
   "subject": {
     "canonical_slug": "fundraisers",
     "name": "公益募款與資源發展專員",

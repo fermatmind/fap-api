@@ -53,6 +53,33 @@
       "item:financial-risk-specialists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:financial-risk-specialists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:financial-risk-specialists.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9622,11 +9649,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Financial risk specialists measure exposures and review whether a business operates inside agreed limits. A result might require a limit escalation, a policy review, or a recommendation to change controls. A true breach and an unverified exposure need separate statuses. Check the record date and covered positions before comparing the balance to a limit."
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Banks often separate first-line exposure ownership from independent risk review. Asset management teams review mandates and concentration. Corporate groups may emphasize treasury or counterparty risk."
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use SQL and Excel to reconcile position data and source totals. Check portfolio concentration and exposure measures such as VaR when relevant for the desk."
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Build stress testing or scenario analysis for a liquidity gap, spread change or credit loss. Record scope, assumptions and policy version in the issue log."
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Monitor a risk appetite statement, limit utilization and exception workflow. Use a dated exposure report and escalate a true breach to the designated risk owner."
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Counterparty review and exposure limits is one common deliverable."
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10546,7 +10682,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Counterparty review and exposure limits is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-risk-specialists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10561,7 +10707,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-risk-specialists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10576,7 +10732,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-risk-specialists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10839,7 +11005,17 @@
           }
         ]
       },
-      "definition_block": "Financial risk specialists measure exposures and review whether a business operates inside agreed limits. A result might require a limit escalation, a policy review, or a recommendation to change controls. A true breach and an unverified exposure need separate statuses. Check the record date and covered positions before comparing the balance to a limit.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "financial-risk-specialists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "financial-risk-specialists.sources.faq.1",
@@ -10986,7 +11162,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "financial-risk-specialists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11234,9 +11420,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use SQL and Excel to reconcile position data and source totals. Check portfolio concentration and exposure measures such as VaR when relevant for the desk.",
-        "Build stress testing or scenario analysis for a liquidity gap, spread change or credit loss. Record scope, assumptions and policy version in the issue log.",
-        "Monitor a risk appetite statement, limit utilization and exception workflow. Use a dated exposure report and escalate a true breach to the designated risk owner."
+        {
+          "$join": [
+            {
+              "$item": "financial-risk-specialists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-risk-specialists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-risk-specialists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11295,7 +11511,17 @@
           }
         ]
       },
-      "work_context_block": "Banks often separate first-line exposure ownership from independent risk review. Asset management teams review mandates and concentration. Corporate groups may emphasize treasury or counterparty risk."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "financial-risk-specialists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11469,7 +11695,7 @@
       "text": "Financial Risk Specialist Jobs: Who Owns the Limit?"
     }
   },
-  "source_content_sha256": "a5cc9445e0cc7889d99d2de3a24e94b88fe63d32f639a1fc810fdb35094f48d9",
+  "source_content_sha256": "04af886d88362dab60907df7b002101d001cd0003aa75756c3e019e497ffa2f5",
   "subject": {
     "canonical_slug": "financial-risk-specialists",
     "name": "Financial Risk Specialists",

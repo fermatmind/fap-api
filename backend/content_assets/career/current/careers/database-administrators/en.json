@@ -95,6 +95,30 @@
       "item:database-administrators.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:database-administrators.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:database-administrators.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:database-administrators.quick-decision.fit-decision-checklist.1": {
         "status": "pending_mapping"
       },
@@ -10204,6 +10228,102 @@
             "wave2-en-role"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Database administrators keep data services running, recoverable and accessible to the right people. They check how queries use resources, supervise maintenance and confirm that restored records match the business's expectations. A recovery report pairs the last verified data point with the earliest reconciliation time. PostgreSQL WAL or MySQL binlog continuity may let a DBA reconstruct work after a backup. RPO sets tolerated data loss. RTO sets the recovery time limit. Compare both targets with the observed recovery evidence."
+            ]
+          },
+          "id": "database-administrators.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "An in-house team owns on-call shifts and recovery evidence. Migration consulting emphasizes downtime planning and handoff; a cloud operator also tracks which controls the managed database actually covers."
+            ]
+          },
+          "id": "database-administrators.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use PostgreSQL EXPLAIN for execution plans and pg_stat_statements for statement aggregates. Check current wait events and lock holders separately."
+            ]
+          },
+          "id": "database-administrators.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Follow MySQL binlog or PostgreSQL WAL continuity. An Oracle team may use RMAN for backup and recovery, with a restore drill and a reconciliation log."
+            ]
+          },
+          "id": "database-administrators.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Set RPO and RTO with responsible teams. Use replication monitoring, checksums and an approved maintenance window before any stateful change."
+            ]
+          },
+          "id": "database-administrators.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Plans, WAL and point-in-time recovery is one common deliverable."
+            ]
+          },
+          "id": "database-administrators.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "database-administrators.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "database-administrators.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
         }
       ]
     },
@@ -11362,7 +11482,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Plans, WAL and point-in-time recovery is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "database-administrators.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -11377,7 +11507,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "database-administrators.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -11392,7 +11532,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "database-administrators.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -11670,7 +11820,17 @@
           }
         ]
       },
-      "definition_block": "Database administrators keep data services running, recoverable and accessible to the right people. They check how queries use resources, supervise maintenance and confirm that restored records match the business's expectations. A recovery report pairs the last verified data point with the earliest reconciliation time. PostgreSQL WAL or MySQL binlog continuity may let a DBA reconstruct work after a backup. RPO sets tolerated data loss. RTO sets the recovery time limit. Compare both targets with the observed recovery evidence.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "database-administrators.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -12153,9 +12313,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use PostgreSQL EXPLAIN for execution plans and pg_stat_statements for statement aggregates. Check current wait events and lock holders separately.",
-        "Follow MySQL binlog or PostgreSQL WAL continuity. An Oracle team may use RMAN for backup and recovery, with a restore drill and a reconciliation log.",
-        "Set RPO and RTO with responsible teams. Use replication monitoring, checksums and an approved maintenance window before any stateful change."
+        {
+          "$join": [
+            {
+              "$item": "database-administrators.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "database-administrators.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "database-administrators.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -12214,7 +12404,17 @@
           }
         ]
       },
-      "work_context_block": "An in-house team owns on-call shifts and recovery evidence. Migration consulting emphasizes downtime planning and handoff; a cloud operator also tracks which controls the managed database actually covers."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "database-administrators.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -12469,7 +12669,7 @@
       "text": "Database Administrator Work: Can You Restore on Time?"
     }
   },
-  "source_content_sha256": "945df5fa6a78b3dea8b62dc9201122b6e9763b6ba9746497ab08053c03fa2589",
+  "source_content_sha256": "4d983c869352fc3021a87711947682e7ff469f33a915b59741a417ab7809defc",
   "subject": {
     "canonical_slug": "database-administrators",
     "name": "Database administrators",

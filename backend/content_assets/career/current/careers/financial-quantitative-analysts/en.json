@@ -53,6 +53,33 @@
       "item:financial-quantitative-analysts.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:financial-quantitative-analysts.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-quantitative-analysts.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:financial-quantitative-analysts.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9622,11 +9649,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Quantitative financial analysts design or test methods for instruments, exposures and forecasts. Research tests whether the method survives new data. Model validation examines limitations, materiality and whether another person can reproduce the result. A quantitative financial analyst builds and challenges methods using data available at the decision time. A small timestamp mismatch can make a backtest look stronger while making it invalid. Preserve the data cutoff and holdout record so an independent reviewer can reproduce it."
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "A bank may separate development and validation. An asset management team may focus on research and portfolio constraints. A pricing team may care more about calibration and stability."
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use Python, NumPy and pandas to assemble point-in-time observations. Mark data cutoffs, market calendars and source versions, then use Jupyter and Git to preserve equations and results."
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use VaR or an appropriate exposure measure, scenario analysis and stress testing to explain model behavior. Calibrate a pricing model against the data it was designed to use."
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Submit backtest results, holdout performance and a model inventory entry. Record the excluded inputs, applicable control and the qualified owner who can approve use."
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Exposure measure and scenario deck is one common deliverable."
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "financial-quantitative-analysts.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10567,7 +10703,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Exposure measure and scenario deck is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-quantitative-analysts.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10582,7 +10728,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-quantitative-analysts.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10597,7 +10753,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-quantitative-analysts.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10860,7 +11026,17 @@
           }
         ]
       },
-      "definition_block": "Quantitative financial analysts design or test methods for instruments, exposures and forecasts. Research tests whether the method survives new data. Model validation examines limitations, materiality and whether another person can reproduce the result. A quantitative financial analyst builds and challenges methods using data available at the decision time. A small timestamp mismatch can make a backtest look stronger while making it invalid. Preserve the data cutoff and holdout record so an independent reviewer can reproduce it.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "financial-quantitative-analysts.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "financial-quantitative-analysts.sources.faq.1",
@@ -11007,7 +11183,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "financial-quantitative-analysts.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11255,9 +11441,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use Python, NumPy and pandas to assemble point-in-time observations. Mark data cutoffs, market calendars and source versions, then use Jupyter and Git to preserve equations and results.",
-        "Use VaR or an appropriate exposure measure, scenario analysis and stress testing to explain model behavior. Calibrate a pricing model against the data it was designed to use.",
-        "Submit backtest results, holdout performance and a model inventory entry. Record the excluded inputs, applicable control and the qualified owner who can approve use."
+        {
+          "$join": [
+            {
+              "$item": "financial-quantitative-analysts.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-quantitative-analysts.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-quantitative-analysts.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11316,7 +11532,17 @@
           }
         ]
       },
-      "work_context_block": "A bank may separate development and validation. An asset management team may focus on research and portfolio constraints. A pricing team may care more about calibration and stability."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "financial-quantitative-analysts.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11490,7 +11716,7 @@
       "text": "Quant Analyst Careers: Backtests, Risk Models and Pay"
     }
   },
-  "source_content_sha256": "01ffc70c5c4d794bdf5bbcc31734b386e8928dbae57f427c8973915d691cc4a8",
+  "source_content_sha256": "6721c10d1b5ebc665a326ca5c19b2d072c284c1eacb21c7f6a1c536950bedf98",
   "subject": {
     "canonical_slug": "financial-quantitative-analysts",
     "name": "Financial Quantitative Analysts",

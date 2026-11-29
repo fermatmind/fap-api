@@ -41,6 +41,33 @@
       "item:media-technical-directors-managers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:media-technical-directors-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:media-technical-directors-managers.quick-decision.fit-decision-checklist.1": {
         "status": "pending_mapping"
       },
@@ -7068,11 +7095,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Media technical directors manage the signal path and crew coordination that bring production to air, recording or a stream. They specify technical checks, assign responsibility and keep a traceable fallback path for the show. A technical director coordinates the people and signal paths that carry a show to its actual audience. A preview screen can show a clean input while the program has missing audio or captions. Verify the required output and keep the approved fallback ready."
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Studio broadcast runs to fixed air time. Live event and sports crews cope with remote or traveling systems. Streaming studios own encoder health, backup routing and return confirmation."
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Create a rundown and system diagram. Verify SDI, embedded audio, intercom and genlock where the system calls for it, then assign each endpoint to an operator."
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use an ATEM or comparable switcher to distinguish preview from program. Check tally, routing, caption inputs and audio meters against the approved output."
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Rehearse the backup and log the acceptance owner. Capture the timestamp, clip or program monitor status and the person who must approve any switch."
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Rundown and switcher crew check is one common deliverable."
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -8059,7 +8195,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Rundown and switcher crew check is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "media-technical-directors-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -8074,7 +8220,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "media-technical-directors-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -8089,7 +8245,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "media-technical-directors-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -8352,7 +8518,17 @@
           }
         ]
       },
-      "definition_block": "Media technical directors manage the signal path and crew coordination that bring production to air, recording or a stream. They specify technical checks, assign responsibility and keep a traceable fallback path for the show. A technical director coordinates the people and signal paths that carry a show to its actual audience. A preview screen can show a clean input while the program has missing audio or captions. Verify the required output and keep the approved fallback ready.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "media-technical-directors-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "media-technical-directors-managers.sources.faq.1",
@@ -8495,7 +8671,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "media-technical-directors-managers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -8735,9 +8921,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Create a rundown and system diagram. Verify SDI, embedded audio, intercom and genlock where the system calls for it, then assign each endpoint to an operator.",
-        "Use an ATEM or comparable switcher to distinguish preview from program. Check tally, routing, caption inputs and audio meters against the approved output.",
-        "Rehearse the backup and log the acceptance owner. Capture the timestamp, clip or program monitor status and the person who must approve any switch."
+        {
+          "$join": [
+            {
+              "$item": "media-technical-directors-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "media-technical-directors-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "media-technical-directors-managers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "Activity preferences only help design trials; they cannot establish qualifications or performance.",
@@ -8771,7 +8987,17 @@
           }
         ]
       },
-      "work_context_block": "Studio broadcast runs to fixed air time. Live event and sports crews cope with remote or traveling systems. Streaming studios own encoder health, backup routing and return confirmation."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "media-technical-directors-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -8941,7 +9167,7 @@
       "text": "Media Technical Director Jobs From Preview to Air"
     }
   },
-  "source_content_sha256": "30ca57609ed9b92d6a26f3d7bb1fa21d411d8ce10110af6636321242b589a115",
+  "source_content_sha256": "aa86860d8a87c8522b4bbf7296a8783cec897db7fca598627764bb0cde5fb044",
   "subject": {
     "canonical_slug": "media-technical-directors-managers",
     "name": "Media Technical Directors and Managers",

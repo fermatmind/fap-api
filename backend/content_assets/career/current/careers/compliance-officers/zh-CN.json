@@ -1619,6 +1619,30 @@
       "item:compliance-officers.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:compliance-officers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:compliance-officers.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22888,6 +22912,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "合规专员识别业务规则、做流程审查并跟踪整改，按机构制度提供可复核意见，重要事项由授权人员签。"
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "央企适用相应合规管理办法，金融机构按其监管制度，民营团队依行业法规和组织权限设置。"
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "维护「法规台账」、风险清单、「合规审查表」与 GRC 系统，核制度生效日、业务类型、内部流程和适用范围。"
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在研发、销售、采购或金融业务里核「审批矩阵」、第三方尽调、「利益冲突」和「监管报送」要求。"
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "交「合规意见」、整改台账、证据索引和「复验报告」，区分业务负责人、合规负责人、独立审计及法务。"
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交流程审查、尽调和整改。"
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32328,7 +32448,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "主要交流程审查、尽调和整改。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "compliance-officers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32343,7 +32473,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "compliance-officers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32358,7 +32498,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "compliance-officers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33068,7 +33218,17 @@
           }
         ]
       },
-      "definition_block": "合规专员识别业务规则、做流程审查并跟踪整改，按机构制度提供可复核意见，重要事项由授权人员签。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "compliance-officers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "compliance-officers.sources.faq.1",
@@ -34109,9 +34269,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "维护「法规台账」、风险清单、「合规审查表」与 GRC 系统，核制度生效日、业务类型、内部流程和适用范围。",
-        "在研发、销售、采购或金融业务里核「审批矩阵」、第三方尽调、「利益冲突」和「监管报送」要求。",
-        "交「合规意见」、整改台账、证据索引和「复验报告」，区分业务负责人、合规负责人、独立审计及法务。"
+        {
+          "$join": [
+            {
+              "$item": "compliance-officers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "compliance-officers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "compliance-officers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34483,7 +34673,17 @@
           }
         ]
       },
-      "work_context_block": "央企适用相应合规管理办法，金融机构按其监管制度，民营团队依行业法规和组织权限设置。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "compliance-officers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -35060,7 +35260,7 @@
       "text": "合规专员怎么审业务？从制度到整改验收"
     }
   },
-  "source_content_sha256": "77f31ab75d9a9f7aa6af678f877fbd87202814c42c414d5adec58447d20b9803",
+  "source_content_sha256": "c2ee67c2befa64dd9cf50a82f77c74c01d7c3514a91d48388f7add4a132408ee",
   "subject": {
     "canonical_slug": "compliance-officers",
     "name": "合规专员",

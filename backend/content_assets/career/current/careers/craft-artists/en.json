@@ -92,6 +92,33 @@
       "item:craft-artists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:craft-artists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:craft-artists.quick-decision.fit-decision-checklist.1": {
         "status": "pending_mapping"
       },
@@ -10076,11 +10103,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Craft artists make functional or decorative objects with skill in materials and tools. They develop original work, control small production batches and get suitable objects ready for display, sale or delivery. Production craft begins with a sample that proves an object can be repeated. The studio needs matching materials, a usable pattern or tooling record, and a condition check at packing. Those records distinguish one striking piece from an order you can deliver consistently."
+            ]
+          },
+          "id": "craft-artists.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "A ceramic studio alternates repetitive shaping with hot equipment and finish checks. Fiber work can use a loom and measured fiber swatches to verify repeat and shrinkage. Wood work relies on a template and a dry fit before finishing, with dust controls set by the shop. Fairs and wholesale orders add packing and deadlines."
+            ]
+          },
+          "id": "craft-artists.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Ceramics studios use clay bodies, a potter’s wheel, glazes, a kiln and pyrometric cones. Record the material and firing lot for later quality checks."
+            ]
+          },
+          "id": "craft-artists.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Fiber, wood and metal work use different process and handling records. Keep templates, material receipts, sample approvals and repair notes with the batch."
+            ]
+          },
+          "id": "craft-artists.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Sell through fairs, retail orders or gallery consignment. Track packaging, inventory, actual hours and accepted use requirements rather than pricing only materials."
+            ]
+          },
+          "id": "craft-artists.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Clay, test tile and firing record is one common deliverable."
+            ]
+          },
+          "id": "craft-artists.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "craft-artists.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "craft-artists.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "craft-artists.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -11200,7 +11336,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Clay, test tile and firing record is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "craft-artists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -11215,7 +11361,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "craft-artists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -11230,7 +11386,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "craft-artists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -11508,7 +11674,17 @@
           }
         ]
       },
-      "definition_block": "Craft artists make functional or decorative objects with skill in materials and tools. They develop original work, control small production batches and get suitable objects ready for display, sale or delivery. Production craft begins with a sample that proves an object can be repeated. The studio needs matching materials, a usable pattern or tooling record, and a condition check at packing. Those records distinguish one striking piece from an order you can deliver consistently.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "craft-artists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -11663,7 +11839,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "craft-artists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11946,9 +12132,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Ceramics studios use clay bodies, a potter’s wheel, glazes, a kiln and pyrometric cones. Record the material and firing lot for later quality checks.",
-        "Fiber, wood and metal work use different process and handling records. Keep templates, material receipts, sample approvals and repair notes with the batch.",
-        "Sell through fairs, retail orders or gallery consignment. Track packaging, inventory, actual hours and accepted use requirements rather than pricing only materials."
+        {
+          "$join": [
+            {
+              "$item": "craft-artists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "craft-artists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "craft-artists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -12007,7 +12223,17 @@
           }
         ]
       },
-      "work_context_block": "A ceramic studio alternates repetitive shaping with hot equipment and finish checks. Fiber work can use a loom and measured fiber swatches to verify repeat and shrinkage. Wood work relies on a template and a dry fit before finishing, with dust controls set by the shop. Fairs and wholesale orders add packing and deadlines."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "craft-artists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -12262,7 +12488,7 @@
       "text": "Craft Artist Careers: Small Batches, Quality and Pay"
     }
   },
-  "source_content_sha256": "a85fa1518122df7f31d36145378445e7963055b28123d6b732e132c8d92bedc6",
+  "source_content_sha256": "7f2ae6cc80bcecac76e10eba84365a64fd65ed6e7a9d7790a559b3356db79799",
   "subject": {
     "canonical_slug": "craft-artists",
     "name": "Craft artists",

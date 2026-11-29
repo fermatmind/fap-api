@@ -53,6 +53,36 @@
       "item:public-relations-specialists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:public-relations-specialists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-responsibility-4": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:public-relations-specialists.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -9771,11 +9801,132 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Public relations specialists help an organization communicate with media, stakeholders and the public. They monitor coverage, prepare approved messages and keep a usable record of claims, decisions and corrections. Public relations specialists prepare a record that an organization can stand behind. A response to an incident may require a verified timeline, a holding statement and a channel-specific release. Legal, operations and the spokesperson each confirm the pieces they own before distribution."
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Agency PR manages client accounts and launch deadlines. In-house communications owns reputation and internal alignment. Public affairs faces more government and community stakeholders."
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use media monitoring, a media list, a coverage report and a stakeholder map to track narratives and who needs an update."
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Draft a press release, key messages, Q&A and a holding statement. Make an approval matrix with legal review, operations and the spokesperson."
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Track monitoring timestamps, campaign results and response deadlines in a decision log. Follow disclosure rules where sponsorships or endorsements are involved."
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use CisionOne to check a reporter’s coverage area and track pickup in a coverage report; verify names and articles before including them."
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-responsibility-4",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Pitches, interviews and press materials is one common deliverable."
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "O*NET structured fields"
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10739,7 +10890,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Pitches, interviews and press materials is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "public-relations-specialists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10754,7 +10915,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "public-relations-specialists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10769,7 +10940,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "public-relations-specialists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -11037,7 +11218,17 @@
           }
         ]
       },
-      "definition_block": "Public relations specialists help an organization communicate with media, stakeholders and the public. They monitor coverage, prepare approved messages and keep a usable record of claims, decisions and corrections. Public relations specialists prepare a record that an organization can stand behind. A response to an incident may require a verified timeline, a holding statement and a channel-specific release. Legal, operations and the spokesperson each confirm the pieces they own before distribution.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "public-relations-specialists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "public-relations-specialists.sources.faq.1",
@@ -11223,7 +11414,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "O*NET structured fields",
+        "heading": {
+          "$join": [
+            {
+              "$item": "public-relations-specialists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11471,10 +11672,50 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use media monitoring, a media list, a coverage report and a stakeholder map to track narratives and who needs an update.",
-        "Draft a press release, key messages, Q&A and a holding statement. Make an approval matrix with legal review, operations and the spokesperson.",
-        "Track monitoring timestamps, campaign results and response deadlines in a decision log. Follow disclosure rules where sponsorships or endorsements are involved.",
-        "Use CisionOne to check a reporter’s coverage area and track pickup in a coverage report; verify names and articles before including them."
+        {
+          "$join": [
+            {
+              "$item": "public-relations-specialists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "public-relations-specialists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "public-relations-specialists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "public-relations-specialists.profile.wave2-responsibility-4",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11533,7 +11774,17 @@
           }
         ]
       },
-      "work_context_block": "Agency PR manages client accounts and launch deadlines. In-house communications owns reputation and internal alignment. Public affairs faces more government and community stakeholders."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "public-relations-specialists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11707,7 +11958,7 @@
       "text": "What Public Relations Specialists Do in a Crisis"
     }
   },
-  "source_content_sha256": "a49cd5a9ffa2dec9d20462fae6ab9ac2f48bd6711312a603587c1985feab985d",
+  "source_content_sha256": "6df00f20d63436ac00845accabb1013dfdbd0092e85a39ce714d0c775d10a8c2",
   "subject": {
     "canonical_slug": "public-relations-specialists",
     "name": "Public Relations Specialists",

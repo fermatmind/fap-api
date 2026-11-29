@@ -1406,6 +1406,30 @@
       "item:fine-artists-including-painters-sculptors-and-illustrators.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:fine-artists-including-painters-sculptors-and-illustrators.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22398,6 +22422,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "美术创作者可做绘画、雕塑或插画。委约、售原作和许可复制是不同交易；按《著作权法》与合同核作品归属、用途及交付范围。"
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "画廊可能按销售结算，独立委约看回款和改稿，公共项目要谈结构、运输及现场审批。不同收入来源的季节性和成本差很大。"
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "插画用 Photoshop、Procreate 或 Illustrator 画线稿、色稿、分层源文件与打样。雕塑侧用 Blender、ZBrush 或泥模核模型、材料、安装及运输。"
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "画廊和展览要留作品清单、版次编号、展陈条件与出入库；商业稿核授权地区、期限、媒介和再许可。"
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以合同和著作权权属核署名、委托归属、「复制权」和展览安排；留过程稿、素材许可、交付回执及费用。"
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "媒介放大和再许可要补条款。"
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31498,7 +31618,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "媒介放大和再许可要补条款。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31513,7 +31643,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31528,7 +31668,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32288,7 +32438,17 @@
           }
         ]
       },
-      "definition_block": "美术创作者可做绘画、雕塑或插画。委约、售原作和许可复制是不同交易；按《著作权法》与合同核作品归属、用途及交付范围。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "fine-artists-including-painters-sculptors-and-illustrators.sources.faq.1",
@@ -33314,9 +33474,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "插画用 Photoshop、Procreate 或 Illustrator 画线稿、色稿、分层源文件与打样。雕塑侧用 Blender、ZBrush 或泥模核模型、材料、安装及运输。",
-        "画廊和展览要留作品清单、版次编号、展陈条件与出入库；商业稿核授权地区、期限、媒介和再许可。",
-        "以合同和著作权权属核署名、委托归属、「复制权」和展览安排；留过程稿、素材许可、交付回执及费用。"
+        {
+          "$join": [
+            {
+              "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33688,7 +33878,17 @@
           }
         ]
       },
-      "work_context_block": "画廊可能按销售结算，独立委约看回款和改稿，公共项目要谈结构、运输及现场审批。不同收入来源的季节性和成本差很大。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "fine-artists-including-painters-sculptors-and-illustrators.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34059,7 +34259,7 @@
       "text": "插画和雕塑怎样接单？从原创作品到授权报价"
     }
   },
-  "source_content_sha256": "21269ce4674b61b9debf3ed59e2a886747009b3c25497d92efb604b2dbfc6225",
+  "source_content_sha256": "62fe66707cf8975194d7e9a11cdcdf4424d5713fcf34c56972776a2966efa691",
   "subject": {
     "canonical_slug": "fine-artists-including-painters-sculptors-and-illustrators",
     "name": "美术家（画家、雕塑家与插画师）",

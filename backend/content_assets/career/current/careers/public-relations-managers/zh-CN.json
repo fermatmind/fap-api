@@ -1412,6 +1412,30 @@
       "item:public-relations-managers.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:public-relations-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:public-relations-managers.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22695,6 +22719,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "公关经理组织危机响应、媒体与高管沟通。至少区分已核事实、待核线索和承诺动作，口径由有权人会签后对外发布。"
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "甲方品牌经理须跟产品和客服拿修复结果，乙方代理偏客户审批、多渠道和时间成本。跨地区口径还要协调渠道适用范围。"
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用舆情平台、「媒体名单」和来源表归并转载；拿客服 CRM、「时间线」和事件台账对订单与投诉。以 RACI 定谁核、谁签、谁对外解释。"
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "写危机 Q&A、通稿、发言人简报和发布节奏。使用「飞书多维表」或「企业微信」归档确认；广告化传播核标识及引证来源。"
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "复盘更正、媒体问答、实际整改与复发。用 SLA 和首响时间追处置，给管理层交行动、成本和待办，不以曝光量代问题关闭。"
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交危机预案、发言人简报与整改复盘。"
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32224,7 +32344,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交危机预案、发言人简报与整改复盘。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "public-relations-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32239,7 +32369,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "public-relations-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32254,7 +32394,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "public-relations-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33031,7 +33181,17 @@
           }
         ]
       },
-      "definition_block": "公关经理组织危机响应、媒体与高管沟通。至少区分已核事实、待核线索和承诺动作，口径由有权人会签后对外发布。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "public-relations-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "public-relations-managers.sources.faq.1",
@@ -34082,9 +34242,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用舆情平台、「媒体名单」和来源表归并转载；拿客服 CRM、「时间线」和事件台账对订单与投诉。以 RACI 定谁核、谁签、谁对外解释。",
-        "写危机 Q&A、通稿、发言人简报和发布节奏。使用「飞书多维表」或「企业微信」归档确认；广告化传播核标识及引证来源。",
-        "复盘更正、媒体问答、实际整改与复发。用 SLA 和首响时间追处置，给管理层交行动、成本和待办，不以曝光量代问题关闭。"
+        {
+          "$join": [
+            {
+              "$item": "public-relations-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "public-relations-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "public-relations-managers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34463,7 +34653,17 @@
           }
         ]
       },
-      "work_context_block": "甲方品牌经理须跟产品和客服拿修复结果，乙方代理偏客户审批、多渠道和时间成本。跨地区口径还要协调渠道适用范围。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "public-relations-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34857,7 +35057,7 @@
       "text": "公关经理遇到危机怎么拍板？证据、口径和薪资"
     }
   },
-  "source_content_sha256": "d36f67cdcb689379398275ef8058e5eb202a89d67e3bf5024e3af773d9c98640",
+  "source_content_sha256": "3059ea3c3a04c7d10aa0c10789f2b5bab93dd9d56472c16a16ab3c8dccdc336e",
   "subject": {
     "canonical_slug": "public-relations-managers",
     "name": "公共关系经理",

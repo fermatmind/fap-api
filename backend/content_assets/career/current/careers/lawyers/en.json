@@ -53,6 +53,33 @@
       "item:lawyers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:lawyers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:lawyers.quick-decision.fit-decision-checklist.1": {
         "status": "pending_mapping"
       },
@@ -7108,11 +7135,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Lawyers advise clients, research statutes and cases, prepare instruments or written arguments and represent clients where authorized. The work combines client instructions, applicable law and accountability for deadlines. A legal conclusion depends on the controlling authority and verified facts. Check the current statute, local rule and any order before using a calculated date."
+            ]
+          },
+          "id": "lawyers.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "A firm may work against matter budgets or billable targets. In-house counsel often coordinates product and business teams. Government and public-interest work can involve hearings, funding constraints or larger caseloads."
+            ]
+          },
+          "id": "lawyers.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use Westlaw or Lexis, a citator, court rules and statutory text to build a research record of relevant authority."
+            ]
+          },
+          "id": "lawyers.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Interview the client, check conflicts, document engagement scope, and preserve privilege and confidentiality under applicable professional obligations."
+            ]
+          },
+          "id": "lawyers.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Review discovery or contracts and use an approved document system. For litigation, verify the docket, current order, filing deadline and court’s CM/ECF procedure."
+            ]
+          },
+          "id": "lawyers.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Motion, exhibits and docket record is one common deliverable."
+            ]
+          },
+          "id": "lawyers.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "lawyers.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "lawyers.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "lawyers.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -8145,7 +8281,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Motion, exhibits and docket record is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "lawyers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -8160,7 +8306,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "lawyers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -8175,7 +8331,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "lawyers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -8449,7 +8615,17 @@
           }
         ]
       },
-      "definition_block": "Lawyers advise clients, research statutes and cases, prepare instruments or written arguments and represent clients where authorized. The work combines client instructions, applicable law and accountability for deadlines. A legal conclusion depends on the controlling authority and verified facts. Check the current statute, local rule and any order before using a calculated date.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "lawyers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "lawyers.sources.faq.1",
@@ -8592,7 +8768,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "lawyers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -8837,9 +9023,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use Westlaw or Lexis, a citator, court rules and statutory text to build a research record of relevant authority.",
-        "Interview the client, check conflicts, document engagement scope, and preserve privilege and confidentiality under applicable professional obligations.",
-        "Review discovery or contracts and use an approved document system. For litigation, verify the docket, current order, filing deadline and court’s CM/ECF procedure."
+        {
+          "$join": [
+            {
+              "$item": "lawyers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "lawyers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "lawyers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "First complete a timeline and issue tree using a practice example contract, observing whether you are willing to negotiate and communicate, check item by item and research continuously.",
@@ -8873,7 +9089,17 @@
           }
         ]
       },
-      "work_context_block": "A firm may work against matter budgets or billable targets. In-house counsel often coordinates product and business teams. Government and public-interest work can involve hearings, funding constraints or larger caseloads."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "lawyers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -9098,7 +9324,7 @@
       "text": "Becoming a Lawyer: The Work Behind a Filing Deadline"
     }
   },
-  "source_content_sha256": "10bafcc8af84c63ab461a3845afae2b642f52fa3a6f1f36f50535cc00883f375",
+  "source_content_sha256": "2d26eb4b254ddc4a022c5cc6b18ef3f900817a3e9ab2a5d33efc17b0b792b6ad",
   "subject": {
     "canonical_slug": "lawyers",
     "name": "Lawyers",

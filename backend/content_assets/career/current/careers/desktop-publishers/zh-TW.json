@@ -43,6 +43,33 @@
       },
       "item:desktop-publishers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:desktop-publishers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
       }
     },
     "module_order": [
@@ -9089,11 +9116,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "排版人員把文字、圖片和字型組成可交付出版品，用印前預檢驗尺寸、色彩、出血、連結及版本。"
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "出版社出刊前有回稿尖峰。品牌多尺寸與不同通路版，印前更重機臺和材料。"
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 InDesign 和段落樣式做長文，查字型、連結、跨頁圖及頁碼。"
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按印廠約定做 CMYK、ICC、裁切及出血，匯出 PDF/X-4 或指定版本。"
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "檢查封面與內頁、套色、圖片解析度和文件封裝，保留最後校樣。"
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "排版人員把文字、圖片和字型組成可交付出版品，用印前預檢驗尺寸、色彩、出血、連結及版本。"
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用 InDesign 做一組跨頁作品，交母片、字級樣式、連結清單、預檢報告與按印廠規格匯出的 PDF。"
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "表3與表12的美編、印刷合列平均可對照受僱。接案需拆頁數、圖文差異、印前與改稿校次。"
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "desktop-publishers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10012,7 +10148,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "排版人員把文字、圖片和字型組成可交付出版品，用印前預檢驗尺寸、色彩、出血、連結及版本。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "desktop-publishers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10027,7 +10173,17 @@
             }
           },
           {
-            "answer": "用 InDesign 做一組跨頁作品，交母片、字級樣式、連結清單、預檢報告與按印廠規格匯出的 PDF。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "desktop-publishers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10042,7 +10198,17 @@
             }
           },
           {
-            "answer": "表3與表12的美編、印刷合列平均可對照受僱。接案需拆頁數、圖文差異、印前與改稿校次。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "desktop-publishers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10371,7 +10537,17 @@
           }
         ]
       },
-      "definition_block": "排版人員把文字、圖片和字型組成可交付出版品，用印前預檢驗尺寸、色彩、出血、連結及版本。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "desktop-publishers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -10515,7 +10691,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "desktop-publishers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10749,9 +10935,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 InDesign 和段落樣式做長文，查字型、連結、跨頁圖及頁碼。",
-        "按印廠約定做 CMYK、ICC、裁切及出血，匯出 PDF/X-4 或指定版本。",
-        "檢查封面與內頁、套色、圖片解析度和文件封裝，保留最後校樣。"
+        {
+          "$join": [
+            {
+              "$item": "desktop-publishers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "desktop-publishers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "desktop-publishers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "願意放大、翻頁、抽查字型及成品，再用同一規格重交。",
@@ -10785,7 +11001,17 @@
           }
         ]
       },
-      "work_context_block": "出版社出刊前有回稿尖峰。品牌多尺寸與不同通路版，印前更重機臺和材料。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "desktop-publishers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11032,7 +11258,7 @@
       "text": "桌面排版做什麼？字型、PDF交印與臺灣薪資"
     }
   },
-  "source_content_sha256": "c456af552a13ce8cdaf646ac37488cccc7eea4d028578d9805eb879e74d06d45",
+  "source_content_sha256": "d97ca6729fee239cede2f89c7f117dd5c545397b9d5d53fb2671d7b9ffa44074",
   "subject": {
     "canonical_slug": "desktop-publishers",
     "name": "桌面排版與印前人員",

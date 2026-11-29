@@ -38,6 +38,33 @@
       "item:floral-designers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:floral-designers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:floral-designers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:floral-designers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:floral-designers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:floral-designers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:floral-designers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:floral-designers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:floral-designers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:floral-designers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:floral-designers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8546,11 +8573,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "花藝設計師按日期、場地和預算訂花、養護並構成花禮或佈置。交配方、報價、現場配置及撤場清單。"
+            ]
+          },
+          "id": "floral-designers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "婚宴或快閃活動有精確進出場時段，零售則受節慶大量交件影響。"
+            ]
+          },
+          "id": "floral-designers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按花材拍賣到貨日醒花，檢視開放度及可用合格枝。"
+            ]
+          },
+          "id": "floral-designers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "做花藝配方和報價，區分備用枝、主材、容器與搬運。"
+            ]
+          },
+          "id": "floral-designers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "現場對電梯、桌數、吊掛權責、交件照片和撤場時間。"
+            ]
+          },
+          "id": "floral-designers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "花藝設計師按日期、場地和預算訂花、養護並構成花禮或佈置。交配方、報價、現場配置及撤場清單。"
+            ]
+          },
+          "id": "floral-designers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用同一預算做兩版場花配方，附花市替代料、養護做法及報價，再演練欠料時如何向客戶說明。"
+            ]
+          },
+          "id": "floral-designers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部零售相鄰職類只能比受僱方向。花藝接案報價要分花材耗損、車班、安裝、撤場及臨時換花。"
+            ]
+          },
+          "id": "floral-designers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "floral-designers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9476,7 +9612,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "花藝設計師按日期、場地和預算訂花、養護並構成花禮或佈置。交配方、報價、現場配置及撤場清單。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "floral-designers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9491,7 +9637,17 @@
             }
           },
           {
-            "answer": "用同一預算做兩版場花配方，附花市替代料、養護做法及報價，再演練欠料時如何向客戶說明。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "floral-designers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9506,7 +9662,17 @@
             }
           },
           {
-            "answer": "勞動部零售相鄰職類只能比受僱方向。花藝接案報價要分花材耗損、車班、安裝、撤場及臨時換花。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "floral-designers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9835,7 +10001,17 @@
           }
         ]
       },
-      "definition_block": "花藝設計師按日期、場地和預算訂花、養護並構成花禮或佈置。交配方、報價、現場配置及撤場清單。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "floral-designers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "floral-designers.sources.faq.1",
@@ -9979,7 +10155,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "floral-designers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10213,9 +10399,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "按花材拍賣到貨日醒花，檢視開放度及可用合格枝。",
-        "做花藝配方和報價，區分備用枝、主材、容器與搬運。",
-        "現場對電梯、桌數、吊掛權責、交件照片和撤場時間。"
+        {
+          "$join": [
+            {
+              "$item": "floral-designers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "floral-designers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "floral-designers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡在時限內配色和調花況，也能和客戶談可替代的品種與費用。",
@@ -10249,7 +10465,17 @@
           }
         ]
       },
-      "work_context_block": "婚宴或快閃活動有精確進出場時段，零售則受節慶大量交件影響。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "floral-designers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10483,7 +10709,7 @@
       "text": "花藝設計接單難在哪？花材損耗、報價與入行"
     }
   },
-  "source_content_sha256": "e36d3ed31889676756370215b46165fb6362734decb95fca8162dbb4183b325c",
+  "source_content_sha256": "22376e37c1ab3c4808491b21128b3bf56184fc98688244a70206ba90c863dd71",
   "subject": {
     "canonical_slug": "floral-designers",
     "name": "花藝設計師",

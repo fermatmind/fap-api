@@ -65,6 +65,33 @@
       "item:secondary-school-teachers-except-special-and-career-technical-education.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:secondary-school-teachers-except-special-and-career-technical-education.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9724,11 +9751,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "High school teachers teach academic subjects, manage classrooms and assess learning. They adapt instruction to students’ needs and coordinate with families and other educators under school policy. A correct numerical answer does not always show that the student built a valid model. Use an aligned task to check what the learner understood. This page covers general academic subject teaching. Specialized special education and career and technical education have separate occupational groups."
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Public schools may use schedules established by districts and collective agreements. Private schools set their own hiring and pay terms. Grade levels, course preparations and extracurricular duties can change the workload."
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Design lessons from content standards, then use formative assessment, exit tickets or a rubric to see what students can do."
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use an approved LMS and gradebook. Keep classroom accommodations and sensitive student information within required limits."
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Teach whole-class and small-group lessons, provide feedback, and collaborate in professional learning communities or department teams."
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Standards-aligned lesson and student evidence is one common deliverable."
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10765,7 +10901,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Standards-aligned lesson and student evidence is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10780,7 +10926,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10795,7 +10951,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -11064,7 +11230,17 @@
           }
         ]
       },
-      "definition_block": "High school teachers teach academic subjects, manage classrooms and assess learning. They adapt instruction to students’ needs and coordinate with families and other educators under school policy. A correct numerical answer does not always show that the student built a valid model. Use an aligned task to check what the learner understood. This page covers general academic subject teaching. Specialized special education and career and technical education have separate occupational groups.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "secondary-school-teachers-except-special-and-career-technical-education.sources.faq.1",
@@ -11211,7 +11387,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11459,9 +11645,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Design lessons from content standards, then use formative assessment, exit tickets or a rubric to see what students can do.",
-        "Use an approved LMS and gradebook. Keep classroom accommodations and sensitive student information within required limits.",
-        "Teach whole-class and small-group lessons, provide feedback, and collaborate in professional learning communities or department teams."
+        {
+          "$join": [
+            {
+              "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11520,7 +11736,17 @@
           }
         ]
       },
-      "work_context_block": "Public schools may use schedules established by districts and collective agreements. Private schools set their own hiring and pay terms. Grade levels, course preparations and extracurricular duties can change the workload."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "secondary-school-teachers-except-special-and-career-technical-education.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11746,7 +11972,7 @@
       "text": "High School Teaching Careers: Lessons, Licensure and Pay"
     }
   },
-  "source_content_sha256": "e54e1d6fb1228b7c3e0ef6c934844ef29e49e0cdb0b57150e4c74872a43dbfe5",
+  "source_content_sha256": "0bdac65b9d95b27cfc2f92bcb3146eac5604eb89e0a1386e3d692370e7f4481d",
   "subject": {
     "canonical_slug": "secondary-school-teachers-except-special-and-career-technical-education",
     "name": "Secondary school teachers",

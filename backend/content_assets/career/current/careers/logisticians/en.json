@@ -53,6 +53,33 @@
       "item:logisticians.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:logisticians.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:logisticians.quick-decision.fit-decision-checklist.1": {
         "status": "pending_mapping"
       },
@@ -7086,11 +7113,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Logisticians coordinate how products and materials move, stay available and reach customers. They plan purchasing or distribution activity, monitor service and work with carriers and suppliers when records disagree. Shipment counts require actual receiving evidence. The same unique logistics label can appear in more than one scan, and confirmed units must tie to the expected quantity."
+            ]
+          },
+          "id": "logisticians.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Manufacturers use supply and inventory records to coordinate production. Distribution centers use warehouse scans and appointment times. Freight and third-party providers may focus on carrier handoffs, customer commitments and delays across separate systems."
+            ]
+          },
+          "id": "logisticians.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use a WMS or TMS for orders, inventory and carrier visibility. Compare expected arrival, dock capacity and the actual shipment status."
+            ]
+          },
+          "id": "logisticians.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Read an advance ship notice against GS1 logistics labels and SSCC values. Verify quantity, unit of measure and which pallet or carton each record identifies."
+            ]
+          },
+          "id": "logisticians.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use an ERP and cycle count for inventory reconciliation. Track OTIF and lead time, preserve exception records and route corrections to the planning or warehouse owner."
+            ]
+          },
+          "id": "logisticians.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Stock and replenishment view is one common deliverable."
+            ]
+          },
+          "id": "logisticians.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "logisticians.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "logisticians.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "logisticians.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -8072,7 +8208,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Stock and replenishment view is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "logisticians.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -8087,7 +8233,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "logisticians.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -8102,7 +8258,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "logisticians.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -8370,7 +8536,17 @@
           }
         ]
       },
-      "definition_block": "Logisticians coordinate how products and materials move, stay available and reach customers. They plan purchasing or distribution activity, monitor service and work with carriers and suppliers when records disagree. Shipment counts require actual receiving evidence. The same unique logistics label can appear in more than one scan, and confirmed units must tie to the expected quantity.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "logisticians.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "logisticians.sources.faq.1",
@@ -8513,7 +8689,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "logisticians.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -8758,9 +8944,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use a WMS or TMS for orders, inventory and carrier visibility. Compare expected arrival, dock capacity and the actual shipment status.",
-        "Read an advance ship notice against GS1 logistics labels and SSCC values. Verify quantity, unit of measure and which pallet or carton each record identifies.",
-        "Use an ERP and cycle count for inventory reconciliation. Track OTIF and lead time, preserve exception records and route corrections to the planning or warehouse owner."
+        {
+          "$join": [
+            {
+              "$item": "logisticians.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "logisticians.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "logisticians.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "Activity preferences can only help design trials; they cannot determine qualifications or performance.",
@@ -8794,7 +9010,17 @@
           }
         ]
       },
-      "work_context_block": "Manufacturers use supply and inventory records to coordinate production. Distribution centers use warehouse scans and appointment times. Freight and third-party providers may focus on carrier handoffs, customer commitments and delays across separate systems."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "logisticians.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "locale": "en",
@@ -9012,7 +9238,7 @@
       "text": "How Logisticians Handle Inventory and Late Deliveries"
     }
   },
-  "source_content_sha256": "6a116f4994d715e51ad99ea283b8a216fe2528d84aa7893521d1287c3589d0fc",
+  "source_content_sha256": "beba909faad34e100b48f51e3b96252782400a7474a7098c65f620368fd67630",
   "subject": {
     "canonical_slug": "logisticians",
     "name": "Logistician",

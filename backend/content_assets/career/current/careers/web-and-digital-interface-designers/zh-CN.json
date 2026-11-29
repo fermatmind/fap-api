@@ -1541,6 +1541,30 @@
       "item:web-and-digital-interface-designers.path.recruitment-sample.1": {
         "status": "pending_mapping"
       },
+      "item:web-and-digital-interface-designers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:web-and-digital-interface-designers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:web-and-digital-interface-designers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:web-and-digital-interface-designers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:web-and-digital-interface-designers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:web-and-digital-interface-designers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:web-and-digital-interface-designers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:web-and-digital-interface-designers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:web-and-digital-interface-designers.profile.work-context-block.1": {
         "status": "pending_mapping"
       },
@@ -21552,6 +21576,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "UI／UX 设计师把业务状态变成用户能完成的流程，交 Figma 原型、组件规范和验收矩阵。设计系统岗还要把 Design Tokens 对齐代码。"
+            ]
+          },
+          "id": "web-and-digital-interface-designers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "甲方根据功能迭代反复走查，乙方则要交清组件、范围和验收依据。研究员花时间招募和主持试用；设计系统岗位还得管理弃用组件及开发迁移。"
+            ]
+          },
+          "id": "web-and-digital-interface-designers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "先把用户流程和「状态机」画出来，逐项标记请求、加载、失败、空态、取消和恢复。复杂 B 端表格还要跟研发核筛选、批量操作和只读权限。"
+            ]
+          },
+          "id": "web-and-digital-interface-designers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Figma 用 Auto Layout、组件变体和 Variables 管跨端复用。iOS 参照 HIG，Android 对照 Material 3，Web 看 WCAG 2.2、键盘焦点及「响应式」断点。"
+            ]
+          },
+          "id": "web-and-digital-interface-designers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "可用性测试围绕完成任务，不只问好不好看。就医预约或付款流程遇到失败后，留下复现记录、责任人及需要再测的设备。"
+            ]
+          },
+          "id": "web-and-digital-interface-designers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "支付与权限分支要连得起来。"
+            ]
+          },
+          "id": "web-and-digital-interface-designers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "web-and-digital-interface-designers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "web-and-digital-interface-designers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -30097,7 +30217,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "支付与权限分支要连得起来。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "web-and-digital-interface-designers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -30112,7 +30242,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "web-and-digital-interface-designers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -30127,7 +30267,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "web-and-digital-interface-designers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -30819,7 +30969,17 @@
           }
         ]
       },
-      "definition_block": "UI／UX 设计师把业务状态变成用户能完成的流程，交 Figma 原型、组件规范和验收矩阵。设计系统岗还要把 Design Tokens 对齐代码。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "web-and-digital-interface-designers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "web-and-digital-interface-designers.sources.faq.1",
@@ -31724,9 +31884,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "先把用户流程和「状态机」画出来，逐项标记请求、加载、失败、空态、取消和恢复。复杂 B 端表格还要跟研发核筛选、批量操作和只读权限。",
-        "Figma 用 Auto Layout、组件变体和 Variables 管跨端复用。iOS 参照 HIG，Android 对照 Material 3，Web 看 WCAG 2.2、键盘焦点及「响应式」断点。",
-        "可用性测试围绕完成任务，不只问好不好看。就医预约或付款流程遇到失败后，留下复现记录、责任人及需要再测的设备。"
+        {
+          "$join": [
+            {
+              "$item": "web-and-digital-interface-designers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "web-and-digital-interface-designers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "web-and-digital-interface-designers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -31846,7 +32036,17 @@
           }
         ]
       },
-      "work_context_block": "甲方根据功能迭代反复走查，乙方则要交清组件、范围和验收依据。研究员花时间招募和主持试用；设计系统岗位还得管理弃用组件及开发迁移。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "web-and-digital-interface-designers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -32275,7 +32475,7 @@
       "text": "做UI设计还值得转行吗？原型之外的真实门槛"
     }
   },
-  "source_content_sha256": "f4b00dc21cdb1eaf4865437326584c1507460912f8562cfc5c4102f0d324cd66",
+  "source_content_sha256": "8e8c18de9a83d3a3149670c06d67ecfb2d9d01f8b892629e963f160e06142cec",
   "subject": {
     "canonical_slug": "web-and-digital-interface-designers",
     "name": "网页与数字界面设计师",

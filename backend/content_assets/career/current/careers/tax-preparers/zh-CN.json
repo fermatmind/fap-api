@@ -1619,6 +1619,30 @@
       "item:tax-preparers.path.seven-day-trial.1": {
         "status": "mapped"
       },
+      "item:tax-preparers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:tax-preparers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:tax-preparers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:tax-preparers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:tax-preparers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:tax-preparers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:tax-preparers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:tax-preparers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:tax-preparers.profile.work-context-block.1": {
         "status": "pending_mapping"
       },
@@ -23228,6 +23252,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "办税专员维护税务资料、所属期和授权证据，协助编制申报数据并保存回执。具体代理、复核及报送按各自资格和权限。"
+            ]
+          },
+          "id": "tax-preparers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "企业办税联系财务、薪酬和当地窗口；外部涉税服务跟多客户并经过组织复核。政策适用需按地区、纳税年度及人员身份核实。"
+            ]
+          },
+          "id": "tax-preparers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "根据「电子税务局」、个人所得税 APP 或经授权出口核所属期、「申报主体」及回执。台账照征期切批。"
+            ]
+          },
+          "id": "tax-preparers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Excel 或 Power Query 做收入记录去重、原始凭证登记、「申报数据勾稽」和差异说明。职业服务按《个人所得税综合所得汇算清缴管理办法》等适用规则分责。"
+            ]
+          },
+          "id": "tax-preparers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "提交「委托授权」、申报回执、底稿和「复核日志」，向有权限人员交接未齐资料。没有委托不替客户登录。"
+            ]
+          },
+          "id": "tax-preparers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交征期台账和财务资料勾稽。"
+            ]
+          },
+          "id": "tax-preparers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "tax-preparers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "tax-preparers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -33875,7 +33995,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "主要交征期台账和财务资料勾稽。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "tax-preparers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -33890,7 +34020,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "tax-preparers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -33905,7 +34045,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "tax-preparers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -34572,7 +34722,17 @@
           }
         ]
       },
-      "definition_block": "办税专员维护税务资料、所属期和授权证据，协助编制申报数据并保存回执。具体代理、复核及报送按各自资格和权限。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "tax-preparers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "tax-preparers.sources.faq.1",
@@ -35542,9 +35702,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "根据「电子税务局」、个人所得税 APP 或经授权出口核所属期、「申报主体」及回执。台账照征期切批。",
-        "用 Excel 或 Power Query 做收入记录去重、原始凭证登记、「申报数据勾稽」和差异说明。职业服务按《个人所得税综合所得汇算清缴管理办法》等适用规则分责。",
-        "提交「委托授权」、申报回执、底稿和「复核日志」，向有权限人员交接未齐资料。没有委托不替客户登录。"
+        {
+          "$join": [
+            {
+              "$item": "tax-preparers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "tax-preparers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "tax-preparers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -35664,7 +35854,17 @@
           }
         ]
       },
-      "work_context_block": "企业办税联系财务、薪酬和当地窗口；外部涉税服务跟多客户并经过组织复核。政策适用需按地区、纳税年度及人员身份核实。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "tax-preparers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -36093,7 +36293,7 @@
       "text": "办税专员如何入行？申报前为何要反复补件"
     }
   },
-  "source_content_sha256": "4534e5d0a6433e3ea55bd036a83b2382f2f5c7379dd17f9b581498cef7f30672",
+  "source_content_sha256": "98c1f0b5d5108d86a8605d7628bda03207cd35d9bc08413a1ec7a25e22f7855e",
   "subject": {
     "canonical_slug": "tax-preparers",
     "name": "税务申报服务人员",

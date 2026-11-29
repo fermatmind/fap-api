@@ -38,6 +38,33 @@
       "item:computer-programmers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:computer-programmers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-programmers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-programmers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-programmers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:computer-programmers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:computer-programmers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-programmers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-programmers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-programmers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:computer-programmers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8755,11 +8782,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "程式設計師把規格做成可驗證的程式碼。常見工作是以 Git 記錄更動、開 PR 說明範圍，以單元測試和 CI 結果證明改動守住既有行為。"
+            ]
+          },
+          "id": "computer-programmers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "新創可能同時改功能和顧維運。大型產品團隊多按服務分工；系統整合案常要在客戶使用時段和交付窗口配合驗收。"
+            ]
+          },
+          "id": "computer-programmers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "前端用 TypeScript 檢查互動狀態，配合 accessibility 及錯誤提示，交接 API 版本及驗收條件。"
+            ]
+          },
+          "id": "computer-programmers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "後端維護 REST API、SQL 和交易一致性，透過 GitHub Actions 或其他 CI/CD 反覆執行單元測試。出事先讀日誌和監控。"
+            ]
+          },
+          "id": "computer-programmers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "嵌入式以 C、板上裝置和除錯器確認資源與時序。全端負責介面到資料層的交接，須把權限、版號與回退步驟講清。"
+            ]
+          },
+          "id": "computer-programmers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "程式設計師把規格做成可驗證的程式碼。常見工作是以 Git 記錄更動、開 PR 說明範圍，以單元測試和 CI 結果證明改動守住既有行為。"
+            ]
+          },
+          "id": "computer-programmers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "入門作品做一個有 REST API、單元測試及 PR 說明的小改動。附一筆舊資料回歸、一筆無效輸入，讓面試官能照步驟驗收。"
+            ]
+          },
+          "id": "computer-programmers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "從書面聘書拆出固定月薪、約定發放的月數和值班津貼。能獨立交付或排查正式環境的故障，才帶著具體紀錄談職級。"
+            ]
+          },
+          "id": "computer-programmers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "computer-programmers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9755,7 +9891,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "程式設計師把規格做成可驗證的程式碼。常見工作是以 Git 記錄更動、開 PR 說明範圍，以單元測試和 CI 結果證明改動守住既有行為。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-programmers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9770,7 +9916,17 @@
             }
           },
           {
-            "answer": "入門作品做一個有 REST API、單元測試及 PR 說明的小改動。附一筆舊資料回歸、一筆無效輸入，讓面試官能照步驟驗收。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-programmers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9785,7 +9941,17 @@
             }
           },
           {
-            "answer": "從書面聘書拆出固定月薪、約定發放的月數和值班津貼。能獨立交付或排查正式環境的故障，才帶著具體紀錄談職級。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-programmers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10114,7 +10280,17 @@
           }
         ]
       },
-      "definition_block": "程式設計師把規格做成可驗證的程式碼。常見工作是以 Git 記錄更動、開 PR 說明範圍，以單元測試和 CI 結果證明改動守住既有行為。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "computer-programmers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "computer-programmers.sources.faq.1",
@@ -10242,7 +10418,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "computer-programmers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10476,9 +10662,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "前端用 TypeScript 檢查互動狀態，配合 accessibility 及錯誤提示，交接 API 版本及驗收條件。",
-        "後端維護 REST API、SQL 和交易一致性，透過 GitHub Actions 或其他 CI/CD 反覆執行單元測試。出事先讀日誌和監控。",
-        "嵌入式以 C、板上裝置和除錯器確認資源與時序。全端負責介面到資料層的交接，須把權限、版號與回退步驟講清。"
+        {
+          "$join": [
+            {
+              "$item": "computer-programmers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-programmers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-programmers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你願意先讀錯誤訊息和差異檔，遇到模糊規格會找出能讓需求方回答的具體例子。",
@@ -10512,7 +10728,17 @@
           }
         ]
       },
-      "work_context_block": "新創可能同時改功能和顧維運。大型產品團隊多按服務分工；系統整合案常要在客戶使用時段和交付窗口配合驗收。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "computer-programmers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10746,7 +10972,7 @@
       "text": "程式設計師會被 AI 取代嗎？從改規格到上線救火"
     }
   },
-  "source_content_sha256": "b075505f71a525dd4d4f54d56a08d52c134f53b5e81de9d0385166ca5c8f0792",
+  "source_content_sha256": "327de1f868f5f1c379f3d009023c1c928abb7b56d2d38db5a9766362d267cc6a",
   "subject": {
     "canonical_slug": "computer-programmers",
     "name": "程式設計師",

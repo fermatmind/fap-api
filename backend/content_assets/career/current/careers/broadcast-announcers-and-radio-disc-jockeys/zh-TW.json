@@ -38,6 +38,33 @@
       "item:broadcast-announcers-and-radio-disc-jockeys.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:broadcast-announcers-and-radio-disc-jockeys.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-announcers-and-radio-disc-jockeys.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-announcers-and-radio-disc-jockeys.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-announcers-and-radio-disc-jockeys.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-announcers-and-radio-disc-jockeys.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-announcers-and-radio-disc-jockeys.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-announcers-and-radio-disc-jockeys.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-announcers-and-radio-disc-jockeys.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:broadcast-announcers-and-radio-disc-jockeys.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:broadcast-announcers-and-radio-disc-jockeys.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8681,11 +8708,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "廣播主持人準備腳本、訪談、臺呼和音樂，按節目表及 cue 掌握開口、銜接及更正時點。"
+            ]
+          },
+          "id": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "直播按秒交接。預錄可重來，卻多檔名、來源與修正版本。"
+            ]
+          },
+          "id": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "寫 rundown 及 cue，將新聞、臺呼、對話、音樂和插播標時。"
+            ]
+          },
+          "id": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "問來賓、查發音、回應聽友，和導播約好超時的縮短單元。"
+            ]
+          },
+          "id": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用錄音及播出日誌核口誤、引述及錯誤更正，另分可使用 jingle 和商配。"
+            ]
+          },
+          "id": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "廣播主持人準備腳本、訪談、臺呼和音樂，按節目表及 cue 掌握開口、銜接及更正時點。"
+            ]
+          },
+          "id": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "交一段有權公開的聲音樣本，附秒數、臺呼、腳本、訪談提要及錯誤更正說法，再標明誰核實來賓引文。"
+            ]
+          },
+          "id": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部表3、表12列廣播、電視及媒體播報員。個別約需問是否含備稿、錄音、重錄及商配。"
+            ]
+          },
+          "id": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9645,7 +9781,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "廣播主持人準備腳本、訪談、臺呼和音樂，按節目表及 cue 掌握開口、銜接及更正時點。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9660,7 +9806,17 @@
             }
           },
           {
-            "answer": "交一段有權公開的聲音樣本，附秒數、臺呼、腳本、訪談提要及錯誤更正說法，再標明誰核實來賓引文。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9675,7 +9831,17 @@
             }
           },
           {
-            "answer": "勞動部表3、表12列廣播、電視及媒體播報員。個別約需問是否含備稿、錄音、重錄及商配。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10004,7 +10170,17 @@
           }
         ]
       },
-      "definition_block": "廣播主持人準備腳本、訪談、臺呼和音樂，按節目表及 cue 掌握開口、銜接及更正時點。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "broadcast-announcers-and-radio-disc-jockeys.sources.faq.1",
@@ -10148,7 +10324,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10382,9 +10568,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "寫 rundown 及 cue，將新聞、臺呼、對話、音樂和插播標時。",
-        "問來賓、查發音、回應聽友，和導播約好超時的縮短單元。",
-        "用錄音及播出日誌核口誤、引述及錯誤更正，另分可使用 jingle 和商配。"
+        {
+          "$join": [
+            {
+              "$item": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡即時交談，也願意嚴格對時間、專名、來賓同意及節目責任。",
@@ -10418,7 +10634,17 @@
           }
         ]
       },
-      "work_context_block": "直播按秒交接。預錄可重來，卻多檔名、來源與修正版本。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "broadcast-announcers-and-radio-disc-jockeys.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10652,7 +10878,7 @@
       "text": "做廣播主持人只要聲音好嗎？直播流程與薪資"
     }
   },
-  "source_content_sha256": "ac9ea6657edbe69a127418d9b1ac7981ffcc68eed37e38514bef314edac8bbf2",
+  "source_content_sha256": "013124ce0f01d9ce92289c1c05672c71554c25562c9a1c7a37012c658875f520",
   "subject": {
     "canonical_slug": "broadcast-announcers-and-radio-disc-jockeys",
     "name": "廣播主持人與電臺播音員",

@@ -1397,6 +1397,30 @@
       "item:health-information-technologists-and-medical-registrars.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:health-information-technologists-and-medical-registrars.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -23542,6 +23566,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "医疗信息技术与登记人员维护病案编码、登记及数据交换质量，把规则、差异和交接证据留在系统供复查。"
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "病案室侧重编码和质量，医院信息科更常处理系统对接，医保数据或供应商岗位聚焦规则变动和验收。"
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在 HIS、电子病历 EMR 和病案管理系统核「住院病案首页」，按适用版本核 ICD-10、字段字典和「登记主键」。"
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "对照质控规则生成「差异清单」，按科室回收更正；给 DRG 上报或登记项目核版本、完整率和「审计日志」。"
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "做「权限矩阵」、字段映射、UAT 验收和报表交付，按原记录和负责岗位决定修订渠道。"
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交首页及诊断编码核验。"
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32788,7 +32908,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交首页及诊断编码核验。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "health-information-technologists-and-medical-registrars.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32803,7 +32933,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "health-information-technologists-and-medical-registrars.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32818,7 +32958,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "health-information-technologists-and-medical-registrars.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33471,7 +33621,17 @@
           }
         ]
       },
-      "definition_block": "医疗信息技术与登记人员维护病案编码、登记及数据交换质量，把规则、差异和交接证据留在系统供复查。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "health-information-technologists-and-medical-registrars.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "health-information-technologists-and-medical-registrars.sources.faq.1",
@@ -34477,9 +34637,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "在 HIS、电子病历 EMR 和病案管理系统核「住院病案首页」，按适用版本核 ICD-10、字段字典和「登记主键」。",
-        "对照质控规则生成「差异清单」，按科室回收更正；给 DRG 上报或登记项目核版本、完整率和「审计日志」。",
-        "做「权限矩阵」、字段映射、UAT 验收和报表交付，按原记录和负责岗位决定修订渠道。"
+        {
+          "$join": [
+            {
+              "$item": "health-information-technologists-and-medical-registrars.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "health-information-technologists-and-medical-registrars.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "health-information-technologists-and-medical-registrars.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34809,7 +34999,17 @@
           }
         ]
       },
-      "work_context_block": "病案室侧重编码和质量，医院信息科更常处理系统对接，医保数据或供应商岗位聚焦规则变动和验收。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "health-information-technologists-and-medical-registrars.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -35214,7 +35414,7 @@
       "text": "病案质控和医疗信息岗怎么选？先看交付责任"
     }
   },
-  "source_content_sha256": "8d4f4e637bf2172b5dd28eb6cfa382557eb4e791c3502e674b6e9ff588ba47c1",
+  "source_content_sha256": "6f8f585b11bc9090e5f3bbd4da4ba8b8411bcfa9041c63864c5462b2f42258cc",
   "subject": {
     "canonical_slug": "health-information-technologists-and-medical-registrars",
     "name": "健康信息技术员与医疗登记员",

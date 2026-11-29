@@ -53,6 +53,33 @@
       "item:securities-commodities-and-financial-services-sales-agents.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:securities-commodities-and-financial-services-sales-agents.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:securities-commodities-and-financial-services-sales-agents.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9694,11 +9721,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Securities and financial services sales agents connect customers with financial products and services. Activities can include opening accounts, taking instructions, making recommendations where authorized and keeping accurate records. Securities sales combines customer communication and permission checks. Passing an exam can support a registration path. Before processing an instruction, verify actual authority and product scope."
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Retail broker-dealer work uses account and suitability or best-interest controls where applicable. An institutional trading desk coordinates orders and prices. Banking teams can support capital raising or due diligence. Futures roles may follow separate CFTC and NFA requirements. Use the approved CRM for documented client communications and route approvals through the firm’s required records."
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use customer and firm records to verify the account, capacity and investment objective. Read Form CRS where the retail relationship-summary rules apply."
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Check your authorized registration, relevant supervision and product permissions. Use an approved order management system to document eligible customer instructions."
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Record fees, review status and escalation when facts or permissions are missing. Keep notes in the books and records approved for that activity."
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Account record and approved instructions is one common deliverable."
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "securities-commodities-and-financial-services-sales-agents.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10673,7 +10809,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Account record and approved instructions is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10688,7 +10834,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10703,7 +10859,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10966,7 +11132,17 @@
           }
         ]
       },
-      "definition_block": "Securities and financial services sales agents connect customers with financial products and services. Activities can include opening accounts, taking instructions, making recommendations where authorized and keeping accurate records. Securities sales combines customer communication and permission checks. Passing an exam can support a registration path. Before processing an instruction, verify actual authority and product scope.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "securities-commodities-and-financial-services-sales-agents.sources.faq.1",
@@ -11113,7 +11289,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11361,9 +11547,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use customer and firm records to verify the account, capacity and investment objective. Read Form CRS where the retail relationship-summary rules apply.",
-        "Check your authorized registration, relevant supervision and product permissions. Use an approved order management system to document eligible customer instructions.",
-        "Record fees, review status and escalation when facts or permissions are missing. Keep notes in the books and records approved for that activity."
+        {
+          "$join": [
+            {
+              "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11422,7 +11638,17 @@
           }
         ]
       },
-      "work_context_block": "Retail broker-dealer work uses account and suitability or best-interest controls where applicable. An institutional trading desk coordinates orders and prices. Banking teams can support capital raising or due diligence. Futures roles may follow separate CFTC and NFA requirements. Use the approved CRM for documented client communications and route approvals through the firm’s required records."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "securities-commodities-and-financial-services-sales-agents.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11596,7 +11822,7 @@
       "text": "Securities Sales Jobs: Registration, Client Work and Pay"
     }
   },
-  "source_content_sha256": "3b24b655eeb29ffd29bd21728a19169520ea1f6d54e368104e370e07426430a0",
+  "source_content_sha256": "7bd360575d4ea5db0bc0cfcaaa69819511521539fd275dfedbbf6616fd75b8ba",
   "subject": {
     "canonical_slug": "securities-commodities-and-financial-services-sales-agents",
     "name": "Securities, Commodities, and Financial Services Sales Agents",

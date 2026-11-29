@@ -53,6 +53,33 @@
       "item:bioinformatics-scientists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:bioinformatics-scientists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:bioinformatics-scientists.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9802,11 +9829,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Bioinformatics scientists interpret biological datasets with reproducible software and statistical methods. They document provenance, verify quality and coordinate evidence with researchers who understand the sampling or experiment. A reproducible bioinformatics result has a defined sample, reference and software environment. NCBI BioSample records can link the same sample to multiple projects. Identify the actual study and run independently before treating two summaries as comparable or attributing a difference to biology."
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Academic cores support multiple research groups. Industry discovery teams may own longer-lived workflows and deadlines. Research software and clinical reporting have different oversight and release authority."
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use Linux, R or Python to review sample metadata and diagnostics. Check file presence and checksums before running a workflow."
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Track stable identifiers from NCBI BioSample, SRA and each reference assembly. Distinguish projects, samples and runs before comparing summaries."
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use Nextflow or Snakemake with versioned environments and a QC report. Record FASTQ file identities, container digest and analysis assumptions."
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Sample sheet, metadata and QC report is one common deliverable."
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and editorial notes"
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10747,7 +10883,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Sample sheet, metadata and QC report is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "bioinformatics-scientists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10762,7 +10908,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "bioinformatics-scientists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10777,7 +10933,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "bioinformatics-scientists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -11040,7 +11206,17 @@
           }
         ]
       },
-      "definition_block": "Bioinformatics scientists interpret biological datasets with reproducible software and statistical methods. They document provenance, verify quality and coordinate evidence with researchers who understand the sampling or experiment. A reproducible bioinformatics result has a defined sample, reference and software environment. NCBI BioSample records can link the same sample to multiple projects. Identify the actual study and run independently before treating two summaries as comparable or attributing a difference to biology.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "bioinformatics-scientists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "bioinformatics-scientists.sources.faq.1",
@@ -11235,7 +11411,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and editorial notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "bioinformatics-scientists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11483,9 +11669,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use Linux, R or Python to review sample metadata and diagnostics. Check file presence and checksums before running a workflow.",
-        "Track stable identifiers from NCBI BioSample, SRA and each reference assembly. Distinguish projects, samples and runs before comparing summaries.",
-        "Use Nextflow or Snakemake with versioned environments and a QC report. Record FASTQ file identities, container digest and analysis assumptions."
+        {
+          "$join": [
+            {
+              "$item": "bioinformatics-scientists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "bioinformatics-scientists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "bioinformatics-scientists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11544,7 +11760,17 @@
           }
         ]
       },
-      "work_context_block": "Academic cores support multiple research groups. Industry discovery teams may own longer-lived workflows and deadlines. Research software and clinical reporting have different oversight and release authority."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "bioinformatics-scientists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11719,7 +11945,7 @@
       "text": "Bioinformatics Careers: From Data Files to Trustworthy Results"
     }
   },
-  "source_content_sha256": "052f71f61226d67f86f411f1d27fc526eeda18663cf57e6bd09615ed40049132",
+  "source_content_sha256": "ae9b89da056d04df14ae11592e86764a501c1f8f9a9dcb47c4ab5f288b5204ad",
   "subject": {
     "canonical_slug": "bioinformatics-scientists",
     "name": "Bioinformatics Scientists",

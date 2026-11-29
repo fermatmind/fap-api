@@ -1406,6 +1406,30 @@
       "item:real-estate-sales-agents.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:real-estate-sales-agents.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:real-estate-sales-agents.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:real-estate-sales-agents.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22524,6 +22548,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "房产经纪人核房源客源，组织带看，协调合同、网签及交易交接，按机构实务和所在地规则留凭据。"
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "租赁速度快，新房渠道跟开发项目，二手买卖常跨贷款及登记时点。门店、代理公司的授权及费用分开读。"
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用「房源系统」、CRM 和「委托书」核身份、房屋权属及在售状态，检查书面「经纪服务合同」和发布同意。"
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "记录实勘、房屋状况说明书、带看、价格及明码标价；业务先确认谁有权说明、签约和收费。"
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "协助交易查「不动产权证书」、签约流程、「网签备案」和交割，围绕实地条件、委托或冲突等做异常清单。"
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交房源核验、带看和合同交接。"
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "real-estate-sales-agents.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32304,7 +32424,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交房源核验、带看和合同交接。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "real-estate-sales-agents.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32319,7 +32449,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "real-estate-sales-agents.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32334,7 +32474,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "real-estate-sales-agents.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33007,7 +33157,17 @@
           }
         ]
       },
-      "definition_block": "房产经纪人核房源客源，组织带看，协调合同、网签及交易交接，按机构实务和所在地规则留凭据。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "real-estate-sales-agents.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "real-estate-sales-agents.sources.faq.1",
@@ -34058,9 +34218,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用「房源系统」、CRM 和「委托书」核身份、房屋权属及在售状态，检查书面「经纪服务合同」和发布同意。",
-        "记录实勘、房屋状况说明书、带看、价格及明码标价；业务先确认谁有权说明、签约和收费。",
-        "协助交易查「不动产权证书」、签约流程、「网签备案」和交割，围绕实地条件、委托或冲突等做异常清单。"
+        {
+          "$join": [
+            {
+              "$item": "real-estate-sales-agents.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "real-estate-sales-agents.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "real-estate-sales-agents.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34432,7 +34622,17 @@
           }
         ]
       },
-      "work_context_block": "租赁速度快，新房渠道跟开发项目，二手买卖常跨贷款及登记时点。门店、代理公司的授权及费用分开读。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "real-estate-sales-agents.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34803,7 +35003,7 @@
       "text": "房产经纪人靠什么挣钱？佣金、带看和房源核验"
     }
   },
-  "source_content_sha256": "b9f0c3e71ce97970ede1e6e55ac319fbc657a5831428a014b01e01544273b9dd",
+  "source_content_sha256": "be1a2beec6c5a6d4022a6418afe2fca07c3df3edeb2e571579a006cec21ffd11",
   "subject": {
     "canonical_slug": "real-estate-sales-agents",
     "name": "房地产销售",

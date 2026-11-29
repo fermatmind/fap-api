@@ -38,6 +38,33 @@
       "item:media-technical-directors-managers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:media-technical-directors-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:media-technical-directors-managers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -7019,11 +7046,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "媒體技術主管安排人員和節目訊號，設定機位、播控、備援和切換條件，負責端到端驗收及事故交班。"
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "主控視線或監看畫面不是觀眾證據。場次上線前要核每條必要輸出具有人值守。"
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "和導播、音控、播送與攝影設計圖，查主備 SDI 或 IP 訊號、時間碼和監看。"
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按節目 rundown 確認主控、切換臺、編碼器及觀眾回傳，安排 failover。"
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "演練停播、異常恢復、中斷紀錄、對外說明與事件後的改進。"
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "媒體技術主管安排人員和節目訊號，設定機位、播控、備援和切換條件，負責端到端驗收及事故交班。"
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "畫訊號路由圖及備援決策表，列 SDI、IP 傳輸、回看及事故指揮。讓另一人照表重放。"
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "表12分列節目編排及傳播業與影片聲音相關產業中階主管，皆為管理對照。直播切換權、系統變更、差旅和值班都影響實際薪酬。"
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "media-technical-directors-managers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -7993,7 +8129,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "媒體技術主管安排人員和節目訊號，設定機位、播控、備援和切換條件，負責端到端驗收及事故交班。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "media-technical-directors-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -8008,7 +8154,17 @@
             }
           },
           {
-            "answer": "畫訊號路由圖及備援決策表，列 SDI、IP 傳輸、回看及事故指揮。讓另一人照表重放。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "media-technical-directors-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -8023,7 +8179,17 @@
             }
           },
           {
-            "answer": "表12分列節目編排及傳播業與影片聲音相關產業中階主管，皆為管理對照。直播切換權、系統變更、差旅和值班都影響實際薪酬。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "media-technical-directors-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -8352,7 +8518,17 @@
           }
         ]
       },
-      "definition_block": "媒體技術主管安排人員和節目訊號，設定機位、播控、備援和切換條件，負責端到端驗收及事故交班。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "media-technical-directors-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "media-technical-directors-managers.sources.faq.1",
@@ -8496,7 +8672,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "media-technical-directors-managers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -8730,9 +8916,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "和導播、音控、播送與攝影設計圖，查主備 SDI 或 IP 訊號、時間碼和監看。",
-        "按節目 rundown 確認主控、切換臺、編碼器及觀眾回傳，安排 failover。",
-        "演練停播、異常恢復、中斷紀錄、對外說明與事件後的改進。"
+        {
+          "$join": [
+            {
+              "$item": "media-technical-directors-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "media-technical-directors-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "media-technical-directors-managers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "能在高壓中短句溝通，願意照故障決策表核備援和觀眾讀回。",
@@ -8766,7 +8982,17 @@
           }
         ]
       },
-      "work_context_block": "主控視線或監看畫面不是觀眾證據。場次上線前要核每條必要輸出具有人值守。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "media-technical-directors-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -9000,7 +9226,7 @@
       "text": "技術導播遇到斷訊怎麼辦？切換、備援與薪資"
     }
   },
-  "source_content_sha256": "d693f3d611ccf79aec6f080a31c708d571d4f0fac7249e7e0cd9ea8bde5b3a6f",
+  "source_content_sha256": "36824a932bc154d6e76513c62bcf6f80eafb544d41e0479a73e2d029c0558c22",
   "subject": {
     "canonical_slug": "media-technical-directors-managers",
     "name": "媒體技術導播與主管",

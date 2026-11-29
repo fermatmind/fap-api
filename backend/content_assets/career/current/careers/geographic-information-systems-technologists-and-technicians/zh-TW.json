@@ -38,6 +38,33 @@
       "item:geographic-information-systems-technologists-and-technicians.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:geographic-information-systems-technologists-and-technicians.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:geographic-information-systems-technologists-and-technicians.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:geographic-information-systems-technologists-and-technicians.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:geographic-information-systems-technologists-and-technicians.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:geographic-information-systems-technologists-and-technicians.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:geographic-information-systems-technologists-and-technicians.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:geographic-information-systems-technologists-and-technicians.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:geographic-information-systems-technologists-and-technicians.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:geographic-information-systems-technologists-and-technicians.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:geographic-information-systems-technologists-and-technicians.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -9369,11 +9396,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "GIS 技術員維護空間圖層、座標及來源。交圖前查拓樸、精度和可用權限，讓讀者能覆核資料。"
+            ]
+          },
+          "id": "geographic-information-systems-technologists-and-technicians.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "環境與工程專案常用不同精度或圖層版本，官方圖資服務可用於瀏覽，不能據圖判私人界址。"
+            ]
+          },
+          "id": "geographic-information-systems-technologists-and-technicians.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 ArcGIS、QGIS 或 PostGIS 管理圖層、後設資料及屬性。維護 GeoPackage、Shapefile 和來源記錄。"
+            ]
+          },
+          "id": "geographic-information-systems-technologists-and-technicians.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核 TWD97、橫麥卡託二度分帶、座標單位及 CRS，必要時用已知控制點驗轉換。"
+            ]
+          },
+          "id": "geographic-information-systems-technologists-and-technicians.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "查拓樸、重疊、多版本和資料授權。涉及地籍法律界址、測繪成果或限制圖資，交權責人判可用性。"
+            ]
+          },
+          "id": "geographic-information-systems-technologists-and-technicians.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "GIS 技術員維護空間圖層、座標及來源。交圖前查拓樸、精度和可用權限，讓讀者能覆核資料。"
+            ]
+          },
+          "id": "geographic-information-systems-technologists-and-technicians.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用國土測繪中心公開圖資做一張版本表。附 QGIS 來源、座標系、轉換、品管和用途界線。"
+            ]
+          },
+          "id": "geographic-information-systems-technologists-and-technicians.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部含測量的工程技術類只供相鄰參考。找 GIS 聘書要問外勤、圖資責任和資料檢查範圍。"
+            ]
+          },
+          "id": "geographic-information-systems-technologists-and-technicians.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "geographic-information-systems-technologists-and-technicians.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10357,7 +10493,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "GIS 技術員維護空間圖層、座標及來源。交圖前查拓樸、精度和可用權限，讓讀者能覆核資料。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "geographic-information-systems-technologists-and-technicians.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10372,7 +10518,17 @@
             }
           },
           {
-            "answer": "用國土測繪中心公開圖資做一張版本表。附 QGIS 來源、座標系、轉換、品管和用途界線。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "geographic-information-systems-technologists-and-technicians.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10387,7 +10543,17 @@
             }
           },
           {
-            "answer": "勞動部含測量的工程技術類只供相鄰參考。找 GIS 聘書要問外勤、圖資責任和資料檢查範圍。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "geographic-information-systems-technologists-and-technicians.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10716,7 +10882,17 @@
           }
         ]
       },
-      "definition_block": "GIS 技術員維護空間圖層、座標及來源。交圖前查拓樸、精度和可用權限，讓讀者能覆核資料。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "geographic-information-systems-technologists-and-technicians.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "geographic-information-systems-technologists-and-technicians.sources.faq.1",
@@ -10860,7 +11036,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "geographic-information-systems-technologists-and-technicians.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11094,9 +11280,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 ArcGIS、QGIS 或 PostGIS 管理圖層、後設資料及屬性。維護 GeoPackage、Shapefile 和來源記錄。",
-        "核 TWD97、橫麥卡託二度分帶、座標單位及 CRS，必要時用已知控制點驗轉換。",
-        "查拓樸、重疊、多版本和資料授權。涉及地籍法律界址、測繪成果或限制圖資，交權責人判可用性。"
+        {
+          "$join": [
+            {
+              "$item": "geographic-information-systems-technologists-and-technicians.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "geographic-information-systems-technologists-and-technicians.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "geographic-information-systems-technologists-and-technicians.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你喜歡整理空間資訊，遇到錯位先分清圖層、來源和投影，願意用控制點驗證。",
@@ -11130,7 +11346,17 @@
           }
         ]
       },
-      "work_context_block": "環境與工程專案常用不同精度或圖層版本，官方圖資服務可用於瀏覽，不能據圖判私人界址。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "geographic-information-systems-technologists-and-technicians.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11365,7 +11591,7 @@
       "text": "GIS 技術員怎麼查座標錯位？圖資、法域和入行"
     }
   },
-  "source_content_sha256": "78ea9861b3caeb5123ffbfdd936c8d1a16d8c21b0a8feae2623c2ad7b72ab3e9",
+  "source_content_sha256": "b06e6fac96c9481a992dcb7c96dbe842bea0953910c35c00160ad1c491a5d8d4",
   "subject": {
     "canonical_slug": "geographic-information-systems-technologists-and-technicians",
     "name": "GIS 地理資訊技術員",

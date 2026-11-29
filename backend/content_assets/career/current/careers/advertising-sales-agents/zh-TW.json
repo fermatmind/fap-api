@@ -38,6 +38,33 @@
       "item:advertising-sales-agents.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:advertising-sales-agents.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:advertising-sales-agents.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8672,11 +8699,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "廣告業務判預算和對象，安排數位或廣播電視版位，交媒體提案、刊播證明、回款及續約紀錄。"
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "解讀曝光要看計算口徑、時間及通路，不以報表證明實際購買。"
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "確定需求、受眾、CPM、版位庫存與可排檔期。"
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "做報價、刊播單，查贊助標示、素材到期和付款條款。"
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "和營運核曝光、刊播證明、補量及帳齡，再算回款與佣金。"
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "廣告業務判預算和對象，安排數位或廣播電視版位，交媒體提案、刊播證明、回款及續約紀錄。"
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "取公開媒體規格做一張詢價表，填版位、期間、成效定義、收款及補登條件，並附一個可實際排出的備案。"
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部工商業銷售組可作版位業務相鄰對照。談底薪另定佣金、退刊、折扣與付款扣回。"
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9600,7 +9736,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "廣告業務判預算和對象，安排數位或廣播電視版位，交媒體提案、刊播證明、回款及續約紀錄。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "advertising-sales-agents.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9615,7 +9761,17 @@
             }
           },
           {
-            "answer": "取公開媒體規格做一張詢價表，填版位、期間、成效定義、收款及補登條件，並附一個可實際排出的備案。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "advertising-sales-agents.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9630,7 +9786,17 @@
             }
           },
           {
-            "answer": "勞動部工商業銷售組可作版位業務相鄰對照。談底薪另定佣金、退刊、折扣與付款扣回。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "advertising-sales-agents.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9959,7 +10125,17 @@
           }
         ]
       },
-      "definition_block": "廣告業務判預算和對象，安排數位或廣播電視版位，交媒體提案、刊播證明、回款及續約紀錄。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "advertising-sales-agents.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "advertising-sales-agents.sources.faq.1",
@@ -10103,7 +10279,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "advertising-sales-agents.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10337,9 +10523,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "確定需求、受眾、CPM、版位庫存與可排檔期。",
-        "做報價、刊播單，查贊助標示、素材到期和付款條款。",
-        "和營運核曝光、刊播證明、補量及帳齡，再算回款與佣金。"
+        {
+          "$join": [
+            {
+              "$item": "advertising-sales-agents.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "advertising-sales-agents.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "advertising-sales-agents.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "願意追客戶預算、版位及對帳，能把無法交付的話提前談清。",
@@ -10373,7 +10589,17 @@
           }
         ]
       },
-      "work_context_block": "解讀曝光要看計算口徑、時間及通路，不以報表證明實際購買。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "advertising-sales-agents.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10607,7 +10833,7 @@
       "text": "廣告業務怎麼算佣金？版位、回款和入行現實"
     }
   },
-  "source_content_sha256": "842da3aed6a498ad2d602f85fab3f4e5edd8084d84f229e4cb284c92807324e7",
+  "source_content_sha256": "273840893c7fdb2a07a6c5ac170583dde6ecf069eb0f0bb54619ce2086085680",
   "subject": {
     "canonical_slug": "advertising-sales-agents",
     "name": "廣告業務與媒體業務",

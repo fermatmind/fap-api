@@ -68,6 +68,33 @@
       "item:medical-transcriptionists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:medical-transcriptionists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:medical-transcriptionists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:medical-transcriptionists.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -10238,11 +10265,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Medical transcriptionists turn authorized dictation into reviewable text. They mark uncertain passages, cross-check technical terms and reconcile a draft to audio before a clinician approves record content. The final note depends on evidence for each correction and the permissions of the person reviewing it."
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Some jobs entail editing ASR output at a vendor, while others sit inside a hospital records group. Workload depends on type of dictation and whether review time is paid."
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use a headset, digital dictation, a transcription pedal and automatic speech recognition (ASR) to prepare a timed draft."
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Review timestamps, medication spelling, negation, numbers and units. Maintain a terminology glossary, version history and a reconciliation log."
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use authorized EHR access and a clinician signoff queue. Follow HIPAA and clinic privacy controls while handing unresolved text to the authorized author."
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Draft notes and add time markers is one common deliverable."
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "O*NET structured fields"
+            ]
+          },
+          "id": "medical-transcriptionists.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -11526,7 +11662,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Draft notes and add time markers is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "medical-transcriptionists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -11541,7 +11687,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "medical-transcriptionists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -11556,7 +11712,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "medical-transcriptionists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -11819,7 +11985,17 @@
           }
         ]
       },
-      "definition_block": "Medical transcriptionists turn authorized dictation into reviewable text. They mark uncertain passages, cross-check technical terms and reconcile a draft to audio before a clinician approves record content. The final note depends on evidence for each correction and the permissions of the person reviewing it.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "medical-transcriptionists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "medical-transcriptionists.sources.faq-block.1",
@@ -11999,7 +12175,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "O*NET structured fields",
+        "heading": {
+          "$join": [
+            {
+              "$item": "medical-transcriptionists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -12250,9 +12436,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use a headset, digital dictation, a transcription pedal and automatic speech recognition (ASR) to prepare a timed draft.",
-        "Review timestamps, medication spelling, negation, numbers and units. Maintain a terminology glossary, version history and a reconciliation log.",
-        "Use authorized EHR access and a clinician signoff queue. Follow HIPAA and clinic privacy controls while handing unresolved text to the authorized author."
+        {
+          "$join": [
+            {
+              "$item": "medical-transcriptionists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "medical-transcriptionists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "medical-transcriptionists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "Activity preferences can help design trials only; they cannot determine eligibility or performance.",
@@ -12291,7 +12507,17 @@
           }
         ]
       },
-      "work_context_block": "Some jobs entail editing ASR output at a vendor, while others sit inside a hospital records group. Workload depends on type of dictation and whether review time is paid."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "medical-transcriptionists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -12561,7 +12787,7 @@
       "text": "Medical Transcription After AI: Work, Pay and Entry"
     }
   },
-  "source_content_sha256": "bd5b1ff642707c33c3a0a7c85eb5307559ec6071729cc8f87d6fceabf52db62c",
+  "source_content_sha256": "080edbe033dd0e71097abd5917a9722e141950072dd7d3752d1a6906fdf6cbfb",
   "subject": {
     "canonical_slug": "medical-transcriptionists",
     "name": "Medical Transcriptionists",

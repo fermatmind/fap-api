@@ -62,6 +62,33 @@
       "item:health-information-technologists-and-medical-registrars.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:health-information-technologists-and-medical-registrars.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:health-information-technologists-and-medical-registrars.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -11441,11 +11468,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Health information technologists and medical registrars organize and validate health data. They translate coded records into usable information, document discrepancies and route corrections before required reports or registry releases. Check that record identifiers, effective dates and coding versions are aligned before treating a submitted row as valid."
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "A cancer registrar may focus on case finding, abstracting and submission rules. An information technologist often bridges interfaces, identity matching and report quality."
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Trace EHR extracts and HL7 FHIR mappings into a registry. Keep a data dictionary, validation rules and a versioned case definition."
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Review ICD-10-CM, registry identifiers and duplicate reports against appropriate source records. Record findings in an audit log and an exception queue."
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use SQL for reconciliation, run UAT and check a role-based access matrix. Escalate clinical questions to the designated clinician or coding lead."
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Case abstraction, incidence reporting and quality edits is one common deliverable."
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "O*NET structured fields"
+            ]
+          },
+          "id": "health-information-technologists-and-medical-registrars.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -12673,7 +12809,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Case abstraction, incidence reporting and quality edits is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "health-information-technologists-and-medical-registrars.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -12688,7 +12834,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "health-information-technologists-and-medical-registrars.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -12703,7 +12859,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "health-information-technologists-and-medical-registrars.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -12966,7 +13132,17 @@
           }
         ]
       },
-      "definition_block": "Health information technologists and medical registrars organize and validate health data. They translate coded records into usable information, document discrepancies and route corrections before required reports or registry releases. Check that record identifiers, effective dates and coding versions are aligned before treating a submitted row as valid.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "health-information-technologists-and-medical-registrars.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "health-information-technologists-and-medical-registrars.sources.faq.1",
@@ -13146,7 +13322,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "O*NET structured fields",
+        "heading": {
+          "$join": [
+            {
+              "$item": "health-information-technologists-and-medical-registrars.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -13394,9 +13580,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Trace EHR extracts and HL7 FHIR mappings into a registry. Keep a data dictionary, validation rules and a versioned case definition.",
-        "Review ICD-10-CM, registry identifiers and duplicate reports against appropriate source records. Record findings in an audit log and an exception queue.",
-        "Use SQL for reconciliation, run UAT and check a role-based access matrix. Escalate clinical questions to the designated clinician or coding lead."
+        {
+          "$join": [
+            {
+              "$item": "health-information-technologists-and-medical-registrars.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "health-information-technologists-and-medical-registrars.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "health-information-technologists-and-medical-registrars.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -13455,7 +13671,17 @@
           }
         ]
       },
-      "work_context_block": "A cancer registrar may focus on case finding, abstracting and submission rules. An information technologist often bridges interfaces, identity matching and report quality."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "health-information-technologists-and-medical-registrars.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -13734,7 +13960,7 @@
       "text": "What Health Information Technologists Earn and Do"
     }
   },
-  "source_content_sha256": "8ef66b693ce18d990b42f228398ed56aca2e977fdc6680aa4ca94cd1faf9f844",
+  "source_content_sha256": "57997d0da2bc42cc1dc7aeacdec2defa4e6e4a8d0fa5f416fae542992a57a81b",
   "subject": {
     "canonical_slug": "health-information-technologists-and-medical-registrars",
     "name": "Health Information Technologist or Medical Registrar",

@@ -41,6 +41,33 @@
       "item:media-programming-directors.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:media-programming-directors.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:media-programming-directors.quick-decision.fit-decision-checklist.1": {
         "status": "pending_mapping"
       },
@@ -7068,11 +7095,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Media programming directors select and schedule programming for a broadcast, network or digital service. They balance audience timing against available rights and staff. The final program grid tells sales, promotion and operations what viewers can expect. A programming director builds a grid that aligns rights, audience and operational requirements. An attractive program stays out if the license window ends before airtime. Coordinate approved content, break timing and the electronic program guide so other teams inherit a usable schedule."
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "A local station coordinates with news, sales and technical staff. A network handles rights, affiliates and schedule feeds. Streaming teams may coordinate availability, accessibility and release by regional window."
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Build a program grid with a daypart, run time and break plan. Check licensing windows, territories and approval in the rights management system."
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Compare Nielsen audience measures with first-party reach or completion in a streaming service. Record the denominator and schedule period before suggesting a change."
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Coordinate with traffic, master control and promotion. Confirm the EPG listing and content management system are using the same approved title, slot and alt program."
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Program grid and daily log is one common deliverable."
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -8031,7 +8167,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Program grid and daily log is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "media-programming-directors.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -8046,7 +8192,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "media-programming-directors.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -8061,7 +8217,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "media-programming-directors.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -8324,7 +8490,17 @@
           }
         ]
       },
-      "definition_block": "Media programming directors select and schedule programming for a broadcast, network or digital service. They balance audience timing against available rights and staff. The final program grid tells sales, promotion and operations what viewers can expect. A programming director builds a grid that aligns rights, audience and operational requirements. An attractive program stays out if the license window ends before airtime. Coordinate approved content, break timing and the electronic program guide so other teams inherit a usable schedule.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "media-programming-directors.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "media-programming-directors.sources.faq.1",
@@ -8467,7 +8643,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "media-programming-directors.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -8707,9 +8893,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Build a program grid with a daypart, run time and break plan. Check licensing windows, territories and approval in the rights management system.",
-        "Compare Nielsen audience measures with first-party reach or completion in a streaming service. Record the denominator and schedule period before suggesting a change.",
-        "Coordinate with traffic, master control and promotion. Confirm the EPG listing and content management system are using the same approved title, slot and alt program."
+        {
+          "$join": [
+            {
+              "$item": "media-programming-directors.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "media-programming-directors.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "media-programming-directors.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "Activity preferences only help design trials; they cannot establish qualifications or performance.",
@@ -8743,7 +8959,17 @@
           }
         ]
       },
-      "work_context_block": "A local station coordinates with news, sales and technical staff. A network handles rights, affiliates and schedule feeds. Streaming teams may coordinate availability, accessibility and release by regional window."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "media-programming-directors.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -8913,7 +9139,7 @@
       "text": "How Media Programming Directors Build a Schedule"
     }
   },
-  "source_content_sha256": "4eea4628eff02c91c8e3cc4edacd2af27799671b5ac1f6afdc1b71df07b08675",
+  "source_content_sha256": "62ed5177ff9d90419fe211b0e16da0268cf4982492ae835ad1c6ee42275c70c2",
   "subject": {
     "canonical_slug": "media-programming-directors",
     "name": "Media Programming Directors",

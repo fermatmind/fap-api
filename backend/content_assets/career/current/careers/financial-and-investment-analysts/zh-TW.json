@@ -38,6 +38,33 @@
       "item:financial-and-investment-analysts.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:financial-and-investment-analysts.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-and-investment-analysts.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-and-investment-analysts.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-and-investment-analysts.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:financial-and-investment-analysts.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:financial-and-investment-analysts.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-and-investment-analysts.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-and-investment-analysts.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-and-investment-analysts.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:financial-and-investment-analysts.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8564,11 +8591,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "投資研究員查產業、財報與估值，交可回查的原件、假設、時點與風險報告，供投資委員或合規人員審查。"
+            ]
+          },
+          "id": "financial-and-investment-analysts.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "買方報告給委員會，賣方也可能發客戶。兩者都須說清引用的期間及利益衝突。"
+            ]
+          },
+          "id": "financial-and-investment-analysts.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用公開資訊觀測站、年報及法說資料核營業利益、現金流和股份數。"
+            ]
+          },
+          "id": "financial-and-investment-analysts.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以 DCF、同業倍數、本益比及情境分析比較，但先定合併範圍及調整項。"
+            ]
+          },
+          "id": "financial-and-investment-analysts.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "交研究報告、假設、不確定性、資料時點及合規紀錄。"
+            ]
+          },
+          "id": "financial-and-investment-analysts.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "投資研究員查產業、財報與估值，交可回查的原件、假設、時點與風險報告，供投資委員或合規人員審查。"
+            ]
+          },
+          "id": "financial-and-investment-analysts.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "選一份公開合併報表，交同業比率、假設與一個能推翻判斷的條件，標公開資料時點以及合併或個別報表。"
+            ]
+          },
+          "id": "financial-and-investment-analysts.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "臺灣全體與金融業皆按財務及投資規劃合列。個別聘書另核底薪、獎金和發表權責。"
+            ]
+          },
+          "id": "financial-and-investment-analysts.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "financial-and-investment-analysts.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9534,7 +9670,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "投資研究員查產業、財報與估值，交可回查的原件、假設、時點與風險報告，供投資委員或合規人員審查。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-and-investment-analysts.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9549,7 +9695,17 @@
             }
           },
           {
-            "answer": "選一份公開合併報表，交同業比率、假設與一個能推翻判斷的條件，標公開資料時點以及合併或個別報表。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-and-investment-analysts.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9564,7 +9720,17 @@
             }
           },
           {
-            "answer": "臺灣全體與金融業皆按財務及投資規劃合列。個別聘書另核底薪、獎金和發表權責。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-and-investment-analysts.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9893,7 +10059,17 @@
           }
         ]
       },
-      "definition_block": "投資研究員查產業、財報與估值，交可回查的原件、假設、時點與風險報告，供投資委員或合規人員審查。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "financial-and-investment-analysts.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "financial-and-investment-analysts.sources.faq.1",
@@ -10037,7 +10213,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "financial-and-investment-analysts.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10271,9 +10457,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用公開資訊觀測站、年報及法說資料核營業利益、現金流和股份數。",
-        "以 DCF、同業倍數、本益比及情境分析比較，但先定合併範圍及調整項。",
-        "交研究報告、假設、不確定性、資料時點及合規紀錄。"
+        {
+          "$join": [
+            {
+              "$item": "financial-and-investment-analysts.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-and-investment-analysts.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-and-investment-analysts.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "願意回財報、法說及產業資料推算，接受報告被法遵和投資管理人追問。",
@@ -10307,7 +10523,17 @@
           }
         ]
       },
-      "work_context_block": "買方報告給委員會，賣方也可能發客戶。兩者都須說清引用的期間及利益衝突。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "financial-and-investment-analysts.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10541,7 +10767,7 @@
       "text": "投資研究員如何寫出可覆核的報告？門檻與薪資"
     }
   },
-  "source_content_sha256": "661837ef47e26f0ec8f38c222deae6d8f487f3c28c9435c49ff951cba560c6e8",
+  "source_content_sha256": "34e8fb2e283641432bf58e1193bab761472d8863a3968802a929074367b6f4e3",
   "subject": {
     "canonical_slug": "financial-and-investment-analysts",
     "name": "投資研究與財務分析師",

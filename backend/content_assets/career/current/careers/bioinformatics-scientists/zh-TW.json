@@ -38,6 +38,33 @@
       "item:bioinformatics-scientists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:bioinformatics-scientists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:bioinformatics-scientists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:bioinformatics-scientists.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8791,11 +8818,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "生物資訊科學家以生物與統計知識分析序列或表達資料，交程式、版本和品質限制，讓他人能重算。"
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "學研聘用可能綁計畫，產品團隊要維護工具版本及交付。研究使用與正式臨床決策有不同驗證程序。"
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核公開 NGS 研究後設資料、樣本設計、GEO/SRA accession、參考基因組及基因註解版本。"
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在 Linux 用 R 或 Python 傳遞樣本規則與品質表；Snakemake 或 Nextflow 可管理分析流程及輸出。"
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "交批次與版本記錄、樣本清單、報告與可再現性限制。樣本身份未明時先停比較。"
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "生物資訊科學家以生物與統計知識分析序列或表達資料，交程式、版本和品質限制，讓他人能重算。"
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "以公開擬南芥資料做一張樣本表，列分析環境、參考註解、品質判讀、版本和可再現的交件。"
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部生命科學大類僅作相鄰參考。薪資另看資料授權、分析專案、程式維運及學研聘用條件。"
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "bioinformatics-scientists.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9771,7 +9907,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "生物資訊科學家以生物與統計知識分析序列或表達資料，交程式、版本和品質限制，讓他人能重算。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "bioinformatics-scientists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9786,7 +9932,17 @@
             }
           },
           {
-            "answer": "以公開擬南芥資料做一張樣本表，列分析環境、參考註解、品質判讀、版本和可再現的交件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "bioinformatics-scientists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9801,7 +9957,17 @@
             }
           },
           {
-            "answer": "勞動部生命科學大類僅作相鄰參考。薪資另看資料授權、分析專案、程式維運及學研聘用條件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "bioinformatics-scientists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10130,7 +10296,17 @@
           }
         ]
       },
-      "definition_block": "生物資訊科學家以生物與統計知識分析序列或表達資料，交程式、版本和品質限制，讓他人能重算。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "bioinformatics-scientists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "bioinformatics-scientists.sources.faq.1",
@@ -10274,7 +10450,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "bioinformatics-scientists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10508,9 +10694,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "核公開 NGS 研究後設資料、樣本設計、GEO/SRA accession、參考基因組及基因註解版本。",
-        "在 Linux 用 R 或 Python 傳遞樣本規則與品質表；Snakemake 或 Nextflow 可管理分析流程及輸出。",
-        "交批次與版本記錄、樣本清單、報告與可再現性限制。樣本身份未明時先停比較。"
+        {
+          "$join": [
+            {
+              "$item": "bioinformatics-scientists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "bioinformatics-scientists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "bioinformatics-scientists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡統計、公開資料與版本考證，願意向實驗端問樣本是什麼、何時量測。",
@@ -10544,7 +10760,17 @@
           }
         ]
       },
-      "work_context_block": "學研聘用可能綁計畫，產品團隊要維護工具版本及交付。研究使用與正式臨床決策有不同驗證程序。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "bioinformatics-scientists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10778,7 +11004,7 @@
       "text": "生物資訊科學家工作在做什麼？分析再現與薪資"
     }
   },
-  "source_content_sha256": "58f658ebabb09d7cd0f7bf9c484d343f29ab3ad9047931f6da24d1d4909ac10e",
+  "source_content_sha256": "7597c4a458f105b6a2fdea8f5f9d07f4e993e4f0e08a7507445448d0d26c864b",
   "subject": {
     "canonical_slug": "bioinformatics-scientists",
     "name": "生物資訊科學家",

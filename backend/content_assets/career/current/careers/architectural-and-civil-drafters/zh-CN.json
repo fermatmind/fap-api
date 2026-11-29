@@ -1424,6 +1424,30 @@
       "item:architectural-and-civil-drafters.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:architectural-and-civil-drafters.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:architectural-and-civil-drafters.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:architectural-and-civil-drafters.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:architectural-and-civil-drafters.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:architectural-and-civil-drafters.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:architectural-and-civil-drafters.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:architectural-and-civil-drafters.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:architectural-and-civil-drafters.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:architectural-and-civil-drafters.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22967,6 +22991,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "建筑及土木制图员用 AutoCAD 或 Revit 整理设计资料，交图层、尺寸、外部引用和图签一致的版本。设计取舍及正式签审由授权人员完成。"
+            ]
+          },
+          "id": "architectural-and-civil-drafters.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "建筑团队多核平立剖和节点，市政组常做路线平纵横，施工深化更看现场条件。不同单位的制图、校审、签发可能由三人承担。"
+            ]
+          },
+          "id": "architectural-and-civil-drafters.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核 DWG、Xref 和图层，统一轴网、单位、比例、标高、文字和标注；从变更单安排修改并重打 PDF。"
+            ]
+          },
+          "id": "architectural-and-civil-drafters.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "建筑侧对照 Revit、BIM 和 IFC 模型，土木侧核道路横断面及桩号。危险在于布局比例通过而原始单位或高程基准错误。"
+            ]
+          },
+          "id": "architectural-and-civil-drafters.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "出图之前记图签、版次、图纸目录和专业校审；带问题单交设计负责人，不自行批准结构或施工做法。"
+            ]
+          },
+          "id": "architectural-and-civil-drafters.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "平面改动可能跨机电和结构。"
+            ]
+          },
+          "id": "architectural-and-civil-drafters.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "architectural-and-civil-drafters.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "architectural-and-civil-drafters.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32462,7 +32582,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "平面改动可能跨机电和结构。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "architectural-and-civil-drafters.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32477,7 +32607,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "architectural-and-civil-drafters.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32492,7 +32632,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "architectural-and-civil-drafters.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33270,7 +33420,17 @@
           }
         ]
       },
-      "definition_block": "建筑及土木制图员用 AutoCAD 或 Revit 整理设计资料，交图层、尺寸、外部引用和图签一致的版本。设计取舍及正式签审由授权人员完成。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "architectural-and-civil-drafters.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "architectural-and-civil-drafters.sources.faq.1",
@@ -34316,9 +34476,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "核 DWG、Xref 和图层，统一轴网、单位、比例、标高、文字和标注；从变更单安排修改并重打 PDF。",
-        "建筑侧对照 Revit、BIM 和 IFC 模型，土木侧核道路横断面及桩号。危险在于布局比例通过而原始单位或高程基准错误。",
-        "出图之前记图签、版次、图纸目录和专业校审；带问题单交设计负责人，不自行批准结构或施工做法。"
+        {
+          "$join": [
+            {
+              "$item": "architectural-and-civil-drafters.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "architectural-and-civil-drafters.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "architectural-and-civil-drafters.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34690,7 +34880,17 @@
           }
         ]
       },
-      "work_context_block": "建筑团队多核平立剖和节点，市政组常做路线平纵横，施工深化更看现场条件。不同单位的制图、校审、签发可能由三人承担。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "architectural-and-civil-drafters.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -35132,7 +35332,7 @@
       "text": "建筑制图员会被 AI 取代吗？出图最怕哪种错"
     }
   },
-  "source_content_sha256": "26840fdebdb172d65cff60a2a8dc8ef745777e23a496c4c3e0ed124b18f762ae",
+  "source_content_sha256": "9c2d1bc336d42faff37c5d3a875120661e6515773d53bc3b390874f5d3ab1cb5",
   "subject": {
     "canonical_slug": "architectural-and-civil-drafters",
     "name": "建筑土木制图员",

@@ -1403,6 +1403,30 @@
       "item:public-relations-specialists.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:public-relations-specialists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-specialists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:public-relations-specialists.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22024,6 +22048,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "公关专员把舆情、媒体问答和危机预案变成可执行响应，交事实台账、「新闻通稿」及复盘。对外承诺由获得授权的人签发。"
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "甲方熟悉业务但审批链可能长，4A 和公关代理同时服务多客户，活动周往往临时要人。独立顾问按应急响应时间和授权交付报价。"
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "「舆情监测」先设关键词和来源，区分原发、转载、评论与参与人数，再用时间线判断需不需要升级。品牌团队向客服、产品、运营索取确认记录。"
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "写新闻通稿和媒体问答时锁口径版本、事实出处和发布时间。「媒体关系」靠长期联系，不用群发稿替编辑选择，KOL 合作要核对象、合同和披露。"
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "危机预案有响应角色、事实更新节奏和发言人。对高管发言先对齐业务动作及证据。复盘区分声量、有效触达、媒体采用与业务修复完成。"
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "紧跟真实业务进展。"
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "public-relations-specialists.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31516,7 +31636,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "紧跟真实业务进展。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "public-relations-specialists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31531,7 +31661,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "public-relations-specialists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31546,7 +31686,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "public-relations-specialists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32184,7 +32334,17 @@
           }
         ]
       },
-      "definition_block": "公关专员把舆情、媒体问答和危机预案变成可执行响应，交事实台账、「新闻通稿」及复盘。对外承诺由获得授权的人签发。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "public-relations-specialists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "public-relations-specialists.sources.faq.1",
@@ -33148,9 +33308,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "「舆情监测」先设关键词和来源，区分原发、转载、评论与参与人数，再用时间线判断需不需要升级。品牌团队向客服、产品、运营索取确认记录。",
-        "写新闻通稿和媒体问答时锁口径版本、事实出处和发布时间。「媒体关系」靠长期联系，不用群发稿替编辑选择，KOL 合作要核对象、合同和披露。",
-        "危机预案有响应角色、事实更新节奏和发言人。对高管发言先对齐业务动作及证据。复盘区分声量、有效触达、媒体采用与业务修复完成。"
+        {
+          "$join": [
+            {
+              "$item": "public-relations-specialists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "public-relations-specialists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "public-relations-specialists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33625,7 +33815,17 @@
           }
         ]
       },
-      "work_context_block": "甲方熟悉业务但审批链可能长，4A 和公关代理同时服务多客户，活动周往往临时要人。独立顾问按应急响应时间和授权交付报价。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "public-relations-specialists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34031,7 +34231,7 @@
       "text": "公关专员真实日常与薪资：危机稿谁能签发"
     }
   },
-  "source_content_sha256": "03e5a803bdd5d467c07c2128b9b538fad9d0603e13aecd476b91c49e2aec910e",
+  "source_content_sha256": "3aca01c877a8e07ab3bce6a6d612933c9943c3a1a995415427e099d6e48979d8",
   "subject": {
     "canonical_slug": "public-relations-specialists",
     "name": "公共关系专员",

@@ -1415,6 +1415,30 @@
       "item:art-directors.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:art-directors.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:art-directors.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:art-directors.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:art-directors.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:art-directors.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:art-directors.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:art-directors.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:art-directors.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:art-directors.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22282,6 +22306,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "艺术总监把商业简报落成可复用的视觉规则，用 Moodboard、品牌规范和「审片表」带平面、摄影、视频团队在预算与排期内交付。"
+            ]
+          },
+          "id": "art-directors.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "大客户常跨市场、品牌、法务和采购，代理侧还要兼顾提案节奏。独立导演多做单个项目，不一定承担品牌规范长期维护。"
+            ]
+          },
+          "id": "art-directors.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "接简报先问目标是门店识别、活动售卖还是品牌沟通，搞清主要触点。Moodboard、Styleframe 和 Key Visual 先定色、型、人和光。"
+            ]
+          },
+          "id": "art-directors.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "与制片人锁拍摄 Shot List、工期、供应商报价和版权使用期，给摄影、后期和设计同一份版本号。审片反馈标时间码、改什么、谁验。"
+            ]
+          },
+          "id": "art-directors.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "交付前看门店灯箱、短视频封面和电商主图是否都保住核心资产。临时追加需求先估预算和排期，再请拥有相应权限的人签。"
+            ]
+          },
+          "id": "art-directors.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "需要守住多年一致性和成本。"
+            ]
+          },
+          "id": "art-directors.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "art-directors.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "art-directors.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32321,7 +32441,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "需要守住多年一致性和成本。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "art-directors.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32336,7 +32466,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "art-directors.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32351,7 +32491,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "art-directors.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33021,7 +33171,17 @@
           }
         ]
       },
-      "definition_block": "艺术总监把商业简报落成可复用的视觉规则，用 Moodboard、品牌规范和「审片表」带平面、摄影、视频团队在预算与排期内交付。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "art-directors.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "art-directors.sources.faq.1",
@@ -34072,9 +34232,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "接简报先问目标是门店识别、活动售卖还是品牌沟通，搞清主要触点。Moodboard、Styleframe 和 Key Visual 先定色、型、人和光。",
-        "与制片人锁拍摄 Shot List、工期、供应商报价和版权使用期，给摄影、后期和设计同一份版本号。审片反馈标时间码、改什么、谁验。",
-        "交付前看门店灯箱、短视频封面和电商主图是否都保住核心资产。临时追加需求先估预算和排期，再请拥有相应权限的人签。"
+        {
+          "$join": [
+            {
+              "$item": "art-directors.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "art-directors.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "art-directors.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34521,7 +34711,17 @@
           }
         ]
       },
-      "work_context_block": "大客户常跨市场、品牌、法务和采购，代理侧还要兼顾提案节奏。独立导演多做单个项目，不一定承担品牌规范长期维护。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "art-directors.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -35003,7 +35203,7 @@
       "text": "艺术总监靠什么定级？审片、预算与客户博弈"
     }
   },
-  "source_content_sha256": "39dbf59a0299d0ceb5c5f1177f15dcf446731005215f02ecfeb74e16cbe72ff4",
+  "source_content_sha256": "43e8bbfbf700305f228ba1320f045c896472abc46828a5d39be95dbf93364f6c",
   "subject": {
     "canonical_slug": "art-directors",
     "name": "艺术总监",

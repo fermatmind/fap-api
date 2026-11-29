@@ -53,6 +53,33 @@
       "item:computer-network-architects.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:computer-network-architects.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-architects.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-architects.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-architects.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-architects.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-architects.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-architects.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-architects.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-architects.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:computer-network-architects.quick-decision.fit-decision-checklist.1": {
         "status": "pending_mapping"
       },
@@ -9742,11 +9769,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Network architects design how applications and people connect. They specify routing, connectivity boundaries, redundancy and the checks required before moving traffic onto new infrastructure. A network architect must show capacity when a link is down, not only under normal traffic. Two 800 Mbps paths can cover 760 Mbps after one failure if routes are independent. Vendor maps and witnessed failover give different pieces of the verification."
+            ]
+          },
+          "id": "computer-network-architects.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Carrier design favors diverse paths and service terms. Enterprise teams coordinate sites, zero trust and application migration. Cloud network teams have to understand which components the provider operates."
+            ]
+          },
+          "id": "computer-network-architects.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Build BGP and OSPF designs with documented failover assumptions and expected routing behavior. Track the physical paths as well as logical peers."
+            ]
+          },
+          "id": "computer-network-architects.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Connect a cloud VPC with Direct Connect, VPN or a transit gateway. Check IP addressing, segment boundaries and DNS dependencies."
+            ]
+          },
+          "id": "computer-network-architects.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Review WAN demand, latency and acceptable loss. Use NetFlow measurements, Wireshark evidence and a change plan when presenting options."
+            ]
+          },
+          "id": "computer-network-architects.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "SD-WAN and route migration is one common deliverable."
+            ]
+          },
+          "id": "computer-network-architects.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "computer-network-architects.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "computer-network-architects.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Professional basis and usage boundaries"
+            ]
+          },
+          "id": "computer-network-architects.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10685,7 +10821,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "SD-WAN and route migration is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-network-architects.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10700,7 +10846,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-network-architects.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10715,7 +10871,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-network-architects.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10978,7 +11144,17 @@
           }
         ]
       },
-      "definition_block": "Network architects design how applications and people connect. They specify routing, connectivity boundaries, redundancy and the checks required before moving traffic onto new infrastructure. A network architect must show capacity when a link is down, not only under normal traffic. Two 800 Mbps paths can cover 760 Mbps after one failure if routes are independent. Vendor maps and witnessed failover give different pieces of the verification.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "computer-network-architects.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "computer-network-architects.sources.faq.1",
@@ -11173,7 +11349,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Professional basis and usage boundaries",
+        "heading": {
+          "$join": [
+            {
+              "$item": "computer-network-architects.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11421,9 +11607,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Build BGP and OSPF designs with documented failover assumptions and expected routing behavior. Track the physical paths as well as logical peers.",
-        "Connect a cloud VPC with Direct Connect, VPN or a transit gateway. Check IP addressing, segment boundaries and DNS dependencies.",
-        "Review WAN demand, latency and acceptable loss. Use NetFlow measurements, Wireshark evidence and a change plan when presenting options."
+        {
+          "$join": [
+            {
+              "$item": "computer-network-architects.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-network-architects.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-network-architects.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11482,7 +11698,17 @@
           }
         ]
       },
-      "work_context_block": "Carrier design favors diverse paths and service terms. Enterprise teams coordinate sites, zero trust and application migration. Cloud network teams have to understand which components the provider operates."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "computer-network-architects.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11656,7 +11882,7 @@
       "text": "Network Architect Careers: From Diagrams to Failover"
     }
   },
-  "source_content_sha256": "3a8604aa35a76537b811be8c6efcbd58a9b89b7d5edee9ae2df3186666b2b0be",
+  "source_content_sha256": "9d49685c32911ef016ccbcb6c65e2146d4ea9044c77fe9d075f232acc7ba9445",
   "subject": {
     "canonical_slug": "computer-network-architects",
     "name": "Computer network architect",

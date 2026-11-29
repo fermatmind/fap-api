@@ -1346,6 +1346,30 @@
       "item:reporters-correspondents-and-broadcast-news-analysts.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:reporters-correspondents-and-broadcast-news-analysts.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:reporters-correspondents-and-broadcast-news-analysts.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:reporters-correspondents-and-broadcast-news-analysts.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:reporters-correspondents-and-broadcast-news-analysts.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:reporters-correspondents-and-broadcast-news-analysts.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:reporters-correspondents-and-broadcast-news-analysts.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:reporters-correspondents-and-broadcast-news-analysts.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:reporters-correspondents-and-broadcast-news-analysts.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:reporters-correspondents-and-broadcast-news-analysts.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -21495,6 +21519,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "记者用采访、原件和交叉信源写可核报道。「新闻评论」员以已证事实讲论点。采编流程要留来源、引语时间码和审校记录。"
+            ]
+          },
+          "id": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "机构记者常随事件排班，驻地采访有行程和核实成本，评论岗也要反查支撑材料。独立撰稿按约定交件和结算，供稿身份与持证采访分开。"
+            ]
+          },
+          "id": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "编前会确定可证问题、可接触信源和报道边界。现场找原件、独立信源和当事方回应，给录音、照片及文件写时间戳、版本与来源。做「交叉核实」时，注意两家转载可能都复述同一通报。"
+            ]
+          },
+          "id": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "“三审三校”按机构流程执行。编辑分别检查事实、引语、逻辑与刊发风险；采编、评论与经营分工，「稿签」保存争议点及处置。"
+            ]
+          },
+          "id": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "深度稿可做公开资料检索、「数据新闻」和反证访谈。直播或短讯先报已确认，未核写清来源与状态，发现错及时按更正流程留下更替说明。"
+            ]
+          },
+          "id": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "以核实事实为首要职责。"
+            ]
+          },
+          "id": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -30637,7 +30757,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "以核实事实为首要职责。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -30652,7 +30782,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -30667,7 +30807,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -31311,7 +31461,17 @@
           }
         ]
       },
-      "definition_block": "记者用采访、原件和交叉信源写可核报道。「新闻评论」员以已证事实讲论点。采编流程要留来源、引语时间码和审校记录。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "reporters-correspondents-and-broadcast-news-analysts.sources.faq.1",
@@ -32362,9 +32522,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "编前会确定可证问题、可接触信源和报道边界。现场找原件、独立信源和当事方回应，给录音、照片及文件写时间戳、版本与来源。做「交叉核实」时，注意两家转载可能都复述同一通报。",
-        "“三审三校”按机构流程执行。编辑分别检查事实、引语、逻辑与刊发风险；采编、评论与经营分工，「稿签」保存争议点及处置。",
-        "深度稿可做公开资料检索、「数据新闻」和反证访谈。直播或短讯先报已确认，未核写清来源与状态，发现错及时按更正流程留下更替说明。"
+        {
+          "$join": [
+            {
+              "$item": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -32811,7 +33001,17 @@
           }
         ]
       },
-      "work_context_block": "机构记者常随事件排班，驻地采访有行程和核实成本，评论岗也要反查支撑材料。独立撰稿按约定交件和结算，供稿身份与持证采访分开。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "reporters-correspondents-and-broadcast-news-analysts.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -33217,7 +33417,7 @@
       "text": "记者和新闻评论员怎么入行？事实核查与薪资"
     }
   },
-  "source_content_sha256": "80bf8937f1c792dde65726518cdd0fe1ac25680a5bc4b3cf9788a03935599da3",
+  "source_content_sha256": "eb1e4a39ea9dfe206679383ec60b90635518f72ea75473f66f16be2c09a30f66",
   "subject": {
     "canonical_slug": "reporters-correspondents-and-broadcast-news-analysts",
     "name": "新闻分析师、记者与新闻工作者",

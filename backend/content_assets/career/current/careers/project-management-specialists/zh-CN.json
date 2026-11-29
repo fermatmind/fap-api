@@ -1415,6 +1415,30 @@
       "item:project-management-specialists.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:project-management-specialists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:project-management-specialists.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22751,6 +22775,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "项目管理专员维护任务依赖、时间和验收范围，协调多方处理风险、变更与问题直到交付。"
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "甲方倾向多供应商协调与验收，乙方盯合同和回款，PMO 更深做项目口径。工程项目还需核现场责任。"
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Jira、「飞书项目」或 Microsoft Project 管 WBS、甘特图、关键路径和外部依赖，确认任务可并行还是前后置。"
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "把「验收标准」、范围变更单、「风险登记册」及 RACI 放进同一版基线，记录取消或推迟的责任人。"
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "主持里程碑会，给项目发起人交到期判断、回退触发和验收签认。问题在评审或交付前具体升级。"
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交里程碑、验收和对账。"
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32261,7 +32381,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交里程碑、验收和对账。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "project-management-specialists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32276,7 +32406,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "project-management-specialists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32291,7 +32431,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "project-management-specialists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32970,7 +33120,17 @@
           }
         ]
       },
-      "definition_block": "项目管理专员维护任务依赖、时间和验收范围，协调多方处理风险、变更与问题直到交付。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "project-management-specialists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "project-management-specialists.sources.faq.1",
@@ -34021,9 +34181,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 Jira、「飞书项目」或 Microsoft Project 管 WBS、甘特图、关键路径和外部依赖，确认任务可并行还是前后置。",
-        "把「验收标准」、范围变更单、「风险登记册」及 RACI 放进同一版基线，记录取消或推迟的责任人。",
-        "主持里程碑会，给项目发起人交到期判断、回退触发和验收签认。问题在评审或交付前具体升级。"
+        {
+          "$join": [
+            {
+              "$item": "project-management-specialists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "project-management-specialists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "project-management-specialists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34395,7 +34585,17 @@
           }
         ]
       },
-      "work_context_block": "甲方倾向多供应商协调与验收，乙方盯合同和回款，PMO 更深做项目口径。工程项目还需核现场责任。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "project-management-specialists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34801,7 +35001,7 @@
       "text": "项目管理到底忙什么？进度冲突、验收和入行"
     }
   },
-  "source_content_sha256": "a03987112c1f4cf3bca4396cab614047b395dfaa1cb06611dc4d1144fe625942",
+  "source_content_sha256": "3d423ac9fed574e8ec8a918fdc710cfbcce40b104d11c45aea4224cf41d3df3c",
   "subject": {
     "canonical_slug": "project-management-specialists",
     "name": "项目管理专员",

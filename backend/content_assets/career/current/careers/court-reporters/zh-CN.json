@@ -1729,6 +1729,30 @@
       },
       "item:court-reporters.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:court-reporters.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
       }
     },
     "module_order": [
@@ -22675,6 +22699,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "庭审记录人员按权限完成「庭审笔录」、复听校对、版本登记及归档，书记员另承担审判辅助事务。"
+            ]
+          },
+          "id": "court-reporters.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "法院记录和商业会议记录各自按用工及授权。受聘书记员也做庭前和归档，海外持证速录类别不能原样套用。"
+            ]
+          },
+          "id": "court-reporters.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用「速录机」、录音录像、时间码、「说话人标签」与庭审笔录保顺序，标交叉发言和听不清的段落。"
+            ]
+          },
+          "id": "court-reporters.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "回庭审记录和「术语表」核名字、数字、陈述与更正，留「复听日志」、修改人和确认人的「版本控制」。"
+            ]
+          },
+          "id": "court-reporters.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按法院系统权限做归档、送达辅助和资料交接，受限信息依程序处理，不能独立做法官或法官助理的事。"
+            ]
+          },
+          "id": "court-reporters.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交庭前、笔录、归档。"
+            ]
+          },
+          "id": "court-reporters.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "court-reporters.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "court-reporters.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31635,7 +31755,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "主要交庭前、笔录、归档。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "court-reporters.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31650,7 +31780,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "court-reporters.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31665,7 +31805,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "court-reporters.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32258,7 +32408,17 @@
           }
         ]
       },
-      "definition_block": "庭审记录人员按权限完成「庭审笔录」、复听校对、版本登记及归档，书记员另承担审判辅助事务。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "court-reporters.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -33234,9 +33394,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用「速录机」、录音录像、时间码、「说话人标签」与庭审笔录保顺序，标交叉发言和听不清的段落。",
-        "回庭审记录和「术语表」核名字、数字、陈述与更正，留「复听日志」、修改人和确认人的「版本控制」。",
-        "按法院系统权限做归档、送达辅助和资料交接，受限信息依程序处理，不能独立做法官或法官助理的事。"
+        {
+          "$join": [
+            {
+              "$item": "court-reporters.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "court-reporters.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "court-reporters.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33356,7 +33546,17 @@
           }
         ]
       },
-      "work_context_block": "法院记录和商业会议记录各自按用工及授权。受聘书记员也做庭前和归档，海外持证速录类别不能原样套用。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "court-reporters.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -33848,7 +34048,7 @@
       "text": "庭审速录和书记员怎么分？笔录、复听与归档"
     }
   },
-  "source_content_sha256": "1cd7031ed11168e1faefdbd976746d6f00a601279027d0cf12fd4821791097d1",
+  "source_content_sha256": "d374bd5d4e2bd9cea68373851fae993cdbdc13fdc8ba10ad9c50b5ccf420415f",
   "subject": {
     "canonical_slug": "court-reporters",
     "name": "法庭记录员与实时字幕员",

@@ -1415,6 +1415,27 @@
       "item:penetration-testers.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:penetration-testers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:penetration-testers.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22690,6 +22711,90 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "渗透测试工程师在书面授权内评估风险并交整改证据。OWASP Top 10 用于分类，验收还要明确范围、时段、停止条件。"
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "甲方侧重产品整改及发布，乙方侧重书面范围、验收交付和脱敏；进一步扩大资产、时段和数据范围须由有权方事先确认。"
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "项目先写授权书、资产清单、测试窗口、数据规则和退出条件。「风险分类」参照 OWASP Top 10，评审交工单、证据最小集、严重性及业务影响。"
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在获准项目中，Burp Suite 是辅助观察手段。安全整改可用 CVSS 交流严重性，风险优先级另核服务影响；交接用修复验收单确认负责人、版本、期限和复测证据。"
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "守范围和停止条件。"
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32586,7 +32691,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "守范围和停止条件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "penetration-testers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32601,7 +32716,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "penetration-testers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32616,7 +32741,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "penetration-testers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33400,7 +33535,17 @@
           }
         ]
       },
-      "definition_block": "渗透测试工程师在书面授权内评估风险并交整改证据。OWASP Top 10 用于分类，验收还要明确范围、时段、停止条件。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "penetration-testers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "penetration-testers.sources.faq.1",
@@ -34451,8 +34596,28 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "项目先写授权书、资产清单、测试窗口、数据规则和退出条件。「风险分类」参照 OWASP Top 10，评审交工单、证据最小集、严重性及业务影响。",
-        "在获准项目中，Burp Suite 是辅助观察手段。安全整改可用 CVSS 交流严重性，风险优先级另核服务影响；交接用修复验收单确认负责人、版本、期限和复测证据。"
+        {
+          "$join": [
+            {
+              "$item": "penetration-testers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "penetration-testers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34824,7 +34989,17 @@
           }
         ]
       },
-      "work_context_block": "甲方侧重产品整改及发布，乙方侧重书面范围、验收交付和脱敏；进一步扩大资产、时段和数据范围须由有权方事先确认。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "penetration-testers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -35230,7 +35405,7 @@
       "text": "渗透测试会被AI取代吗？从项目授权到修复验收"
     }
   },
-  "source_content_sha256": "fafa6b1b4a9a17d5cab4eebc2d2ee6fe9a4bdc6007edd8f3ad39759a28e84b68",
+  "source_content_sha256": "55b242f8bbeacda103c6329e78af9c6ee9f717660e3dc70cc3228b772f594b8e",
   "subject": {
     "canonical_slug": "penetration-testers",
     "name": "渗透测试工程师",

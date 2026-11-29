@@ -1619,6 +1619,27 @@
       "item:web-administrators.path.seven-day-trial.1": {
         "status": "mapped"
       },
+      "item:web-administrators.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:web-administrators.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:web-administrators.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:web-administrators.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:web-administrators.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:web-administrators.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:web-administrators.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:web-administrators.profile.work-context-block.1": {
         "status": "pending_mapping"
       },
@@ -23326,6 +23347,90 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "网站管理员管可用性及发布。Nginx、CDN、HTTPS、WAF 只是入口，需用可用性、核心性能数据及回退演练验收。"
+            ]
+          },
+          "id": "web-administrators.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "自营站点按商业节点切换，托管商按合同和可用性服务，云平台同时维护多租户隔离。工单应说明谁能变更生产和何时批准回退。"
+            ]
+          },
+          "id": "web-administrators.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "日常关心 DNS、TLS、HTTPS 证书、CDN 缓存、Nginx 源站和 WAF 的规则归属。监控区分浏览器、边缘与源站状态。"
+            ]
+          },
+          "id": "web-administrators.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Core Web Vitals 看 LCP、INP、CLS，配合用量和时间窗口定位错误。发布前检查 5xx、真实探针、健康检查和回滚开关。"
+            ]
+          },
+          "id": "web-administrators.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要盯连续可用和发布。"
+            ]
+          },
+          "id": "web-administrators.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "web-administrators.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "web-administrators.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32537,7 +32642,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "主要盯连续可用和发布。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "web-administrators.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32552,7 +32667,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "web-administrators.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32567,7 +32692,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "web-administrators.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33254,7 +33389,17 @@
           }
         ]
       },
-      "definition_block": "网站管理员管可用性及发布。Nginx、CDN、HTTPS、WAF 只是入口，需用可用性、核心性能数据及回退演练验收。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "web-administrators.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "web-administrators.sources.faq.1",
@@ -34251,8 +34396,28 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "日常关心 DNS、TLS、HTTPS 证书、CDN 缓存、Nginx 源站和 WAF 的规则归属。监控区分浏览器、边缘与源站状态。",
-        "Core Web Vitals 看 LCP、INP、CLS，配合用量和时间窗口定位错误。发布前检查 5xx、真实探针、健康检查和回滚开关。"
+        {
+          "$join": [
+            {
+              "$item": "web-administrators.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "web-administrators.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34372,7 +34537,17 @@
           }
         ]
       },
-      "work_context_block": "自营站点按商业节点切换，托管商按合同和可用性服务，云平台同时维护多租户隔离。工单应说明谁能变更生产和何时批准回退。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "web-administrators.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34801,7 +34976,7 @@
       "text": "网站运维遇到流量峰值怎么办？证书、性能和回退"
     }
   },
-  "source_content_sha256": "ebc82c39b6c909d373fa7c8fd8db612403806fabb75e4ad446ca8e667b556866",
+  "source_content_sha256": "26d4ecbd8ed17fe9c49b1c149d2902ed8235751c82a66bece24f1fdb1eeb39e6",
   "subject": {
     "canonical_slug": "web-administrators",
     "name": "网站管理员",

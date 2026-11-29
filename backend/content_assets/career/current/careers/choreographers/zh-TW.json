@@ -38,6 +38,33 @@
       "item:choreographers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:choreographers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:choreographers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:choreographers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8681,11 +8708,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "編舞人員設計動作、節奏、走位及隊形，負責排練、舞者交接、音樂及燈光提示的版本管理。"
+            ]
+          },
+          "id": "choreographers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "舞團可長期反覆排，商演若安排夜間進場，要另列場務和舞者可用時段。換場時要與舞監及燈光協調。"
+            ]
+          },
+          "id": "choreographers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按八拍、舞者人數、出入場和音檔設隊形，留走位圖。"
+            ]
+          },
+          "id": "choreographers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "編排同場不同段落，把 cue sheet、服裝、換場及舞監時點對齊。"
+            ]
+          },
+          "id": "choreographers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "把首演、替補上場、巡演調整與影像使用分開管理和報價。"
+            ]
+          },
+          "id": "choreographers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "編舞人員設計動作、節奏、走位及隊形，負責排練、舞者交接、音樂及燈光提示的版本管理。"
+            ]
+          },
+          "id": "choreographers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "交一段有權使用的音樂和動作稿。標八拍、隊形、進出及場地變更，另外留給別組照著排的提示。"
+            ]
+          },
+          "id": "choreographers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "臺灣表3和表19只提供表演藝術相鄰職類。編創及排練應在合約分場地、舞者、演出重排和授權。"
+            ]
+          },
+          "id": "choreographers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "choreographers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9646,7 +9782,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "編舞人員設計動作、節奏、走位及隊形，負責排練、舞者交接、音樂及燈光提示的版本管理。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "choreographers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9661,7 +9807,17 @@
             }
           },
           {
-            "answer": "交一段有權使用的音樂和動作稿。標八拍、隊形、進出及場地變更，另外留給別組照著排的提示。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "choreographers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9676,7 +9832,17 @@
             }
           },
           {
-            "answer": "臺灣表3和表19只提供表演藝術相鄰職類。編創及排練應在合約分場地、舞者、演出重排和授權。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "choreographers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10005,7 +10171,17 @@
           }
         ]
       },
-      "definition_block": "編舞人員設計動作、節奏、走位及隊形，負責排練、舞者交接、音樂及燈光提示的版本管理。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "choreographers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "choreographers.sources.faq.1",
@@ -10149,7 +10325,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "choreographers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10383,9 +10569,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "按八拍、舞者人數、出入場和音檔設隊形，留走位圖。",
-        "編排同場不同段落，把 cue sheet、服裝、換場及舞監時點對齊。",
-        "把首演、替補上場、巡演調整與影像使用分開管理和報價。"
+        {
+          "$join": [
+            {
+              "$item": "choreographers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "choreographers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "choreographers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "願意重編動作給不同舞者，能讓每組看懂節拍、進出場及安全限制。",
@@ -10419,7 +10635,17 @@
           }
         ]
       },
-      "work_context_block": "舞團可長期反覆排，商演若安排夜間進場，要另列場務和舞者可用時段。換場時要與舞監及燈光協調。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "choreographers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10653,7 +10879,7 @@
       "text": "編舞工作如何接案？排練算量、舞者交接與薪資"
     }
   },
-  "source_content_sha256": "d9a78dd0b5a2451805db35a12b7abb554e58edfd59f0ce00e6ade280c2c0c441",
+  "source_content_sha256": "2f89de2377ea2bb4b8822f96a78e52e54003d0fd27388f8ea590634850528333",
   "subject": {
     "canonical_slug": "choreographers",
     "name": "舞蹈編創與排練指導",

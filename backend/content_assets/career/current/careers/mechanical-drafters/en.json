@@ -41,6 +41,33 @@
       "item:mechanical-drafters.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:mechanical-drafters.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:mechanical-drafters.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:mechanical-drafters.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:mechanical-drafters.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:mechanical-drafters.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:mechanical-drafters.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:mechanical-drafters.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:mechanical-drafters.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:mechanical-drafters.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:mechanical-drafters.quick-decision.fit-decision-checklist.1": {
         "status": "pending_mapping"
       },
@@ -7074,11 +7101,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Mechanical drafters document parts, assemblies and their required dimensions. They translate design intent into drawings and lists that manufacturing and quality teams can interpret and verify. Mechanical drafters check that a shop drawing, model revision and inspection record describe the same part. A dimension that passes on an older revision cannot clear a newer design. Keep the functional datum, unit, tolerance and approved source visible for the next reviewer."
+            ]
+          },
+          "id": "mechanical-drafters.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Equipment firms focus on assembly and service changes. Fabrication teams need readable shop sheets. Product design groups may delegate much early CAD work while retaining release approval."
+            ]
+          },
+          "id": "mechanical-drafters.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use SolidWorks, Inventor or Fusion to produce part models, orthographic views and sections. Maintain assemblies, BOMs and released drawings."
+            ]
+          },
+          "id": "mechanical-drafters.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use ASME Y14.5 GD&T where specified. Confirm datums, tolerances, units and the feature the shop will actually measure."
+            ]
+          },
+          "id": "mechanical-drafters.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Track revision, engineering change order and inspection records in PDM. Review STEP exports and discuss conflicting callouts with the design owner."
+            ]
+          },
+          "id": "mechanical-drafters.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Sections, tolerances and machining details is one common deliverable."
+            ]
+          },
+          "id": "mechanical-drafters.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "mechanical-drafters.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "mechanical-drafters.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and editorial notes"
+            ]
+          },
+          "id": "mechanical-drafters.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -8080,7 +8216,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Sections, tolerances and machining details is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "mechanical-drafters.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -8095,7 +8241,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "mechanical-drafters.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -8110,7 +8266,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "mechanical-drafters.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -8378,7 +8544,17 @@
           }
         ]
       },
-      "definition_block": "Mechanical drafters document parts, assemblies and their required dimensions. They translate design intent into drawings and lists that manufacturing and quality teams can interpret and verify. Mechanical drafters check that a shop drawing, model revision and inspection record describe the same part. A dimension that passes on an older revision cannot clear a newer design. Keep the functional datum, unit, tolerance and approved source visible for the next reviewer.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "mechanical-drafters.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "mechanical-drafters.sources.faq.1",
@@ -8553,7 +8729,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and editorial notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "mechanical-drafters.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -8798,9 +8984,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use SolidWorks, Inventor or Fusion to produce part models, orthographic views and sections. Maintain assemblies, BOMs and released drawings.",
-        "Use ASME Y14.5 GD&T where specified. Confirm datums, tolerances, units and the feature the shop will actually measure.",
-        "Track revision, engineering change order and inspection records in PDM. Review STEP exports and discuss conflicting callouts with the design owner."
+        {
+          "$join": [
+            {
+              "$item": "mechanical-drafters.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "mechanical-drafters.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "mechanical-drafters.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "Activity preferences can only help design trials and cannot judge qualification or performance.",
@@ -8834,7 +9050,17 @@
           }
         ]
       },
-      "work_context_block": "Equipment firms focus on assembly and service changes. Fabrication teams need readable shop sheets. Product design groups may delegate much early CAD work while retaining release approval."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "mechanical-drafters.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "locale": "en",
@@ -9000,7 +9226,7 @@
       "text": "Mechanical Drafting Careers When CAD Adds Dimensions"
     }
   },
-  "source_content_sha256": "5aa2ab68dc9a9e019372112c8f87ae55d894c7ec25998e3f78ace54297cfc054",
+  "source_content_sha256": "467f81abb3737189a74b0f53beb6e7a315a875a7e68aaa520792183a4fe17b1e",
   "subject": {
     "canonical_slug": "mechanical-drafters",
     "name": "Mechanical Drafter",

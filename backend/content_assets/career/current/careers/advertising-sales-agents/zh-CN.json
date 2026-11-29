@@ -1445,6 +1445,30 @@
       "item:advertising-sales-agents.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:advertising-sales-agents.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:advertising-sales-agents.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:advertising-sales-agents.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22987,6 +23011,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "广告销售把刊例价、可售资源和投放条件写成订单。签前核规格、排期、广告标识与归因口径，提成还要看回款。"
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "媒体直营更受库存约束，广告代理复核跨平台价格，企业商业合作可能按项目回款。客户排期和付费周期不同，提成长短也不同。"
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在 CRM 管机会，用刊例、排期表、广告订单和甲方 brief 定资源。把 CPM、CPC 和固定刊位的计价依据分别写明。"
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核广告识别、物料、素材权利及行业限制，让法务或媒体做审查。投放后用平台报表和第三方监测按合同交验收。"
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用报价、折扣审批、补量、发票和回款台账结提成。合同写清「代理费」、最低交付与取消条款，涉及千次曝光时明示有效口径。"
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交刊例价、档期与库存。"
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "advertising-sales-agents.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32386,7 +32506,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交刊例价、档期与库存。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "advertising-sales-agents.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32401,7 +32531,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "advertising-sales-agents.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32416,7 +32556,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "advertising-sales-agents.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33196,7 +33346,17 @@
           }
         ]
       },
-      "definition_block": "广告销售把刊例价、可售资源和投放条件写成订单。签前核规格、排期、广告标识与归因口径，提成还要看回款。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "advertising-sales-agents.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "advertising-sales-agents.sources.faq.1",
@@ -34247,9 +34407,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "在 CRM 管机会，用刊例、排期表、广告订单和甲方 brief 定资源。把 CPM、CPC 和固定刊位的计价依据分别写明。",
-        "核广告识别、物料、素材权利及行业限制，让法务或媒体做审查。投放后用平台报表和第三方监测按合同交验收。",
-        "用报价、折扣审批、补量、发票和回款台账结提成。合同写清「代理费」、最低交付与取消条款，涉及千次曝光时明示有效口径。"
+        {
+          "$join": [
+            {
+              "$item": "advertising-sales-agents.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "advertising-sales-agents.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "advertising-sales-agents.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34621,7 +34811,17 @@
           }
         ]
       },
-      "work_context_block": "媒体直营更受库存约束，广告代理复核跨平台价格，企业商业合作可能按项目回款。客户排期和付费周期不同，提成长短也不同。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "advertising-sales-agents.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -35147,7 +35347,7 @@
       "text": "广告销售提成怎么算？刊例价、回款和改单"
     }
   },
-  "source_content_sha256": "2866ab1c7b362dce0e41c47d2f802d1ae148e9f2e2a5004f6c830734bdea0b7d",
+  "source_content_sha256": "b83ef0ca9ea6550f3e7c1e328554dc3b403f73468f02731cc25a7fc8f26b5a0a",
   "subject": {
     "canonical_slug": "advertising-sales-agents",
     "name": "广告销售代表",

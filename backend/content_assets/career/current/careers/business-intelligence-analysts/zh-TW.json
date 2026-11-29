@@ -38,6 +38,33 @@
       "item:business-intelligence-analysts.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:business-intelligence-analysts.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:business-intelligence-analysts.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:business-intelligence-analysts.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:business-intelligence-analysts.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:business-intelligence-analysts.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:business-intelligence-analysts.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:business-intelligence-analysts.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:business-intelligence-analysts.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:business-intelligence-analysts.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:business-intelligence-analysts.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8700,11 +8727,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "商業智慧分析師用 SQL、Power BI 或 Tableau 整理營運資料，把指標定義、刷新時點和異常原因講清楚，讓看圖的人知道數字可用在哪。"
+            ]
+          },
+          "id": "business-intelligence-analysts.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "財務控管看入帳與關帳，電商看下單及實際退款，企業資料團隊則看模型是否能被共享、安全存取和定期維護。"
+            ]
+          },
+          "id": "business-intelligence-analysts.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在資料倉儲標清事實表與維度表，以 SQL 核對粒度、訂單鍵、日期和去重。用 ETL 的批次紀錄定位資料何時更新。"
+            ]
+          },
+          "id": "business-intelligence-analysts.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Power BI 的 DAX 或 Tableau 維護營收及轉換率度量值。以語意模型處理 RLS 和使用者存取。"
+            ]
+          },
+          "id": "business-intelligence-analysts.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以指標字典、勾稽表和異常備註追查定義。一份報表須列出誰批准口徑、資料到哪天及尚未完成的核對。"
+            ]
+          },
+          "id": "business-intelligence-analysts.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "商業智慧分析師用 SQL、Power BI 或 Tableau 整理營運資料，把指標定義、刷新時點和異常原因講清楚，讓看圖的人知道數字可用在哪。"
+            ]
+          },
+          "id": "business-intelligence-analysts.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用一份可公開的訂單資料做星狀模型、度量值和核對清單。面試時示範同一指標何以在退款月或原訂單月不同。"
+            ]
+          },
+          "id": "business-intelligence-analysts.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "公表只看得到較大的資訊職類。和零售、金融或產品團隊談薪，要先確認你負責拉表、定義指標，還是主持跨部門對帳。"
+            ]
+          },
+          "id": "business-intelligence-analysts.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "business-intelligence-analysts.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9680,7 +9816,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "商業智慧分析師用 SQL、Power BI 或 Tableau 整理營運資料，把指標定義、刷新時點和異常原因講清楚，讓看圖的人知道數字可用在哪。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-intelligence-analysts.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9695,7 +9841,17 @@
             }
           },
           {
-            "answer": "用一份可公開的訂單資料做星狀模型、度量值和核對清單。面試時示範同一指標何以在退款月或原訂單月不同。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-intelligence-analysts.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9710,7 +9866,17 @@
             }
           },
           {
-            "answer": "公表只看得到較大的資訊職類。和零售、金融或產品團隊談薪，要先確認你負責拉表、定義指標，還是主持跨部門對帳。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-intelligence-analysts.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10039,7 +10205,17 @@
           }
         ]
       },
-      "definition_block": "商業智慧分析師用 SQL、Power BI 或 Tableau 整理營運資料，把指標定義、刷新時點和異常原因講清楚，讓看圖的人知道數字可用在哪。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "business-intelligence-analysts.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "business-intelligence-analysts.sources.faq.1",
@@ -10167,7 +10343,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "business-intelligence-analysts.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10401,9 +10587,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "在資料倉儲標清事實表與維度表，以 SQL 核對粒度、訂單鍵、日期和去重。用 ETL 的批次紀錄定位資料何時更新。",
-        "用 Power BI 的 DAX 或 Tableau 維護營收及轉換率度量值。以語意模型處理 RLS 和使用者存取。",
-        "以指標字典、勾稽表和異常備註追查定義。一份報表須列出誰批准口徑、資料到哪天及尚未完成的核對。"
+        {
+          "$join": [
+            {
+              "$item": "business-intelligence-analysts.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "business-intelligence-analysts.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "business-intelligence-analysts.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你喜歡確認一個數字來自哪裡，願意和財會或業務先對指標定義再做圖。",
@@ -10437,7 +10653,17 @@
           }
         ]
       },
-      "work_context_block": "財務控管看入帳與關帳，電商看下單及實際退款，企業資料團隊則看模型是否能被共享、安全存取和定期維護。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "business-intelligence-analysts.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10671,7 +10897,7 @@
       "text": "BI 分析師的日常：營收數字對不上時怎麼辦"
     }
   },
-  "source_content_sha256": "40d0d3ac0c1159e13ef16226833939629db35aecd1c8dbf17b89058060ad3ff6",
+  "source_content_sha256": "f8ce6b1f9e44a5d3dd48117033c62aad60d931b9e3957c281decf9fe80557c5a",
   "subject": {
     "canonical_slug": "business-intelligence-analysts",
     "name": "商業智慧分析師",

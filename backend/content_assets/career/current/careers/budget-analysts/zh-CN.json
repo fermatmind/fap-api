@@ -1589,6 +1589,30 @@
       "item:budget-analysts.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:budget-analysts.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:budget-analysts.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:budget-analysts.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:budget-analysts.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:budget-analysts.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:budget-analysts.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:budget-analysts.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:budget-analysts.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:budget-analysts.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22782,6 +22806,102 @@
           "id": "budget-analysts.profile.work-context-block.1",
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "预算分析师把预算额度、已执行和「承诺成本」分开。需要调剂时按适用预算法或企业授权核批准及绩效目标。"
+            ]
+          },
+          "id": "budget-analysts.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "政府及事业单位看预算批复、调整和绩效，企业跟销量与成本，非营利还要守专款用途。月末与年末节奏不同。"
+            ]
+          },
+          "id": "budget-analysts.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在 Excel、Power Query 或预算系统维护「预算台账」、科目、项目编码和分期执行。用 ERP 连接合同、请购及总账。"
+            ]
+          },
+          "id": "budget-analysts.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "做「滚动预算」、差额、承诺和执行率。查「预算批复」、用途限制、「调剂单」及「绩效指标」，区分政府和企业规则。"
+            ]
+          },
+          "id": "budget-analysts.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "给业务、财政或财务部门交审批单、分期报告、绩效回顾与待确认凭证。"
+            ]
+          },
+          "id": "budget-analysts.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交批复、执行表与绩效说明。"
+            ]
+          },
+          "id": "budget-analysts.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "budget-analysts.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "budget-analysts.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -31727,7 +31847,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交批复、执行表与绩效说明。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "budget-analysts.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31742,7 +31872,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "budget-analysts.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31757,7 +31897,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "budget-analysts.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32448,7 +32598,17 @@
           }
         ]
       },
-      "definition_block": "预算分析师把预算额度、已执行和「承诺成本」分开。需要调剂时按适用预算法或企业授权核批准及绩效目标。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "budget-analysts.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "budget-analysts.sources.faq.1",
@@ -33455,9 +33615,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "在 Excel、Power Query 或预算系统维护「预算台账」、科目、项目编码和分期执行。用 ERP 连接合同、请购及总账。",
-        "做「滚动预算」、差额、承诺和执行率。查「预算批复」、用途限制、「调剂单」及「绩效指标」，区分政府和企业规则。",
-        "给业务、财政或财务部门交审批单、分期报告、绩效回顾与待确认凭证。"
+        {
+          "$join": [
+            {
+              "$item": "budget-analysts.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "budget-analysts.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "budget-analysts.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33848,7 +34038,17 @@
           }
         ]
       },
-      "work_context_block": "政府及事业单位看预算批复、调整和绩效，企业跟销量与成本，非营利还要守专款用途。月末与年末节奏不同。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "budget-analysts.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34290,7 +34490,7 @@
       "text": "预算分析师只做表吗？预算执行、调剂和定级"
     }
   },
-  "source_content_sha256": "3aa6ea9c8ade69d4a8a4049cc1877a96bfcbbbc946f07656fa511a0f82c94a0e",
+  "source_content_sha256": "d32eb6fc55a56cbd2b2a69367ac6ff811047dc81aaf458158a178d03f94c5de4",
   "subject": {
     "canonical_slug": "budget-analysts",
     "name": "预算分析师",

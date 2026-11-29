@@ -38,6 +38,33 @@
       "item:bookkeeping-accounting-and-auditing-clerks.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:bookkeeping-accounting-and-auditing-clerks.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8663,11 +8690,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "會計助理依原始憑證登帳、核供應商、做對帳及月結支援，交可追的差異、原件以及由誰許可更正的紀錄。"
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "月底遇同科目、發票作廢及跨期，解差異要找確認人和原始憑證。"
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核發票、傳票及附件，依科目、借貸、日期與對象做登錄。"
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "對 ERP、應收應付、銀行對帳與暫付款，遇重複留原件。"
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "做月結、調整分錄與未承辦清單，還要跟會計、主管和出納交接。"
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "會計助理依原始憑證登帳、核供應商、做對帳及月結支援，交可追的差異、原件以及由誰許可更正的紀錄。"
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "拿可公開教材做傳票、應付及對帳表，留發票號、日期、未稅金額、稅額和有權覆核人，並標原件位置。"
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部會計助理、簿記、出納合列。固定薪之外需要比月結、應收應付及實際覆核。"
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9593,7 +9729,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "會計助理依原始憑證登帳、核供應商、做對帳及月結支援，交可追的差異、原件以及由誰許可更正的紀錄。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9608,7 +9754,17 @@
             }
           },
           {
-            "answer": "拿可公開教材做傳票、應付及對帳表，留發票號、日期、未稅金額、稅額和有權覆核人，並標原件位置。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9623,7 +9779,17 @@
             }
           },
           {
-            "answer": "勞動部會計助理、簿記、出納合列。固定薪之外需要比月結、應收應付及實際覆核。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9949,7 +10115,17 @@
           }
         ]
       },
-      "definition_block": "會計助理依原始憑證登帳、核供應商、做對帳及月結支援，交可追的差異、原件以及由誰許可更正的紀錄。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "bookkeeping-accounting-and-auditing-clerks.sources.faq.1",
@@ -10093,7 +10269,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10327,9 +10513,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "核發票、傳票及附件，依科目、借貸、日期與對象做登錄。",
-        "對 ERP、應收應付、銀行對帳與暫付款，遇重複留原件。",
-        "做月結、調整分錄與未承辦清單，還要跟會計、主管和出納交接。"
+        {
+          "$join": [
+            {
+              "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡把日期、號碼、金額及原件對齊，願照表核重複與例外。",
@@ -10363,7 +10579,17 @@
           }
         ]
       },
-      "work_context_block": "月底遇同科目、發票作廢及跨期，解差異要找確認人和原始憑證。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10597,7 +10823,7 @@
       "text": "會計助理每天做什麼？入帳、對帳及臺灣薪資"
     }
   },
-  "source_content_sha256": "8f1c53610f55466dd8689d8f4c282513b21d2a5b2fdef77df3bbdc4239edcc31",
+  "source_content_sha256": "1ea041e4fe1ba910d2dc746d31791eaff301622187144887efa8b28c1da60eca",
   "subject": {
     "canonical_slug": "bookkeeping-accounting-and-auditing-clerks",
     "name": "會計助理與簿記人員",

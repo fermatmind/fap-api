@@ -38,6 +38,33 @@
       "item:human-resources-managers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:human-resources-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:human-resources-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:human-resources-managers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -9204,11 +9231,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "人資主管管招募、薪酬、員工關係及人才發展，把人力預算、勞動規範與主管決策接到同一流程。"
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "主管須串制度和個案；可以諮詢法務或現場，但仍要知道何時可以發布和如何保留理由。"
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以 ATS 與 HRIS 核部門員額、職務說明書、招募核准和甄試評分紀錄。"
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "和財務對人事預算、薪資帶、職等、報到及試用安排，保留核薪原因。"
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "統籌勞資會議、員工申訴、接班計畫與績效校準，確立保密、時點和簽核。"
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "人資主管管招募、薪酬、員工關係及人才發展，把人力預算、勞動規範與主管決策接到同一流程。"
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "從招募或人資專員升任前，先交曾改善的核薪、任用與例外流程，清楚區分批准及執行責任。"
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部中階主管合併多部門。人資主管職級須另問人事規模、決策權、工廠排班及跨區責任。"
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "human-resources-managers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10142,7 +10278,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "人資主管管招募、薪酬、員工關係及人才發展，把人力預算、勞動規範與主管決策接到同一流程。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "human-resources-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10157,7 +10303,17 @@
             }
           },
           {
-            "answer": "從招募或人資專員升任前，先交曾改善的核薪、任用與例外流程，清楚區分批准及執行責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "human-resources-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10172,7 +10328,17 @@
             }
           },
           {
-            "answer": "勞動部中階主管合併多部門。人資主管職級須另問人事規模、決策權、工廠排班及跨區責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "human-resources-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10498,7 +10664,17 @@
           }
         ]
       },
-      "definition_block": "人資主管管招募、薪酬、員工關係及人才發展，把人力預算、勞動規範與主管決策接到同一流程。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "human-resources-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "human-resources-managers.sources.faq.1",
@@ -10642,7 +10818,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "human-resources-managers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10876,9 +11062,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "以 ATS 與 HRIS 核部門員額、職務說明書、招募核准和甄試評分紀錄。",
-        "和財務對人事預算、薪資帶、職等、報到及試用安排，保留核薪原因。",
-        "統籌勞資會議、員工申訴、接班計畫與績效校準，確立保密、時點和簽核。"
+        {
+          "$join": [
+            {
+              "$item": "human-resources-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "human-resources-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "human-resources-managers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "能和用人單位談取捨，對數字、公平與員工紀錄保持紀律。",
@@ -10912,7 +11128,17 @@
           }
         ]
       },
-      "work_context_block": "主管須串制度和個案；可以諮詢法務或現場，但仍要知道何時可以發布和如何保留理由。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "human-resources-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11147,7 +11373,7 @@
       "text": "人資主管每天忙什麼？招募、勞動規範與薪資"
     }
   },
-  "source_content_sha256": "b4fb7131afd6cf11f1a54a1ab446008701bbb8f9b8974e6df16fd135a7ae87f2",
+  "source_content_sha256": "659773be5900873d921e1159d7e528fdb6302a539f4214145e8da5b2f513d718",
   "subject": {
     "canonical_slug": "human-resources-managers",
     "name": "人力資源主管",

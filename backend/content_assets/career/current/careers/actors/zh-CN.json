@@ -1616,6 +1616,30 @@
       "item:actors.path.seven-day-trial.1": {
         "status": "mapped"
       },
+      "item:actors.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:actors.profile.work-context-block.1": {
         "status": "pending_mapping"
       },
@@ -23379,6 +23403,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "演员以「剧本」、调度和真实表演交工作。舞台靠连贯演出，镜头表演要保走位和连续性，配音还要对时间和授权。"
+            ]
+          },
+          "id": "actors.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "短视频交付快，剧场要长期排练，影视档期可能断续，配音需要多次补录。台前收入与等候成本各算。"
+            ]
+          },
+          "id": "actors.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "读剧本、围读、拆角色任务与潜台词；用试镜片、通告单、自录试镜和导演反馈复盘。"
+            ]
+          },
+          "id": "actors.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "现场按机位、走位标记、场记和连续性做戏。配音补 ADR、口型和「时间码」，舞台需要合排、走台及替补。"
+            ]
+          },
+          "id": "actors.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核片酬、拍摄日、超时、肖像与表演使用、声音二次使用；营业性演出把举办和个体演员相关手续按文旅规则核。"
+            ]
+          },
+          "id": "actors.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交试镜片、角色分析与连续性记录。"
+            ]
+          },
+          "id": "actors.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "actors.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "actors.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32540,7 +32660,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "主要交试镜片、角色分析与连续性记录。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "actors.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32555,7 +32685,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "actors.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32570,7 +32710,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "actors.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33275,7 +33425,17 @@
           }
         ]
       },
-      "definition_block": "演员以「剧本」、调度和真实表演交工作。舞台靠连贯演出，镜头表演要保走位和连续性，配音还要对时间和授权。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "actors.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -34272,9 +34432,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "读剧本、围读、拆角色任务与潜台词；用试镜片、通告单、自录试镜和导演反馈复盘。",
-        "现场按机位、走位标记、场记和连续性做戏。配音补 ADR、口型和「时间码」，舞台需要合排、走台及替补。",
-        "核片酬、拍摄日、超时、肖像与表演使用、声音二次使用；营业性演出把举办和个体演员相关手续按文旅规则核。"
+        {
+          "$join": [
+            {
+              "$item": "actors.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "actors.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "actors.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34394,7 +34584,17 @@
           }
         ]
       },
-      "work_context_block": "短视频交付快，剧场要长期排练，影视档期可能断续，配音需要多次补录。台前收入与等候成本各算。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "actors.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34811,7 +35011,7 @@
       "text": "当演员现实吗？试镜、片酬和表演授权"
     }
   },
-  "source_content_sha256": "86264676d0091ee57be92b069a04859f2f2e6d1c3ca950ddd53b933aeb02b0ea",
+  "source_content_sha256": "382c8d3b5e8f4375941e40eee9e1564081d190a79297d70b5239525882294198",
   "subject": {
     "canonical_slug": "actors",
     "name": "演员",

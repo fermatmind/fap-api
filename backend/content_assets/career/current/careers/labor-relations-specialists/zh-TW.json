@@ -38,6 +38,33 @@
       "item:labor-relations-specialists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:labor-relations-specialists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:labor-relations-specialists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:labor-relations-specialists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:labor-relations-specialists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:labor-relations-specialists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:labor-relations-specialists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:labor-relations-specialists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:labor-relations-specialists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:labor-relations-specialists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:labor-relations-specialists.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -7038,11 +7065,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "勞資關係人員處理申訴、勞資會議與協商，把主張、證據、代表資格、會議紀錄與追蹤分清。"
+            ]
+          },
+          "id": "labor-relations-specialists.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "例行會議、個人申訴、團體協商及主管機關調解是不同程序，會議結論須有紀錄及權限。"
+            ]
+          },
+          "id": "labor-relations-specialists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "記工時、薪資、出勤及申訴事實，將主張和證據做成爭點表。"
+            ]
+          },
+          "id": "labor-relations-specialists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "對勞資會議代表名冊、出席及決議紀錄，依辦法留未決、議程與執行人。"
+            ]
+          },
+          "id": "labor-relations-specialists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "涉及團體協約或勞資爭議處理法的案件，由工會或有權人承接，企業保留會前資料、調解申請與跟催。"
+            ]
+          },
+          "id": "labor-relations-specialists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞資關係人員處理申訴、勞資會議與協商，把主張、證據、代表資格、會議紀錄與追蹤分清。"
+            ]
+          },
+          "id": "labor-relations-specialists.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "依勞動部勞資會議手冊做虛擬議題表，寫代表資格、出席、決議、後續責任及外部轉介門檻。"
+            ]
+          },
+          "id": "labor-relations-specialists.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "受僱人資管理師是相鄰職類。談薪要看廠別、班制、協商規模、待命及案件授權條件。"
+            ]
+          },
+          "id": "labor-relations-specialists.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "labor-relations-specialists.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -8023,7 +8159,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "勞資關係人員處理申訴、勞資會議與協商，把主張、證據、代表資格、會議紀錄與追蹤分清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "labor-relations-specialists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -8038,7 +8184,17 @@
             }
           },
           {
-            "answer": "依勞動部勞資會議手冊做虛擬議題表，寫代表資格、出席、決議、後續責任及外部轉介門檻。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "labor-relations-specialists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -8053,7 +8209,17 @@
             }
           },
           {
-            "answer": "受僱人資管理師是相鄰職類。談薪要看廠別、班制、協商規模、待命及案件授權條件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "labor-relations-specialists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -8379,7 +8545,17 @@
           }
         ]
       },
-      "definition_block": "勞資關係人員處理申訴、勞資會議與協商，把主張、證據、代表資格、會議紀錄與追蹤分清。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "labor-relations-specialists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "labor-relations-specialists.sources.faq.1",
@@ -8523,7 +8699,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "labor-relations-specialists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -8757,9 +8943,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "記工時、薪資、出勤及申訴事實，將主張和證據做成爭點表。",
-        "對勞資會議代表名冊、出席及決議紀錄，依辦法留未決、議程與執行人。",
-        "涉及團體協約或勞資爭議處理法的案件，由工會或有權人承接，企業保留會前資料、調解申請與跟催。"
+        {
+          "$join": [
+            {
+              "$item": "labor-relations-specialists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "labor-relations-specialists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "labor-relations-specialists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "能承受不同立場與保密要求，把事實、爭議和待決事項寫清。",
@@ -8793,7 +9009,17 @@
           }
         ]
       },
-      "work_context_block": "例行會議、個人申訴、團體協商及主管機關調解是不同程序，會議結論須有紀錄及權限。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "labor-relations-specialists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -9027,7 +9253,7 @@
       "text": "勞資關係專員如何處理爭議？工作與待遇"
     }
   },
-  "source_content_sha256": "c46832344f9390f0ce3c7a9c0b7907b57e8c7d072ff73a619b2303e754a04c04",
+  "source_content_sha256": "849d2521a09c03bcbaa1d9da2d1b542b47084291ffc0d0e1cf82a67931887fd4",
   "subject": {
     "canonical_slug": "labor-relations-specialists",
     "name": "勞資關係人員",

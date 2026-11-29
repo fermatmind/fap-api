@@ -38,6 +38,33 @@
       "item:commercial-and-industrial-designers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:commercial-and-industrial-designers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:commercial-and-industrial-designers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8672,11 +8699,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "工業設計師把使用情境變成可製造的外型，交 CMF、3D 模型與工程圖，並跟生產端驗打樣及量產限制。"
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "品牌和製造部門要維護產品生命週期；接案可能到外觀樣就結案。問清是否含手板、可生產模型及開模現場。"
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Rhino 暫定曲面，KeyShot 做材質視覺驗證，SolidWorks 檢查裝配或和機構交換 3D 圖。"
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "定 CMF、拔模角和壁厚，請模具廠做 DFM 及公差建議。手板比對按鍵行程和裝配位置。"
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "查 BOM、工程變更及材料樣本。確認試產良率後才交成品版本與製造規格。"
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "工業設計師把使用情境變成可製造的外型，交 CMF、3D 模型與工程圖，並跟生產端驗打樣及量產限制。"
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "做一件有改版軌跡的作品，附尺寸、材質比較、打樣測試和工程回饋。重點是形狀如何通過驗收。"
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部的產品及服裝設計列包含工業設計；製造業分表適合做對照。談薪要核打樣責任與模具現場工時。"
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9619,7 +9755,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "工業設計師把使用情境變成可製造的外型，交 CMF、3D 模型與工程圖，並跟生產端驗打樣及量產限制。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "commercial-and-industrial-designers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9634,7 +9780,17 @@
             }
           },
           {
-            "answer": "做一件有改版軌跡的作品，附尺寸、材質比較、打樣測試和工程回饋。重點是形狀如何通過驗收。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "commercial-and-industrial-designers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9649,7 +9805,17 @@
             }
           },
           {
-            "answer": "勞動部的產品及服裝設計列包含工業設計；製造業分表適合做對照。談薪要核打樣責任與模具現場工時。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "commercial-and-industrial-designers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9978,7 +10144,17 @@
           }
         ]
       },
-      "definition_block": "工業設計師把使用情境變成可製造的外型，交 CMF、3D 模型與工程圖，並跟生產端驗打樣及量產限制。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "commercial-and-industrial-designers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "commercial-and-industrial-designers.sources.faq.1",
@@ -10122,7 +10298,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "commercial-and-industrial-designers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10356,9 +10542,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 Rhino 暫定曲面，KeyShot 做材質視覺驗證，SolidWorks 檢查裝配或和機構交換 3D 圖。",
-        "定 CMF、拔模角和壁厚，請模具廠做 DFM 及公差建議。手板比對按鍵行程和裝配位置。",
-        "查 BOM、工程變更及材料樣本。確認試產良率後才交成品版本與製造規格。"
+        {
+          "$join": [
+            {
+              "$item": "commercial-and-industrial-designers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "commercial-and-industrial-designers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "commercial-and-industrial-designers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你喜歡在拿到手板後動手量尺寸，也願意聽機構同事指出不可能量產的地方。",
@@ -10392,7 +10608,17 @@
           }
         ]
       },
-      "work_context_block": "品牌和製造部門要維護產品生命週期；接案可能到外觀樣就結案。問清是否含手板、可生產模型及開模現場。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "commercial-and-industrial-designers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10626,7 +10852,7 @@
       "text": "工業設計從草圖到量產要會什麼？入行門檻與薪資"
     }
   },
-  "source_content_sha256": "47da888d5512c5518d8b2ecc21358f3ab1790980e75679b072cafe2f6c481a46",
+  "source_content_sha256": "033b8e86f85b266774f1eadd940a565bc39503df3aa6342eeb893c94a24b44d7",
   "subject": {
     "canonical_slug": "commercial-and-industrial-designers",
     "name": "工業與產品設計師",

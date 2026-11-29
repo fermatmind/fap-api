@@ -1412,6 +1412,33 @@
       "item:financial-analysts.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:financial-analysts.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-analysts.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-analysts.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-analysts.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:financial-analysts.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:financial-analysts.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-analysts.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-analysts.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-analysts.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:financial-analysts.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22637,6 +22664,114 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "企业财务分析师将实际收入成本与预算对照。滚动预测要把量价、产品结构、一次性费用和可追数据分开。"
+            ]
+          },
+          "id": "financial-analysts.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "甲方 FP&A 从月结走到经营回顾；业务财务盯一条产品线和投放；共享服务更多负责取数与稽核。证券研究发布属于另一工作方法。 会计负责记账、对账和关账凭证；企业 FP&A 根据已核账表交预测和经营差异；证券研究交投资底稿和合规审签的研报。"
+            ]
+          },
+          "id": "financial-analysts.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在 ERP 或 SAP 导总账与业务明细，用 Excel、Power Query 或 SQL 对收入、成本、分类和日期。用「利润表」、资产负债表和现金流量表核经营叙述。"
+            ]
+          },
+          "id": "financial-analysts.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "建年度预算、滚动预测和差异桥，注明销量、单价、折扣、毛利及一次性项目。管理会计依财政部指引理解应用场景。"
+            ]
+          },
+          "id": "financial-analysts.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "出经营月报、「口径字典」和情景表，分别交部门负责人、预算组和总账团队复核；正式预算由授权链批准。"
+            ]
+          },
+          "id": "financial-analysts.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交滚动预测、管理报表和差异桥。"
+            ]
+          },
+          "id": "financial-analysts.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "financial-analysts.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "financial-analysts.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "O*NET 结构化字段"
+            ]
+          },
+          "id": "financial-analysts.profile.wave2-onet-basis",
+          "title": "职业定义",
+          "type": "prose"
         }
       ]
     },
@@ -31773,7 +31908,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交滚动预测、管理报表和差异桥。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-analysts.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -31788,7 +31933,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-analysts.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -31803,7 +31958,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-analysts.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32480,7 +32645,17 @@
           }
         ]
       },
-      "definition_block": "企业财务分析师将实际收入成本与预算对照。滚动预测要把量价、产品结构、一次性费用和可追数据分开。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "financial-analysts.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "financial-analysts.sources.faq.1",
@@ -32744,7 +32919,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "O*NET 结构化字段",
+        "heading": {
+          "$join": [
+            {
+              "$item": "financial-analysts.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -33164,9 +33349,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "在 ERP 或 SAP 导总账与业务明细，用 Excel、Power Query 或 SQL 对收入、成本、分类和日期。用「利润表」、资产负债表和现金流量表核经营叙述。",
-        "建年度预算、滚动预测和差异桥，注明销量、单价、折扣、毛利及一次性项目。管理会计依财政部指引理解应用场景。",
-        "出经营月报、「口径字典」和情景表，分别交部门负责人、预算组和总账团队复核；正式预算由授权链批准。"
+        {
+          "$join": [
+            {
+              "$item": "financial-analysts.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-analysts.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-analysts.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -33594,7 +33809,17 @@
           }
         ]
       },
-      "work_context_block": "甲方 FP&A 从月结走到经营回顾；业务财务盯一条产品线和投放；共享服务更多负责取数与稽核。证券研究发布属于另一工作方法。 会计负责记账、对账和关账凭证；企业 FP&A 根据已核账表交预测和经营差异；证券研究交投资底稿和合规审签的研报。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "financial-analysts.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -33989,7 +34214,7 @@
       "text": "企业财务分析师做什么？预算差异与薪资"
     }
   },
-  "source_content_sha256": "c947a70a43a6e2eb138e672d567d4a2d86864ce552338fb6e431868ffa4763a3",
+  "source_content_sha256": "60d5380b2b9036b8ff4af70f1d956b8eded0e415740b83f8d5e94df73b98d0dc",
   "subject": {
     "canonical_slug": "financial-analysts",
     "name": "财务分析师（经营预算方向）",

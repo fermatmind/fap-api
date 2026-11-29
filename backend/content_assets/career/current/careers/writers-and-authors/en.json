@@ -89,6 +89,30 @@
       "item:writers-and-authors.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:writers-and-authors.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:writers-and-authors.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:writers-and-authors.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:writers-and-authors.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:writers-and-authors.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:writers-and-authors.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:writers-and-authors.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:writers-and-authors.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:writers-and-authors.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -10277,6 +10301,102 @@
             "wave2-en-role"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Writers and authors develop a story, argument or explanation for a reader. They choose the angle, gather evidence and shape prose that a commissioning editor or audience finds useful. Writers give evidence a shape readers can follow. For a service review, that can mean keeping dated test notes, selecting observations the article can support and labeling paid access or a sample behind a commercial link before publication in any channel."
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "A staff writer receives an ongoing assignment pipeline. Independent creators handle distribution, sponsorship or subscriptions. Book advances and royalties follow separate terms and schedules."
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Build a pitch, outline and source log. Record interview notes and original excerpts before drafting in Google Docs or Scrivener."
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "In revision, use Track Changes, a style guide, a fact-check log and version history. Label quotes and claims with their source when context matters."
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Publish with a content management system or send a manuscript package. Track newsletter engagement, correction requests and publication or licensing rights."
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Reported pitches and original articles is one common deliverable."
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "writers-and-authors.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
         }
       ]
     },
@@ -11360,7 +11480,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Reported pitches and original articles is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "writers-and-authors.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -11375,7 +11505,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "writers-and-authors.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -11390,7 +11530,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "writers-and-authors.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -11668,7 +11818,17 @@
           }
         ]
       },
-      "definition_block": "Writers and authors develop a story, argument or explanation for a reader. They choose the angle, gather evidence and shape prose that a commissioning editor or audience finds useful. Writers give evidence a shape readers can follow. For a service review, that can mean keeping dated test notes, selecting observations the article can support and labeling paid access or a sample behind a commercial link before publication in any channel.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "writers-and-authors.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "writers-and-authors.sources.faq.1",
@@ -12136,9 +12296,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Build a pitch, outline and source log. Record interview notes and original excerpts before drafting in Google Docs or Scrivener.",
-        "In revision, use Track Changes, a style guide, a fact-check log and version history. Label quotes and claims with their source when context matters.",
-        "Publish with a content management system or send a manuscript package. Track newsletter engagement, correction requests and publication or licensing rights."
+        {
+          "$join": [
+            {
+              "$item": "writers-and-authors.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "writers-and-authors.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "writers-and-authors.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -12197,7 +12387,17 @@
           }
         ]
       },
-      "work_context_block": "A staff writer receives an ongoing assignment pipeline. Independent creators handle distribution, sponsorship or subscriptions. Book advances and royalties follow separate terms and schedules."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "writers-and-authors.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -12452,7 +12652,7 @@
       "text": "Writing for a Living When AI Can Draft the First Page"
     }
   },
-  "source_content_sha256": "435d1a191d91ea65f0566d8e9207662c57f953902675c2b60dfd94c27c250135",
+  "source_content_sha256": "bfbe275fb27fe95de3416dd4ffd265a97e849f657de4193ac63f3414bc53dc6b",
   "subject": {
     "canonical_slug": "writers-and-authors",
     "name": "Writers and authors",

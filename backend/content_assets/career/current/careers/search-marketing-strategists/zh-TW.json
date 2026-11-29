@@ -38,6 +38,33 @@
       "item:search-marketing-strategists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:search-marketing-strategists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:search-marketing-strategists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:search-marketing-strategists.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8736,11 +8763,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "搜尋行銷人員以查詢、頁面和轉換定位問題。技術修正要能從抓取、索引到使用成效逐一驗。"
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "代理案要追權限及工程進度。公司內部還須跟產品和編輯談哪些需求要先處理。"
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以 Google Search Console 核曝光、點擊、查詢、裝置及索引，用 GA4 查使用行為。"
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Ahrefs、Semrush 做查詢和競品研究；回站點驗 canonical、robots.txt、站點地圖及結構化資料。"
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "依 Core Web Vitals、URL 檢查及伺服器日誌排修；查內容來源，區分 GEO、自然搜尋及付費。"
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "搜尋行銷人員以查詢、頁面和轉換定位問題。技術修正要能從抓取、索引到使用成效逐一驗。"
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "做一份有查詢分層、比較時間及改善假設的作品。附索引檢查和轉換計算，拿掉客戶私有帳號。"
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部廣告和行銷合列。談固定薪也要核自然搜尋績效的通路、期間、分母和獎金算法。"
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "search-marketing-strategists.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9689,7 +9825,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "搜尋行銷人員以查詢、頁面和轉換定位問題。技術修正要能從抓取、索引到使用成效逐一驗。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "search-marketing-strategists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9704,7 +9850,17 @@
             }
           },
           {
-            "answer": "做一份有查詢分層、比較時間及改善假設的作品。附索引檢查和轉換計算，拿掉客戶私有帳號。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "search-marketing-strategists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9719,7 +9875,17 @@
             }
           },
           {
-            "answer": "勞動部廣告和行銷合列。談固定薪也要核自然搜尋績效的通路、期間、分母和獎金算法。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "search-marketing-strategists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10048,7 +10214,17 @@
           }
         ]
       },
-      "definition_block": "搜尋行銷人員以查詢、頁面和轉換定位問題。技術修正要能從抓取、索引到使用成效逐一驗。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "search-marketing-strategists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "search-marketing-strategists.sources.faq.1",
@@ -10192,7 +10368,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "search-marketing-strategists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10426,9 +10612,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "以 Google Search Console 核曝光、點擊、查詢、裝置及索引，用 GA4 查使用行為。",
-        "用 Ahrefs、Semrush 做查詢和競品研究；回站點驗 canonical、robots.txt、站點地圖及結構化資料。",
-        "依 Core Web Vitals、URL 檢查及伺服器日誌排修；查內容來源，區分 GEO、自然搜尋及付費。"
+        {
+          "$join": [
+            {
+              "$item": "search-marketing-strategists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "search-marketing-strategists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "search-marketing-strategists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你願意核量測定義，用索引狀態、日誌及搜尋結果支持假設。",
@@ -10462,7 +10678,17 @@
           }
         ]
       },
-      "work_context_block": "代理案要追權限及工程進度。公司內部還須跟產品和編輯談哪些需求要先處理。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "search-marketing-strategists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10696,7 +10922,7 @@
       "text": "SEO 遇上 AI 搜尋還有用嗎？收錄、成效和薪資"
     }
   },
-  "source_content_sha256": "b18c150317eb12206bc47f5f592fe9cd0352ae8875dc7cba88527e8677a15001",
+  "source_content_sha256": "6ed83fc4f64700b49e2a04f58d535a97ca6cceacc42b7761f4e2f25823795746",
   "subject": {
     "canonical_slug": "search-marketing-strategists",
     "name": "搜尋行銷與 SEO 策略人員",

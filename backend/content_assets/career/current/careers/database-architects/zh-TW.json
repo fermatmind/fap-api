@@ -43,6 +43,33 @@
       },
       "item:database-architects.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:database-architects.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
       }
     },
     "module_order": [
@@ -9053,11 +9080,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "資料庫架構師設計資料模型、分區及權限。要證明鍵、關聯和資料生命週期能支援查詢、遷移與稽存。"
+            ]
+          },
+          "id": "database-architects.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "設計時若只在日期範圍取當月交易，可先研究按月份分區及裁剪。有單片寫入熱點、容量不敷或跨庫相依時，再驗分片會不會讓回填、跨店查詢或復原更難。"
+            ]
+          },
+          "id": "database-architects.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "畫 ERD，定主鍵、外鍵、正規化及資料字典，再看交易查詢能否走索引。"
+            ]
+          },
+          "id": "database-architects.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "分析讀寫分佈後選分區、分片及冷熱資料存放。估容量、跨片查詢成本與歸檔責任。"
+            ]
+          },
+          "id": "database-architects.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 PostgreSQL 或其他授權資料庫做遷移驗收，查權限模型、資料分級及對帳。保存決策紀錄。"
+            ]
+          },
+          "id": "database-architects.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "資料庫架構師設計資料模型、分區及權限。要證明鍵、關聯和資料生命週期能支援查詢、遷移與稽存。"
+            ]
+          },
+          "id": "database-architects.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "帶有 ERD、反例、約束及遷移核對的作品。用三筆資料說明舊鍵會怎樣碰撞及如何防重複。"
+            ]
+          },
+          "id": "database-architects.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部不單列資料庫架構師，合併資訊職類僅供比較。談薪先查模型設計決策權、跨庫遷移和責任範圍。"
+            ]
+          },
+          "id": "database-architects.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "database-architects.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10011,7 +10147,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "資料庫架構師設計資料模型、分區及權限。要證明鍵、關聯和資料生命週期能支援查詢、遷移與稽存。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "database-architects.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10026,7 +10172,17 @@
             }
           },
           {
-            "answer": "帶有 ERD、反例、約束及遷移核對的作品。用三筆資料說明舊鍵會怎樣碰撞及如何防重複。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "database-architects.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10041,7 +10197,17 @@
             }
           },
           {
-            "answer": "勞動部不單列資料庫架構師，合併資訊職類僅供比較。談薪先查模型設計決策權、跨庫遷移和責任範圍。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "database-architects.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10370,7 +10536,17 @@
           }
         ]
       },
-      "definition_block": "資料庫架構師設計資料模型、分區及權限。要證明鍵、關聯和資料生命週期能支援查詢、遷移與稽存。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "database-architects.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -10514,7 +10690,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "database-architects.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10748,9 +10934,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "畫 ERD，定主鍵、外鍵、正規化及資料字典，再看交易查詢能否走索引。",
-        "分析讀寫分佈後選分區、分片及冷熱資料存放。估容量、跨片查詢成本與歸檔責任。",
-        "用 PostgreSQL 或其他授權資料庫做遷移驗收，查權限模型、資料分級及對帳。保存決策紀錄。"
+        {
+          "$join": [
+            {
+              "$item": "database-architects.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "database-architects.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "database-architects.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡畫資料關聯，用反例質疑主鍵及來源，能把遷移講成可撤回的步驟。",
@@ -10784,7 +11000,17 @@
           }
         ]
       },
-      "work_context_block": "設計時若只在日期範圍取當月交易，可先研究按月份分區及裁剪。有單片寫入熱點、容量不敷或跨庫相依時，再驗分片會不會讓回填、跨店查詢或復原更難。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "database-architects.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11031,7 +11257,7 @@
       "text": "資料庫架構師如何定資料模型？從鍵到分區的取捨"
     }
   },
-  "source_content_sha256": "9e1c1be04af0ed596c83db272f69a2b0f9ef6e5f6262df4f7ed22c745bcea795",
+  "source_content_sha256": "4e675928af90c7f9db173ab96276403442d0718258b739caf5bb0a8681278498",
   "subject": {
     "canonical_slug": "database-architects",
     "name": "資料庫架構師",

@@ -43,6 +43,33 @@
       },
       "item:data-entry-keyers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:data-entry-keyers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
       }
     },
     "module_order": [
@@ -9053,11 +9080,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "資料登錄人員把原件轉錄成符合欄位字典、資料型別及查重條件的紀錄，交批次與差異表。"
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "只追打字量會跳過驗證。要分原件模糊、資料型別、重複，並告知何者沒有寫入。"
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 OCR、Excel Power Query 或 CSV 模板整理來源，按欄位字典及資料型別匯入。"
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "對原件編號、批次、查重鍵、前導零、日期及編碼，維護差異表。"
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以抽樣複核與例外佇列找錯，保留更正紀錄、稽核軌跡及匯入筆數。"
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "資料登錄人員把原件轉錄成符合欄位字典、資料型別及查重條件的紀錄，交批次與差異表。"
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用政府資料標準的代碼欄做人工表，測前導零、重複和不明欄位，保留匯入前後的不同欄值與複核人。"
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部把資料登錄、一般事務秘書等合列，固定工資、按件與覆核責任須另問。"
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "data-entry-keyers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9977,7 +10113,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "資料登錄人員把原件轉錄成符合欄位字典、資料型別及查重條件的紀錄，交批次與差異表。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "data-entry-keyers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9992,7 +10138,17 @@
             }
           },
           {
-            "answer": "用政府資料標準的代碼欄做人工表，測前導零、重複和不明欄位，保留匯入前後的不同欄值與複核人。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "data-entry-keyers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10007,7 +10163,17 @@
             }
           },
           {
-            "answer": "勞動部把資料登錄、一般事務秘書等合列，固定工資、按件與覆核責任須另問。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "data-entry-keyers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10333,7 +10499,17 @@
           }
         ]
       },
-      "definition_block": "資料登錄人員把原件轉錄成符合欄位字典、資料型別及查重條件的紀錄，交批次與差異表。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "data-entry-keyers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -10477,7 +10653,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "data-entry-keyers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10711,9 +10897,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 OCR、Excel Power Query 或 CSV 模板整理來源，按欄位字典及資料型別匯入。",
-        "對原件編號、批次、查重鍵、前導零、日期及編碼，維護差異表。",
-        "以抽樣複核與例外佇列找錯，保留更正紀錄、稽核軌跡及匯入筆數。"
+        {
+          "$join": [
+            {
+              "$item": "data-entry-keyers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "data-entry-keyers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "data-entry-keyers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "能在大量重複資料保持專注，擅長找例外並遵守資料權限。",
@@ -10747,7 +10963,17 @@
           }
         ]
       },
-      "work_context_block": "只追打字量會跳過驗證。要分原件模糊、資料型別、重複，並告知何者沒有寫入。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "data-entry-keyers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10994,7 +11220,7 @@
       "text": "資料輸入會被自動化嗎？登錄、校對與薪資"
     }
   },
-  "source_content_sha256": "34b5f5067a39207a7e579f76902281f40762fc3e3175ee654c8633fc73844fac",
+  "source_content_sha256": "8e6d0380d69e684cce29a392c51b08ab3134f7dae3c0f34a46840d2fff22cd96",
   "subject": {
     "canonical_slug": "data-entry-keyers",
     "name": "資料登錄人員",

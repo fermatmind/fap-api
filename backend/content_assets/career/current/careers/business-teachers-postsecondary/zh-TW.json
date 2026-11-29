@@ -29,6 +29,33 @@
       "item:business-teachers-postsecondary.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:business-teachers-postsecondary.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:business-teachers-postsecondary.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:business-teachers-postsecondary.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8672,11 +8699,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "大專商管教師用管理個案、課程大綱、量化模型與評分規準教授經營判斷，也負研究及指導。"
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "個案資料與模型限制要先清楚。學生不同主張可並列，但每個推論仍須交代數字。"
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "讀課程大綱，寫個案、問題與 rubric，準備 LMS、課堂討論及學習證據。"
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以試算表、損益兩平、現金流和敏感度分析教會拆變數及證明結論。"
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "兼顧研究計畫、論文、產學合作與學生指導，用助教校閱和學術誠信規範守品質。"
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "大專商管教師用管理個案、課程大綱、量化模型與評分規準教授經營判斷，也負研究及指導。"
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用政大企管徵聘和臺科大課綱整理試教、研究計畫、評量設計及資料來源，再按公告核資格。"
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部職類調查不涵蓋大專。按學校、職級、專兼任、授課及研究給付比較待遇。"
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "business-teachers-postsecondary.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9636,7 +9772,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "大專商管教師用管理個案、課程大綱、量化模型與評分規準教授經營判斷，也負研究及指導。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-teachers-postsecondary.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9651,7 +9797,17 @@
             }
           },
           {
-            "answer": "用政大企管徵聘和臺科大課綱整理試教、研究計畫、評量設計及資料來源，再按公告核資格。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-teachers-postsecondary.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9666,7 +9822,17 @@
             }
           },
           {
-            "answer": "勞動部職類調查不涵蓋大專。按學校、職級、專兼任、授課及研究給付比較待遇。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-teachers-postsecondary.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9986,7 +10152,17 @@
           }
         ]
       },
-      "definition_block": "大專商管教師用管理個案、課程大綱、量化模型與評分規準教授經營判斷，也負研究及指導。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "business-teachers-postsecondary.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "business-teachers-postsecondary.sources.faq.1",
@@ -10130,7 +10306,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "business-teachers-postsecondary.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10364,9 +10550,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "讀課程大綱，寫個案、問題與 rubric，準備 LMS、課堂討論及學習證據。",
-        "以試算表、損益兩平、現金流和敏感度分析教會拆變數及證明結論。",
-        "兼顧研究計畫、論文、產學合作與學生指導，用助教校閱和學術誠信規範守品質。"
+        {
+          "$join": [
+            {
+              "$item": "business-teachers-postsecondary.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "business-teachers-postsecondary.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "business-teachers-postsecondary.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "願意主持討論、追財務證據，也能長期研究、閱卷及指導。",
@@ -10400,7 +10616,17 @@
           }
         ]
       },
-      "work_context_block": "個案資料與模型限制要先清楚。學生不同主張可並列，但每個推論仍須交代數字。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "business-teachers-postsecondary.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10596,7 +10822,7 @@
       "text": "大學商管老師怎麼教個案？聘任、研究與薪資"
     }
   },
-  "source_content_sha256": "8902c4d336000b12cfcb6815c4736769103b1c24f9cf704a00c28cc3440f1dcd",
+  "source_content_sha256": "13919f6de9b56d284385432c103625c9ae84964c8a8b900d7b96db886869877d",
   "subject": {
     "canonical_slug": "business-teachers-postsecondary",
     "name": "大專商學與管理教師",

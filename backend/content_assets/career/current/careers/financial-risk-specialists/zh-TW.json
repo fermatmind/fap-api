@@ -38,6 +38,33 @@
       "item:financial-risk-specialists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:financial-risk-specialists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-risk-specialists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:financial-risk-specialists.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8564,11 +8591,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "金融風控管理曝險、限額及異常，交市場或信用壓力測試、模型驗證、升級通報及可核的部位資料。"
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "盤中及報表日須快速對帳。模型先產生候選，風控核資料及限額後按權限通報。"
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "從交易系統或 SQL 匯部位，核資產、幣別、方向和當日限額。"
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "對信用評等、擔保、違約風險及壓力情境，明講曝險與損失是不同欄。"
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "留超限通報、模型版本、檢查和風險委員會的處置證據。"
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "金融風控管理曝險、限額及異常，交市場或信用壓力測試、模型驗證、升級通報及可核的部位資料。"
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用虛擬部位做 VaR、壓力測試與限額事件表，分清資料時點、部位範圍及發現錯誤時的路徑。"
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部風險控管人員涵蓋不同分工。定級比較模型監看、限額覆核、事故及合規交件。"
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "financial-risk-specialists.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9485,7 +9621,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "金融風控管理曝險、限額及異常，交市場或信用壓力測試、模型驗證、升級通報及可核的部位資料。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-risk-specialists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9500,7 +9646,17 @@
             }
           },
           {
-            "answer": "用虛擬部位做 VaR、壓力測試與限額事件表，分清資料時點、部位範圍及發現錯誤時的路徑。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-risk-specialists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9515,7 +9671,17 @@
             }
           },
           {
-            "answer": "勞動部風險控管人員涵蓋不同分工。定級比較模型監看、限額覆核、事故及合規交件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-risk-specialists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9841,7 +10007,17 @@
           }
         ]
       },
-      "definition_block": "金融風控管理曝險、限額及異常，交市場或信用壓力測試、模型驗證、升級通報及可核的部位資料。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "financial-risk-specialists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "financial-risk-specialists.sources.faq.1",
@@ -9985,7 +10161,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "financial-risk-specialists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10219,9 +10405,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "從交易系統或 SQL 匯部位，核資產、幣別、方向和當日限額。",
-        "對信用評等、擔保、違約風險及壓力情境，明講曝險與損失是不同欄。",
-        "留超限通報、模型版本、檢查和風險委員會的處置證據。"
+        {
+          "$join": [
+            {
+              "$item": "financial-risk-specialists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-risk-specialists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-risk-specialists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "樂於核漏項、追版本及反證，能跟承擔業務結果的人談不確定性。",
@@ -10255,7 +10471,17 @@
           }
         ]
       },
-      "work_context_block": "盤中及報表日須快速對帳。模型先產生候選，風控核資料及限額後按權限通報。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "financial-risk-specialists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10489,7 +10715,7 @@
       "text": "金融風控怎麼判超限？壓力測試、薪資與門檻"
     }
   },
-  "source_content_sha256": "ad472811932b55caad2fcc153ca65f06a1c37dfd0d4c637e47393688ac8e6091",
+  "source_content_sha256": "f344e75057a80d0e854152a1b37ed0441579f8f330e3ffa5011fdd7c984f374c",
   "subject": {
     "canonical_slug": "financial-risk-specialists",
     "name": "金融風險控管專員",

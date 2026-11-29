@@ -1574,6 +1574,30 @@
       "item:bookkeeping-accounting-and-auditing-clerks.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:bookkeeping-accounting-and-auditing-clerks.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22719,6 +22743,102 @@
           "id": "bookkeeping-accounting-and-auditing-clerks.profile.work-context-block.1",
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "会计记账员从发票、收货和付款材料拆出可入账、待补及重复记录，支持应付对账、月结和审计取证。"
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "企业内部、财务共享及代理记账服务的岗位权限不同。应聘前核服务机构职责、复核人和计件口径。"
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 ERP、「金蝶」或「用友」登记应收应付，核「电子发票」、采购订单、「收货单」和币种；需要授权的资料严守可见范围。"
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "靠 Excel、Power Query 或「银行对账单」做勾稽，保付款流水号、原始凭证和「总账」匹配。碰重复或跨月及时留异常。"
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "准备「试算平衡表」、凭证附件索引、待核台账与「审计底稿」。谁制单、复核、付款按岗位权限分开。"
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交三单匹配、往来账和供应商对账。"
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32026,7 +32146,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交三单匹配、往来账和供应商对账。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32041,7 +32171,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32056,7 +32196,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -32662,7 +32812,17 @@
           }
         ]
       },
-      "definition_block": "会计记账员从发票、收货和付款材料拆出可入账、待补及重复记录，支持应付对账、月结和审计取证。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "bookkeeping-accounting-and-auditing-clerks.sources.faq.1",
@@ -33697,9 +33857,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 ERP、「金蝶」或「用友」登记应收应付，核「电子发票」、采购订单、「收货单」和币种；需要授权的资料严守可见范围。",
-        "靠 Excel、Power Query 或「银行对账单」做勾稽，保付款流水号、原始凭证和「总账」匹配。碰重复或跨月及时留异常。",
-        "准备「试算平衡表」、凭证附件索引、待核台账与「审计底稿」。谁制单、复核、付款按岗位权限分开。"
+        {
+          "$join": [
+            {
+              "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34181,7 +34371,17 @@
           }
         ]
       },
-      "work_context_block": "企业内部、财务共享及代理记账服务的岗位权限不同。应聘前核服务机构职责、复核人和计件口径。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -34575,7 +34775,7 @@
       "text": "做账文员会被人工智能替代吗？先看三张凭证"
     }
   },
-  "source_content_sha256": "3cfba7da71082fa5b8344fdb745cc199531b49b48d2c6103ecf2a5fe7c064a48",
+  "source_content_sha256": "3d95f43c04286058f761e998176000977485247a223790b10512f13dd56eea3d",
   "subject": {
     "canonical_slug": "bookkeeping-accounting-and-auditing-clerks",
     "name": "簿记、会计与审计文员",

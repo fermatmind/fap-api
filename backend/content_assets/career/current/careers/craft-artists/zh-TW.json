@@ -32,6 +32,33 @@
       "item:craft-artists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:craft-artists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:craft-artists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:craft-artists.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -9089,11 +9116,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "工藝創作者以陶、木、纖維或金工製作成品，交樣品、工序紀錄、品質級別及可售清單，兼顧材料特性、售價與使用情境。"
+            ]
+          },
+          "id": "craft-artists.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "駐點展售多一段陳列與客人解說，品牌訂製的主要壓力則在色批與交期。"
+            ]
+          },
+          "id": "craft-artists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在窯燒前記泥料批號、釉藥試片和燒成曲線。"
+            ]
+          },
+          "id": "craft-artists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "把同款小批次做瑕疵分級，查可售成品率，留下待說明樣品與不能出貨品。"
+            ]
+          },
+          "id": "craft-artists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "對寄售清冊、包裝損失、退貨條件及製作者署名。"
+            ]
+          },
+          "id": "craft-artists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "工藝創作者以陶、木、纖維或金工製作成品，交樣品、工序紀錄、品質級別及可售清單，兼顧材料特性、售價與使用情境。"
+            ]
+          },
+          "id": "craft-artists.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "挑一件有明確用途的器物，拍原料到成品的照片，附上試片、失敗原因及兩個批次的工時和可用數量。"
+            ]
+          },
+          "id": "craft-artists.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部表3列手工藝合併職類的受僱平均。自營工作室談收入時應從售價扣材料、通路抽成、包裝與不良品工時。"
+            ]
+          },
+          "id": "craft-artists.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "craft-artists.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10047,7 +10183,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "工藝創作者以陶、木、纖維或金工製作成品，交樣品、工序紀錄、品質級別及可售清單，兼顧材料特性、售價與使用情境。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "craft-artists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10062,7 +10208,17 @@
             }
           },
           {
-            "answer": "挑一件有明確用途的器物，拍原料到成品的照片，附上試片、失敗原因及兩個批次的工時和可用數量。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "craft-artists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10077,7 +10233,17 @@
             }
           },
           {
-            "answer": "勞動部表3列手工藝合併職類的受僱平均。自營工作室談收入時應從售價扣材料、通路抽成、包裝與不良品工時。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "craft-artists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10403,7 +10569,17 @@
           }
         ]
       },
-      "definition_block": "工藝創作者以陶、木、纖維或金工製作成品，交樣品、工序紀錄、品質級別及可售清單，兼顧材料特性、售價與使用情境。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "craft-artists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "craft-artists.sources.faq.1",
@@ -10547,7 +10723,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "craft-artists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10781,9 +10967,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "在窯燒前記泥料批號、釉藥試片和燒成曲線。",
-        "把同款小批次做瑕疵分級，查可售成品率，留下待說明樣品與不能出貨品。",
-        "對寄售清冊、包裝損失、退貨條件及製作者署名。"
+        {
+          "$join": [
+            {
+              "$item": "craft-artists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "craft-artists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "craft-artists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "願意重做一件物品，也能在登錄表留下材料批號和結果，適合把創作做成可持續的工作。",
@@ -10817,7 +11033,17 @@
           }
         ]
       },
-      "work_context_block": "駐點展售多一段陳列與客人解說，品牌訂製的主要壓力則在色批與交期。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "craft-artists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11038,7 +11264,7 @@
       "text": "工藝師能靠作品養活自己嗎？拆材料費和工時"
     }
   },
-  "source_content_sha256": "8a04dd1fe55dd937759964890d908818198cd3db71ba99dd5288e365d1dbf38e",
+  "source_content_sha256": "ee802ab13c1c4f53f383431d5419562dd6b1572c29eb9aed7a7a5acce39154de",
   "subject": {
     "canonical_slug": "craft-artists",
     "name": "工藝創作者",

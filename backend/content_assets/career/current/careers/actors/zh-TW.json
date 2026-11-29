@@ -38,6 +38,33 @@
       "item:actors.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:actors.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:actors.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:actors.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -9250,11 +9277,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "演員依角色需求排練、呈現表演並配合連戲及補錄。工作條件包括排練、候場、拍攝、使用權及宣傳要求。"
+            ]
+          },
+          "id": "actors.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "劇場演出頻率與影視通告不同。配音另要核棚錄及同一聲音被用在哪些版本。"
+            ]
+          },
+          "id": "actors.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "依場次整理臺詞、人物關係、走位及導演調整。"
+            ]
+          },
+          "id": "actors.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "和場記核連戲、服裝、道具與鏡次。補錄確認臺詞、口型和聲音時點。"
+            ]
+          },
+          "id": "actors.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核使用期間、宣傳、回收及聲音肖像範圍，留書面通告和出勤。"
+            ]
+          },
+          "id": "actors.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "演員依角色需求排練、呈現表演並配合連戲及補錄。工作條件包括排練、候場、拍攝、使用權及宣傳要求。"
+            ]
+          },
+          "id": "actors.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "用自有角色片段做試鏡帶和兩個表演選擇，附演出條件、本人角色及有權公開使用的片段。"
+            ]
+          },
+          "id": "actors.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部表3與表19合列演員、配音等表演藝術人員。片酬應看排練、候場、補拍及實際授權。"
+            ]
+          },
+          "id": "actors.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "actors.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10172,7 +10308,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "演員依角色需求排練、呈現表演並配合連戲及補錄。工作條件包括排練、候場、拍攝、使用權及宣傳要求。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "actors.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10187,7 +10333,17 @@
             }
           },
           {
-            "answer": "用自有角色片段做試鏡帶和兩個表演選擇，附演出條件、本人角色及有權公開使用的片段。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "actors.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10202,7 +10358,17 @@
             }
           },
           {
-            "answer": "勞動部表3與表19合列演員、配音等表演藝術人員。片酬應看排練、候場、補拍及實際授權。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "actors.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10531,7 +10697,17 @@
           }
         ]
       },
-      "definition_block": "演員依角色需求排練、呈現表演並配合連戲及補錄。工作條件包括排練、候場、拍攝、使用權及宣傳要求。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "actors.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -10675,7 +10851,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "actors.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10909,9 +11095,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "依場次整理臺詞、人物關係、走位及導演調整。",
-        "和場記核連戲、服裝、道具與鏡次。補錄確認臺詞、口型和聲音時點。",
-        "核使用期間、宣傳、回收及聲音肖像範圍，留書面通告和出勤。"
+        {
+          "$join": [
+            {
+              "$item": "actors.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "actors.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "actors.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "願意重來同一段但保持前後動作一致，能聽導演給具體改法並保留安全界線。",
@@ -10945,7 +11161,17 @@
           }
         ]
       },
-      "work_context_block": "劇場演出頻率與影視通告不同。配音另要核棚錄及同一聲音被用在哪些版本。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "actors.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11192,7 +11418,7 @@
       "text": "演員試鏡之外怎麼工作？片酬、排練與使用權"
     }
   },
-  "source_content_sha256": "ef10ce3853e10bce5b318d19f88325a3128d5f886e94ef41e1288b7c3174d697",
+  "source_content_sha256": "a0c342e0d2f031d84a0590b7d25515c57ac4ff2218f477d9607ba188fb9df54f",
   "subject": {
     "canonical_slug": "actors",
     "name": "演員",

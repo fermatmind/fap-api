@@ -38,6 +38,33 @@
       "item:computer-hardware-engineers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:computer-hardware-engineers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:computer-hardware-engineers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8681,11 +8708,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "電腦硬體工程師設計、驗證與改版線路板，從原理圖、PCB 到 SI／PI、品管及驗證報告。"
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "品牌端盯產品經驗、ODM 重量產協作，零件供應商可能要跟客戶重驗故障。調職時按產品版本和機種分。"
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用原理圖、PCB 疊層、BOM 和工程變更管理電路。同時考量時序、SI 訊號完整性與 PI 電源完整性。"
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用示波器、邏輯分析儀及測試點追開機和異常。記版本、溫度、量測方法和樣本。"
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "完成 DVT、試產與量產移交，與品質及驗證單位確認 EMC 和依品項適用的 BSMI 檢測。"
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "電腦硬體工程師設計、驗證與改版線路板，從原理圖、PCB 到 SI／PI、品管及驗證報告。"
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "準備原理圖節點、同版波形、重現條件及讀回紀錄。說清是哪片板、哪個修訂及剩多少餘量。"
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "臺灣勞動部電機電子工程類未拆硬體板級職稱。談薪另問試產、客訴、出差及功耗或電磁驗收責任。"
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9646,7 +9782,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "電腦硬體工程師設計、驗證與改版線路板，從原理圖、PCB 到 SI／PI、品管及驗證報告。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-hardware-engineers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9661,7 +9807,17 @@
             }
           },
           {
-            "answer": "準備原理圖節點、同版波形、重現條件及讀回紀錄。說清是哪片板、哪個修訂及剩多少餘量。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-hardware-engineers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9676,7 +9832,17 @@
             }
           },
           {
-            "answer": "臺灣勞動部電機電子工程類未拆硬體板級職稱。談薪另問試產、客訴、出差及功耗或電磁驗收責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-hardware-engineers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10005,7 +10171,17 @@
           }
         ]
       },
-      "definition_block": "電腦硬體工程師設計、驗證與改版線路板，從原理圖、PCB 到 SI／PI、品管及驗證報告。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "computer-hardware-engineers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "computer-hardware-engineers.sources.faq.1",
@@ -10149,7 +10325,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "computer-hardware-engineers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10383,9 +10569,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用原理圖、PCB 疊層、BOM 和工程變更管理電路。同時考量時序、SI 訊號完整性與 PI 電源完整性。",
-        "用示波器、邏輯分析儀及測試點追開機和異常。記版本、溫度、量測方法和樣本。",
-        "完成 DVT、試產與量產移交，與品質及驗證單位確認 EMC 和依品項適用的 BSMI 檢測。"
+        {
+          "$join": [
+            {
+              "$item": "computer-hardware-engineers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-hardware-engineers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-hardware-engineers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你樂於反覆量測及查原理圖，能從一張波形追到變更和另一位工程師的證據。",
@@ -10419,7 +10635,17 @@
           }
         ]
       },
-      "work_context_block": "品牌端盯產品經驗、ODM 重量產協作，零件供應商可能要跟客戶重驗故障。調職時按產品版本和機種分。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "computer-hardware-engineers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10653,7 +10879,7 @@
       "text": "硬體工程師怎麼找板子問題？從原理圖到試產"
     }
   },
-  "source_content_sha256": "b9c6e7a37b3733f848603aff4d7cd05231450498426e20e364156fcf04da87cd",
+  "source_content_sha256": "f76458607158bc906867c8bd6bfbc27d56ebc41f035ef806828c2aae4f795474",
   "subject": {
     "canonical_slug": "computer-hardware-engineers",
     "name": "電腦硬體工程師",

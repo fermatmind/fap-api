@@ -38,6 +38,33 @@
       "item:penetration-testers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:penetration-testers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:penetration-testers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:penetration-testers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8791,11 +8818,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "授權資安測試工程師按書面範圍規劃工作、記錄可核證據，交漏洞優先序、修復建議及驗收條件。"
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "案源包括產品資安、內部治理支援和委外評估。保密、修復時間窗和可出境的資料需在開案前核對。"
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "讀授權書、工單、測試環境、資產清冊和停止條件，確認服務擁有者與可交資料。"
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 OWASP Top 10 和回報類別解釋風險，依 CVSS 作一項分級輸入，再核服務重要性。"
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "去識別化證據，寫漏洞報告、修復驗證及例外記錄。說明 Burp Suite 的採用限於合約與核可環境。"
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "授權資安測試工程師按書面範圍規劃工作、記錄可核證據，交漏洞優先序、修復建議及驗收條件。"
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "以公開範本做一份範圍、證據和修復回驗的空白報告，示範如何核批準、處理個資與暫緩。"
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部資訊專業類只作相鄰對照。談薪先查受託服務、報告責任、異地專案及修復追蹤負擔。"
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "penetration-testers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9762,7 +9898,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "授權資安測試工程師按書面範圍規劃工作、記錄可核證據，交漏洞優先序、修復建議及驗收條件。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "penetration-testers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9777,7 +9923,17 @@
             }
           },
           {
-            "answer": "以公開範本做一份範圍、證據和修復回驗的空白報告，示範如何核批準、處理個資與暫緩。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "penetration-testers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9792,7 +9948,17 @@
             }
           },
           {
-            "answer": "勞動部資訊專業類只作相鄰對照。談薪先查受託服務、報告責任、異地專案及修復追蹤負擔。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "penetration-testers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10121,7 +10287,17 @@
           }
         ]
       },
-      "definition_block": "授權資安測試工程師按書面範圍規劃工作、記錄可核證據，交漏洞優先序、修復建議及驗收條件。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "penetration-testers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "penetration-testers.sources.faq.1",
@@ -10265,7 +10441,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "penetration-testers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10499,9 +10685,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "讀授權書、工單、測試環境、資產清冊和停止條件，確認服務擁有者與可交資料。",
-        "用 OWASP Top 10 和回報類別解釋風險，依 CVSS 作一項分級輸入，再核服務重要性。",
-        "去識別化證據，寫漏洞報告、修復驗證及例外記錄。說明 Burp Suite 的採用限於合約與核可環境。"
+        {
+          "$join": [
+            {
+              "$item": "penetration-testers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "penetration-testers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "penetration-testers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你重視哪個系統能處理、誰核可及證據如何保存，願意把結論寫到修復者能接手。",
@@ -10535,7 +10751,17 @@
           }
         ]
       },
-      "work_context_block": "案源包括產品資安、內部治理支援和委外評估。保密、修復時間窗和可出境的資料需在開案前核對。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "penetration-testers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10769,7 +10995,7 @@
       "text": "滲透測試工程師如何守授權？入行、報告和薪資"
     }
   },
-  "source_content_sha256": "16c84fe24192fce4af79bb74ac7423805c0b5a44edf65fcef3af38d2c2fccc37",
+  "source_content_sha256": "e11a30d6b0d47f1b2beba6cccd362214607054a728c4683e97ca540b6b46360c",
   "subject": {
     "canonical_slug": "penetration-testers",
     "name": "授權資安測試工程師",

@@ -53,6 +53,33 @@
       "item:project-management-specialists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:project-management-specialists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:project-management-specialists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:project-management-specialists.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9694,11 +9721,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Project management specialists organize projects around scope, schedule, cost and acceptance. They collect dependencies, manage risks and changes and keep stakeholders informed about decisions. A project specialist should know which work controls the finish date and which can absorb a change. Recalculate the network and ask the owner to clear the new baseline."
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Internal teams may coordinate with engineering and operations. Client delivery can require contractual signoff. PMO roles often maintain consistent portfolio reporting rather than manage every task."
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Build a work breakdown structure, milestone list and dependency map. Use Microsoft Project, Jira or another approved planning tool to track actual status."
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Calculate the critical path and float where the scheduling method applies. Document change control, needed information and impacts to the baseline."
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Maintain a RAID log, RACI and acceptance criteria. Confirm the real approver and show the project owner how a change alters schedule, cost or scope."
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Milestones, dependency map and release plan is one common deliverable."
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "project-management-specialists.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10626,7 +10762,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Milestones, dependency map and release plan is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "project-management-specialists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10641,7 +10787,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "project-management-specialists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10656,7 +10812,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "project-management-specialists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10919,7 +11085,17 @@
           }
         ]
       },
-      "definition_block": "Project management specialists organize projects around scope, schedule, cost and acceptance. They collect dependencies, manage risks and changes and keep stakeholders informed about decisions. A project specialist should know which work controls the finish date and which can absorb a change. Recalculate the network and ask the owner to clear the new baseline.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "project-management-specialists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "project-management-specialists.sources.faq.1",
@@ -11066,7 +11242,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "project-management-specialists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11314,9 +11500,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Build a work breakdown structure, milestone list and dependency map. Use Microsoft Project, Jira or another approved planning tool to track actual status.",
-        "Calculate the critical path and float where the scheduling method applies. Document change control, needed information and impacts to the baseline.",
-        "Maintain a RAID log, RACI and acceptance criteria. Confirm the real approver and show the project owner how a change alters schedule, cost or scope."
+        {
+          "$join": [
+            {
+              "$item": "project-management-specialists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "project-management-specialists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "project-management-specialists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11375,7 +11591,17 @@
           }
         ]
       },
-      "work_context_block": "Internal teams may coordinate with engineering and operations. Client delivery can require contractual signoff. PMO roles often maintain consistent portfolio reporting rather than manage every task."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "project-management-specialists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11549,7 +11775,7 @@
       "text": "Project Management Jobs: Dependencies, Risk and Pay"
     }
   },
-  "source_content_sha256": "06131c25cf98aa407b08ee2ee30c9df89d47dda6976d21434adbe34a506b47a0",
+  "source_content_sha256": "8a76322f2d288bb48f74b4d99490fd9497b2c0f0042ba94be293e4c57de8d576",
   "subject": {
     "canonical_slug": "project-management-specialists",
     "name": "Project management specialists",

@@ -160,6 +160,30 @@
       },
       "item:data-scientists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:data-scientists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
       }
     },
     "module_order": [
@@ -12349,6 +12373,102 @@
             "r5-onet-current"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Data scientists turn a business question into a measurable outcome, build predictive evidence and test decisions. A holdout tests model performance; a randomized A/B design can evaluate intervention impact. Those results stay separate until teams can verify assignments, outcomes and the conditions for rolling out."
+            ]
+          },
+          "id": "data-scientists.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Product teams focus on decisions and experimentation. Risk and regulated teams may require deeper validation, explainability and review before using a model."
+            ]
+          },
+          "id": "data-scientists.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use SQL, Python and pandas to assemble reproducible features from timestamped data. Track model versions with MLflow and train with scikit-learn or PyTorch."
+            ]
+          },
+          "id": "data-scientists.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Separate a temporal holdout, leakage check and calibration curve from an A/B design. Write assignment, exposure, primary metric, guardrails and a power plan."
+            ]
+          },
+          "id": "data-scientists.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Check drift and subgroup performance after rollout. Tie results back to an experiment memo and a monitoring dashboard."
+            ]
+          },
+          "id": "data-scientists.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Instrument and read randomized assignments is one common deliverable."
+            ]
+          },
+          "id": "data-scientists.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "data-scientists.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "data-scientists.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
         }
       ]
     },
@@ -13988,7 +14108,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Instrument and read randomized assignments is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "data-scientists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -14003,7 +14133,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "data-scientists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -14018,7 +14158,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "data-scientists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -14296,7 +14446,17 @@
           }
         ]
       },
-      "definition_block": "Data scientists turn a business question into a measurable outcome, build predictive evidence and test decisions. A holdout tests model performance; a randomized A/B design can evaluate intervention impact. Those results stay separate until teams can verify assignments, outcomes and the conditions for rolling out.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "data-scientists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -14794,9 +14954,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use SQL, Python and pandas to assemble reproducible features from timestamped data. Track model versions with MLflow and train with scikit-learn or PyTorch.",
-        "Separate a temporal holdout, leakage check and calibration curve from an A/B design. Write assignment, exposure, primary metric, guardrails and a power plan.",
-        "Check drift and subgroup performance after rollout. Tie results back to an experiment memo and a monitoring dashboard."
+        {
+          "$join": [
+            {
+              "$item": "data-scientists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "data-scientists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "data-scientists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -14855,7 +15045,17 @@
           }
         ]
       },
-      "work_context_block": "Product teams focus on decisions and experimentation. Risk and regulated teams may require deeper validation, explainability and review before using a model."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "data-scientists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -15305,7 +15505,7 @@
       "text": "Data Scientist Careers: Pay, Experiments and AI"
     }
   },
-  "source_content_sha256": "3dd0c055363b72a340661f23e74af0be84604f7453258b6a830330fcc96b1c4d",
+  "source_content_sha256": "9ce2185c49b2dd34f1e1afb13da8a9931656a2ef3c4e2c463a68035adfdaacc0",
   "subject": {
     "canonical_slug": "data-scientists",
     "name": "Data Scientists",

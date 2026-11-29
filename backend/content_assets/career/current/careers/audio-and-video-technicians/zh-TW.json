@@ -38,6 +38,33 @@
       "item:audio-and-video-technicians.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:audio-and-video-technicians.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:audio-and-video-technicians.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:audio-and-video-technicians.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8791,11 +8818,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "視聽設備技術員負責裝設、測試及值機，最後逐一看會場、遠端和錄影，確保各出口真的接到指定訊號。"
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "進場時間、高峰活動及拆場先後不同。採購設備之前也要問場館現有電源和網路。"
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "把麥克風、混音器、DSP、HDMI、SDI 等畫成訊號圖，核交界規格及線路標籤。"
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "現場 FOH 看音量及回授，遠端 Zoom 用人工端對端核語音，OBS 錄影另路看音畫同步。"
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "做彩排與交班，記值機時間、直接回退方式和備機放哪裡。"
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "視聽設備技術員負責裝設、測試及值機，最後逐一看會場、遠端和錄影，確保各出口真的接到指定訊號。"
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "做一張音訊路由圖和三端檢查單，排出來源、FOH、遠端回傳及錄影，然後列少一路訊號時的切換方式。"
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部表3和出版影音及資通訊業表12合列廣播及視聽技術員。活動工作安排另問進場、拆臺與夜間加班。"
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "audio-and-video-technicians.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9770,7 +9906,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "視聽設備技術員負責裝設、測試及值機，最後逐一看會場、遠端和錄影，確保各出口真的接到指定訊號。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "audio-and-video-technicians.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9785,7 +9931,17 @@
             }
           },
           {
-            "answer": "做一張音訊路由圖和三端檢查單，排出來源、FOH、遠端回傳及錄影，然後列少一路訊號時的切換方式。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "audio-and-video-technicians.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9800,7 +9956,17 @@
             }
           },
           {
-            "answer": "勞動部表3和出版影音及資通訊業表12合列廣播及視聽技術員。活動工作安排另問進場、拆臺與夜間加班。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "audio-and-video-technicians.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10129,7 +10295,17 @@
           }
         ]
       },
-      "definition_block": "視聽設備技術員負責裝設、測試及值機，最後逐一看會場、遠端和錄影，確保各出口真的接到指定訊號。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "audio-and-video-technicians.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "audio-and-video-technicians.sources.faq.1",
@@ -10273,7 +10449,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "audio-and-video-technicians.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10507,9 +10693,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "把麥克風、混音器、DSP、HDMI、SDI 等畫成訊號圖，核交界規格及線路標籤。",
-        "現場 FOH 看音量及回授，遠端 Zoom 用人工端對端核語音，OBS 錄影另路看音畫同步。",
-        "做彩排與交班，記值機時間、直接回退方式和備機放哪裡。"
+        {
+          "$join": [
+            {
+              "$item": "audio-and-video-technicians.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "audio-and-video-technicians.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "audio-and-video-technicians.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "喜歡在開場倒數內查故障，也願意每天省下一段時間確認接頭、電源和訊號出口。",
@@ -10543,7 +10759,17 @@
           }
         ]
       },
-      "work_context_block": "進場時間、高峰活動及拆場先後不同。採購設備之前也要問場館現有電源和網路。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "audio-and-video-technicians.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10777,7 +11003,7 @@
       "text": "活動視聽技術員怎麼救場？接線、驗收和薪資"
     }
   },
-  "source_content_sha256": "d6b3a93b63fd84caee298da242ccc83b70dec34c309a1982a3f9c1639808d15e",
+  "source_content_sha256": "e52317094fc0838e628fa6eaab813a15dea2220a61e9c00c03aef43ad3c73e31",
   "subject": {
     "canonical_slug": "audio-and-video-technicians",
     "name": "視聽設備技術員",

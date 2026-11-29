@@ -43,6 +43,33 @@
       },
       "item:customer-service-representatives.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
+      },
+      "item:customer-service-representatives.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:customer-service-representatives.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:customer-service-representatives.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:customer-service-representatives.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:customer-service-representatives.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:customer-service-representatives.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:customer-service-representatives.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:customer-service-representatives.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:customer-service-representatives.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
       }
     },
     "module_order": [
@@ -9016,11 +9043,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "客服專員從 CRM 和訂單核對來意，按 SOP、SLA 和授權處理、回報或轉交客訴並留下責任人。"
+            ]
+          },
+          "id": "customer-service-representatives.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "回覆速度和解決結果可能不同，要分報已受理、已轉審及已完成。"
+            ]
+          },
+          "id": "customer-service-representatives.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 CRM、工單、知識庫和電話紀錄查訂單及聯繫時序。"
+            ]
+          },
+          "id": "customer-service-representatives.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "在 SLA、SOP 及授權矩陣內答覆，必要時升級退費、保固、物流或個資。"
+            ]
+          },
+          "id": "customer-service-representatives.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "維護首次解決率、CSAT、重開率及品質抽查，將未結案交給具責任人。"
+            ]
+          },
+          "id": "customer-service-representatives.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "客服專員從 CRM 和訂單核對來意，按 SOP、SLA 和授權處理、回報或轉交客訴並留下責任人。"
+            ]
+          },
+          "id": "customer-service-representatives.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "拿行政院消費爭議申訴資料做兩筆虛擬工單，記收件日、主張、證據缺口、往返和下一站。"
+            ]
+          },
+          "id": "customer-service-representatives.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "電話及網路客服合列統計。僱主待遇另看夜班、語言、委外、品質指標及升級責任。"
+            ]
+          },
+          "id": "customer-service-representatives.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "customer-service-representatives.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9974,7 +10110,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "客服專員從 CRM 和訂單核對來意，按 SOP、SLA 和授權處理、回報或轉交客訴並留下責任人。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "customer-service-representatives.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9989,7 +10135,17 @@
             }
           },
           {
-            "answer": "拿行政院消費爭議申訴資料做兩筆虛擬工單，記收件日、主張、證據缺口、往返和下一站。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "customer-service-representatives.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10004,7 +10160,17 @@
             }
           },
           {
-            "answer": "電話及網路客服合列統計。僱主待遇另看夜班、語言、委外、品質指標及升級責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "customer-service-representatives.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10330,7 +10496,17 @@
           }
         ]
       },
-      "definition_block": "客服專員從 CRM 和訂單核對來意，按 SOP、SLA 和授權處理、回報或轉交客訴並留下責任人。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "customer-service-representatives.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "actors.sources.faq.1",
@@ -10474,7 +10650,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "customer-service-representatives.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10708,9 +10894,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 CRM、工單、知識庫和電話紀錄查訂單及聯繫時序。",
-        "在 SLA、SOP 及授權矩陣內答覆，必要時升級退費、保固、物流或個資。",
-        "維護首次解決率、CSAT、重開率及品質抽查，將未結案交給具責任人。"
+        {
+          "$join": [
+            {
+              "$item": "customer-service-representatives.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "customer-service-representatives.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "customer-service-representatives.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "願意傾聽並能把情緒改成具體下一步，也守得住可承諾範圍。",
@@ -10744,7 +10960,17 @@
           }
         ]
       },
-      "work_context_block": "回覆速度和解決結果可能不同，要分報已受理、已轉審及已完成。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "customer-service-representatives.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10991,7 +11217,7 @@
       "text": "客服會被 AI 取代嗎？客訴處理、輪班與薪資"
     }
   },
-  "source_content_sha256": "2fb6764a2bfd8d84d0316b5156b13990e61d67104bb676a924cfe4db4df2a9e3",
+  "source_content_sha256": "1a0dde61c0d6849b4ca216bf33e87c8350c6cc8abaa51be1632c18c6696d8e4c",
   "subject": {
     "canonical_slug": "customer-service-representatives",
     "name": "客服專員",

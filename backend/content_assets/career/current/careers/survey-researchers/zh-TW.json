@@ -38,6 +38,33 @@
       "item:survey-researchers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:survey-researchers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:survey-researchers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:survey-researchers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:survey-researchers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:survey-researchers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:survey-researchers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:survey-researchers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:survey-researchers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:survey-researchers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:survey-researchers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -9196,11 +9223,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "調查研究員設計問卷、抽樣與訪問，核對回收、權重和不回覆情形，再交出可理解也可回查的統計報告。"
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "公共調查要交方法和資料品質證據；市調工作常面臨時程與客戶問題；校園或研究法人可能較重視試訪和資料保存規則。"
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "定義母體和抽樣框，規劃機率抽樣、分層、配額或其他方法。試訪查出問法讓誰無法回答，再保存修訂版本、跳題規則與訪員紀錄，確認不同管道的措辭是否一致。"
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以 CATI 或網路問卷執行訪問。檢查回收率、有效樣本、拒訪、重複及不回覆。"
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 R、SPSS 或其他工具檢查權重與估計。交抽樣說明、交叉表、資料字典及易懂的解讀範圍。改用電話或線上訪問時要另外評估涵蓋差異；加權前先想清資料能否代表原設計的母體。"
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "調查研究員設計問卷、抽樣與訪問，核對回收、權重和不回覆情形，再交出可理解也可回查的統計報告。"
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "做一份短問卷、抽樣計畫及試訪修訂。附有效分母、訪問結果代碼和一段限制，讓評審能重算。"
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "研究職務與訪問執行是不同公表列，談聘用先確認問卷設計、樣本品質責任及專案時程，再拆固定與額外給付。"
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10152,7 +10288,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "調查研究員設計問卷、抽樣與訪問，核對回收、權重和不回覆情形，再交出可理解也可回查的統計報告。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "survey-researchers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -10167,7 +10313,17 @@
             }
           },
           {
-            "answer": "做一份短問卷、抽樣計畫及試訪修訂。附有效分母、訪問結果代碼和一段限制，讓評審能重算。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "survey-researchers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -10182,7 +10338,17 @@
             }
           },
           {
-            "answer": "研究職務與訪問執行是不同公表列，談聘用先確認問卷設計、樣本品質責任及專案時程，再拆固定與額外給付。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "survey-researchers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10511,7 +10677,17 @@
           }
         ]
       },
-      "definition_block": "調查研究員設計問卷、抽樣與訪問，核對回收、權重和不回覆情形，再交出可理解也可回查的統計報告。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "survey-researchers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "survey-researchers.sources.faq.1",
@@ -10639,7 +10815,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "survey-researchers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10873,9 +11059,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "定義母體和抽樣框，規劃機率抽樣、分層、配額或其他方法。試訪查出問法讓誰無法回答，再保存修訂版本、跳題規則與訪員紀錄，確認不同管道的措辭是否一致。",
-        "以 CATI 或網路問卷執行訪問。檢查回收率、有效樣本、拒訪、重複及不回覆。",
-        "用 R、SPSS 或其他工具檢查權重與估計。交抽樣說明、交叉表、資料字典及易懂的解讀範圍。改用電話或線上訪問時要另外評估涵蓋差異；加權前先想清資料能否代表原設計的母體。"
+        {
+          "$join": [
+            {
+              "$item": "survey-researchers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "survey-researchers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "survey-researchers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你願意從題目措辭一直查到樣本分母，並能在委託方催結果時堅持解讀範圍。",
@@ -10909,7 +11125,17 @@
           }
         ]
       },
-      "work_context_block": "公共調查要交方法和資料品質證據；市調工作常面臨時程與客戶問題；校園或研究法人可能較重視試訪和資料保存規則。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "survey-researchers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11156,7 +11382,7 @@
       "text": "調查研究員如何讀問卷？抽樣、回收率與薪資"
     }
   },
-  "source_content_sha256": "457d3fd490034eecd7758ba28bfbb08a928aacbf31299b32dee69baf40c0053d",
+  "source_content_sha256": "e34cc9def05e8e80b75b6cf8628b67ce49fb42f11a15e2b8a1949eb5d9f672ff",
   "subject": {
     "canonical_slug": "survey-researchers",
     "name": "調查研究員",

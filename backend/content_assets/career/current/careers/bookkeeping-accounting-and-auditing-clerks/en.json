@@ -53,6 +53,33 @@
       "item:bookkeeping-accounting-and-auditing-clerks.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:bookkeeping-accounting-and-auditing-clerks.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:bookkeeping-accounting-and-auditing-clerks.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9658,11 +9685,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Bookkeeping, accounting and auditing clerks record transactions, check source documents and reconcile accounts. They maintain reliable records and send exceptions to someone authorized to resolve them. A deposit can already be in the books even though it has not cleared the bank. Reconcile timing and test proposed corrections independently before approving new entries."
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "A small organization may ask one clerk to handle several accounts. Shared service teams can specialize in invoice processing. Accounting offices may cover multiple clients and filing deadlines."
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use QuickBooks Online or an ERP to enter invoices, code transactions to the chart of accounts and reconcile the general ledger."
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Match an invoice, purchase order and receipt where required. Check accounts payable and accounts receivable aging and follow the assigned approval route."
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Compare the bank statement with the ledger and identify deposits in transit, fees and possible duplicate entries. Preserve the reconciliation report and audit trail."
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Invoice register and payment exceptions is one common deliverable."
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10589,7 +10725,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Invoice register and payment exceptions is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10604,7 +10750,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10619,7 +10775,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10882,7 +11048,17 @@
           }
         ]
       },
-      "definition_block": "Bookkeeping, accounting and auditing clerks record transactions, check source documents and reconcile accounts. They maintain reliable records and send exceptions to someone authorized to resolve them. A deposit can already be in the books even though it has not cleared the bank. Reconcile timing and test proposed corrections independently before approving new entries.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "bookkeeping-accounting-and-auditing-clerks.sources.faq.1",
@@ -11029,7 +11205,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11277,9 +11463,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use QuickBooks Online or an ERP to enter invoices, code transactions to the chart of accounts and reconcile the general ledger.",
-        "Match an invoice, purchase order and receipt where required. Check accounts payable and accounts receivable aging and follow the assigned approval route.",
-        "Compare the bank statement with the ledger and identify deposits in transit, fees and possible duplicate entries. Preserve the reconciliation report and audit trail."
+        {
+          "$join": [
+            {
+              "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11338,7 +11554,17 @@
           }
         ]
       },
-      "work_context_block": "A small organization may ask one clerk to handle several accounts. Shared service teams can specialize in invoice processing. Accounting offices may cover multiple clients and filing deadlines."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "bookkeeping-accounting-and-auditing-clerks.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11512,7 +11738,7 @@
       "text": "Bookkeeping Clerk Jobs: Reconcile the Record and Get Paid"
     }
   },
-  "source_content_sha256": "dfe24f849390fd65bd92ed960fafde52d7e3e10256ea899ae4d1992e00143517",
+  "source_content_sha256": "d809f6866042abd0addd8afbc34a6059e0a898e7f5753b1b5bab61e19e3ee8f6",
   "subject": {
     "canonical_slug": "bookkeeping-accounting-and-auditing-clerks",
     "name": "Bookkeeping, Accounting, and Auditing Clerks",

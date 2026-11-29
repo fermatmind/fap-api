@@ -38,6 +38,33 @@
       "item:computer-network-support-specialists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:computer-network-support-specialists.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-support-specialists.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-support-specialists.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-support-specialists.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-support-specialists.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-support-specialists.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-support-specialists.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-support-specialists.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-network-support-specialists.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:computer-network-support-specialists.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8791,11 +8818,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "網路技術支援專員做第一線分級，讀終端、網路及連線證據。必要時按 SLA 把問題升級交給維運。"
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "企業服務臺先分辨帳號、終端與通路；駐點要記現場設備、埠及換線結果；監控中心則把多站點的同一分鐘訊號對到專線。即便使用者都說被踢出，三種交件也各有不同的門檻。"
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "接工單後按照 SLA 確認終端、連線方式、影響範圍及失敗時間。"
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "閱讀已核對的 DNS、DHCP、VPN、ping 和 traceroute 紀錄。只有授權及必要時才使用 Wireshark 讀指定資料。"
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "記封包遺失、介面狀態及監控時間，若跨區或多人受影響改由網路維運。交事件單和排障時間線。"
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "網路技術支援專員做第一線分級，讀終端、網路及連線證據。必要時按 SLA 把問題升級交給維運。"
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "做一張能回放的離線工單。寫發生時點、受影響範圍、已看的訊號、截止及下一班要接的事。"
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部資訊管理及維護技術員可參考。談薪時查外勤、待命、夜班、工單責任和升級權限。"
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "computer-network-support-specialists.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9789,7 +9925,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "網路技術支援專員做第一線分級，讀終端、網路及連線證據。必要時按 SLA 把問題升級交給維運。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-network-support-specialists.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9804,7 +9950,17 @@
             }
           },
           {
-            "answer": "做一張能回放的離線工單。寫發生時點、受影響範圍、已看的訊號、截止及下一班要接的事。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-network-support-specialists.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9819,7 +9975,17 @@
             }
           },
           {
-            "answer": "勞動部資訊管理及維護技術員可參考。談薪時查外勤、待命、夜班、工單責任和升級權限。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-network-support-specialists.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10148,7 +10314,17 @@
           }
         ]
       },
-      "definition_block": "網路技術支援專員做第一線分級，讀終端、網路及連線證據。必要時按 SLA 把問題升級交給維運。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "computer-network-support-specialists.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "computer-network-support-specialists.sources.faq.1",
@@ -10292,7 +10468,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "computer-network-support-specialists.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10526,9 +10712,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "接工單後按照 SLA 確認終端、連線方式、影響範圍及失敗時間。",
-        "閱讀已核對的 DNS、DHCP、VPN、ping 和 traceroute 紀錄。只有授權及必要時才使用 Wireshark 讀指定資料。",
-        "記封包遺失、介面狀態及監控時間，若跨區或多人受影響改由網路維運。交事件單和排障時間線。"
+        {
+          "$join": [
+            {
+              "$item": "computer-network-support-specialists.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-network-support-specialists.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-network-support-specialists.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "願意問清楚症狀、重試時間和現場狀態，能把結果整理成下一位同事能接的工單。",
@@ -10562,7 +10778,17 @@
           }
         ]
       },
-      "work_context_block": "企業服務臺先分辨帳號、終端與通路；駐點要記現場設備、埠及換線結果；監控中心則把多站點的同一分鐘訊號對到專線。即便使用者都說被踢出，三種交件也各有不同的門檻。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "computer-network-support-specialists.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10796,7 +11022,7 @@
       "text": "網路技術支援怎麼判故障？工單、輪班和入門"
     }
   },
-  "source_content_sha256": "5f2dec1023226452d3422c1070de3fcd2cbc7ae636d68fcb96dda980a1c6bb02",
+  "source_content_sha256": "4357ba6c624cf806c41eca3ee4e46f5e1e47a650fc9c8cd6a427e455cf7badb8",
   "subject": {
     "canonical_slug": "computer-network-support-specialists",
     "name": "網路技術支援專員",

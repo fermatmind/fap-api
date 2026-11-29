@@ -53,6 +53,33 @@
       "item:computer-hardware-engineers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:computer-hardware-engineers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:computer-hardware-engineers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:computer-hardware-engineers.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9766,11 +9793,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Computer hardware engineers design and test the components of computers and devices. They turn interface, signal, power and reliability requirements into schematics, layouts and evidence about verified hardware. A board release needs a connection between the schematic, the manufactured revision and the measured behavior. A USB layout review can check trace matching from the design, then use an oscilloscope or analyzer to see whether the reconstructed board actually passes verification."
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "BLS lists semiconductor and electronic component manufacturing, computer systems design and research services among employer settings. Board teams deliver schematic and signal checks; processor or memory teams may deliver RTL or hardware validation evidence. Small device firms can combine bring-up and supplier work."
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Create schematics, PCB stack-ups and a BOM in tools such as KiCad or Altium Designer. Review return paths, connectors and design rule checks with the fabricator during a DFM review."
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use an oscilloscope or logic analyzer for bring-up. Investigate signal integrity and power integrity alongside embedded and manufacturing teams."
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Document EMI and EMC observations, test fixtures and the approved prototype revision. Regulated products may need independent laboratory testing and customer acceptance."
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Schematics, stack-up and layout constraints is one common deliverable."
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and editorial notes"
+            ]
+          },
+          "id": "computer-hardware-engineers.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10702,7 +10838,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Schematics, stack-up and layout constraints is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-hardware-engineers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10717,7 +10863,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-hardware-engineers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10732,7 +10888,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "computer-hardware-engineers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10995,7 +11161,17 @@
           }
         ]
       },
-      "definition_block": "Computer hardware engineers design and test the components of computers and devices. They turn interface, signal, power and reliability requirements into schematics, layouts and evidence about verified hardware. A board release needs a connection between the schematic, the manufactured revision and the measured behavior. A USB layout review can check trace matching from the design, then use an oscilloscope or analyzer to see whether the reconstructed board actually passes verification.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "computer-hardware-engineers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "computer-hardware-engineers.sources.faq.1",
@@ -11190,7 +11366,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and editorial notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "computer-hardware-engineers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11438,9 +11624,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Create schematics, PCB stack-ups and a BOM in tools such as KiCad or Altium Designer. Review return paths, connectors and design rule checks with the fabricator during a DFM review.",
-        "Use an oscilloscope or logic analyzer for bring-up. Investigate signal integrity and power integrity alongside embedded and manufacturing teams.",
-        "Document EMI and EMC observations, test fixtures and the approved prototype revision. Regulated products may need independent laboratory testing and customer acceptance."
+        {
+          "$join": [
+            {
+              "$item": "computer-hardware-engineers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-hardware-engineers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "computer-hardware-engineers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11499,7 +11715,17 @@
           }
         ]
       },
-      "work_context_block": "BLS lists semiconductor and electronic component manufacturing, computer systems design and research services among employer settings. Board teams deliver schematic and signal checks; processor or memory teams may deliver RTL or hardware validation evidence. Small device firms can combine bring-up and supplier work."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "computer-hardware-engineers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11673,7 +11899,7 @@
       "text": "Computer Hardware Engineering From PCB to Bench Test"
     }
   },
-  "source_content_sha256": "f1eb7474a3d53a30bafd98fa39f5e7f08b485d01a8a5f14473298da492c53701",
+  "source_content_sha256": "f46bbcd4fc40fd75dd48a7c3bde8d8e84de9ab99a0fedca0b6ed1a887825780a",
   "subject": {
     "canonical_slug": "computer-hardware-engineers",
     "name": "Computer hardware engineer",

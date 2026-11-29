@@ -38,6 +38,33 @@
       "item:business-continuity-planners.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:business-continuity-planners.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:business-continuity-planners.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:business-continuity-planners.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8791,11 +8818,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "營運持續規劃用 BIA、RTO、RPO、演練腳本及復原驗收，把技術上線轉成業務可交付。"
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "系統啟動與業務復原不是同一時點；資料差距以可實際核對的還原點重算。"
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 BIA 與 BCM 名單識別關鍵業務、可容忍中斷、RTO 和 RPO。"
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "畫相依關係、備援切換、備份還原、人工備案和通信樹。"
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以演練腳本、事件時間軸、復原驗收單及異常清單交事業主管確認。"
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "營運持續規劃用 BIA、RTO、RPO、演練腳本及復原驗收，把技術上線轉成業務可交付。"
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "以臺灣公開演練計畫做一份虛擬時間軸、失敗處置與業務驗收單，展示原件與事件時序能否重放。"
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "風險控管人員是金融業旁證。談本職要問演練範圍、復原服務、委外依賴及重大事件輪值。"
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "business-continuity-planners.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9791,7 +9927,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "營運持續規劃用 BIA、RTO、RPO、演練腳本及復原驗收，把技術上線轉成業務可交付。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-continuity-planners.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9806,7 +9952,17 @@
             }
           },
           {
-            "answer": "以臺灣公開演練計畫做一份虛擬時間軸、失敗處置與業務驗收單，展示原件與事件時序能否重放。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-continuity-planners.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9821,7 +9977,17 @@
             }
           },
           {
-            "answer": "風險控管人員是金融業旁證。談本職要問演練範圍、復原服務、委外依賴及重大事件輪值。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "business-continuity-planners.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10147,7 +10313,17 @@
           }
         ]
       },
-      "definition_block": "營運持續規劃用 BIA、RTO、RPO、演練腳本及復原驗收，把技術上線轉成業務可交付。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "business-continuity-planners.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "business-continuity-planners.sources.faq.1",
@@ -10291,7 +10467,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "business-continuity-planners.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10525,9 +10711,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 BIA 與 BCM 名單識別關鍵業務、可容忍中斷、RTO 和 RPO。",
-        "畫相依關係、備援切換、備份還原、人工備案和通信樹。",
-        "以演練腳本、事件時間軸、復原驗收單及異常清單交事業主管確認。"
+        {
+          "$join": [
+            {
+              "$item": "business-continuity-planners.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "business-continuity-planners.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "business-continuity-planners.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "能把中斷想成實際損失，願意追依賴、演練證據與多組問責。",
@@ -10561,7 +10777,17 @@
           }
         ]
       },
-      "work_context_block": "系統啟動與業務復原不是同一時點；資料差距以可實際核對的還原點重算。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "business-continuity-planners.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10795,7 +11021,7 @@
       "text": "營運持續規劃怎麼做？演練、復原與待遇"
     }
   },
-  "source_content_sha256": "aa4dd352ccf6a6261c7651b6b0f34e2852844cc64d91a71ffb646be7ef4c24b3",
+  "source_content_sha256": "14c40e5b0adaf88418391281d4b978efa9d3f827e3c01856811236f6b1272161",
   "subject": {
     "canonical_slug": "business-continuity-planners",
     "name": "營運持續規劃人員",

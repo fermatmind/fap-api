@@ -65,6 +65,33 @@
       "item:receptionists-and-information-clerks.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:receptionists-and-information-clerks.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:receptionists-and-information-clerks.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9706,11 +9733,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Receptionists and information clerks greet visitors, route calls and requests and maintain approved front-desk records. They confirm contacts and explain status within site procedures. A front desk can offer a clear next action while an appointment is unconfirmed. Log only necessary details and keep the ability to issue a badge separate."
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Front desks in medical offices can face sensitive intake and tight scheduling. A corporate desk may coordinate facilities and visitors. A hotel or customer-facing office may operate outside regular hours. Confirm the industry, host confirmation policy and who approves exceptions."
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use a visitor management system and phone console to match an appointment. Verify host, time and requested access before issuing any visitor badge."
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use Outlook Calendar, a shared appointment schedule and a routing directory. Keep prior approval separate from walk-in and unconfirmed requests."
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Record a call log, privacy boundary and next action. Coordinate with facilities or security and use clear language when a request must wait."
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Appointment and visitor handoff is one common deliverable."
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10664,7 +10800,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Appointment and visitor handoff is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "receptionists-and-information-clerks.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10679,7 +10825,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "receptionists-and-information-clerks.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10694,7 +10850,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "receptionists-and-information-clerks.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10957,7 +11123,17 @@
           }
         ]
       },
-      "definition_block": "Receptionists and information clerks greet visitors, route calls and requests and maintain approved front-desk records. They confirm contacts and explain status within site procedures. A front desk can offer a clear next action while an appointment is unconfirmed. Log only necessary details and keep the ability to issue a badge separate.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "receptionists-and-information-clerks.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "receptionists-and-information-clerks.sources.faq.1",
@@ -11104,7 +11280,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "receptionists-and-information-clerks.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11352,9 +11538,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use a visitor management system and phone console to match an appointment. Verify host, time and requested access before issuing any visitor badge.",
-        "Use Outlook Calendar, a shared appointment schedule and a routing directory. Keep prior approval separate from walk-in and unconfirmed requests.",
-        "Record a call log, privacy boundary and next action. Coordinate with facilities or security and use clear language when a request must wait."
+        {
+          "$join": [
+            {
+              "$item": "receptionists-and-information-clerks.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "receptionists-and-information-clerks.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "receptionists-and-information-clerks.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11413,7 +11629,17 @@
           }
         ]
       },
-      "work_context_block": "Front desks in medical offices can face sensitive intake and tight scheduling. A corporate desk may coordinate facilities and visitors. A hotel or customer-facing office may operate outside regular hours. Confirm the industry, host confirmation policy and who approves exceptions."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "receptionists-and-information-clerks.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11639,7 +11865,7 @@
       "text": "Receptionist Careers: Front Desk, Privacy and Pay"
     }
   },
-  "source_content_sha256": "1fc128477a3806af3f427862dcc34506e075cb5c4e36e31275ead91c5ad0e2d9",
+  "source_content_sha256": "28e94c6a7aa747adc628bf88d67e509fc1b9efacabaefbc471450b2b6d748f91",
   "subject": {
     "canonical_slug": "receptionists-and-information-clerks",
     "name": "Receptionists and Information Clerks",

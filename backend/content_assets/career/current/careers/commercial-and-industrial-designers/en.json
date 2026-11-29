@@ -53,6 +53,33 @@
       "item:commercial-and-industrial-designers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:commercial-and-industrial-designers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:commercial-and-industrial-designers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:commercial-and-industrial-designers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -9708,11 +9735,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Industrial designers shape physical products people use. They carry a design from ergonomic and visual concept through CAD, mockup, materials and manufacturing review. Industrial designers shape how a physical product fits a user and how it can be made. An enclosure can move from Rhino surfaces to a SolidWorks model, then through CMF samples and a DFM review for draft, tooling access and assembly."
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "An in-house hardware role may share early decisions with mechanical engineering. A consultancy can compare product ideas quickly. A supplier team often owns sample iteration."
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use Rhino or SolidWorks for forms, surfaces and part design. Render options in KeyShot and record color, material and finish in a CMF deck."
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use a mockup, 3D print or appearance model to test reach, fit and assembly. Work from tolerance drawings, draft angle and a parting line for molded parts."
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use DFM feedback to revise wall thickness, tooling and finish; check BOM changes and closure of manufacturing review comments."
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Form studies, CAD and functional prototypes is one common deliverable."
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Professional basis and usage boundaries"
+            ]
+          },
+          "id": "commercial-and-industrial-designers.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10616,7 +10752,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Form studies, CAD and functional prototypes is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "commercial-and-industrial-designers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10631,7 +10777,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "commercial-and-industrial-designers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10646,7 +10802,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "commercial-and-industrial-designers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10909,7 +11075,17 @@
           }
         ]
       },
-      "definition_block": "Industrial designers shape physical products people use. They carry a design from ergonomic and visual concept through CAD, mockup, materials and manufacturing review. Industrial designers shape how a physical product fits a user and how it can be made. An enclosure can move from Rhino surfaces to a SolidWorks model, then through CMF samples and a DFM review for draft, tooling access and assembly.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "commercial-and-industrial-designers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "commercial-and-industrial-designers.sources.faq.1",
@@ -11089,7 +11265,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Professional basis and usage boundaries",
+        "heading": {
+          "$join": [
+            {
+              "$item": "commercial-and-industrial-designers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11337,9 +11523,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use Rhino or SolidWorks for forms, surfaces and part design. Render options in KeyShot and record color, material and finish in a CMF deck.",
-        "Use a mockup, 3D print or appearance model to test reach, fit and assembly. Work from tolerance drawings, draft angle and a parting line for molded parts.",
-        "Use DFM feedback to revise wall thickness, tooling and finish; check BOM changes and closure of manufacturing review comments."
+        {
+          "$join": [
+            {
+              "$item": "commercial-and-industrial-designers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "commercial-and-industrial-designers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "commercial-and-industrial-designers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11398,7 +11614,17 @@
           }
         ]
       },
-      "work_context_block": "An in-house hardware role may share early decisions with mechanical engineering. A consultancy can compare product ideas quickly. A supplier team often owns sample iteration."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "commercial-and-industrial-designers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11572,7 +11798,7 @@
       "text": "Industrial Design Work Where Good Renders Fall Short"
     }
   },
-  "source_content_sha256": "6470d0a445108fd6de8bcf89b57518d2343864306ee0f7055dbef21e24988c8e",
+  "source_content_sha256": "e7c2932c5aaa2162c0b1e0989e87fdb204d361edee5872ed3e83e47be9c1b65e",
   "subject": {
     "canonical_slug": "commercial-and-industrial-designers",
     "name": "Commercial and Industrial Designer",

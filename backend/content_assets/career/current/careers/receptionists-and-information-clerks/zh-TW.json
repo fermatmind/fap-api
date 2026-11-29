@@ -38,6 +38,33 @@
       "item:receptionists-and-information-clerks.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:receptionists-and-information-clerks.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:receptionists-and-information-clerks.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:receptionists-and-information-clerks.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8672,11 +8699,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "接待人員核訪客、總機、預約和服務窗口，用訪客登記、通行規則和交班簿處理分流及待確認的權限。"
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "接待可以引路、轉接和留待核事項；看似熟人的來訪也應依門禁流程。"
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "查總機表、預約表及窗口指引，依需求轉接業務。"
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按訪客登記和門禁制度發訪客證，向有權接待人查證，不公開同事個資。"
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "以交班簿、服務臺、PMS 或收件紀錄留未結事項，熟悉無障礙服務與緊急通報。"
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "接待人員核訪客、總機、預約和服務窗口，用訪客登記、通行規則和交班簿處理分流及待確認的權限。"
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把公開服務表做成兩件分流，記窗口、時間與客人需求，碰到私人資訊就用授權方式轉接。"
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部接待、服務臺和總機合列。看櫃臺津貼、夜班、語言、保全交接及現場責任。"
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "receptionists-and-information-clerks.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9592,7 +9728,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "接待人員核訪客、總機、預約和服務窗口，用訪客登記、通行規則和交班簿處理分流及待確認的權限。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "receptionists-and-information-clerks.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9607,7 +9753,17 @@
             }
           },
           {
-            "answer": "把公開服務表做成兩件分流，記窗口、時間與客人需求，碰到私人資訊就用授權方式轉接。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "receptionists-and-information-clerks.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9622,7 +9778,17 @@
             }
           },
           {
-            "answer": "勞動部接待、服務臺和總機合列。看櫃臺津貼、夜班、語言、保全交接及現場責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "receptionists-and-information-clerks.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9948,7 +10114,17 @@
           }
         ]
       },
-      "definition_block": "接待人員核訪客、總機、預約和服務窗口，用訪客登記、通行規則和交班簿處理分流及待確認的權限。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "receptionists-and-information-clerks.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "receptionists-and-information-clerks.sources.faq.1",
@@ -10092,7 +10268,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "receptionists-and-information-clerks.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10326,9 +10512,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "查總機表、預約表及窗口指引，依需求轉接業務。",
-        "按訪客登記和門禁制度發訪客證，向有權接待人查證，不公開同事個資。",
-        "以交班簿、服務臺、PMS 或收件紀錄留未結事項，熟悉無障礙服務與緊急通報。"
+        {
+          "$join": [
+            {
+              "$item": "receptionists-and-information-clerks.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "receptionists-and-information-clerks.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "receptionists-and-information-clerks.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "能在有人排隊和電話同時來時保持清楚，有意識地核對訊息。",
@@ -10362,7 +10578,17 @@
           }
         ]
       },
-      "work_context_block": "接待可以引路、轉接和留待核事項；看似熟人的來訪也應依門禁流程。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "receptionists-and-information-clerks.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10596,7 +10822,7 @@
       "text": "櫃檯接待不只接電話｜訪客分流、待遇與入門"
     }
   },
-  "source_content_sha256": "bd4c1d1998056103f6fb0deacc2bdc07970c4c9c781ab1243bfc0487398d2f21",
+  "source_content_sha256": "d340f9a0e9f7896f7bccf3996ba81fe7c43f9927e59af6d8ea12f2d06c58eb2b",
   "subject": {
     "canonical_slug": "receptionists-and-information-clerks",
     "name": "接待與服務臺事務人員",

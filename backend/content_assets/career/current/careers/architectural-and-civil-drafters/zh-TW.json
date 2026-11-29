@@ -38,6 +38,33 @@
       "item:architectural-and-civil-drafters.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:architectural-and-civil-drafters.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:architectural-and-civil-drafters.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:architectural-and-civil-drafters.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:architectural-and-civil-drafters.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:architectural-and-civil-drafters.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:architectural-and-civil-drafters.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:architectural-and-civil-drafters.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:architectural-and-civil-drafters.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:architectural-and-civil-drafters.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:architectural-and-civil-drafters.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8791,11 +8818,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "建築及土木製圖員依設計準備平面、剖面及細節。查版本、標註和出圖，不替代各專業簽章。"
+            ]
+          },
+          "id": "architectural-and-civil-drafters.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "土木製圖交縱斷面時，樁號、高程和現場測表要有相同基準；建築詳圖則常追門窗、收邊及材料厚度。新版發行前把顧問回傳和原圖一對一寫進出圖表。"
+            ]
+          },
+          "id": "architectural-and-civil-drafters.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 AutoCAD 或 Revit 畫平面、立面、剖面和節點。按圖層、尺寸、比例及圖號出圖。"
+            ]
+          },
+          "id": "architectural-and-civil-drafters.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "維護 BIM 和 IFC 交換版本，核模型發行、碰撞協調及顧問回覆。"
+            ]
+          },
+          "id": "architectural-and-civil-drafters.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "按圖說清單、詳圖和變更單同步施工圖及竣工圖。送出前查批次文件是否同一版。"
+            ]
+          },
+          "id": "architectural-and-civil-drafters.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "建築及土木製圖員依設計準備平面、剖面及細節。查版本、標註和出圖，不替代各專業簽章。"
+            ]
+          },
+          "id": "architectural-and-civil-drafters.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "做一張可重建的工程圖說、版次及變更紀錄。交代座標、比例、用途和設計權責者簽收後的處置。"
+            ]
+          },
+          "id": "architectural-and-civil-drafters.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "勞動部製圖員合列；建築土木職務請另看 BIM、外勤、出圖責任、加班時段和案場給付。"
+            ]
+          },
+          "id": "architectural-and-civil-drafters.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "architectural-and-civil-drafters.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9762,7 +9898,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "建築及土木製圖員依設計準備平面、剖面及細節。查版本、標註和出圖，不替代各專業簽章。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "architectural-and-civil-drafters.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9777,7 +9923,17 @@
             }
           },
           {
-            "answer": "做一張可重建的工程圖說、版次及變更紀錄。交代座標、比例、用途和設計權責者簽收後的處置。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "architectural-and-civil-drafters.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9792,7 +9948,17 @@
             }
           },
           {
-            "answer": "勞動部製圖員合列；建築土木職務請另看 BIM、外勤、出圖責任、加班時段和案場給付。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "architectural-and-civil-drafters.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -10121,7 +10287,17 @@
           }
         ]
       },
-      "definition_block": "建築及土木製圖員依設計準備平面、剖面及細節。查版本、標註和出圖，不替代各專業簽章。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "architectural-and-civil-drafters.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "architectural-and-civil-drafters.sources.faq.1",
@@ -10265,7 +10441,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "architectural-and-civil-drafters.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10499,9 +10685,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 AutoCAD 或 Revit 畫平面、立面、剖面和節點。按圖層、尺寸、比例及圖號出圖。",
-        "維護 BIM 和 IFC 交換版本，核模型發行、碰撞協調及顧問回覆。",
-        "按圖說清單、詳圖和變更單同步施工圖及竣工圖。送出前查批次文件是否同一版。"
+        {
+          "$join": [
+            {
+              "$item": "architectural-and-civil-drafters.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "architectural-and-civil-drafters.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "architectural-and-civil-drafters.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你喜歡細節、比例及命名整潔，願意把顧問的變更和圖號逐筆對上。",
@@ -10535,7 +10751,17 @@
           }
         ]
       },
-      "work_context_block": "土木製圖交縱斷面時，樁號、高程和現場測表要有相同基準；建築詳圖則常追門窗、收邊及材料厚度。新版發行前把顧問回傳和原圖一對一寫進出圖表。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "architectural-and-civil-drafters.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10769,7 +10995,7 @@
       "text": "建築製圖員和建築師差在哪？圖說、版本和薪資"
     }
   },
-  "source_content_sha256": "34a2d2b3a4be434dc85ca5b67977474e2f250bbb0abb24c20474fc2e3792cfcb",
+  "source_content_sha256": "40775be5dc331114d72cfa48449351de1aa63b1460d2059aba48940730dc3a34",
   "subject": {
     "canonical_slug": "architectural-and-civil-drafters",
     "name": "建築及土木製圖員",

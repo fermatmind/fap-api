@@ -38,6 +38,33 @@
       "item:art-directors.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:art-directors.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:art-directors.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:art-directors.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:art-directors.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:art-directors.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:art-directors.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:art-directors.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:art-directors.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:art-directors.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:art-directors.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8681,11 +8708,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "藝術指導把商業目標變成視覺判準，定下調性後審跨媒體交付。要能說清優先順序、預算及權利。"
+            ]
+          },
+          "id": "art-directors.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "代理商可能同時跟多案；企業端往往要長期維護品牌資產；出版偏重版面責任，影視美術協調人員及實際場景。"
+            ]
+          },
+          "id": "art-directors.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 Moodboard 定調性，再從品牌識別、主視覺、色票和分鏡說明決策。用 InDesign 或 Figma 溝通跨媒體版型。"
+            ]
+          },
+          "id": "art-directors.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "審攝影小樣和剪輯，記修稿單、製作排程與素材授權；影視案還要確認鏡頭表和實際分發規格。"
+            ]
+          },
+          "id": "art-directors.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "做預算、採購範圍與風險決策。把版權清冊、簽版和交付責任留到專案結束。"
+            ]
+          },
+          "id": "art-directors.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "藝術指導把商業目標變成視覺判準，定下調性後審跨媒體交付。要能說清優先順序、預算及權利。"
+            ]
+          },
+          "id": "art-directors.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "作品能說明你怎麼定主視覺、劃分各媒體預算、解決版次分歧。附能分享的最終驗收與改稿記錄。"
+            ]
+          },
+          "id": "art-directors.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "薪資表裡的導演與製作人只能當相鄰參照。談藝術指導職級要核查預算責任、帶隊規模和簽版權。"
+            ]
+          },
+          "id": "art-directors.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "art-directors.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9625,7 +9761,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "藝術指導把商業目標變成視覺判準，定下調性後審跨媒體交付。要能說清優先順序、預算及權利。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "art-directors.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9640,7 +9786,17 @@
             }
           },
           {
-            "answer": "作品能說明你怎麼定主視覺、劃分各媒體預算、解決版次分歧。附能分享的最終驗收與改稿記錄。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "art-directors.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9655,7 +9811,17 @@
             }
           },
           {
-            "answer": "薪資表裡的導演與製作人只能當相鄰參照。談藝術指導職級要核查預算責任、帶隊規模和簽版權。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "art-directors.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9984,7 +10150,17 @@
           }
         ]
       },
-      "definition_block": "藝術指導把商業目標變成視覺判準，定下調性後審跨媒體交付。要能說清優先順序、預算及權利。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "art-directors.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "art-directors.sources.faq.1",
@@ -10128,7 +10304,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "art-directors.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10362,9 +10548,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 Moodboard 定調性，再從品牌識別、主視覺、色票和分鏡說明決策。用 InDesign 或 Figma 溝通跨媒體版型。",
-        "審攝影小樣和剪輯，記修稿單、製作排程與素材授權；影視案還要確認鏡頭表和實際分發規格。",
-        "做預算、採購範圍與風險決策。把版權清冊、簽版和交付責任留到專案結束。"
+        {
+          "$join": [
+            {
+              "$item": "art-directors.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "art-directors.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "art-directors.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "你能把「看起來不對」拆成品牌、授權或製作成本，心裡有明確的停件規則。",
@@ -10398,7 +10614,17 @@
           }
         ]
       },
-      "work_context_block": "代理商可能同時跟多案；企業端往往要長期維護品牌資產；出版偏重版面責任，影視美術協調人員及實際場景。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "art-directors.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10632,7 +10858,7 @@
       "text": "升藝術總監先練什麼？審稿、預算和品牌決策"
     }
   },
-  "source_content_sha256": "7a5b79a0f5f454badeadcd33b2e44959a42b1a8031f002be560ba76c4cf9d096",
+  "source_content_sha256": "15e5e3f2be4858fa506872751e539c671ef6fbb2a1c226e5eb0d4abadecbc502",
   "subject": {
     "canonical_slug": "art-directors",
     "name": "藝術指導與創意總監",

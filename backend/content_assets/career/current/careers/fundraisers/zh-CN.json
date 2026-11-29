@@ -1394,6 +1394,30 @@
       "item:fundraisers.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:fundraisers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:fundraisers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:fundraisers.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -23746,6 +23770,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "筹款专员组织潜在捐赠者、用途说明和项目反馈。公开募捐要核主体资格与收款，捐款承诺和可用现金须分别对账。"
+            ]
+          },
+          "id": "fundraisers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "慈善组织关注项目覆盖和合规，文化机构可能按活动项目筹资，企业基金会侧重长期沟通与透明。涉及互联网公募先核允许渠道。"
+            ]
+          },
+          "id": "fundraisers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用捐赠人 CRM、项目简报、资助方案、「预算表」和里程碑维护关系；按隐私与项目可披露范围用案例。"
+            ]
+          },
+          "id": "fundraisers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "对照《慈善法》及公募办法核资格、合作协议、募捐方案、项目账户及公开信息。捐赠票据、到账与非货币实物按财务核当期。"
+            ]
+          },
+          "id": "fundraisers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "交「捐赠台账」、「限制款」说明、项目回访和资助反馈；用「审计轨迹」保留入账、使用、变更及结项证据。"
+            ]
+          },
+          "id": "fundraisers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交捐赠 CRM、项目简报及维护记录。"
+            ]
+          },
+          "id": "fundraisers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "fundraisers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "fundraisers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -33008,7 +33128,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交捐赠 CRM、项目简报及维护记录。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fundraisers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -33023,7 +33153,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fundraisers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -33038,7 +33178,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "fundraisers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33783,7 +33933,17 @@
           }
         ]
       },
-      "definition_block": "筹款专员组织潜在捐赠者、用途说明和项目反馈。公开募捐要核主体资格与收款，捐款承诺和可用现金须分别对账。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "fundraisers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "fundraisers.sources.faq.1",
@@ -34824,9 +34984,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用捐赠人 CRM、项目简报、资助方案、「预算表」和里程碑维护关系；按隐私与项目可披露范围用案例。",
-        "对照《慈善法》及公募办法核资格、合作协议、募捐方案、项目账户及公开信息。捐赠票据、到账与非货币实物按财务核当期。",
-        "交「捐赠台账」、「限制款」说明、项目回访和资助反馈；用「审计轨迹」保留入账、使用、变更及结项证据。"
+        {
+          "$join": [
+            {
+              "$item": "fundraisers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "fundraisers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "fundraisers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -35156,7 +35346,17 @@
           }
         ]
       },
-      "work_context_block": "慈善组织关注项目覆盖和合规，文化机构可能按活动项目筹资，企业基金会侧重长期沟通与透明。涉及互联网公募先核允许渠道。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "fundraisers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -35557,7 +35757,7 @@
       "text": "公益筹款人到底做什么？公募、信任与工资"
     }
   },
-  "source_content_sha256": "2008ae5e84ad47115abd5093892256c629105ecfa42e46ee05932876834d03c2",
+  "source_content_sha256": "143248847c66ef364d49f5818ad68d483d03c0360b647719a3471807e07ec00b",
   "subject": {
     "canonical_slug": "fundraisers",
     "name": "公益筹款专员",

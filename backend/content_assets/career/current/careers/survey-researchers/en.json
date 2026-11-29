@@ -137,6 +137,30 @@
       "item:survey-researchers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:survey-researchers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:survey-researchers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:survey-researchers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:survey-researchers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:survey-researchers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:survey-researchers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:survey-researchers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:survey-researchers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:survey-researchers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -12811,6 +12835,102 @@
             "editorial"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Survey researchers design and test questions, plan sampling and fieldwork, then make the estimates reproducible. They disclose how interviews, valid responses, weighting and missing data shape the result. The published result needs enough detail for someone else to trace its response counts and population assumptions."
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "A public polling organization emphasizes transparency and repeatable methods. A market or UX team may mix qualitative interviewing with survey data."
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Define a sampling frame and strata. Pilot skip logic with cognitive interviews and record a codebook and questionnaire version."
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Monitor response dispositions through CATI or Qualtrics. Check duplicates, contact history and coverage before weighting."
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use R and a weighting worksheet to compare direct and post-stratified rates. Follow AAPOR disclosure guidance and supply uncertainty for the intended population."
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Frame design, weighting and variance is one common deliverable."
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "survey-researchers.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
         }
       ]
     },
@@ -14568,7 +14688,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Frame design, weighting and variance is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "survey-researchers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -14583,7 +14713,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "survey-researchers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -14598,7 +14738,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "survey-researchers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -14876,7 +15026,17 @@
           }
         ]
       },
-      "definition_block": "Survey researchers design and test questions, plan sampling and fieldwork, then make the estimates reproducible. They disclose how interviews, valid responses, weighting and missing data shape the result. The published result needs enough detail for someone else to trace its response counts and population assumptions.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "survey-researchers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "survey-researchers.sources.faq.1",
@@ -15374,9 +15534,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Define a sampling frame and strata. Pilot skip logic with cognitive interviews and record a codebook and questionnaire version.",
-        "Monitor response dispositions through CATI or Qualtrics. Check duplicates, contact history and coverage before weighting.",
-        "Use R and a weighting worksheet to compare direct and post-stratified rates. Follow AAPOR disclosure guidance and supply uncertainty for the intended population."
+        {
+          "$join": [
+            {
+              "$item": "survey-researchers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "survey-researchers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "survey-researchers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -15435,7 +15625,17 @@
           }
         ]
       },
-      "work_context_block": "A public polling organization emphasizes transparency and repeatable methods. A market or UX team may mix qualitative interviewing with survey data."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "survey-researchers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -15810,7 +16010,7 @@
       "text": "How Survey Researchers Fix Bias and What They Earn"
     }
   },
-  "source_content_sha256": "6ec825bd49179df6126efec2e170a78f47bd15508f1ac4a9d71a3ea084299307",
+  "source_content_sha256": "28b592addae624242871e66b664ba97e45f415af992ddc1168c76c703c6200b5",
   "subject": {
     "canonical_slug": "survey-researchers",
     "name": "Survey researchers",

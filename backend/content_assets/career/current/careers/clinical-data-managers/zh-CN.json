@@ -1649,6 +1649,30 @@
       "item:clinical-data-managers.profile.responsibilities-block.1": {
         "status": "mapped"
       },
+      "item:clinical-data-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:clinical-data-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:clinical-data-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:clinical-data-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:clinical-data-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:clinical-data-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:clinical-data-managers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:clinical-data-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:clinical-data-managers.profile.work-context-block.1": {
         "status": "mapped"
       },
@@ -22744,6 +22768,102 @@
           "id": "clinical-data-managers.profile.work-context-block.1",
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "临床数据管理员设计数据字典、表单和核查规则，推动疑问关闭及版本核对，为统计团队交付能追溯的锁库数据。"
+            ]
+          },
+          "id": "clinical-data-managers.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "药企申办方做标准与供应商治理，CRO 管交付节奏，研究中心侧重录入与反馈。岗位涉及临床数据，练习用合成记录。"
+            ]
+          },
+          "id": "clinical-data-managers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用 EDC、eCRF 和「数据管理计划」写字段定义，按「访视窗口」、必填、值域和跨表逻辑设编辑检查。"
+            ]
+          },
+          "id": "clinical-data-managers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核「疑问单」、审计追踪、外部「数据传输清单」与版本差异，给删除、修正和缺失留下原始联系。"
+            ]
+          },
+          "id": "clinical-data-managers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "移交 SDTM、注释病例报告表 aCRF、数据说明和锁库清单，按药物临床试验质量管理规范保留审核轨迹。"
+            ]
+          },
+          "id": "clinical-data-managers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交计划、数据标准和外包验收。"
+            ]
+          },
+          "id": "clinical-data-managers.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "clinical-data-managers.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "clinical-data-managers.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -32345,7 +32465,17 @@
         "heading": "职业画像结构化说明",
         "items": [
           {
-            "answer": "主要交计划、数据标准和外包验收。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "clinical-data-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -32360,7 +32490,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "clinical-data-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -32375,7 +32515,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "clinical-data-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -33056,7 +33206,17 @@
           }
         ]
       },
-      "definition_block": "临床数据管理员设计数据字典、表单和核查规则，推动疑问关闭及版本核对，为统计团队交付能追溯的锁库数据。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "clinical-data-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "clinical-data-managers.sources.faq.1",
@@ -34107,9 +34267,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用 EDC、eCRF 和「数据管理计划」写字段定义，按「访视窗口」、必填、值域和跨表逻辑设编辑检查。",
-        "核「疑问单」、审计追踪、外部「数据传输清单」与版本差异，给删除、修正和缺失留下原始联系。",
-        "移交 SDTM、注释病例报告表 aCRF、数据说明和锁库清单，按药物临床试验质量管理规范保留审核轨迹。"
+        {
+          "$join": [
+            {
+              "$item": "clinical-data-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "clinical-data-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "clinical-data-managers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -34481,7 +34671,17 @@
           }
         ]
       },
-      "work_context_block": "药企申办方做标准与供应商治理，CRO 管交付节奏，研究中心侧重录入与反馈。岗位涉及临床数据，练习用合成记录。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "clinical-data-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -35188,7 +35388,7 @@
       "text": "临床数据管理做什么？清疑问比跑脚本更耗时"
     }
   },
-  "source_content_sha256": "ce72f932f050f20cc32128168a6aeb23c8adb77cb27e58779e4bf9976bc78d1c",
+  "source_content_sha256": "9c4855f0aea88f70a51934560fa9c87b1305e8b51c5dfbf45fdd6a96e91422e5",
   "subject": {
     "canonical_slug": "clinical-data-managers",
     "name": "临床数据经理",

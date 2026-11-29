@@ -53,6 +53,33 @@
       "item:public-relations-managers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:public-relations-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:public-relations-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:public-relations-managers.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9694,11 +9721,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Public relations managers direct the communication response to events that affect reputation, operations or public understanding. They set an approval process, assign the spokesperson and choose which channels carry the same details. A PR manager decides what an organization can tell each audience, through which channel and with whose approval. A public update should state what the team verified and what happens next. Keep the timestamp and source behind any claim that may change."
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Agency teams balance several clients and fees. An in-house manager may own executive briefings and operational updates. Government and public-service PIO roles coordinate across agencies and official information channels."
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Maintain a crisis playbook with spokesperson, approval chain and after-hours contacts. Use a fact log to distinguish observations, statements and next checks."
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Assign media monitoring in Meltwater or Cision and use a media list to prioritize reporters. Check the original coverage and timestamp before briefing the executive sponsor."
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Draft a holding statement and Q&A. Approve newsroom, email and social publishing versions in the CMS, then track corrections and response times."
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Executive brief and escalation map is one common deliverable."
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "public-relations-managers.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10686,7 +10822,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Executive brief and escalation map is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "public-relations-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10701,7 +10847,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "public-relations-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10716,7 +10872,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "public-relations-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10979,7 +11145,17 @@
           }
         ]
       },
-      "definition_block": "Public relations managers direct the communication response to events that affect reputation, operations or public understanding. They set an approval process, assign the spokesperson and choose which channels carry the same details. A PR manager decides what an organization can tell each audience, through which channel and with whose approval. A public update should state what the team verified and what happens next. Keep the timestamp and source behind any claim that may change.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "public-relations-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "public-relations-managers.sources.faq.1",
@@ -11126,7 +11302,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "public-relations-managers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11374,9 +11560,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Maintain a crisis playbook with spokesperson, approval chain and after-hours contacts. Use a fact log to distinguish observations, statements and next checks.",
-        "Assign media monitoring in Meltwater or Cision and use a media list to prioritize reporters. Check the original coverage and timestamp before briefing the executive sponsor.",
-        "Draft a holding statement and Q&A. Approve newsroom, email and social publishing versions in the CMS, then track corrections and response times."
+        {
+          "$join": [
+            {
+              "$item": "public-relations-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "public-relations-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "public-relations-managers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11435,7 +11651,17 @@
           }
         ]
       },
-      "work_context_block": "Agency teams balance several clients and fees. An in-house manager may own executive briefings and operational updates. Government and public-service PIO roles coordinate across agencies and official information channels."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "public-relations-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11609,7 +11835,7 @@
       "text": "Public Relations Manager Jobs: Leading a Crisis Response"
     }
   },
-  "source_content_sha256": "7ee8b2f929fdaed1d68291974df95188eba0c863dcdac80a8d63818728186061",
+  "source_content_sha256": "21a28601dba267fc28cc0d7bc965d9c48e9950c2485216852cc6dbff81ea347d",
   "subject": {
     "canonical_slug": "public-relations-managers",
     "name": "Public Relations Managers",

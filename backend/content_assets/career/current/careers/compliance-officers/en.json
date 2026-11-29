@@ -65,6 +65,33 @@
       "item:compliance-officers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:compliance-officers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:compliance-officers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:compliance-officers.quick-decision.fit-decision-checklist.1": {
         "status": "mapped"
       },
@@ -9679,11 +9706,120 @@
       ]
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Compliance officers help an organization meet applicable rules and internal commitments. They map obligations, test controls, document exceptions and coordinate remediation without taking independent approval for granted. Controls require an auditable population and a documented decision. Before reporting a rate, verify the denominator, the source period and the exceptions requiring follow-up."
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "Financial firms may test transactional controls. Healthcare compliance can involve training and protected information. Manufacturing programs may audit multiple sites. A government compliance officer may produce a reviewed inspection record, track required corrective actions and document who verifies closure. The job often includes deadlines and repeated corrective-action follow-up."
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Map obligations using a risk assessment, regulatory inventory and approved policy. Distinguish operation of a control from reviewing it."
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Test records through a GRC system and evidence register. Verify sample period, eligible population, denominator, attestation and records for exceptions."
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Coordinate with internal audit, counsel or operations to evaluate an issue. Set a remediation owner and deadline, preserve hotline confidentiality and report conditions for closure."
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Control register and issue ownership is one common deliverable."
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "Occupation identity and practice notes"
+            ]
+          },
+          "id": "compliance-officers.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -10626,7 +10762,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Control register and issue ownership is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "compliance-officers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -10641,7 +10787,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "compliance-officers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -10656,7 +10812,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "compliance-officers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -10919,7 +11085,17 @@
           }
         ]
       },
-      "definition_block": "Compliance officers help an organization meet applicable rules and internal commitments. They map obligations, test controls, document exceptions and coordinate remediation without taking independent approval for granted. Controls require an auditable population and a documented decision. Before reporting a rate, verify the denominator, the source period and the exceptions requiring follow-up.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "compliance-officers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "compliance-officers.sources.faq.1",
@@ -11066,7 +11242,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "Occupation identity and practice notes",
+        "heading": {
+          "$join": [
+            {
+              "$item": "compliance-officers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11314,9 +11500,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Map obligations using a risk assessment, regulatory inventory and approved policy. Distinguish operation of a control from reviewing it.",
-        "Test records through a GRC system and evidence register. Verify sample period, eligible population, denominator, attestation and records for exceptions.",
-        "Coordinate with internal audit, counsel or operations to evaluate an issue. Set a remediation owner and deadline, preserve hotline confidentiality and report conditions for closure."
+        {
+          "$join": [
+            {
+              "$item": "compliance-officers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "compliance-officers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "compliance-officers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11375,7 +11591,17 @@
           }
         ]
       },
-      "work_context_block": "Financial firms may test transactional controls. Healthcare compliance can involve training and protected information. Manufacturing programs may audit multiple sites. A government compliance officer may produce a reviewed inspection record, track required corrective actions and document who verifies closure. The job often includes deadlines and repeated corrective-action follow-up."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "compliance-officers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11601,7 +11827,7 @@
       "text": "Compliance Officer Careers: Test, Escalate and Earn"
     }
   },
-  "source_content_sha256": "1c55e528e85b7c32253fcc0f0cc836768be5f3e74bcdca88673b9c5b3b22c97b",
+  "source_content_sha256": "8bf14515cc58403059ab9a39131934ca83f83a6adad8501987e2a5f6d02fbc31",
   "subject": {
     "canonical_slug": "compliance-officers",
     "name": "Compliance Officers",

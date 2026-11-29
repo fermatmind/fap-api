@@ -179,6 +179,30 @@
       "item:media-programming-directors.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
+      "item:media-programming-directors.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:media-programming-directors.profile.work-context-block.5": {
         "status": "pending_mapping"
       },
@@ -7435,6 +7459,102 @@
           ],
           "type": "prose",
           "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "节目编排负责人决定播什么、何时播及留何备用。编播表需同时满足时段、节目审查、发行窗口和各端播放权益。"
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-definition-block",
+          "title": "职业定义",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "广播电视编排受时段与内容审查，网络产品偏点播供给和推荐，制作方参与栏目定位但未必能批准发行。"
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "用「节目库」、EPG、编播表、时段标签和观众数据定主次节目，按 台内「媒资管理系统」追版、时长和期数。"
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "核首播、重播、「点播」和区域权益，在合同台账里定可播范围。广播电视台按适用法规执行播前查审和「重播重审」。"
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "制作「替播」、应急口径与频道回看。比较「完播」、留存、覆盖与「广告库存」，交同口径复盘，不用一条指标通判所有时段。"
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "主要交EPG、编播表与替播片单。"
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-answer-qa3",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "把绩效和保证合同款分开，查款项触发日期。"
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-answer-qa2",
+          "title": "职业速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "选一件小作品，把第一次未通过的原因写清。"
+            ]
+          },
+          "id": "media-programming-directors.profile.wave2-answer-qa1",
+          "title": "职业速答",
+          "type": "prose"
         }
       ]
     },
@@ -9465,7 +9585,17 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": "主要交EPG、编播表与替播片单。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "media-programming-directors.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "每天要交什么？",
             "table": {
@@ -9480,7 +9610,17 @@
             }
           },
           {
-            "answer": "把绩效和保证合同款分开，查款项触发日期。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "media-programming-directors.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎样核一份录用报价？",
             "table": {
@@ -9495,7 +9635,17 @@
             }
           },
           {
-            "answer": "选一件小作品，把第一次未通过的原因写清。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "media-programming-directors.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "用什么看看能否继续？",
             "table": {
@@ -9994,7 +10144,17 @@
           }
         ]
       },
-      "definition_block": "节目编排负责人决定播什么、何时播及留何备用。编播表需同时满足时段、节目审查、发行窗口和各端播放权益。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "media-programming-directors.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "media-programming-directors.sources.faq.1",
@@ -10493,9 +10653,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "用「节目库」、EPG、编播表、时段标签和观众数据定主次节目，按 台内「媒资管理系统」追版、时长和期数。",
-        "核首播、重播、「点播」和区域权益，在合同台账里定可播范围。广播电视台按适用法规执行播前查审和「重播重审」。",
-        "制作「替播」、应急口径与频道回看。比较「完播」、留存、覆盖与「广告库存」，交同口径复盘，不用一条指标通判所有时段。"
+        {
+          "$join": [
+            {
+              "$item": "media-programming-directors.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "media-programming-directors.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "media-programming-directors.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "活动偏好只能帮助设计试验，不能判断资格或表现。",
@@ -10541,7 +10731,17 @@
           }
         ]
       },
-      "work_context_block": "广播电视编排受时段与内容审查，网络产品偏点播供给和推荐，制作方参与栏目定位但未必能批准发行。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "media-programming-directors.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10721,7 +10921,7 @@
       "text": "节目编排总监的一天：时段、内容权利与指标"
     }
   },
-  "source_content_sha256": "cd34027133f2118ad58ae45fde3e7f2fd5847cab8fff9a89a95b7f0ef17e1e1f",
+  "source_content_sha256": "8408c6f5b1c0b87cc2d1cea4472184288bbba48b3d1454a1c308d7255752c6a8",
   "subject": {
     "canonical_slug": "media-programming-directors",
     "name": "媒体节目编排主管",

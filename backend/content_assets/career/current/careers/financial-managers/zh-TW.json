@@ -38,6 +38,33 @@
       "item:financial-managers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:financial-managers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:financial-managers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:financial-managers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -8564,11 +8591,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "財務經理管理預算、財報與資金，協調關帳、差異及決策，交簽核、風險和完整的資金紀錄。"
+            ]
+          },
+          "id": "financial-managers.profile.wave2-definition-block",
+          "title": "職業定義",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "財務經理會看部門預算與集團口徑；子公司有跨幣別、子公司風險及交易授權等分工。"
+            ]
+          },
+          "id": "financial-managers.profile.wave2-work-context-block",
+          "title": "工作情境",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "管 ERP、月結、應收帳款及應付，核實績、預算與資本支出。"
+            ]
+          },
+          "id": "financial-managers.profile.wave2-responsibility-1",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "維護現金流、滾動預測、授權簽核與內控，留下版本及已承諾支出。"
+            ]
+          },
+          "id": "financial-managers.profile.wave2-responsibility-2",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "對會計、資金、業務及董事會說明 P&L、現金和資源變更。"
+            ]
+          },
+          "id": "financial-managers.profile.wave2-responsibility-3",
+          "title": "核心工作",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "財務經理管理預算、財報與資金，協調關帳、差異及決策，交簽核、風險和完整的資金紀錄。"
+            ]
+          },
+          "id": "financial-managers.profile.wave2-answer-qa3",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "交一份年度預算和現金排程，標正式簽核、已承諾支出、差異及核對週期，再留跨部門決議。"
+            ]
+          },
+          "id": "financial-managers.profile.wave2-answer-qa2",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "表13中階主管包括多職稱。財務定級另看預算範圍、關帳權、現金及事業單位責任。"
+            ]
+          },
+          "id": "financial-managers.profile.wave2-answer-qa1",
+          "title": "職業速答",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務任務與分工"
+            ]
+          },
+          "id": "financial-managers.profile.wave2-onet-basis",
+          "title": "職業定義",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -9484,7 +9620,17 @@
         "heading": "職業速答",
         "items": [
           {
-            "answer": "財務經理管理預算、財報與資金，協調關帳、差異及決策，交簽核、風險和完整的資金紀錄。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-managers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "日常交出哪些東西？",
             "table": {
@@ -9499,7 +9645,17 @@
             }
           },
           {
-            "answer": "交一份年度預算和現金排程，標正式簽核、已承諾支出、差異及核對週期，再留跨部門決議。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-managers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "怎麼試試適不適合？",
             "table": {
@@ -9514,7 +9670,17 @@
             }
           },
           {
-            "answer": "表13中階主管包括多職稱。財務定級另看預算範圍、關帳權、現金及事業單位責任。",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "financial-managers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "要怎麼比較這份工作？",
             "table": {
@@ -9840,7 +10006,17 @@
           }
         ]
       },
-      "definition_block": "財務經理管理預算、財報與資金，協調關帳、差異及決策，交簽核、風險和完整的資金紀錄。",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "financial-managers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "financial-managers.sources.faq.1",
@@ -9984,7 +10160,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "職務任務與分工",
+        "heading": {
+          "$join": [
+            {
+              "$item": "financial-managers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -10218,9 +10404,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "管 ERP、月結、應收帳款及應付，核實績、預算與資本支出。",
-        "維護現金流、滾動預測、授權簽核與內控，留下版本及已承諾支出。",
-        "對會計、資金、業務及董事會說明 P&L、現金和資源變更。"
+        {
+          "$join": [
+            {
+              "$item": "financial-managers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-managers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "financial-managers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": "能做詳細表，也能在多部門要資源時主持取捨並明確劃權。",
@@ -10254,7 +10470,17 @@
           }
         ]
       },
-      "work_context_block": "財務經理會看部門預算與集團口徑；子公司有跨幣別、子公司風險及交易授權等分工。"
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "financial-managers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -10488,7 +10714,7 @@
       "text": "財務經理如何管住預算？決策、簽核與臺灣薪資"
     }
   },
-  "source_content_sha256": "338e2377f0842d1384b9048a0f096e1a8a044abdf49586161e5bda8b63730165",
+  "source_content_sha256": "865bd7b94e616d52a11d83f5dcac5c86529ae0b689f13d758ccc071859da96cf",
   "subject": {
     "canonical_slug": "financial-managers",
     "name": "財務經理",

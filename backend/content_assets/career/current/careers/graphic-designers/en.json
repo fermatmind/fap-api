@@ -53,6 +53,33 @@
       "item:graphic-designers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
+      "item:graphic-designers.profile.wave2-answer-qa1": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-answer-qa2": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-answer-qa3": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-definition-block": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-onet-basis": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-responsibility-1": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-responsibility-2": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-responsibility-3": {
+        "status": "pending_mapping"
+      },
+      "item:graphic-designers.profile.wave2-work-context-block": {
+        "status": "pending_mapping"
+      },
       "item:graphic-designers.source-register.published.1": {
         "status": "pending_mapping"
       },
@@ -10111,11 +10138,120 @@
       "items": []
     },
     {
-      "availability": "missing",
+      "availability": "available",
       "content_state": "enhanced",
       "copy_key": "career.block.profile",
       "id": "profile",
-      "items": []
+      "items": [
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "Graphic designers turn a brief into visual communication that works in its medium. They build a typographic hierarchy, use identity guidelines and deliver files that a printer or digital team can actually use. Graphic designers turn visual hierarchy into production files. A packaging job can require an approved die line, CMYK proof and cleared font licenses. A campaign may use the same identity while needing different crops, export formats and contrast at small sizes."
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-definition-block",
+          "title": "Career definition",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "In-house brand designers keep many touchpoints consistent. Agency designers change clients quickly. Independent designers also estimate revision time and secure rights."
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-work-context-block",
+          "title": "Work context",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "Use Adobe Illustrator for vector artwork and Photoshop for raster sources. Assemble typography, grid and master pages in InDesign."
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-responsibility-1",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "For print, verify CMYK, ICC profiles, bleed, trim and a die line. Use preflight and a PDF/X output requested by the printer."
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-responsibility-2",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "paragraphs": [
+              "For digital, verify contrast, text-size behavior and export formats. Keep a font license, image license and version history with the release folder."
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-responsibility-3",
+          "title": "Core responsibilities",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Logo system, typography and brand guidelines is one common deliverable."
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-answer-qa3",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Compare national and state wage medians for the same SOC."
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-answer-qa2",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "Start with the paper assignment and verify your handoff."
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-answer-qa1",
+          "title": "Quick answers",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "O*NET structured fields"
+            ]
+          },
+          "id": "graphic-designers.profile.wave2-onet-basis",
+          "title": "Career definition",
+          "type": "prose"
+        }
+      ]
     },
     {
       "availability": "available",
@@ -11016,7 +11152,17 @@
         "heading": "The short version",
         "items": [
           {
-            "answer": "Logo system, typography and brand guidelines is one common deliverable.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "graphic-designers.profile.wave2-answer-qa3",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa3",
             "question": "What does the work produce?",
             "table": {
@@ -11031,7 +11177,17 @@
             }
           },
           {
-            "answer": "Compare national and state wage medians for the same SOC.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "graphic-designers.profile.wave2-answer-qa2",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa2",
             "question": "How do I read the pay data?",
             "table": {
@@ -11046,7 +11202,17 @@
             }
           },
           {
-            "answer": "Start with the paper assignment and verify your handoff.",
+            "answer": {
+              "$join": [
+                {
+                  "$item": "graphic-designers.profile.wave2-answer-qa1",
+                  "block": "profile",
+                  "copy_key": "career.item.career-quick-answers-block",
+                  "type": "prose"
+                }
+              ],
+              "separator": ""
+            },
             "key": "qa1",
             "question": "What should I practice first?",
             "table": {
@@ -11309,7 +11475,17 @@
           }
         ]
       },
-      "definition_block": "Graphic designers turn a brief into visual communication that works in its medium. They build a typographic hierarchy, use identity guidelines and deliver files that a printer or digital team can actually use. Graphic designers turn visual hierarchy into production files. A packaging job can require an approved die line, CMYK proof and cleared font licenses. A campaign may use the same identity while needing different crops, export formats and contrast at small sizes.",
+      "definition_block": {
+        "$join": [
+          {
+            "$item": "graphic-designers.profile.wave2-definition-block",
+            "block": "profile",
+            "copy_key": "career.item.definition-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      },
       "faq_block": {
         "items": {
           "$item": "graphic-designers.sources.faq.1",
@@ -11457,7 +11633,17 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "O*NET structured fields",
+        "heading": {
+          "$join": [
+            {
+              "$item": "graphic-designers.profile.wave2-onet-basis",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
         "rows": [
           {
             "alternate_value": null,
@@ -11705,9 +11891,39 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        "Use Adobe Illustrator for vector artwork and Photoshop for raster sources. Assemble typography, grid and master pages in InDesign.",
-        "For print, verify CMYK, ICC profiles, bleed, trim and a die line. Use preflight and a PDF/X output requested by the printer.",
-        "For digital, verify contrast, text-size behavior and export formats. Keep a font license, image license and version history with the release folder."
+        {
+          "$join": [
+            {
+              "$item": "graphic-designers.profile.wave2-responsibility-1",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "graphic-designers.profile.wave2-responsibility-2",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        },
+        {
+          "$join": [
+            {
+              "$item": "graphic-designers.profile.wave2-responsibility-3",
+              "block": "profile",
+              "copy_key": "career.item.responsibilities-block",
+              "type": "prose"
+            }
+          ],
+          "separator": ""
+        }
       ],
       "riasec_fit_block": {
         "fit_interest": {
@@ -11766,7 +11982,17 @@
           }
         ]
       },
-      "work_context_block": "In-house brand designers keep many touchpoints consistent. Agency designers change clients quickly. Independent designers also estimate revision time and secure rights."
+      "work_context_block": {
+        "$join": [
+          {
+            "$item": "graphic-designers.profile.wave2-work-context-block",
+            "block": "profile",
+            "copy_key": "career.item.work-context-block",
+            "type": "prose"
+          }
+        ],
+        "separator": ""
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -12009,7 +12235,7 @@
       "text": "Graphic Design After AI: From Brief to Press Check"
     }
   },
-  "source_content_sha256": "daf427c16f5a4e2bd92f3ceff52fafed607860eb7c16e1314335c1c38a16c908",
+  "source_content_sha256": "5bd178183aed4c4858f25e595907eb41b223a3e52bcbcfe838ab32fcbad7b65e",
   "subject": {
     "canonical_slug": "graphic-designers",
     "name": "Graphic Designer",
