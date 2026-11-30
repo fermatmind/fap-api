@@ -323,6 +323,12 @@ final class Riasec60CheckoutTest extends TestCase
         $this->flushHeaders();
         $this->withHeader('X-Result-Access-Token', $resume)->getJson('/api/v0.3/attempts/'.$id.'/result')->assertNotFound();
 
+        // A checkout created before SKU-specific routing has no persisted product pin.
+        $orderMeta = json_decode(DB::table('orders')->where('order_no', $orderNo)->value('meta_json'), true);
+        unset($orderMeta['provider_product_id']);
+        DB::table('orders')->where('order_no', $orderNo)->update(['meta_json' => json_encode($orderMeta)]);
+        config(['payments.waffo.report_product_ids.'.CareerAssessmentPurchase::RIASEC_SKUS['CNY'] => 'PROD_RIASEC_NEW']);
+
         $remote = ['id' => 'ORD_reconcile_fixture', 'orderMerchantExternalId' => $orderNo, 'status' => 'completed',
             'currency' => 'CNY', 'priceSnapshot' => ['total' => '2.99', 'currency' => 'CNY'],
             'metadata' => ['fap_order_no' => $orderNo, 'fap_attempt_id' => $id, 'fap_product_id' => 'PROD_career94']];

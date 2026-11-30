@@ -8,6 +8,7 @@ use App\Services\Commerce\CareerAssessmentPurchase;
 use App\Services\Commerce\Checkout\WaffoTestClient;
 use App\Services\Commerce\Compensation\Contracts\PaymentLifecycleGatewayInterface;
 use App\Services\Commerce\PaymentGateway\WaffoGateway;
+use App\Services\Commerce\WaffoReportProducts;
 
 final class WaffoLifecycleGateway implements PaymentLifecycleGatewayInterface
 {
@@ -27,14 +28,14 @@ final class WaffoLifecycleGateway implements PaymentLifecycleGatewayInterface
         $reference = trim((string) ($context['order_no'] ?? ''));
         $amount = (int) ($context['amount_expected'] ?? 0);
         $currency = $context['currency'] ?? '';
-        $contract = CareerAssessmentPurchase::contract((string) ($context['sku'] ?? ''));
+        $sku = (string) ($context['sku'] ?? '');
+        $contract = CareerAssessmentPurchase::contract($sku);
         $attemptId = (string) ($context['target_attempt_id'] ?? '');
         $career = $contract !== null && $attemptId !== '' && (int) ($context['org_id'] ?? -1) === 0
             && $amount === CareerAssessmentPurchase::PRICE && $amount === (int) ($context['order_amount'] ?? 0)
             && $currency === $contract['currency'] && $currency === ($context['order_currency'] ?? null);
         $sandboxMbti = config('payments.waffo.environment') === 'test' && $amount === 199 && $currency === 'USD';
-        $product = config($career ? 'payments.waffo.career94_product_id' : 'payments.waffo.product_id');
-        if ($reference === '' || (! $career && ! $sandboxMbti) || ! filled($product)) {
+        if ($reference === '' || (! $career && ! $sandboxMbti)) {
             return $result;
         }
         try {
@@ -51,11 +52,18 @@ final class WaffoLifecycleGateway implements PaymentLifecycleGatewayInterface
             || ($career && ($meta['fap_attempt_id'] ?? null) !== $attemptId)
             || ($order['orderMerchantExternalId'] ?? '') !== $reference
             || ($meta['fap_order_no'] ?? '') !== $reference
-            || ($meta['fap_product_id'] ?? '') !== $product
             || ($order['currency'] ?? '') !== $currency
             || WaffoGateway::cents($order['priceSnapshot']['total'] ?? null) !== $amount) {
             return $result;
         }
+        $product = $meta['fap_product_id'] ?? '';
+        $matchesProduct = $career
+            ? WaffoReportProducts::matches($sku, $product, (string) ($context['provider_product_id'] ?? ''))
+            : $product !== '' && $product === config('payments.waffo.product_id');
+        if (! $matchesProduct) {
+            return $result;
+        }
+
         $status = match ($order['status'] ?? '') {
             'completed' => 'paid',
             'canceled' => 'canceled',

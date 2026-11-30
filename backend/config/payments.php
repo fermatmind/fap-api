@@ -8,6 +8,11 @@ $mbtiReportSku = 'MBTI_REPORT_FULL_199';
 
 $waffoMode = env('WAFFO_ENVIRONMENT', 'test');
 $waffoProduction = $waffoMode === 'prod';
+$waffoReportProductIds = [];
+foreach (\App\Services\Commerce\CareerAssessmentPurchase::allSkus() as $sku) {
+    $prefix = $waffoProduction ? 'WAFFO_PROD_' : 'WAFFO_TEST_';
+    $waffoReportProductIds[$sku] = env($prefix.$sku.'_PRODUCT_ID', '');
+}
 
 return [
     'provider_priority' => [
@@ -39,6 +44,7 @@ return [
     'waffo' => [
         'environment' => $waffoMode,
         'career94_product_id' => env($waffoProduction ? 'WAFFO_PROD_CAREER94_PRODUCT_ID' : 'WAFFO_TEST_CAREER94_PRODUCT_ID', ''),
+        'report_product_ids' => $waffoReportProductIds,
         'merchant_id' => env($waffoProduction ? 'WAFFO_PROD_MERCHANT_ID' : 'WAFFO_TEST_MERCHANT_ID', ''),
         'store_id' => env($waffoProduction ? 'WAFFO_PROD_STORE_ID' : 'WAFFO_TEST_STORE_ID', ''),
         'product_id' => $waffoProduction ? '' : env('WAFFO_TEST_MBTI_PRODUCT_ID', ''),

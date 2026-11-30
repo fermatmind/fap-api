@@ -1400,31 +1400,38 @@ class CommerceController extends Controller
         }
         $checkoutUrl = $this->sanitizePaymentActionUrl($payload['checkout_url'] ?? null);
 
-        $meta = $this->decodeMeta($order->meta_json ?? null);
-        $cache = is_array($meta['payment_action_cache'] ?? null) ? $meta['payment_action_cache'] : [];
-        $providerCache = is_array($cache[$provider] ?? null) ? $cache[$provider] : [];
-        $providerCache[$scene] = [
-            'provider' => $provider,
-            'pay' => [
-                'type' => $payType,
-                'value' => $payValue,
-                'provider' => $provider,
-            ],
-            'checkout_url' => $checkoutUrl,
-            'payment_attempt_id' => $paymentAttemptId,
-            'cached_at' => now()->toIso8601String(),
-            ...($provider === 'waffo' ? ['expires_at' => $payload['expires_at'] ?? null] : []),
-        ];
-        $cache[$provider] = $providerCache;
-        $meta['payment_action_cache'] = $cache;
+        DB::transaction(function () use ($orderNo, $orgId, $provider, $scene, $payType, $payValue, $checkoutUrl, $paymentAttemptId, $payload): void {
+            $order = DB::table('orders')->where('order_no', $orderNo)->where('org_id', $orgId)->lockForUpdate()->first();
+            if ($order === null) {
+                return;
+            }
 
-        DB::table('orders')
-            ->where('order_no', $orderNo)
-            ->where('org_id', $orgId)
-            ->update([
-                'meta_json' => json_encode($meta, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES),
-                'updated_at' => now(),
-            ]);
+            $meta = $this->decodeMeta($order->meta_json ?? null);
+            $cache = is_array($meta['payment_action_cache'] ?? null) ? $meta['payment_action_cache'] : [];
+            $providerCache = is_array($cache[$provider] ?? null) ? $cache[$provider] : [];
+            $providerCache[$scene] = [
+                'provider' => $provider,
+                'pay' => [
+                    'type' => $payType,
+                    'value' => $payValue,
+                    'provider' => $provider,
+                ],
+                'checkout_url' => $checkoutUrl,
+                'payment_attempt_id' => $paymentAttemptId,
+                'cached_at' => now()->toIso8601String(),
+                ...($provider === 'waffo' ? ['expires_at' => $payload['expires_at'] ?? null] : []),
+            ];
+            $cache[$provider] = $providerCache;
+            $meta['payment_action_cache'] = $cache;
+
+            DB::table('orders')
+                ->where('order_no', $orderNo)
+                ->where('org_id', $orgId)
+                ->update([
+                    'meta_json' => json_encode($meta, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES),
+                    'updated_at' => now(),
+                ]);
+        });
     }
 
     private function createPaymentAttemptForOrder(object $order, string $provider, string $scene): ?object

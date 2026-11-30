@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Commerce\Checkout;
 
 use App\Services\Commerce\CareerAssessmentPurchase;
+use App\Services\Commerce\WaffoReportProducts;
 use Illuminate\Support\Facades\DB;
 
 final class WaffoCheckoutService
@@ -31,10 +32,6 @@ final class WaffoCheckoutService
             || ! in_array(\App\Models\Order::normalizePaymentState($order->payment_state ?? '', $order->status ?? ''), ['created', 'pending'], true)) {
             return $this->unavailable();
         }
-        $productId = (string) config($career ? 'payments.waffo.career94_product_id' : 'payments.waffo.product_id', '');
-        if ($productId === '') {
-            return $this->unavailable();
-        }
         $language = self::cashierLanguage($attempt->locale);
         $waitUrl = app(\App\Services\Commerce\OrderManager::class)->presentPaymentRecoveryUrls($order, null, $attempt->locale)['wait_url'];
         if (! is_string($waitUrl) || parse_url($waitUrl, PHP_URL_SCHEME) !== 'https') {
@@ -45,6 +42,10 @@ final class WaffoCheckoutService
             // An existing platform order may be processing or paid despite a lost callback.
             // Reconcile it instead of starting a second payment.
             if ($client->findOrder($orderNo) !== null) {
+                return $this->unavailable();
+            }
+            $productId = $career ? WaffoReportProducts::pin($order) : (string) config('payments.waffo.product_id', '');
+            if ($productId === '') {
                 return $this->unavailable();
             }
             $buyerEmail = null;

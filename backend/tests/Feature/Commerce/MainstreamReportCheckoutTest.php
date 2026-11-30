@@ -82,19 +82,29 @@ final class MainstreamReportCheckoutTest extends TestCase
             $this->withToken($token)->getJson('/api/v0.3/attempts/'.$id.'/report-access')->assertOk()->assertJsonPath('access_state', 'locked')->assertJsonPath('report_state', 'ready')->assertJsonPath('actions.page_href', '/result/'.$id);
             $this->withToken($impostor)->getJson('/api/v0.3/attempts/'.$id.'/result')->assertNotFound();
             $sku = \App\Services\Commerce\MainstreamReportPurchase::skuMap()[$scale][$currency];
+            $product = 'PROD_'.$scale.'_'.$currency;
+            config(['payments.waffo.report_product_ids.'.$sku => $product]);
             $input = ['attempt_id' => $id, 'sku' => $sku, 'provider' => 'waffo'];
             $this->withToken($impostor)->postJson('/api/v0.3/orders/checkout', $input)->assertNotFound();
             $this->withToken($token)->postJson('/api/v0.3/orders/checkout', array_replace($input, ['sku' => CareerAssessmentPurchase::RIASEC_SKUS[$currency]]))->assertStatus(400);
             $number = $this->withToken($token)->postJson('/api/v0.3/orders/checkout', $input)->assertOk()->json('order_no');
+            $this->assertSame($product, json_decode(DB::table('orders')->where('order_no', $number)->value('meta_json'), true)['provider_product_id']);
+            Http::assertSent(fn ($request) => str_ends_with($request->url(), '/create-session')
+                && $request['productId'] === $product && $request['metadata']['fap_product_id'] === $product
+                && $request['currency'] === $currency);
+            config(['payments.waffo.report_product_ids.'.$sku => 'PROD_rotated_'.$sku]);
             $this->withToken($token)->postJson('/api/v0.3/orders/checkout', $input)->assertOk()->assertJsonPath('order_no', $number);
             $this->withToken($impostor)->getJson('/api/v0.3/orders/'.$number)->assertNotFound();
             $event = ['eventType' => 'order.completed', 'eventId' => 'paid_'.$number, 'mode' => 'test', 'storeId' => 'STO_fixture', 'timestamp' => now()->format('Y-m-d\TH:i:s.v\Z'),
                 'data' => ['orderId' => 'ORD_'.$number, 'orderStatus' => 'completed', 'paymentStatus' => 'succeeded', 'currency' => $currency, 'chargedAmount' => '2.99',
-                    'orderMerchantExternalId' => $number, 'orderMetadata' => ['fap_order_no' => $number, 'fap_attempt_id' => $id, 'fap_product_id' => 'PROD_career94']]];
+                    'orderMerchantExternalId' => $number, 'orderMetadata' => ['fap_order_no' => $number, 'fap_attempt_id' => $id, 'fap_product_id' => $product]]];
             $this->deliver($event, $key, true)->assertStatus(401);
             $wrong = $event;
             $wrong['data']['chargedAmount'] = '1.99';
             $this->deliver($wrong, $key)->assertJsonPath('ok', false);
+            $wrongProduct = $event;
+            $wrongProduct['data']['orderMetadata']['fap_product_id'] = 'PROD_SIBLING';
+            $this->deliver($wrongProduct, $key)->assertJsonPath('ok', false);
             $this->deliver($event, $key)->assertOk()->assertJsonPath('ok', true);
             $this->deliver($event, $key)->assertOk()->assertJsonPath('ok', true);
             $this->withToken($token)->getJson('/api/v0.3/attempts/'.$id.'/report-access')->assertOk()->assertJsonPath('access_state', 'ready')->assertJsonPath('report_purchase.unlocked', true);

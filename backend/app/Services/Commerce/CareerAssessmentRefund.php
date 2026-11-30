@@ -75,6 +75,7 @@ final class CareerAssessmentRefund
         if ($refund['status'] === 'pending') {
             return false;
         }
+        $product = WaffoReportProducts::recorded($order->meta_json ?? null) ?: WaffoReportProducts::legacy();
         $result = app(PaymentWebhookProcessor::class)->process('waffo', [
             'mode' => config('payments.waffo.environment'), 'storeId' => config('payments.waffo.store_id'),
             'eventId' => 'career94-refund-query-'.hash('sha256', $reference),
@@ -83,7 +84,7 @@ final class CareerAssessmentRefund
                 'currency' => $order->currency, 'refundStatus' => 'succeeded', 'refundedAmount' => '2.99',
                 'originalPayment' => ['total' => '2.99'],
                 'orderMetadata' => ['fap_order_no' => $order->order_no, 'fap_attempt_id' => $order->target_attempt_id,
-                    'fap_product_id' => config('payments.waffo.career94_product_id')]],
+                    'fap_product_id' => $product]],
         ]);
         if (! ($result['ok'] ?? false)) {
             throw new RuntimeException('Could not record the Waffo refund.');
@@ -112,7 +113,8 @@ final class CareerAssessmentRefund
             $client = app(WaffoTestClient::class);
             $remote = $client->findOrder($order->order_no);
             if (($remote['id'] ?? '') !== $trade || ($remote['currency'] ?? '') !== $currency
-                || ($remote['metadata']['fap_product_id'] ?? '') !== config('payments.waffo.career94_product_id')
+                || ! WaffoReportProducts::matches((string) $order->sku, $remote['metadata']['fap_product_id'] ?? null,
+                    WaffoReportProducts::recorded($order->meta_json ?? null))
                 || ($remote['metadata']['fap_attempt_id'] ?? '') !== $order->target_attempt_id) {
                 throw new RuntimeException('Waffo career report order identity does not match.');
             }

@@ -8,6 +8,7 @@ use App\Models\Order;
 use App\Models\PaymentAttempt;
 use App\Services\Commerce\OrderManager;
 use App\Services\Commerce\Repair\OrderRepairService;
+use App\Services\Commerce\WaffoReportProducts;
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\DB;
 
@@ -676,6 +677,7 @@ final class PendingOrderCompensationService
             'order_no' => $order->order_no ?? null,
             'org_id' => $order->org_id ?? null,
             'sku' => $order->sku ?? null,
+            'provider_product_id' => WaffoReportProducts::recorded($order->meta_json ?? null),
             'target_attempt_id' => $order->target_attempt_id ?? null,
             'order_amount' => $order->amount_cents ?? $order->amount_total ?? null,
             'order_currency' => $order->currency ?? null,

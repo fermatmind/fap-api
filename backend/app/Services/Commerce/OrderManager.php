@@ -1390,32 +1390,35 @@ class OrderManager
             return;
         }
 
-        $order = DB::table('orders')
-            ->where('order_no', trim($orderNo))
-            ->where('org_id', $orgId)
-            ->first();
+        DB::transaction(function () use ($orderNo, $orgId, $normalizedAttribution, $normalizedEmailCapture): void {
+            $order = DB::table('orders')
+                ->where('order_no', trim($orderNo))
+                ->where('org_id', $orgId)
+                ->lockForUpdate()
+                ->first();
 
-        if (! $order) {
-            return;
-        }
+            if (! $order) {
+                return;
+            }
 
-        $meta = $this->decodeMeta($order->meta_json ?? null);
-        if ($normalizedAttribution !== []) {
-            $existingAttribution = is_array($meta['attribution'] ?? null) ? $meta['attribution'] : [];
-            $meta['attribution'] = array_replace_recursive($existingAttribution, $normalizedAttribution);
-        }
-        if ($normalizedEmailCapture !== []) {
-            $existingEmailCapture = is_array($meta['email_capture'] ?? null) ? $meta['email_capture'] : [];
-            $meta['email_capture'] = array_replace_recursive($existingEmailCapture, $normalizedEmailCapture);
-        }
+            $meta = $this->decodeMeta($order->meta_json ?? null);
+            if ($normalizedAttribution !== []) {
+                $existingAttribution = is_array($meta['attribution'] ?? null) ? $meta['attribution'] : [];
+                $meta['attribution'] = array_replace_recursive($existingAttribution, $normalizedAttribution);
+            }
+            if ($normalizedEmailCapture !== []) {
+                $existingEmailCapture = is_array($meta['email_capture'] ?? null) ? $meta['email_capture'] : [];
+                $meta['email_capture'] = array_replace_recursive($existingEmailCapture, $normalizedEmailCapture);
+            }
 
-        DB::table('orders')
-            ->where('order_no', (string) $order->order_no)
-            ->where('org_id', $orgId)
-            ->update([
-                'meta_json' => json_encode($meta, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES),
-                'updated_at' => now(),
-            ]);
+            DB::table('orders')
+                ->where('order_no', (string) $order->order_no)
+                ->where('org_id', $orgId)
+                ->update([
+                    'meta_json' => json_encode($meta, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES),
+                    'updated_at' => now(),
+                ]);
+        });
     }
 
     private function isTransitionAllowed(string $fromStatus, string $toStatus): bool

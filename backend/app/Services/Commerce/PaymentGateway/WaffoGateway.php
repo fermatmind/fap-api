@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Commerce\PaymentGateway;
 
 use App\Services\Commerce\CareerAssessmentPurchase;
+use App\Services\Commerce\WaffoReportProducts;
 use App\Services\Payments\PaymentProviderRegistry;
 use Illuminate\Http\Request;
 use Illuminate\Support\Carbon;
@@ -60,17 +61,16 @@ final class WaffoGateway implements PaymentGatewayInterface
 
         $product = $meta['fap_product_id'] ?? '';
         $currency = $data['currency'] ?? '';
-        $careerProduct = config('payments.waffo.career94_product_id');
-        $career = is_string($careerProduct) && $careerProduct !== '' && $product === $careerProduct;
+        $order = DB::table('orders')->where('order_no', $data['orderMerchantExternalId'])->where('org_id', 0)->first();
+        $sku = (string) ($order->sku ?? '');
+        $contract = CareerAssessmentPurchase::contract($sku);
+        $career = $contract !== null;
         if ($career) {
-            $order = DB::table('orders')->where('order_no', $data['orderMerchantExternalId'])->where('org_id', 0)->first();
-            $sku = $order->sku ?? null;
-            $contract = is_string($sku) ? CareerAssessmentPurchase::contract($sku) : null;
             $attemptId = $meta['fap_attempt_id'] ?? null;
-            if ($contract === null || $contract['currency'] !== $currency || ! is_string($attemptId) || ! DB::table('orders')
-                ->where('order_no', $data['orderMerchantExternalId'])->where('org_id', 0)->where('provider', 'waffo')
-                ->where('sku', $sku)->where('currency', $currency)->where('amount_cents', CareerAssessmentPurchase::PRICE)
-                ->where('target_attempt_id', $attemptId)->exists()) {
+            if ($contract['currency'] !== $currency || $order->currency !== $currency || $order->provider !== 'waffo'
+                || (int) $order->amount_cents !== CareerAssessmentPurchase::PRICE
+                || ! is_string($attemptId) || $attemptId === '' || $order->target_attempt_id !== $attemptId
+                || ! WaffoReportProducts::matches($sku, $product, WaffoReportProducts::recorded($order->meta_json ?? null))) {
                 return [];
             }
         } elseif ($mode !== 'test' || $product === '' || $product !== config('payments.waffo.product_id') || $currency !== 'USD') {
