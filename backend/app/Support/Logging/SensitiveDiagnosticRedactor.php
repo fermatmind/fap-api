@@ -104,13 +104,13 @@ final class SensitiveDiagnosticRedactor
     public static function redactString(string $value): string
     {
         $value = preg_replace(
-            '/\b((?:webhook_)?secret|client_secret|api_key|token|invite_token|invite_unlock_code|invite_code|anon_id|attempt_id|target_attempt_id|order_no|user_id|signature)=([^&\s"\']+)/i',
+            '/\b((?:webhook_)?secret|client_secret|api_key|token|resume_token|checkout_resume|payment_recovery_token|paymentRecoveryToken|invite_token|invite_unlock_code|invite_code|anon_id|attempt_id|target_attempt_id|order_no|user_id|signature)=([^&\s"\']+)/i',
             '$1='.self::REDACTED,
             $value
         ) ?? $value;
 
         $value = preg_replace(
-            '/("(?:(?:webhook_)?secret|client_secret|api_key|token|invite_token|invite_unlock_code|invite_code|anon_id|attempt_id|target_attempt_id|order_no|user_id|signature)"\s*:\s*")([^"]*)(")/i',
+            '/("(?:(?:webhook_)?secret|client_secret|api_key|token|resume_token|checkout_resume|payment_recovery_token|paymentRecoveryToken|invite_token|invite_unlock_code|invite_code|anon_id|attempt_id|target_attempt_id|order_no|user_id|signature)"\s*:\s*")([^"]*)(")/i',
             '$1'.self::REDACTED.'$3',
             $value
         ) ?? $value;

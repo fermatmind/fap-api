@@ -442,7 +442,7 @@ class OrderManager
 
     public function issueCheckoutResumeToken(?object $order): ?string
     {
-        if ($order === null || (int) $order->org_id !== 0 || $order->provider !== 'waffo'
+        if ($order === null || (int) $order->org_id !== 0 || ! in_array($order->provider, ['waffo', 'alipay'], true)
             || CareerAssessmentPurchase::contract((string) $order->sku) === null
             || ! in_array($this->resolvedPaymentState($order), ['created', 'pending'], true)) {
             return null;

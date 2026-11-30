@@ -1057,6 +1057,7 @@ class CommerceController extends Controller
         if ($provider !== 'alipay') {
             abort(404);
         }
+        abort_unless(in_array($this->orders->resolvedPaymentState($order), ['created', 'pending'], true), 409);
 
         $scene = strtolower(trim((string) $request->query('scene', 'desktop')));
         if (! in_array($scene, ['desktop', 'mobile'], true)) {
@@ -1076,10 +1077,9 @@ class CommerceController extends Controller
         if ($careerRedirect) {
             $launchOrder['redirect_checkout'] = true;
         }
-        $enrichedReturnUrl = $this->buildAlipayReturnUrl(
-            $order,
-            $recoveryUrls
-        );
+        $enrichedReturnUrl = ($found['checkout_resume_verified'] ?? false)
+            ? $recoveryUrls['wait_url']
+            : $this->buildAlipayReturnUrl($order, $recoveryUrls);
         if ($enrichedReturnUrl !== null) {
             $launchOrder['return_url'] = $enrichedReturnUrl;
         }
@@ -1097,7 +1097,7 @@ class CommerceController extends Controller
                         abort(502, 'payment redirect unavailable.');
                     }
 
-                    return response()->json(['ok' => true, 'redirect_url' => $url]);
+                    return response()->json(['ok' => true, 'redirect_url' => $url], 200, ['Cache-Control' => 'private, no-store']);
                 }
 
                 return $response;
@@ -1769,13 +1769,13 @@ class CommerceController extends Controller
         abort_unless(($proof['payload']['purpose'] ?? null) === PaymentRecoveryToken::RESUME_PURPOSE, 404);
         $orderNo = $proof['payload']['order_no'];
         $order = $this->orders->findOrderByOrderNo($orderNo, $this->orgContext->orgId());
-        abort_unless(($order->provider ?? '') === 'waffo', 404);
+        abort_unless(in_array($order->provider ?? null, ['waffo', 'alipay'], true), 404);
 
         $key = config('app.key');
         if (is_string($key) && $key !== '') {
             $reference = hash_hmac('sha256', 'checkout-observation:'.$orderNo, $key);
             if (Cache::add('checkout-observation:'.$reference.':'.$input['stage'], true, now()->addMinutes(30))) {
-                Log::info('WAFFO_CHECKOUT_OBSERVATION', ['order_ref' => $reference, 'stage' => $input['stage']]);
+                Log::info('CHECKOUT_RESUME_OBSERVATION', ['order_ref' => $reference, 'provider' => $order->provider, 'stage' => $input['stage']]);
             }
         }
 
@@ -1784,14 +1784,18 @@ class CommerceController extends Controller
 
     private function resolvePaymentRecoveryToken(Request $request): ?string
     {
-        foreach ([
-            $request->query('payment_recovery_token'),
-            $request->query('paymentRecoveryToken'),
-            $request->header('X-Payment-Recovery-Token', ''),
-        ] as $candidate) {
-            $normalized = $this->trimNullableString($candidate);
-            if ($normalized !== null) {
-                return $normalized;
+        $header = $this->trimNullableString($request->header('X-Payment-Recovery-Token'));
+        if ($header !== null) {
+            return strlen($header) <= 2048 ? $header : null;
+        }
+
+        // The legacy recovery contract still accepts query credentials. Checkout
+        // resume capabilities must reach the API exclusively through the header.
+        foreach (['payment_recovery_token', 'paymentRecoveryToken'] as $key) {
+            $candidate = $this->trimNullableString($request->query($key));
+            if ($candidate !== null && strlen($candidate) <= 2048
+                && (app(PaymentRecoveryToken::class)->verify($candidate, null)['payload']['purpose'] ?? null) !== PaymentRecoveryToken::RESUME_PURPOSE) {
+                return $candidate;
             }
         }
 

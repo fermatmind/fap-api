@@ -149,17 +149,27 @@ final class Riasec60CheckoutTest extends TestCase
         ]);
         $owner = $this->token();
         $id = $this->fixture($owner, 'CN_MAINLAND');
-        $order = $this->withToken($owner)->postJson('/api/v0.3/orders/checkout', [
+        $checkout = $this->withToken($owner)->postJson('/api/v0.3/orders/checkout', [
             'attempt_id' => $id, 'provider' => 'alipay', 'sku' => CareerAssessmentPurchase::RIASEC_SKUS['CNY'],
-        ])->assertOk()->assertJsonPath('provider', 'alipay')->assertJsonPath('pay.type', 'html')->json('order_no');
+        ])->assertOk()->assertJsonPath('provider', 'alipay')->assertJsonPath('pay.type', 'html');
+        $order = $checkout->json('order_no');
+        $resume = $checkout->json('payment_resume_token');
+        $this->assertIsString($resume);
 
         $launch = \Mockery::mock(AlipayCheckoutService::class);
-        $launch->shouldReceive('launch')->twice()->withArgs(fn ($order, $scene) => ($order['redirect_checkout'] ?? false) === true)
+        $launch->shouldReceive('launch')->twice()->withArgs(fn ($order, $scene) => ($order['redirect_checkout'] ?? false) === true
+            && ! str_contains((string) ($order['return_url'] ?? ''), $resume)
+            && ($scene !== 'mobile' || str_contains((string) ($order['return_url'] ?? ''), '/pay/wait?order_no=')))
             ->andReturn(new \Symfony\Component\HttpFoundation\Response('', 302, ['Location' => 'https://openapi.alipay.com/gateway.do?sign=fixture']),
                 new \Symfony\Component\HttpFoundation\Response('', 302, ['Location' => 'https://untrusted.example/checkout']));
         $this->app->instance(AlipayCheckoutService::class, $launch);
         $this->withToken($this->token())->getJson('/api/v0.3/orders/'.$order.'/pay/alipay')->assertNotFound();
-        $this->withToken($owner)->getJson('/api/v0.3/orders/'.$order.'/pay/alipay')->assertOk()
+        $this->flushHeaders();
+        foreach (['resume_token', 'payment_recovery_token'] as $key) {
+            $this->getJson('/api/v0.3/orders/'.$order.'/pay/alipay?'.$key.'='.urlencode($resume))->assertNotFound();
+        }
+        $this->getJson('/api/v0.3/orders/'.$order.'/pay/alipay?scene=mobile', ['X-Payment-Recovery-Token' => $resume])
+            ->assertOk()->assertHeader('Cache-Control', 'no-store, private')
             ->assertJsonPath('redirect_url', 'https://openapi.alipay.com/gateway.do?sign=fixture');
         $this->withToken($owner)->getJson('/api/v0.3/orders/'.$order.'/pay/alipay')->assertStatus(502);
 
@@ -169,6 +179,13 @@ final class Riasec60CheckoutTest extends TestCase
             'trade_status' => 'TRADE_SUCCESS', 'total_amount' => '2.99', 'notify_id' => 'ali_event_paid',
         ];
         $this->assertTrue($processor->process('alipay', $payment)['ok']);
+        $this->flushHeaders();
+        $this->getJson('/api/v0.3/orders/'.$order, ['X-Payment-Recovery-Token' => $resume])
+            ->assertOk()->assertHeader('Cache-Control', 'no-store, private')
+            ->assertJsonPath('exact_result_entry.attempt_id', $id)->assertJsonMissingPath('order');
+        $this->getJson('/api/v0.3/orders/'.$order.'/pay/alipay', ['X-Payment-Recovery-Token' => $resume])->assertConflict();
+        $this->getJson('/api/v0.3/attempts/'.$id.'/result', ['X-Result-Access-Token' => $resume])
+            ->assertOk()->assertJsonPath('riasec_purchase.unlocked', true);
         $this->withToken($owner)->getJson('/api/v0.3/orders/'.$order)->assertOk()
             ->assertJsonPath('exact_result_entry.actions.page_href', 'https://fermatmind.com/en/result/'.$id);
         $this->withToken($owner)->getJson(self::PATH.'/results/'.$id)

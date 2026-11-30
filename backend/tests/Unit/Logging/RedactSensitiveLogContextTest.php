@@ -51,4 +51,18 @@ final class RedactSensitiveLogContextTest extends TestCase
             );
         }
     }
+
+    public function test_checkout_resume_credentials_are_redacted_in_urls_and_structured_context(): void
+    {
+        $value = 'synthetic-checkout-credential';
+        foreach (['resume_token', 'checkout_resume', 'payment_recovery_token', 'paymentRecoveryToken'] as $name) {
+            $input = "/zh/pay/resume?order_no=fixture&{$name}={$value}&scene=mobile";
+            $redacted = SensitiveDiagnosticRedactor::redactString($input);
+            $this->assertStringNotContainsString($value, $redacted);
+            $this->assertStringContainsString('scene=mobile', $redacted);
+            $this->assertStringNotContainsString($value, SensitiveDiagnosticRedactor::redactString(json_encode([$name => $value])));
+        }
+        $context = SensitiveDiagnosticRedactor::redactArray(['X-Payment-Recovery-Token' => $value]);
+        $this->assertSame(SensitiveDiagnosticRedactor::REDACTED, $context['X-Payment-Recovery-Token']);
+    }
 }
