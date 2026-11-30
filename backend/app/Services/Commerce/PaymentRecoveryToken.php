@@ -9,13 +9,15 @@ use RuntimeException;
 
 final class PaymentRecoveryToken
 {
+    public const RESUME_PURPOSE = 'checkout_resume';
+
     /**
      * @return array{ok:bool,payload?:array{order_no:string,purpose:string,exp:int},error?:string,message?:string}
      */
-    public function verify(string $token, string $expectedOrderNo): array
+    public function verify(string $token, ?string $expectedOrderNo): array
     {
         $normalizedToken = trim($token);
-        $normalizedOrderNo = trim($expectedOrderNo);
+        $normalizedOrderNo = $expectedOrderNo === null ? null : trim($expectedOrderNo);
         if ($normalizedToken === '' || $normalizedOrderNo === '') {
             return [
                 'ok' => false,
@@ -69,9 +71,9 @@ final class PaymentRecoveryToken
 
         if (
             $orderNo === ''
-            || $purpose !== Order::PAYMENT_RECOVERY_PURPOSE
+            || ! in_array($purpose, [Order::PAYMENT_RECOVERY_PURPOSE, self::RESUME_PURPOSE], true)
             || $exp <= 0
-            || ! hash_equals($normalizedOrderNo, $orderNo)
+            || ($normalizedOrderNo !== null && ! hash_equals($normalizedOrderNo, $orderNo))
         ) {
             return [
                 'ok' => false,
@@ -98,7 +100,7 @@ final class PaymentRecoveryToken
         ];
     }
 
-    public function issue(string $orderNo, ?int $ttlSeconds = null): string
+    public function issue(string $orderNo, ?int $ttlSeconds = null, string $purpose = Order::PAYMENT_RECOVERY_PURPOSE): string
     {
         $normalizedOrderNo = trim($orderNo);
         if ($normalizedOrderNo === '') {
@@ -108,7 +110,7 @@ final class PaymentRecoveryToken
         $ttl = max(60, (int) ($ttlSeconds ?? Order::PAYMENT_RECOVERY_TOKEN_TTL_SECONDS));
         $payload = [
             'order_no' => $normalizedOrderNo,
-            'purpose' => Order::PAYMENT_RECOVERY_PURPOSE,
+            'purpose' => $purpose,
             'exp' => time() + $ttl,
         ];
 

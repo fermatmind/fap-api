@@ -27,8 +27,11 @@ final class WaffoLifecycleGateway implements PaymentLifecycleGatewayInterface
         $reference = trim((string) ($context['order_no'] ?? ''));
         $amount = (int) ($context['amount_expected'] ?? 0);
         $currency = $context['currency'] ?? '';
-        $career = $amount === CareerAssessmentPurchase::PRICE && is_string($currency)
-            && isset(CareerAssessmentPurchase::SKUS[$currency]);
+        $contract = CareerAssessmentPurchase::contract((string) ($context['sku'] ?? ''));
+        $attemptId = (string) ($context['target_attempt_id'] ?? '');
+        $career = $contract !== null && $attemptId !== '' && (int) ($context['org_id'] ?? -1) === 0
+            && $amount === CareerAssessmentPurchase::PRICE && $amount === (int) ($context['order_amount'] ?? 0)
+            && $currency === $contract['currency'] && $currency === ($context['order_currency'] ?? null);
         $sandboxMbti = config('payments.waffo.environment') === 'test' && $amount === 199 && $currency === 'USD';
         $product = config($career ? 'payments.waffo.career94_product_id' : 'payments.waffo.product_id');
         if ($reference === '' || (! $career && ! $sandboxMbti) || ! filled($product)) {
@@ -43,7 +46,10 @@ final class WaffoLifecycleGateway implements PaymentLifecycleGatewayInterface
             return $result; // No order may mean the buyer has not submitted the cashier yet.
         }
         $meta = $order['metadata'] ?? [];
-        if (($order['orderMerchantExternalId'] ?? '') !== $reference
+        $remoteOrderId = $order['id'] ?? null;
+        if (! is_string($remoteOrderId) || $remoteOrderId === '' || ! is_array($meta)
+            || ($career && ($meta['fap_attempt_id'] ?? null) !== $attemptId)
+            || ($order['orderMerchantExternalId'] ?? '') !== $reference
             || ($meta['fap_order_no'] ?? '') !== $reference
             || ($meta['fap_product_id'] ?? '') !== $product
             || ($order['currency'] ?? '') !== $currency
@@ -59,11 +65,11 @@ final class WaffoLifecycleGateway implements PaymentLifecycleGatewayInterface
 
         if ($status === 'paid') {
             try {
-                $payment = app(WaffoTestClient::class)->findPayment((string) ($order['id'] ?? ''));
+                $payment = app(WaffoTestClient::class)->findPayment($remoteOrderId);
             } catch (\Throwable) {
                 return $result;
             }
-            if (($payment['orderId'] ?? '') !== ($order['id'] ?? null)
+            if (! is_string($payment['id'] ?? null) || $payment['id'] === '' || ($payment['orderId'] ?? '') !== $remoteOrderId
                 || ($payment['status'] ?? '') !== 'succeeded' || ($payment['refundStatus'] ?? '') !== 'none'
                 || ($payment['snapshotAmountDetails']['currency'] ?? '') !== $currency
                 || WaffoGateway::cents($payment['snapshotAmountDetails']['total'] ?? null) !== $amount) {

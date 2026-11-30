@@ -15,6 +15,7 @@ use App\Services\Commerce\Compensation\PendingOrderCompensationService;
 use App\Services\Commerce\FreemiumLocalePolicy;
 use App\Services\Commerce\MbtiAccessHubBuilder;
 use App\Services\Commerce\OrderManager;
+use App\Services\Commerce\PaymentRecoveryToken;
 use App\Services\Commerce\SkuCatalog;
 use App\Services\Commerce\WechatMiniVirtualPaymentService;
 use App\Services\Email\EmailCaptureService;
@@ -352,8 +353,11 @@ class CommerceController extends Controller
         $order = $result['order'];
         $ownershipVerified = (bool) ($result['ownership_verified'] ?? true);
         $paymentRecoveryVerified = (bool) ($result['payment_recovery_verified'] ?? false);
-        if ($ownershipVerified && ($careerOwner = CareerAssessmentPurchase::ownerKeyForOrder($purchaseActor, $order)) !== null && CareerAssessmentPurchase::owns($order, $careerOwner)
-            && (int) $order->org_id === 0 && in_array($order->sku ?? '', CareerAssessmentPurchase::allSkus(), true)) {
+        $reportProduct = (int) $order->org_id === 0 && CareerAssessmentPurchase::contract((string) $order->sku) !== null;
+        $checkoutResumeVerified = (bool) ($result['checkout_resume_verified'] ?? false);
+        if ($reportProduct && ! $request->boolean('include_payment_action') && ($checkoutResumeVerified || ($ownershipVerified
+            && ($careerOwner = CareerAssessmentPurchase::ownerKeyForOrder($purchaseActor, $order)) !== null
+            && CareerAssessmentPurchase::owns($order, $careerOwner)))) {
             $order = $this->reconcileCareer94Order($order);
         }
         $status = $this->resolvePublicOrderStatus($order);
@@ -374,7 +378,7 @@ class CommerceController extends Controller
         $payment = $this->buildOrderPaymentPayload(
             $request,
             $order,
-            $status === 'pending' && ($request->boolean('include_payment_action') || $paymentRecoveryVerified)
+            $status === 'pending' && ($request->boolean('include_payment_action') || ($paymentRecoveryVerified && ! $checkoutResumeVerified))
         );
         $exactResultEntry = $this->mbtiAccessHubBuilder->buildExactResultEntryForOrder($order);
         if ($ownershipVerified && ($careerOwner = CareerAssessmentPurchase::ownerKeyForOrder($purchaseActor, $order)) !== null && CareerAssessmentPurchase::owns($order, $careerOwner)
@@ -383,6 +387,16 @@ class CommerceController extends Controller
             && app(CareerAssessmentPurchase::class)->hasAccess($order->target_attempt_id, $careerOwner)) {
             $exactResultEntry = [
                 'attempt_id' => $order->target_attempt_id,
+                'access_state' => 'ready',
+                'report_state' => 'ready',
+                'actions' => ['page_href' => $recoveryUrls['result_url']],
+            ];
+        }
+        $targetAttemptId = $this->trimNullableString($order->target_attempt_id ?? null);
+        if ($checkoutResumeVerified && $reportProduct && $targetAttemptId !== null
+            && $recoveryUrls['result_url'] !== null && $this->orderCanMintPaymentRecoveryResultAccessToken($order, $targetAttemptId)) {
+            $exactResultEntry = [
+                'attempt_id' => $targetAttemptId,
                 'access_state' => 'ready',
                 'report_state' => 'ready',
                 'actions' => ['page_href' => $recoveryUrls['result_url']],
@@ -427,6 +441,7 @@ class CommerceController extends Controller
 
         if ($ownershipVerified) {
             $payload['order'] = $order;
+            $payload['payment_resume_token'] = $this->orders->issueCheckoutResumeToken($order);
 
             $mbtiAccessHub = $this->mbtiAccessHubBuilder->buildForOrderContext($order);
             if ($mbtiAccessHub !== null) {
@@ -434,12 +449,9 @@ class CommerceController extends Controller
             }
         }
 
-        $payload = $this->attachResultAccessTokenForPaymentRecovery(
-            $payload,
-            $order,
-            $orgId,
-            $paymentRecoveryVerified
-        );
+        if (! $checkoutResumeVerified) {
+            $payload = $this->attachResultAccessTokenForPaymentRecovery($payload, $order, $orgId, $paymentRecoveryVerified);
+        }
 
         return response()->json($payload);
     }
@@ -668,6 +680,7 @@ class CommerceController extends Controller
                     'channel' => $order->channel ?? null,
                     'last_reconciled_at' => $order->last_reconciled_at ?? null,
                     'payment_recovery_token' => $paymentRecoveryToken,
+                    'payment_resume_token' => $this->orders->issueCheckoutResumeToken($order),
                     'wait_url' => $recoveryUrls['wait_url'],
                     'result_url' => $recoveryUrls['result_url'],
                     'pay' => $payment['pay'],
@@ -774,7 +787,8 @@ class CommerceController extends Controller
             $currency,
             $description,
             $contactEmail,
-            (string) $request->userAgent()
+            (string) $request->userAgent(),
+            $this->normalizeEmail((string) ($payload['email'] ?? ''))
         );
 
         if (($payAction['ok'] ?? true) !== true) {
@@ -863,6 +877,7 @@ class CommerceController extends Controller
             'channel' => $ledgerContext['channel'] ?? null,
             'last_reconciled_at' => $order->last_reconciled_at ?? null,
             'payment_recovery_token' => $paymentRecoveryToken,
+            'payment_resume_token' => $this->orders->issueCheckoutResumeToken($order),
             'wait_url' => $recoveryUrls['wait_url'],
             'result_url' => $recoveryUrls['result_url'],
             'pay' => $presentedPayment['pay'],
@@ -1112,10 +1127,11 @@ class CommerceController extends Controller
         string $currency,
         string $description,
         ?string $contactEmail,
-        string $userAgent
+        string $userAgent,
+        ?string $explicitBuyerEmail = null
     ): array {
         return match ($provider) {
-            'waffo' => app(\App\Services\Commerce\Checkout\WaffoCheckoutService::class)->createCheckout($orderNo, $attemptId, $amountCents, $currency),
+            'waffo' => app(\App\Services\Commerce\Checkout\WaffoCheckoutService::class)->createCheckout($orderNo, $attemptId, $amountCents, $currency, $explicitBuyerEmail),
             'lemonsqueezy' => $this->resolveLemonCheckoutAction(
                 $orderNo,
                 $attemptId,
@@ -1316,7 +1332,8 @@ class CommerceController extends Controller
             return null;
         }
 
-        $payload = $scenes[$scene] ?? null;
+        // Waffo hosted checkout is independent of the browser that created it.
+        $payload = $scenes[$scene] ?? ($provider === 'waffo' ? ($scenes[$scene === 'mobile' ? 'desktop' : 'mobile'] ?? null) : null);
         if (! is_array($payload)) {
             return null;
         }
@@ -1738,6 +1755,31 @@ class CommerceController extends Controller
         }
 
         return null;
+    }
+
+    public function observePayment(Request $request, PaymentRecoveryToken $tokens): Response
+    {
+        $input = $request->validate([
+            'stage' => ['required', 'in:attempt_open,return,resume'],
+            'consent' => ['required', 'in:granted'],
+        ]);
+        $token = (string) $request->header('X-Payment-Recovery-Token', '');
+        abort_if(strlen($token) > 2048, 404);
+        $proof = $tokens->verify($token, null);
+        abort_unless(($proof['payload']['purpose'] ?? null) === PaymentRecoveryToken::RESUME_PURPOSE, 404);
+        $orderNo = $proof['payload']['order_no'];
+        $order = $this->orders->findOrderByOrderNo($orderNo, $this->orgContext->orgId());
+        abort_unless(($order->provider ?? '') === 'waffo', 404);
+
+        $key = config('app.key');
+        if (is_string($key) && $key !== '') {
+            $reference = hash_hmac('sha256', 'checkout-observation:'.$orderNo, $key);
+            if (Cache::add('checkout-observation:'.$reference.':'.$input['stage'], true, now()->addMinutes(30))) {
+                Log::info('WAFFO_CHECKOUT_OBSERVATION', ['order_ref' => $reference, 'stage' => $input['stage']]);
+            }
+        }
+
+        return response()->noContent();
     }
 
     private function resolvePaymentRecoveryToken(Request $request): ?string

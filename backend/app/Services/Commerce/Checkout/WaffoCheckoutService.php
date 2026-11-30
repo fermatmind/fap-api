@@ -9,8 +9,13 @@ use Illuminate\Support\Facades\DB;
 
 final class WaffoCheckoutService
 {
-    public function createCheckout(string $orderNo, ?string $attemptId, int $amountCents, string $currency): array
-    {
+    public function createCheckout(
+        string $orderNo,
+        ?string $attemptId,
+        int $amountCents,
+        string $currency,
+        ?string $explicitBuyerEmail = null
+    ): array {
         $order = DB::table('orders')->where('order_no', $orderNo)->first();
         $attempt = $attemptId ? DB::table('attempts')->where('id', $attemptId)->first() : null;
         $contract = $order ? CareerAssessmentPurchase::contract((string) $order->sku) : null;
@@ -30,8 +35,7 @@ final class WaffoCheckoutService
         if ($productId === '') {
             return $this->unavailable();
         }
-        $locale = strtolower((string) ($attempt->locale ?? 'en'));
-        $language = in_array($locale, ['zh-tw', 'zh-hant'], true) ? 'zh-Hant-TW' : (str_starts_with($locale, 'zh') ? 'zh-Hans' : 'en');
+        $language = self::cashierLanguage($attempt->locale);
         $waitUrl = app(\App\Services\Commerce\OrderManager::class)->presentPaymentRecoveryUrls($order, null, $attempt->locale)['wait_url'];
         if (! is_string($waitUrl) || parse_url($waitUrl, PHP_URL_SCHEME) !== 'https') {
             return $this->unavailable();
@@ -43,9 +47,13 @@ final class WaffoCheckoutService
             if ($client->findOrder($orderNo) !== null) {
                 return $this->unavailable();
             }
-            $buyerEmail = $career && (int) $order->org_id === 0 && $order->user_id === $attempt->user_id
-                ? DB::table('users')->where('id', $order->user_id)->whereNotNull('email_verified_at')->value('email')
-                : null;
+            $buyerEmail = null;
+            if ($career && (int) $order->org_id === 0 && $order->user_id === $attempt->user_id) {
+                $buyerEmail = $explicitBuyerEmail;
+                if ($buyerEmail === null && $order->user_id !== null) {
+                    $buyerEmail = DB::table('users')->where('id', $order->user_id)->whereNotNull('email_verified_at')->value('email');
+                }
+            }
             $data = $client->createSession([
                 'productId' => $productId,
                 'currency' => $currency,
@@ -80,8 +88,18 @@ final class WaffoCheckoutService
         return ['ok' => true, 'type' => 'redirect', 'value' => $url, 'provider_session_ref' => $data['sessionId'], 'expires_at' => $data['expiresAt']];
     }
 
+    public static function cashierLanguage(?string $locale): string
+    {
+        $locale = strtolower(str_replace('_', '-', trim($locale ?? '')));
+        if (in_array($locale, ['zh-tw', 'zh-hk', 'zh-mo'], true) || str_starts_with($locale, 'zh-hant')) {
+            return 'zh-Hant-TW';
+        }
+
+        return $locale === 'zh' || str_starts_with($locale, 'zh-') ? 'zh-Hans' : 'en';
+    }
+
     private function unavailable(): array
     {
-        return ['ok' => false, 'status' => 422, 'error_code' => 'PAYMENT_PROVIDER_UNAVAILABLE', 'message' => 'Waffo test checkout unavailable.'];
+        return ['ok' => false, 'status' => 422, 'error_code' => 'PAYMENT_PROVIDER_UNAVAILABLE', 'message' => 'Waffo checkout unavailable.'];
     }
 }

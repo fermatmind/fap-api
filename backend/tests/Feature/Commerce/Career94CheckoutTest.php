@@ -74,8 +74,10 @@ final class Career94CheckoutTest extends TestCase
         $this->withToken($owner)->postJson('/api/v0.3/orders/checkout', array_replace($orderPayload, [
             'sku' => CareerAssessmentPurchase::SKUS[$currency === 'USD' ? 'CNY' : 'USD'],
         ]))->assertStatus(400);
-        $order = $this->withToken($owner)->postJson('/api/v0.3/orders/checkout', $orderPayload)
-            ->assertOk()->assertJsonPath('pay.type', 'redirect')->json('order_no');
+        $checkout = $this->withToken($owner)->postJson('/api/v0.3/orders/checkout', $orderPayload)
+            ->assertOk()->assertJsonPath('pay.type', 'redirect');
+        $order = $checkout->json('order_no');
+        $resume = $checkout->json('payment_resume_token');
         $this->withToken($owner)->postJson('/api/v0.3/orders/checkout', $orderPayload)
             ->assertOk()->assertJsonPath('order_no', $order);
         Http::assertSent(fn ($request) => str_ends_with($request->url(), '/checkout/create-session')
@@ -109,6 +111,10 @@ final class Career94CheckoutTest extends TestCase
         ]);
         $this->withToken($owner)->getJson(self::PATH.'/results/'.$id)->assertJsonPath('unlocked', true)->assertJsonCount(6, 'premium.dimensions');
         $this->assertDatabaseCount('benefit_grants', 1);
+        $outside = $this->token(true);
+        $this->withToken($outside)->getJson(self::PATH.'/results/'.$id, ['X-Result-Access-Token' => $resume])
+            ->assertOk()->assertJsonPath('unlocked', true)->assertJsonCount(6, 'premium.dimensions');
+        $this->withToken($outside)->getJson(self::PATH.'/results/'.$id)->assertNotFound();
 
         $refund = array_replace($event, ['eventType' => 'refund.succeeded', 'eventId' => 'evt_refund']);
         $refund['data'] += ['refundStatus' => 'succeeded', 'refundedAmount' => '2.99', 'originalPayment' => ['total' => '2.99']];

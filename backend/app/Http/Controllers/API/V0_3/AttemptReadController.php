@@ -2745,6 +2745,14 @@ class AttemptReadController extends Controller
             return $pdfTokenAttempt;
         }
 
+        if ($orgId === 0 && $request->header('X-Result-Access-Token')) {
+            $resumeAttempt = Attempt::query()->where('org_id', 0)->whereKey($attemptId)->first();
+            if ($resumeAttempt instanceof Attempt && app(\App\Services\Commerce\OrderManager::class)
+                ->checkoutResumeOwner($resumeAttempt, $request->header('X-Result-Access-Token')) !== null) {
+                return $resumeAttempt;
+            }
+        }
+
         if (! $this->resultEmailReadAccess()->activeTokenBindingForRequest($request, $orgId, $attemptId)) {
             return null;
         }

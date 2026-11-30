@@ -272,6 +272,113 @@ final class Riasec60CheckoutTest extends TestCase
         $this->assertDatabaseHas('results', ['org_id' => 0, 'attempt_id' => $id]);
     }
 
+    public function test_mobile_resume_reads_only_the_original_paid_riasec_result_and_reconciliation_is_idempotent(): void
+    {
+        $this->seed(\Database\Seeders\ScaleRegistrySeeder::class);
+        $owner = $this->token(true);
+        $this->configureWaffo();
+        $id = $this->fixture($owner, 'CN_MAINLAND');
+        $other = $this->fixture($owner, 'CN_MAINLAND');
+        DB::table('attempts')->where('id', $id)->update(['locale' => 'zh-CN']);
+        $checkout = $this->withToken($owner)->withHeader('User-Agent', 'MicroMessenger/8.0 iPhone')
+            ->postJson('/api/v0.3/orders/checkout', [
+                'attempt_id' => $id,
+                'sku' => CareerAssessmentPurchase::RIASEC_SKUS['CNY'],
+                'provider' => 'waffo',
+            ])->assertOk()->assertJsonPath('pay.type', 'redirect');
+        $orderNo = $checkout->json('order_no');
+        $resume = $checkout->json('payment_resume_token');
+        $this->assertIsString($resume);
+        $this->flushHeaders();
+        $this->postJson('/api/v0.3/orders/payment-observation', ['stage' => 'resume', 'consent' => 'granted'])->assertNotFound();
+        $this->postJson('/api/v0.3/orders/payment-observation', ['stage' => 'resume', 'consent' => 'denied'], ['X-Payment-Recovery-Token' => $resume])->assertUnprocessable();
+        $this->postJson('/api/v0.3/orders/payment-observation', ['stage' => 'resume', 'consent' => 'granted'], ['X-Payment-Recovery-Token' => $resume])->assertNoContent();
+        $this->getJson('/api/v0.3/orders/'.$orderNo, ['X-Payment-Recovery-Token' => $resume.'invalid'])->assertForbidden();
+        Http::assertSent(fn ($request) => str_ends_with($request->url(), '/create-session')
+            && $request['language'] === 'zh-Hans' && ! isset($request['buyerEmail']));
+        $this->flushHeaders();
+        $this->withHeader('User-Agent', 'Desktop Safari')->withHeader('X-Payment-Recovery-Token', $resume)
+            ->getJson('/api/v0.3/orders/'.$orderNo.'?include_payment_action=1')
+            ->assertOk()->assertJsonPath('order_no', $orderNo)->assertJsonPath('ownership_verified', false)
+            ->assertJsonPath('pay.type', 'redirect')->assertJsonMissingPath('order')
+            ->assertJsonMissingPath('payment_resume_token');
+        Http::assertSentCount(2); // The new browser reuses the original hosted checkout without a provider request.
+        $this->flushHeaders();
+        $this->withHeader('X-Result-Access-Token', $resume)->getJson('/api/v0.3/attempts/'.$id.'/result')->assertNotFound();
+
+        $remote = ['id' => 'ORD_reconcile_fixture', 'orderMerchantExternalId' => $orderNo, 'status' => 'completed',
+            'currency' => 'CNY', 'priceSnapshot' => ['total' => '2.99', 'currency' => 'CNY'],
+            'metadata' => ['fap_order_no' => $orderNo, 'fap_attempt_id' => $id, 'fap_product_id' => 'PROD_career94']];
+        $remotePayment = ['id' => 'PAY_reconcile_fixture', 'orderId' => $remote['id'], 'status' => 'succeeded', 'refundStatus' => 'none',
+            'snapshotAmountDetails' => ['total' => '2.99', 'currency' => 'CNY']];
+        $wrong = $remote;
+        $wrong['metadata']['fap_attempt_id'] = $other;
+        Http::swap(new \Illuminate\Http\Client\Factory);
+        Http::preventStrayRequests();
+        Http::fake(['https://api.waffo.ai/v1/graphql' => Http::sequence()
+            ->push(['data' => ['onetimeOrders' => [array_replace($remote, ['status' => 'pending'])]]])
+            ->push(['data' => ['onetimeOrders' => [$wrong]]])
+            ->push(['data' => ['onetimeOrders' => [$remote]]])
+            ->push(['data' => ['payments' => [array_replace($remotePayment, ['snapshotAmountDetails' => ['total' => '2.98', 'currency' => 'CNY']])]]])
+            ->push(['data' => ['onetimeOrders' => [$remote]]])
+            ->push(['data' => ['payments' => [$remotePayment]]])]);
+        $this->app['env'] = 'production';
+        config(['payments.waffo.environment' => 'prod']);
+        $compensate = fn () => app(\App\Services\Commerce\Compensation\PendingOrderCompensationService::class)
+            ->compensate(['provider' => 'waffo', 'order' => $orderNo, 'limit' => 1, 'close_expired' => true]);
+        for ($i = 0; $i < 3; $i++) {
+            $this->assertSame(0, $compensate()['paid_count']);
+            $this->assertDatabaseHas('orders', ['order_no' => $orderNo, 'payment_state' => 'pending', 'closed_at' => null]);
+            $this->assertDatabaseCount('benefit_grants', 0);
+        }
+        $this->assertSame(1, $compensate()['paid_count']);
+        $this->assertSame(0, $compensate()['paid_count']);
+        $this->app['env'] = 'testing';
+        config(['payments.waffo.environment' => 'test']);
+        $this->assertDatabaseHas('orders', ['order_no' => $orderNo, 'payment_state' => 'paid', 'grant_state' => 'granted']);
+        $this->assertDatabaseCount('benefit_grants', 1);
+        $this->assertDatabaseCount('orders', 1);
+
+        $this->flushHeaders();
+        $this->withHeader('X-Payment-Recovery-Token', $resume)
+            ->getJson('/api/v0.3/orders/'.$orderNo)->assertOk()->assertJsonPath('exact_result_entry.attempt_id', $id)
+            ->assertJsonPath('exact_result_entry.access_state', 'ready')->assertJsonMissingPath('order');
+        $this->flushHeaders();
+        $this->withHeader('X-Result-Access-Token', $resume)
+            ->getJson('/api/v0.3/attempts/'.$other.'/result')->assertNotFound();
+        $this->getJson('/api/v0.3/attempts/'.$id.'/result')->assertOk()->assertJsonPath('riasec_purchase.unlocked', true);
+        $this->getJson('/api/v0.3/attempts/'.$id.'/report')->assertOk()->assertJsonPath('riasec_purchase.unlocked', true);
+        DB::table('benefit_grants')->where('order_no', $orderNo)->update(['status' => 'revoked']);
+        $this->getJson('/api/v0.3/attempts/'.$id.'/result')->assertNotFound();
+    }
+
+    public function test_waffo_uses_the_explicit_contact_email_and_traditional_cashier_language(): void
+    {
+        $this->seed(\Database\Seeders\ScaleRegistrySeeder::class);
+        $this->configureWaffo();
+        $owner = $this->token(true);
+        $id = $this->fixture($owner, 'INTERNATIONAL');
+        DB::table('attempts')->where('id', $id)->update(['locale' => 'zh-TW']);
+        $email = User::factory()->make()->email;
+        $this->withToken($owner)->postJson('/api/v0.3/orders/checkout', [
+            'attempt_id' => $id,
+            'sku' => CareerAssessmentPurchase::RIASEC_SKUS['USD'],
+            'provider' => 'waffo',
+            'email' => $email,
+        ])->assertOk()->assertJsonPath('pay.type', 'redirect')->assertJsonMissingPath('email');
+        Http::assertSent(fn ($request) => str_ends_with($request->url(), '/create-session')
+            && $request['language'] === 'zh-Hant-TW' && $request['buyerEmail'] === $email
+            && ! isset($request['description'], $request['name']));
+    }
+
+    public function test_waffo_cashier_language_tracks_saved_report_locale(): void
+    {
+        $map = ['zh-CN' => 'zh-Hans', 'zh-TW' => 'zh-Hant-TW', 'zh_Hant_TW' => 'zh-Hant-TW', 'en-US' => 'en'];
+        foreach ($map as $locale => $expected) {
+            $this->assertSame($expected, \App\Services\Commerce\Checkout\WaffoCheckoutService::cashierLanguage($locale));
+        }
+    }
+
     private function fixture(string $token, string $market): string
     {
         $actor = DB::table('auth_tokens')->where('token_hash', hash('sha256', $token))->first();

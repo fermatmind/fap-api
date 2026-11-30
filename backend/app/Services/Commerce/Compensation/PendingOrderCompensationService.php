@@ -674,6 +674,11 @@ final class PendingOrderCompensationService
         return [
             'order_id' => $order->id ?? null,
             'order_no' => $order->order_no ?? null,
+            'org_id' => $order->org_id ?? null,
+            'sku' => $order->sku ?? null,
+            'target_attempt_id' => $order->target_attempt_id ?? null,
+            'order_amount' => $order->amount_cents ?? $order->amount_total ?? null,
+            'order_currency' => $order->currency ?? null,
             'provider' => $attempt->provider ?? $order->provider ?? null,
             'channel' => $attempt->channel ?? $order->channel ?? null,
             'provider_app' => $attempt->provider_app ?? $order->provider_app ?? null,

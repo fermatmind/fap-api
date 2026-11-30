@@ -44,7 +44,8 @@ final class RiasecReportPurchase
 
     public function owner(Request $request, Attempt $attempt): string
     {
-        return $this->ownerForActor(PurchaseRequestActor::from($request), $attempt);
+        return PurchaseRequestActor::trustedReadOwner($request, $attempt)
+            ?? $this->ownerForActor(PurchaseRequestActor::from($request), $attempt);
     }
 
     public function ownerForActor(PurchaseActor $actor, Attempt $attempt): string

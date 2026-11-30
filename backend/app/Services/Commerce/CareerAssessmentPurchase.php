@@ -106,9 +106,11 @@ final class CareerAssessmentPurchase
 
     public function hasAccessThroughOrder(Attempt $attempt, string $orderNo): bool
     {
-        $skus = $attempt->scale_code === 'RIASEC'
-            ? self::RIASEC_SKUS
-            : (MainstreamReportPurchase::skuMap()[$attempt->scale_code] ?? []);
+        $skus = match ($attempt->scale_code) {
+            self::SCALE => self::SKUS,
+            'RIASEC' => self::RIASEC_SKUS,
+            default => MainstreamReportPurchase::skuMap()[$attempt->scale_code] ?? [],
+        };
         $owner = $attempt->user_id !== null ? (string) $attempt->user_id : 'guest:'.$attempt->anon_id;
         if ((int) $attempt->org_id !== 0 || $orderNo === '' || $skus === [] || $owner === '' || $owner === 'guest:') {
             return false;

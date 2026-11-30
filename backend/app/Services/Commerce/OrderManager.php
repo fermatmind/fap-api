@@ -386,6 +386,7 @@ class OrderManager
         }
         $ownershipVerified = $ownedByUser || $ownedByAnon;
         $paymentRecoveryVerified = false;
+        $checkoutResumeVerified = false;
         $paymentRecoveryFailure = null;
 
         $normalizedPaymentRecoveryToken = $this->trimOrNull($paymentRecoveryToken);
@@ -393,6 +394,7 @@ class OrderManager
             $verified = $this->paymentRecoveryTokens->verify($normalizedPaymentRecoveryToken, $orderNo);
             if (($verified['ok'] ?? false) === true) {
                 $paymentRecoveryVerified = true;
+                $checkoutResumeVerified = ($verified['payload']['purpose'] ?? null) === PaymentRecoveryToken::RESUME_PURPOSE;
             } else {
                 $paymentRecoveryFailure = [
                     'ok' => false,
@@ -424,6 +426,7 @@ class OrderManager
             'order' => $order,
             'ownership_verified' => $ownershipVerified,
             'payment_recovery_verified' => $paymentRecoveryVerified,
+            'checkout_resume_verified' => $checkoutResumeVerified,
         ];
     }
 
@@ -435,6 +438,32 @@ class OrderManager
         }
 
         return $this->paymentRecoveryTokens->issue($orderNo);
+    }
+
+    public function issueCheckoutResumeToken(?object $order): ?string
+    {
+        if ($order === null || (int) $order->org_id !== 0 || $order->provider !== 'waffo'
+            || CareerAssessmentPurchase::contract((string) $order->sku) === null
+            || ! in_array($this->resolvedPaymentState($order), ['created', 'pending'], true)) {
+            return null;
+        }
+
+        return $this->paymentRecoveryTokens->issue($order->order_no, 1800, PaymentRecoveryToken::RESUME_PURPOSE);
+    }
+
+    public function checkoutResumeOwner(\App\Models\Attempt $attempt, ?string $token): ?string
+    {
+        if ((int) $attempt->org_id !== 0 || $token === null || strlen($token) > 2048) {
+            return null;
+        }
+        $proof = $this->paymentRecoveryTokens->verify($token, null);
+        if (($proof['payload']['purpose'] ?? null) !== PaymentRecoveryToken::RESUME_PURPOSE) {
+            return null;
+        }
+
+        return app(CareerAssessmentPurchase::class)->hasAccessThroughOrder($attempt, $proof['payload']['order_no'])
+            ? ($attempt->user_id !== null ? (string) $attempt->user_id : 'guest:'.$attempt->anon_id)
+            : null;
     }
 
     /**

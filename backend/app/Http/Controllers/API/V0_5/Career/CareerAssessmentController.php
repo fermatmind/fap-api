@@ -45,6 +45,15 @@ final class CareerAssessmentController
             $attempt = CareerAssessmentPurchase::scopeOwner(Attempt::withoutGlobalScopes()->whereKey($id), $userId)
                 ->where('org_id', 0)->where('scale_code', CareerAssessmentPurchase::SCALE)->whereNotNull('submitted_at')->first();
         }
+        if (! $attempt && $request->header('X-Result-Access-Token')) {
+            $candidate = Attempt::withoutGlobalScopes()->whereKey($id)->where('org_id', 0)
+                ->where('scale_code', CareerAssessmentPurchase::SCALE)->whereNotNull('submitted_at')->first();
+            if ($candidate && ($owner = app(\App\Services\Commerce\OrderManager::class)
+                ->checkoutResumeOwner($candidate, $request->header('X-Result-Access-Token'))) !== null) {
+                $attempt = $candidate;
+                $userId = $owner;
+            }
+        }
         if (! $attempt) {
             return $this->respond(['error_code' => 'ASSESSMENT_NOT_FOUND'], 404);
         }

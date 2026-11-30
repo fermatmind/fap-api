@@ -38,6 +38,11 @@ final class PurchaseRequestActor
         if (! $request->isMethod('GET') || ! preg_match('~^api/v0\.3/attempts/'.preg_quote((string) $attempt->id, '~').'/(result|report|report-access)$~D', $request->path())) {
             return null;
         }
+        $resumeOwner = app(\App\Services\Commerce\OrderManager::class)->checkoutResumeOwner($attempt, $request->header('X-Result-Access-Token'));
+        if ($resumeOwner !== null) {
+            return $resumeOwner;
+        }
+
         $actor = app(\App\Services\Results\ResultEmailReadAccessService::class)->tokenActorForRequest($request, 0, (string) $attempt->id);
         if (is_array($actor) && (($attempt->user_id !== null && (string) $actor['user_id'] === (string) $attempt->user_id)
             || ($attempt->user_id === null && is_string($actor['anon_id']) && hash_equals((string) $attempt->anon_id, $actor['anon_id'])))) {

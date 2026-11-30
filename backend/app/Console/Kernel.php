@@ -450,6 +450,9 @@ class Kernel extends ConsoleKernel
         $schedule->exec(PHP_BINARY.' '.base_path('artisan').' storage:control-plane-snapshot --json')->dailyAt('04:20')->withoutOverlapping();
         $schedule->command('payments:prune-events --days=90')->dailyAt('03:00')->withoutOverlapping();
         $schedule->command('commerce:compensate-pending-orders --provider=alipay --include-created --only-stale --limit=10 --older-than-minutes=60')->everyTenMinutes()->withoutOverlapping();
+        $schedule->command('commerce:compensate-pending-orders --provider=waffo --only-stale --limit=3 --older-than-minutes=60')
+            ->everyTenMinutes()->withoutOverlapping()->runInBackground()
+            ->when(fn () => config('payments.waffo.environment') === 'prod' && app(\App\Services\Payments\PaymentProviderRegistry::class)->isEnabled('waffo'));
         $schedule->command('commerce:repair-paid-orders --limit=50')->everyFiveMinutes()->withoutOverlapping();
         $schedule->command('commerce:repair-post-commit-failed --limit=50')->everyFiveMinutes()->withoutOverlapping();
         $schedule->command('quality:daily-summary')->dailyAt('03:20')->withoutOverlapping();

@@ -445,6 +445,8 @@ Route::prefix('v0.3')->middleware([
         Route::post('/orders/lookup', 'App\\Http\\Controllers\\API\\V0_3\\CommerceController@lookup')
             ->middleware([\App\Http\Middleware\FmTokenOptional::class, 'throttle:api_order_lookup'])
             ->name('api.v0_3.orders.lookup');
+        Route::post('/orders/payment-observation', [\App\Http\Controllers\API\V0_3\CommerceController::class, 'observePayment'])
+            ->middleware([\App\Http\Middleware\FmTokenOptional::class, 'throttle:api_track']);
         Route::post('/orders/{order_no}/resend', 'App\\Http\\Controllers\\API\\V0_3\\CommerceController@resend')
             ->middleware(\App\Http\Middleware\FmTokenOptional::class);
         Route::post('/claim/report', [ClaimV03Controller::class, 'requestReport'])

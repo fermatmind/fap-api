@@ -124,7 +124,8 @@ final class ReportGiftController extends Controller
                 $order_no,
                 $payload
             ),
-            $response->getStatusCode()
+            $response->getStatusCode(),
+            ['Cache-Control' => 'private, no-store']
         );
     }
 
