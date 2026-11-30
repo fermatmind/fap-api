@@ -6,6 +6,7 @@ namespace Tests\Unit\Security;
 
 use App\Http\Controllers\API\V0_3\AccountController;
 use App\Http\Controllers\API\V0_3\AttemptReadController;
+use App\Http\Controllers\API\V0_3\CommerceController;
 use App\Http\Controllers\API\V0_3\MbtiAttributionEventController;
 use Illuminate\Routing\Route;
 use RecursiveDirectoryIterator;
@@ -87,6 +88,16 @@ final class SecurityGuardrailsTest extends TestCase
                 '/function\s+eqAgentRuntimeMessage\b[\s\S]*?\$this->eqAgentContext\(\$request,\s*\$id\)/',
                 '/function\s+eqAgentContext\b[\s\S]*?\$this->resolveAttemptForReportRead\(\$request,\s*\$id,\s*\$scaleCode\)/',
                 '/function\s+eqAgentContext\b[\s\S]*?\$this->enforceEmailBindingForRead\(\$request,\s*\$orgId,\s*\$attempt,\s*\$scaleCode\)/',
+            ],
+        ],
+        '/api/v0.3/orders/payment-observation' => [
+            'action' => CommerceController::class.'@observePayment',
+            'source' => 'app/Http/Controllers/API/V0_3/CommerceController.php',
+            'required_patterns' => [
+                '/function\s+observePayment\b[\s\S]*?\'consent\'\s*=>\s*\[\'required\',\s*\'in:granted\'\]/',
+                '/\$token\s*=\s*\(string\)\s*\$request->header\(\'X-Payment-Recovery-Token\',\s*\'\'\);\s*abort_if\(strlen\(\$token\)\s*>\s*2048,\s*404\);\s*\$proof\s*=\s*\$tokens->verify\(\$token,\s*null\)/',
+                '/abort_unless\(\(\$proof\[\'payload\'\]\[\'purpose\'\]\s*\?\?\s*null\)\s*===\s*PaymentRecoveryToken::RESUME_PURPOSE,\s*404\)/',
+                '/\$orderNo\s*=\s*\$proof\[\'payload\'\]\[\'order_no\'\];\s*\$order\s*=\s*\$this->orders->findOrderByOrderNo\(\$orderNo,\s*\$this->orgContext->orgId\(\)\)/',
             ],
         ],
         '/api/v0.5/seo/attribution/events' => [
