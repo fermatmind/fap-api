@@ -97,7 +97,7 @@ trait InteractsWithEntertainmentStatistics
             'fromDate' => ['required', 'date_format:Y-m-d'],
             'toDate' => ['required', 'date_format:Y-m-d', 'after_or_equal:fromDate', 'before_or_equal:'.CarbonImmutable::now('Asia/Shanghai')->toDateString()],
             'test' => [Rule::in(['*', ...array_column($this->catalog, 'slug')])],
-            'locale' => [Rule::in(['*', 'en', 'zh'])],
+            'locale' => [Rule::in(['*', ...EntertainmentActivity::LOCALES])],
             'role' => [Rule::in(['*', 'single', 'creator', 'friend', 'solo'])],
         ]);
         $start = CarbonImmutable::parse($this->fromDate, 'Asia/Shanghai')->startOfDay();
@@ -155,7 +155,7 @@ trait InteractsWithEntertainmentStatistics
             if ($this->test !== '*' && $this->test !== $test['slug']) {
                 continue;
             }
-            foreach ($this->locale === '*' ? ['en', 'zh'] : [$this->locale] as $locale) {
+            foreach ($this->locale === '*' ? EntertainmentActivity::LOCALES : [$this->locale] as $locale) {
                 foreach ($test['roles'] as $role) {
                     if ($this->role !== '*' && $this->role !== $role) {
                         continue;
@@ -196,11 +196,7 @@ trait InteractsWithEntertainmentStatistics
             ->whereRaw("($action LIKE ? ESCAPE '!' OR $action LIKE ? ESCAPE '!')", [
                 'entertainment!_result!_%', 'questionnaire!_result!_%',
             ]);
-        $locales = match ($this->locale) {
-            'en' => ['en'],
-            'zh' => ['zh', 'zh-TW'],
-            default => ['en', 'zh', 'zh-TW'],
-        };
+        $locales = $this->locale === '*' ? EntertainmentActivity::LOCALES : [$this->locale];
         $query->whereIn('locale', $locales);
         if ($this->test !== '*') {
             $paths = [];

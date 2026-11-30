@@ -222,6 +222,57 @@ final class EntertainmentActivityTest extends TestCase
         }
     }
 
+    public function test_traditional_chinese_activity_and_seven_sins_big_five_clicks_are_counted_separately(): void
+    {
+        $this->authenticateOps();
+        $slug = 'seven-sins-virtues-test';
+        CarbonImmutable::setTestNow(CarbonImmutable::parse('2026-11-30T04:00:00Z'));
+        try {
+            foreach (EntertainmentActivity::LOCALES as $locale) {
+                $this->send($this->envelope('fun_complete', 'single', $slug, $locale))->assertStatus(202);
+                $path = "/$locale/tests/explore/$slug";
+                $this->send([
+                    'eventName' => 'article_to_test_click',
+                    'path' => $path,
+                    'payload' => [
+                        'locale' => $locale,
+                        'landing_path' => $path,
+                        'target_action' => 'questionnaire_result_bigfive',
+                        'target_test' => 'big-five-personality-test-ocean-model',
+                        'environment' => 'production',
+                    ],
+                ])->assertStatus(202);
+            }
+            $this->send($this->envelope('fun_share', 'single', $slug, 'zh-TW'))->assertStatus(202);
+            $this->send($this->envelope('fun_start', 'single', $slug, 'zh-Hant'))->assertUnprocessable();
+
+            $page = app(EntertainmentStatisticsPage::class);
+            $page->fromDate = $page->toDate = '2026-11-30';
+            $page->test = $slug;
+            $page->applyFilters();
+            $this->assertCount(3, $page->rows);
+            $this->assertSame(3, $page->summary['fun_complete']);
+            $this->assertSame(0, $page->summary['fun_start']);
+            $this->assertSame(3, $page->resultCtaClicks);
+
+            foreach (['zh' => 0, 'zh-TW' => 1] as $locale => $shares) {
+                $page->locale = $locale;
+                $page->applyFilters();
+                $this->assertSame([$locale], array_column($page->rows, 'locale'));
+                $this->assertSame(1, $page->summary['fun_complete']);
+                $this->assertSame($shares, $page->summary['fun_share']);
+                $this->assertSame(1, $page->resultCtaClicks);
+            }
+            \Filament\Facades\Filament::setCurrentPanel(app(\Filament\PanelRegistry::class)->get('ops'));
+            \Livewire\Livewire::test(EntertainmentStatisticsPage::class)
+                ->assertSee(__('entertainment-activity.measurement_scope'))
+                ->assertSeeHtml('<option value="zh-TW">')
+                ->assertDontSee('Completion rate');
+        } finally {
+            CarbonImmutable::setTestNow();
+        }
+    }
+
     public function test_result_cta_ingest_and_ops_aggregate_keep_clicks_separate_from_starts(): void
     {
         $this->authenticateOps();
@@ -267,7 +318,10 @@ final class EntertainmentActivityTest extends TestCase
             $page->test = 'what-dog-breed-am-i';
             $page->locale = 'zh';
             $page->applyFilters();
-            $this->assertSame(2, $page->resultCtaClicks);
+            $this->assertSame(1, $page->resultCtaClicks);
+            $page->locale = 'zh-TW';
+            $page->applyFilters();
+            $this->assertSame(1, $page->resultCtaClicks);
             $page->test = 'friendship-quiz';
             $page->applyFilters();
             $this->assertSame(0, $page->resultCtaClicks);
@@ -287,7 +341,7 @@ final class EntertainmentActivityTest extends TestCase
             $this->send($this->envelope('fun_start', 'solo', 'friendship-quiz', 'en'))->assertStatus(202);
             $this->send($this->envelope('fun_complete'))->assertStatus(202);
             $catalog = app(EntertainmentActivity::class)->catalog();
-            $totalRows = array_sum(array_map(fn (array $test): int => count($test['roles']) * 2, $catalog));
+            $totalRows = array_sum(array_map(fn (array $test): int => count($test['roles']) * count(EntertainmentActivity::LOCALES), $catalog));
             \Filament\Facades\Filament::setCurrentPanel(app(\Filament\PanelRegistry::class)->get('ops'));
             \Livewire\Livewire::test(EntertainmentStatisticsPage::class)
                 ->assertSet('rows.0.slug', 'what-dog-breed-am-i')

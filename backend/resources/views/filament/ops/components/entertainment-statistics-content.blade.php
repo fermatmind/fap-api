@@ -1,3 +1,4 @@
+    <p class="font-semibold">{{ __('entertainment-activity.measurement_scope') }}</p>
     <p class="text-sm text-slate-600">{{ __('entertainment-activity.note') }}</p>
     @if($catalogSource !== 'live')<p role="status" class="text-sm text-amber-800">{{ __('entertainment-activity.catalog_fallback') }}</p>@endif
     <form wire:submit.prevent="applyFilters" class="rounded-xl border bg-white p-5">
@@ -5,7 +6,7 @@
             <label>{{ __('entertainment-activity.from') }}<input type="date" wire:model="fromDate" class="block w-full rounded-lg border-slate-300" /></label>
             <label>{{ __('entertainment-activity.to') }}<input type="date" wire:model="toDate" class="block w-full rounded-lg border-slate-300" /></label>
             <label>{{ __('entertainment-activity.test') }}<select wire:model="test" class="block w-full rounded-lg border-slate-300"><option value="*">{{ __('entertainment-activity.all') }}</option>@foreach($catalog as $item)<option value="{{ $item['slug'] }}">{{ $item['title'][app()->getLocale() === 'en' ? 'en' : 'zh'] }} · {{ $item['slug'] }}</option>@endforeach</select></label>
-            <label>{{ __('entertainment-activity.language') }}<select wire:model="locale" class="block w-full rounded-lg border-slate-300"><option value="*">{{ __('entertainment-activity.all') }}</option><option value="en">English</option><option value="zh">中文</option></select></label>
+            <label>{{ __('entertainment-activity.language') }}<select wire:model="locale" class="block w-full rounded-lg border-slate-300"><option value="*">{{ __('entertainment-activity.all') }}</option><option value="en">English</option><option value="zh">简体中文</option><option value="zh-TW">繁體中文（台灣）</option></select></label>
             <label>{{ __('entertainment-activity.role') }}<select wire:model="role" class="block w-full rounded-lg border-slate-300"><option value="*">{{ __('entertainment-activity.all') }}</option>@foreach(['single','creator','friend','solo'] as $value)<option value="{{ $value }}">{{ __('entertainment-activity.roles.'.$value) }}</option>@endforeach</select></label>
         </div>
         @foreach($errors->all() as $error)<p class="mt-2 text-red-700">{{ $error }}</p>@endforeach

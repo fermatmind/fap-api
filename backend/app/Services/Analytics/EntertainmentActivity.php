@@ -17,6 +17,8 @@ final class EntertainmentActivity
 {
     public const EVENTS = ['fun_start', 'fun_complete', 'fun_result_view', 'fun_share'];
 
+    public const LOCALES = ['en', 'zh', 'zh-TW'];
+
     public const CATALOG_CACHE = 'entertainment-activity:public-catalog:v1';
 
     public function catalogState(bool $refresh = false): array
@@ -85,7 +87,7 @@ final class EntertainmentActivity
             'payload' => ['required', 'array:slug,form_code,locale,entry_surface,target_action,consent_state,is_internal,is_qa,is_bot,environment,traffic_quality'],
             'payload.slug' => ['required', Rule::in(array_column($catalog, 'slug'))],
             'payload.form_code' => ['required', 'string', 'max:64', 'regex:/\A[A-Za-z0-9._-]+\z/'],
-            'payload.locale' => ['required', Rule::in(['en', 'zh'])],
+            'payload.locale' => ['required', Rule::in(self::LOCALES)],
             'payload.entry_surface' => ['required', Rule::in(['single', 'creator', 'friend', 'solo'])],
             'payload.target_action' => ['required', Rule::in(['none', 'copy', 'system', 'image', 'link_open'])],
             'payload.consent_state' => ['required', Rule::in(['analytics_granted', 'activity_opt_in'])],
