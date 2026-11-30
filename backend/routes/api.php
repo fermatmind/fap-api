@@ -499,6 +499,9 @@ Route::prefix('v0.3')->middleware([
             ->name('api.v0_3.orders.apple_iap.reconcile');
         Route::get('/orders/{order_no}/pay/alipay', 'App\\Http\\Controllers\\API\\V0_3\\CommerceController@launchAlipay')
             ->middleware(\App\Http\Middleware\FmTokenOptional::class);
+        Route::post('/orders/{order_no}/waffo-browser', [\App\Http\Controllers\API\V0_3\CommerceController::class, 'authorizeWaffoBrowser'])
+            ->middleware('throttle:api_order_lookup');
+        Route::get('/orders/{order_no}/waffo-browser', [\App\Http\Controllers\API\V0_3\CommerceController::class, 'getWaffoBrowserOrder']);
         Route::get('/orders/{order_no}', [ReportGiftController::class, 'getOrder'])
             ->middleware(\App\Http\Middleware\FmTokenOptional::class);
         Route::get('/shares/{id}', [ShareV03Controller::class, 'getShareView']);

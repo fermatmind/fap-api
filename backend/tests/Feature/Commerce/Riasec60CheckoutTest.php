@@ -375,6 +375,62 @@ final class Riasec60CheckoutTest extends TestCase
         $this->getJson('/api/v0.3/attempts/'.$id.'/result')->assertNotFound();
     }
 
+    public function test_guest_saves_the_exact_paid_report_after_email_confirmation_in_another_session(): void
+    {
+        $this->seed(\Database\Seeders\ScaleRegistrySeeder::class);
+        $key = $this->configureWaffo();
+        $owner = $this->token(true);
+        $id = $this->fixture($owner, 'CN_MAINLAND');
+        $other = $this->fixture($owner, 'CN_MAINLAND');
+        $checkout = $this->withToken($owner)->postJson('/api/v0.3/orders/checkout', [
+            'attempt_id' => $id, 'sku' => CareerAssessmentPurchase::RIASEC_SKUS['CNY'], 'provider' => 'waffo',
+        ])->assertOk();
+        $order = $checkout->json('order_no');
+        $browserPath = '/api/v0.3/orders/'.$order.'/waffo-browser';
+        $cookieName = \App\Services\Commerce\PaymentRecoveryToken::WAFFO_BROWSER_COOKIE;
+        $cookie = $this->postJson($browserPath, [], ['X-Payment-Recovery-Token' => $checkout->json('payment_resume_token')])
+            ->assertNoContent()->getCookie($cookieName, false);
+        $this->withCredentials()->withUnencryptedCookie($cookieName, $cookie->getValue());
+        $otherOrder = $this->withToken($owner)->postJson('/api/v0.3/orders/checkout', [
+            'attempt_id' => $other, 'sku' => CareerAssessmentPurchase::RIASEC_SKUS['CNY'], 'provider' => 'waffo',
+        ])->assertOk()->json('order_no');
+        $email = 'report-owner@example.test';
+        DB::table('orders')->where('order_no', $otherOrder)->update([
+            'contact_email_hash' => app(\App\Support\PiiCipher::class)->emailHash($email),
+        ]);
+        $this->flushHeaders();
+        $input = ['report_attempt_id' => $id, 'email' => $email, 'locale' => 'zh-TW'];
+        $path = '/api/v0.3/auth/account/email';
+        $this->postJson($path, $input, ['X-Result-Access-Token' => $cookie->getValue()])->assertNotFound();
+        $event = ['eventType' => 'order.completed', 'eventId' => 'paid_recovery_fixture', 'mode' => 'test', 'storeId' => 'STO_fixture',
+            'timestamp' => now()->format('Y-m-d\TH:i:s.v\Z'),
+            'data' => ['orderId' => 'ORD_recovery_fixture', 'orderStatus' => 'completed', 'paymentStatus' => 'succeeded',
+                'currency' => 'CNY', 'chargedAmount' => '2.99', 'orderMerchantExternalId' => $order,
+                'orderMetadata' => ['fap_order_no' => $order, 'fap_attempt_id' => $id, 'fap_product_id' => 'PROD_career94']]];
+        $this->deliver($event, $key)->assertOk()->assertJsonPath('ok', true);
+        $this->postJson($path, $input)->assertNotFound();
+        $reportToken = $this->getJson($browserPath)->assertOk()->assertJsonPath('exact_result_entry.attempt_id', $id)
+            ->json('exact_result_entry.result_access_token');
+        $header = ['X-Result-Access-Token' => $reportToken];
+        $this->postJson($path, array_replace($input, ['report_attempt_id' => $other]), $header)->assertNotFound();
+        $this->postJson($path, $input, $header)->assertOk()->assertJsonPath('verification_email_captured', true);
+        $this->assertDatabaseHas('orders', ['order_no' => $order, 'user_id' => null]);
+        $mail = \Illuminate\Support\Facades\Mail::mailer('array')->getSymfonyTransport()->messages()->last()->getOriginalMessage();
+        $this->assertSame(1, preg_match('/#verify=([a-zA-Z0-9]{64})/', $mail->getTextBody(), $match));
+        $confirmed = $this->postJson('/api/v0.3/auth/account/confirm-email', ['token' => $match[1]])->assertOk();
+        $account = $confirmed->json('account.id');
+        $this->assertDatabaseHas('orders', ['order_no' => $order, 'user_id' => $account]);
+        $this->assertDatabaseHas('attempts', ['id' => $other, 'user_id' => null]);
+        $this->assertDatabaseHas('orders', ['order_no' => $otherOrder, 'user_id' => null]);
+        $this->getJson('/api/v0.3/attempts/'.$id.'/result', $header)->assertNotFound();
+        $this->getJson($browserPath)->assertNotFound();
+        $this->withToken($confirmed->json('fm_token'))->getJson('/api/v0.3/me/attempts')->assertOk()
+            ->assertJsonPath('items.0.access_summary.actions.page_href', '/result/'.$id)
+            ->assertJsonPath('items.0.access_summary.access_state', 'ready');
+        $this->getJson('/api/v0.3/attempts/'.$id.'/result')->assertOk()->assertJsonPath('riasec_purchase.unlocked', true);
+        $this->postJson('/api/v0.3/auth/account/confirm-email', ['token' => $match[1]])->assertUnprocessable();
+    }
+
     public function test_waffo_uses_the_explicit_contact_email_and_traditional_cashier_language(): void
     {
         $this->seed(\Database\Seeders\ScaleRegistrySeeder::class);

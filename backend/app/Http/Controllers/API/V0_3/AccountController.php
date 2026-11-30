@@ -4,13 +4,20 @@ declare(strict_types=1);
 
 namespace App\Http\Controllers\API\V0_3;
 
+use App\DTO\Commerce\PurchaseActor;
 use App\Exceptions\GoogleLoginUnavailableException;
 use App\Http\Controllers\Controller;
+use App\Http\Requests\PurchaseRequestActor;
+use App\Models\Attempt;
 use App\Services\Account\AccountAssetLinker;
 use App\Services\Auth\FmTokenService;
 use App\Services\Auth\GoogleLoginVerifier;
 use App\Services\Auth\IdentityService;
+use App\Services\Commerce\CareerAssessmentPurchase;
+use App\Services\Commerce\MainstreamReportPurchase;
 use App\Services\Commerce\MembershipService;
+use App\Services\Commerce\OrderManager;
+use App\Services\Commerce\RiasecReportPurchase;
 use App\Support\PiiCipher;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
@@ -25,10 +32,16 @@ final class AccountController extends Controller
 {
     public function emailLogin(Request $request): JsonResponse
     {
-        $data = $request->validate(['email' => 'required|email|max:254', 'locale' => 'nullable|in:zh,en,zh-TW']);
+        $data = $request->validate([
+            'email' => 'required|email|max:254',
+            'locale' => 'nullable|in:zh,en,zh-TW',
+            'report_attempt_id' => 'sometimes|required|uuid',
+        ]);
         abort_if($this->currentPublicUserId($request) !== null, 409, 'Sign out before signing in to another account.');
         $email = mb_strtolower(trim($data['email']));
+        $report = isset($data['report_attempt_id']) ? $this->paidReportProof($request, $data['report_attempt_id']) : [];
         $this->sendVerification($email, [
+            ...$report,
             'purpose' => 'email_login', 'email' => $email,
             'email_hash' => app(PiiCipher::class)->emailHash($email), 'locale' => $data['locale'] ?? 'zh',
         ], $data['locale'] ?? 'zh');
@@ -36,6 +49,34 @@ final class AccountController extends Controller
         $captured = in_array(config('mail.default'), ['log', 'array'], true);
 
         return $this->reply(['verification_email_sent' => ! $captured, 'verification_email_captured' => $captured]);
+    }
+
+    private function paidReportProof(Request $request, string $attemptId): array
+    {
+        $attempt = Attempt::withoutGlobalScopes()->where('org_id', 0)->whereKey($attemptId)
+            ->whereNull('user_id')->whereNotNull('submitted_at')->firstOrFail();
+        $orders = app(OrderManager::class);
+        $orderNo = $orders->checkoutReportOrder($attempt, $request->header('X-Result-Access-Token'));
+        if ($orderNo === null) {
+            $purchase = app(CareerAssessmentPurchase::class);
+            $guest = PurchaseRequestActor::guestAnonId($request);
+            if ($attempt->scale_code === CareerAssessmentPurchase::SCALE) {
+                abort_unless($guest !== null && hash_equals((string) $attempt->anon_id, $guest), 404);
+            } else {
+                $auth = app(FmTokenService::class)->validateToken($request->bearerToken() ?? '');
+                abort_unless(($auth['ok'] ?? false) && (int) ($auth['org_id'] ?? -1) === 0 && empty($auth['user_id']), 404);
+                $actor = new PurchaseActor(0, null, $auth['anon_id'] ?? null, $guest);
+                $reader = $attempt->scale_code === 'RIASEC' ? RiasecReportPurchase::class : MainstreamReportPurchase::class;
+                app($reader)->ownerForActor($actor, $attempt);
+            }
+            $candidates = DB::table('orders')->where('org_id', 0)->where('target_attempt_id', $attemptId)
+                ->whereIn('sku', CareerAssessmentPurchase::allSkus())->where('payment_state', 'paid')
+                ->whereNull('user_id')->where('anon_id', $attempt->anon_id)->orderByDesc('paid_at')->pluck('order_no');
+            $orderNo = $candidates->first(fn (string $candidate): bool => $purchase->hasAccessThroughOrder($attempt, $candidate));
+            abort_unless(is_string($orderNo), 404);
+        }
+
+        return ['report_attempt_id' => $attemptId, 'report_order_no' => $orderNo];
     }
 
     public function challenge(): JsonResponse
@@ -160,7 +201,11 @@ final class AccountController extends Controller
                         ]);
                         $bound = app(IdentityService::class)->bind($id, 'email', $payload['email_hash'], ['preferred_locale' => $payload['locale']]);
                         abort_unless($bound['ok'], (int) ($bound['status'] ?? 409), 'Email identity could not be linked.');
-                        $linker->linkEmail($id, $payload['email_hash']);
+                        if (isset($payload['report_attempt_id'], $payload['report_order_no'])) {
+                            $linker->claimPaidReport($id, $payload['report_attempt_id'], $payload['report_order_no']);
+                        } else {
+                            $linker->linkEmail($id, $payload['email_hash']);
+                        }
                         DB::table('users')->where('id', $id)->update(['email_verified_at' => now(), 'updated_at' => now()]);
 
                         return $id;
@@ -278,7 +323,8 @@ final class AccountController extends Controller
         $token = Str::random(64);
         $key = 'account:email:'.hash('sha256', $token);
         Cache::put($key, $payload, now()->addMinutes(15));
-        $url = rtrim((string) config('services.google_login.frontend_url'), '/').'/'.$locale.'/account#verify='.$token;
+        $accountPath = isset($payload['report_attempt_id']) ? '/account?section=reports' : '/account';
+        $url = rtrim((string) config('services.google_login.frontend_url'), '/').'/'.$locale.$accountPath.'#verify='.$token;
         $login = $payload['purpose'] === 'email_login';
         $subject = $login
             ? ($locale === 'zh' ? '登录你的费马账号' : 'Sign in to FermatMind')

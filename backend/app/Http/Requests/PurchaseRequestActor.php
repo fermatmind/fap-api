@@ -7,6 +7,7 @@ namespace App\Http\Requests;
 use App\DTO\Commerce\PurchaseActor;
 use App\Models\Attempt;
 use App\Services\Commerce\MainstreamReportPurchase;
+use App\Services\Commerce\RiasecReportPurchase;
 use Illuminate\Http\Request;
 
 final class PurchaseRequestActor
@@ -18,7 +19,7 @@ final class PurchaseRequestActor
         $trustedOwner = null;
         if ($reportAttempt !== null) {
             $purchase = app(MainstreamReportPurchase::class);
-            if ($purchase->managed($reportAttempt)) {
+            if ($purchase->managed($reportAttempt) || app(RiasecReportPurchase::class)->managed($reportAttempt)) {
                 $trustedOwner = self::trustedReadOwner($request, $reportAttempt);
             }
         }
@@ -35,11 +36,11 @@ final class PurchaseRequestActor
 
     public static function trustedReadOwner(Request $request, Attempt $attempt): ?string
     {
-        if (! $request->isMethod('GET') || ! preg_match('~^api/v0\.3/attempts/'.preg_quote((string) $attempt->id, '~').'/(result|report|report-access)$~D', $request->path())) {
+        if (! $request->isMethod('GET') || ! preg_match('~^api/v0\.3/attempts/'.preg_quote((string) $attempt->id, '~').'/(result|report|report-access|report\.pdf)$~D', $request->path())) {
             return null;
         }
         $resumeOwner = app(\App\Services\Commerce\OrderManager::class)->checkoutResumeOwner($attempt, $request->header('X-Result-Access-Token'));
-        if ($resumeOwner !== null) {
+        if ($resumeOwner !== null || str_ends_with($request->path(), '/report.pdf')) {
             return $resumeOwner;
         }
 

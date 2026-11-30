@@ -2268,6 +2268,47 @@
                 ]
             }
         },
+        "/api/v0.3/orders/{order_no}/waffo-browser": {
+            "get": {
+                "operationId": "get_api_v0_3_orders_order_no_waffo_browser",
+                "tags": [
+                    "api:v0.3"
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                },
+                "x-laravel-action": "App\\Http\\Controllers\\API\\V0_3\\CommerceController@getWaffoBrowserOrder",
+                "x-laravel-middleware": [
+                    "api",
+                    "Illuminate\\Routing\\Middleware\\ThrottleRequests:api_public",
+                    "App\\Http\\Middleware\\NormalizeApiErrorContract",
+                    "App\\Http\\Middleware\\ResolveAnonId",
+                    "App\\Http\\Middleware\\ResolveOrgContext"
+                ]
+            },
+            "post": {
+                "operationId": "post_api_v0_3_orders_order_no_waffo_browser",
+                "tags": [
+                    "api:v0.3"
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                },
+                "x-laravel-action": "App\\Http\\Controllers\\API\\V0_3\\CommerceController@authorizeWaffoBrowser",
+                "x-laravel-middleware": [
+                    "api",
+                    "Illuminate\\Routing\\Middleware\\ThrottleRequests:api_public",
+                    "App\\Http\\Middleware\\NormalizeApiErrorContract",
+                    "App\\Http\\Middleware\\ResolveAnonId",
+                    "App\\Http\\Middleware\\ResolveOrgContext",
+                    "Illuminate\\Routing\\Middleware\\ThrottleRequests:api_order_lookup"
+                ]
+            }
+        },
         "/api/v0.3/orders/{order_no}/wechat-mini-virtual/reconcile": {
             "post": {
                 "operationId": "api.v0_3.orders.wechat_mini_virtual.reconcile",

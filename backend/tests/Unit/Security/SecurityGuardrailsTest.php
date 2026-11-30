@@ -100,6 +100,31 @@ final class SecurityGuardrailsTest extends TestCase
                 '/\$orderNo\s*=\s*\$proof\[\'payload\'\]\[\'order_no\'\];\s*\$order\s*=\s*\$this->orders->findOrderByOrderNo\(\$orderNo,\s*\$this->orgContext->orgId\(\)\)/',
             ],
         ],
+        '/api/v0.3/orders/{order_no}/waffo-browser' => [
+            'action' => CommerceController::class.'@authorizeWaffoBrowser',
+            'source' => 'app/Http/Controllers/API/V0_3/CommerceController.php',
+            'required_patterns' => [
+                <<<'REGEX'
+                ~function\s+authorizeWaffoBrowser\(Request\s+\$request,\s*string\s+\$order_no\):\s*Response\s*\{
+                \s*\$tokens\s*=\s*app\(PaymentRecoveryToken::class\);
+                \s*\$resume\s*=\s*\$request->header\('X-Payment-Recovery-Token',\s*''\);
+                \s*\$claims\s*=\s*strlen\(\$resume\)\s*<=\s*2048\s*\?\s*\(\$tokens->verify\(\$resume,\s*\$order_no\)\['payload'\]\s*\?\?\s*\[\]\)\s*:\s*\[\];
+                \s*abort_unless\(\(\$claims\['purpose'\]\s*\?\?\s*null\)\s*===\s*PaymentRecoveryToken::RESUME_PURPOSE,\s*404\);
+                \s*\$order\s*=\s*\$this->waffoBrowserOrder\(\$order_no\);
+                \s*abort_unless\(PaymentRecoveryToken::matchesWaffoOwner\(\$claims,\s*\$order\)
+                \s*&&\s*in_array\(\$this->orders->resolvedPaymentState\(\$order\),\s*\['created',\s*'pending',\s*'paid'\],\s*true\),\s*404\);
+                \s*return\s+response\(\)->noContent\(204,~x
+                REGEX,
+                <<<'REGEX'
+                ~function\s+waffoBrowserOrder\(string\s+\$orderNo\):\s*object\s*\{
+                \s*abort_unless\(\$this->orgContext->orgId\(\)\s*===\s*0
+                \s*&&\s*preg_match\([^\n]+,\s*\$orderNo\)\s*===\s*1,\s*404\);
+                \s*\$order\s*=\s*\$this->orders->findOrderByOrderNo\(\$orderNo,\s*0\);
+                \s*abort_unless\(\$order\s*&&\s*\$order->provider\s*===\s*'waffo'
+                \s*&&\s*CareerAssessmentPurchase::contract\(\(string\)\s*\$order->sku\)\s*!==\s*null,\s*404\);~x
+                REGEX,
+            ],
+        ],
         '/api/v0.5/seo/attribution/events' => [
             'action' => MbtiAttributionEventController::class.'@store',
             'source' => 'app/Http/Controllers/API/V0_3/MbtiAttributionEventController.php',
@@ -162,7 +187,8 @@ final class SecurityGuardrailsTest extends TestCase
     {
         foreach (self::CONTROLLER_GUARDED_MUTATING_ROUTES as $uri => $contract) {
             $route = collect(app('router')->getRoutes()->getRoutes())
-                ->first(static fn (Route $candidate): bool => '/'.ltrim((string) $candidate->uri(), '/') === $uri);
+                ->first(fn (Route $candidate): bool => '/'.ltrim((string) $candidate->uri(), '/') === $uri
+                    && $this->hasMutatingMethod($candidate->methods()));
 
             $this->assertInstanceOf(Route::class, $route, "Missing audited route {$uri}");
             $this->assertTrue($this->hasAuditedControllerGuard($route, $uri), "Controller guard contract drifted for {$uri}");

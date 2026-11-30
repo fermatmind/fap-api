@@ -87,11 +87,26 @@ final class MainstreamReportCheckoutTest extends TestCase
             $input = ['attempt_id' => $id, 'sku' => $sku, 'provider' => 'waffo'];
             $this->withToken($impostor)->postJson('/api/v0.3/orders/checkout', $input)->assertNotFound();
             $this->withToken($token)->postJson('/api/v0.3/orders/checkout', array_replace($input, ['sku' => CareerAssessmentPurchase::RIASEC_SKUS[$currency]]))->assertStatus(400);
-            $number = $this->withToken($token)->postJson('/api/v0.3/orders/checkout', $input)->assertOk()->json('order_no');
+            $checkout = $this->withToken($token)->postJson('/api/v0.3/orders/checkout', $input)->assertOk();
+            $number = $checkout->json('order_no');
             $this->assertSame($product, json_decode(DB::table('orders')->where('order_no', $number)->value('meta_json'), true)['provider_product_id']);
             Http::assertSent(fn ($request) => str_ends_with($request->url(), '/create-session')
                 && $request['productId'] === $product && $request['metadata']['fap_product_id'] === $product
                 && $request['currency'] === $currency);
+            $session = array_last(Http::recorded(fn ($request) => str_ends_with($request->url(), '/create-session'))->all());
+            $successUrl = $session[0]['successUrl'];
+            $this->assertNull(parse_url($successUrl, PHP_URL_FRAGMENT));
+            parse_str((string) parse_url($successUrl, PHP_URL_QUERY), $query);
+            $this->assertSame(['order_no' => $number], $query);
+            $this->flushHeaders();
+            $browserPath = '/api/v0.3/orders/'.$number.'/waffo-browser';
+            $this->getJson($browserPath)->assertNotFound();
+            $cookieName = \App\Services\Commerce\PaymentRecoveryToken::WAFFO_BROWSER_COOKIE;
+            $cookie = $this->postJson($browserPath, [], ['X-Payment-Recovery-Token' => $checkout->json('payment_resume_token')])
+                ->assertNoContent()->getCookie($cookieName, false);
+            $this->withCredentials()->withUnencryptedCookie($cookieName, $cookie->getValue());
+            $this->getJson($browserPath)->assertOk()->assertJsonPath('status', 'pending')
+                ->assertJsonMissingPath('exact_result_entry')->assertJsonMissingPath('pay');
             config(['payments.waffo.report_product_ids.'.$sku => 'PROD_rotated_'.$sku]);
             $this->withToken($token)->postJson('/api/v0.3/orders/checkout', $input)->assertOk()->assertJsonPath('order_no', $number);
             $this->withToken($impostor)->getJson('/api/v0.3/orders/'.$number)->assertNotFound();
@@ -107,6 +122,12 @@ final class MainstreamReportCheckoutTest extends TestCase
             $this->deliver($wrongProduct, $key)->assertJsonPath('ok', false);
             $this->deliver($event, $key)->assertOk()->assertJsonPath('ok', true);
             $this->deliver($event, $key)->assertOk()->assertJsonPath('ok', true);
+            $this->flushHeaders();
+            $returnToken = $this->getJson($browserPath)->assertOk()
+                ->assertJsonPath('exact_result_entry.actions.page_href', '/'.($locale === 'en' ? 'en' : 'zh').'/result/'.$id)
+                ->json('exact_result_entry.result_access_token');
+            $this->getJson('/api/v0.3/attempts/'.$id.'/report-access', ['X-Result-Access-Token' => $returnToken])
+                ->assertOk()->assertJsonPath('access_state', 'ready');
             $this->withToken($token)->getJson('/api/v0.3/attempts/'.$id.'/report-access')->assertOk()->assertJsonPath('access_state', 'ready')->assertJsonPath('report_purchase.unlocked', true);
             $this->assertTrue(app(CareerAssessmentPurchase::class)->hasAccess($id, 'guest:'.$actor->anon_id));
             $this->withToken($token)->postJson('/api/v0.5/career-assessment/orders/'.$number.'/refund', ['reason_code' => 'not_as_expected', 'acknowledged' => true])->assertOk()->assertJsonPath('request.status', 'pending');
@@ -116,6 +137,8 @@ final class MainstreamReportCheckoutTest extends TestCase
             $this->deliver($refund, $key)->assertOk()->assertJsonPath('ok', true);
             $this->withToken($token)->getJson('/api/v0.3/attempts/'.$id.'/result')->assertOk()->assertJsonPath('report_purchase.unlocked', false)->assertJsonMissingPath('report');
             $this->assertFalse(app(CareerAssessmentPurchase::class)->hasAccess($id, 'guest:'.$actor->anon_id));
+            $this->flushHeaders();
+            $this->getJson('/api/v0.3/attempts/'.$id.'/report-access', ['X-Result-Access-Token' => $returnToken])->assertUnauthorized();
         }
     }
 

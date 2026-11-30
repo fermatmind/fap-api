@@ -154,6 +154,14 @@ class ReportGatekeeper
             return $this->badRequest('ATTEMPT_REQUIRED', 'attempt_id is required.');
         }
 
+        $trustedOwner = $orgId === 0 && $purchaseActor?->trustedReadAttemptId === $attemptId
+            ? $purchaseActor->trustedReadOwner
+            : null;
+        if ($trustedOwner !== null) {
+            $guest = str_starts_with($trustedOwner, 'guest:');
+            $userId = $guest ? null : $trustedOwner;
+            $anonId = $guest ? substr($trustedOwner, 6) : null;
+        }
         $subject = $this->resolveSubject($orgId, $attemptId, $userId, $anonId, $role, $forceSystemAccess);
         if (! ($subject['ok'] ?? false)) {
             return $subject;
@@ -175,7 +183,7 @@ class ReportGatekeeper
 
         $riasecPurchase = app(\App\Services\Commerce\RiasecReportPurchase::class);
         if (! $forceSystemAccess && $riasecPurchase->managed($attempt)) {
-            $owner = $riasecPurchase->ownerForActor($purchaseActor, $attempt);
+            $owner = $trustedOwner ?? $riasecPurchase->ownerForActor($purchaseActor, $attempt);
             abort_unless(app(\App\Services\Commerce\CareerAssessmentPurchase::class)->hasAccess((string) $attempt->id, $owner), 403, 'Payment is required.');
         }
 

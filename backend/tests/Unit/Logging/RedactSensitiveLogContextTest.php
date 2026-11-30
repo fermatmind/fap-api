@@ -62,7 +62,10 @@ final class RedactSensitiveLogContextTest extends TestCase
             $this->assertStringContainsString('scene=mobile', $redacted);
             $this->assertStringNotContainsString($value, SensitiveDiagnosticRedactor::redactString(json_encode([$name => $value])));
         }
-        $context = SensitiveDiagnosticRedactor::redactArray(['X-Payment-Recovery-Token' => $value]);
+        $input = "/zh/pay/wait?order_no=fixture#waffo_return={$value}";
+        $this->assertStringContainsString('#waffo_return=[REDACTED]', SensitiveDiagnosticRedactor::redactString($input));
+        $context = SensitiveDiagnosticRedactor::redactArray(['X-Payment-Recovery-Token' => $value, 'waffo_return' => $value]);
+        $this->assertSame(SensitiveDiagnosticRedactor::REDACTED, $context['waffo_return']);
         $this->assertSame(SensitiveDiagnosticRedactor::REDACTED, $context['X-Payment-Recovery-Token']);
     }
 }

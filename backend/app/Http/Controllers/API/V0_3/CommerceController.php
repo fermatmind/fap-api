@@ -4,6 +4,7 @@ namespace App\Http\Controllers\API\V0_3;
 
 use App\Http\Controllers\Controller;
 use App\Http\Requests\PurchaseRequestActor;
+use App\Models\Attempt;
 use App\Models\Order;
 use App\Services\BigFive\BigFivePublicFormSummaryBuilder;
 use App\Services\Commerce\AppleIapPaymentService;
@@ -316,6 +317,68 @@ class CommerceController extends Controller
         return response()->json($result, (int) (($result['ok'] ?? false) ? 200 : ($result['status'] ?? 502)));
     }
 
+    public function authorizeWaffoBrowser(Request $request, string $order_no): Response
+    {
+        $tokens = app(PaymentRecoveryToken::class);
+        $resume = $request->header('X-Payment-Recovery-Token', '');
+        $claims = strlen($resume) <= 2048 ? ($tokens->verify($resume, $order_no)['payload'] ?? []) : [];
+        abort_unless(($claims['purpose'] ?? null) === PaymentRecoveryToken::RESUME_PURPOSE, 404);
+        $order = $this->waffoBrowserOrder($order_no);
+        abort_unless(PaymentRecoveryToken::matchesWaffoOwner($claims, $order)
+            && in_array($this->orders->resolvedPaymentState($order), ['created', 'pending', 'paid'], true), 404);
+
+        return response()->noContent(204, ['Cache-Control' => 'private, no-store'])
+            ->cookie(PaymentRecoveryToken::WAFFO_BROWSER_COOKIE,
+                $tokens->issueWaffoBrowser($order),
+                40, '/api/commerce/waffo/'.$order_no, null, true, true, false, 'lax');
+    }
+
+    public function getWaffoBrowserOrder(Request $request, string $order_no): JsonResponse
+    {
+        $tokens = app(PaymentRecoveryToken::class);
+        $browserToken = (string) $request->cookie(PaymentRecoveryToken::WAFFO_BROWSER_COOKIE, '');
+        $claims = strlen($browserToken) <= 2048 ? ($tokens->verify($browserToken, $order_no)['payload'] ?? []) : [];
+        abort_unless(($claims['purpose'] ?? null) === PaymentRecoveryToken::WAFFO_BROWSER_PURPOSE, 404);
+
+        $order = $this->waffoBrowserOrder($order_no);
+        abort_unless(PaymentRecoveryToken::matchesWaffoOwner($claims, $order), 404);
+        $order = $this->reconcileCareer94Order($order);
+        abort_unless(PaymentRecoveryToken::matchesWaffoOwner($claims, $order), 404);
+        $payload = [
+            'ok' => true,
+            'status' => $this->resolvePublicOrderStatus($order),
+            'provider' => 'waffo',
+        ];
+        $attemptId = (string) $order->target_attempt_id;
+        if ($attemptId !== '' && $this->orderCanMintPaymentRecoveryResultAccessToken($order, $attemptId)) {
+            $attempt = Attempt::withoutGlobalScopes()->where('org_id', 0)->whereKey($attemptId)->first();
+            $resultUrl = $this->orders->presentPaymentRecoveryUrls($order, null, $this->resolveRequestedLocale($request))['result_url'];
+            $reportPath = is_string($resultUrl) ? parse_url($resultUrl, PHP_URL_PATH) : null;
+            if ($attempt && is_string($reportPath) && app(CareerAssessmentPurchase::class)->hasAccessThroughOrder($attempt, $order_no)) {
+                $payload['exact_result_entry'] = [
+                    'attempt_id' => $attemptId,
+                    'access_state' => 'ready',
+                    'report_state' => 'ready',
+                    'actions' => ['page_href' => $reportPath],
+                    'result_access_token' => $tokens->issueWaffoReport($order, $claims['exp']),
+                ];
+            }
+        }
+
+        return response()->json($payload, 200, ['Cache-Control' => 'private, no-store']);
+    }
+
+    private function waffoBrowserOrder(string $orderNo): object
+    {
+        abort_unless($this->orgContext->orgId() === 0
+            && preg_match('/^[A-Za-z0-9_-]{1,80}$/D', $orderNo) === 1, 404);
+        $order = $this->orders->findOrderByOrderNo($orderNo, 0);
+        abort_unless($order && $order->provider === 'waffo'
+            && CareerAssessmentPurchase::contract((string) $order->sku) !== null, 404);
+
+        return $order;
+    }
+
     /**
      * GET /api/v0.3/orders/{order_no}
      */
@@ -381,25 +444,29 @@ class CommerceController extends Controller
             $status === 'pending' && ($request->boolean('include_payment_action') || ($paymentRecoveryVerified && ! $checkoutResumeVerified))
         );
         $exactResultEntry = $this->mbtiAccessHubBuilder->buildExactResultEntryForOrder($order);
+        $checkoutResultHref = $recoveryUrls['result_url'];
+        if ($checkoutResultHref !== null && $order->provider === 'waffo') {
+            $checkoutResultHref = parse_url($checkoutResultHref, PHP_URL_PATH);
+        }
         if ($ownershipVerified && ($careerOwner = CareerAssessmentPurchase::ownerKeyForOrder($purchaseActor, $order)) !== null && CareerAssessmentPurchase::owns($order, $careerOwner)
             && in_array($order->sku ?? '', CareerAssessmentPurchase::allSkus(), true)
-            && is_string($order->target_attempt_id) && $recoveryUrls['result_url'] !== null
+            && is_string($order->target_attempt_id) && is_string($checkoutResultHref)
             && app(CareerAssessmentPurchase::class)->hasAccess($order->target_attempt_id, $careerOwner)) {
             $exactResultEntry = [
                 'attempt_id' => $order->target_attempt_id,
                 'access_state' => 'ready',
                 'report_state' => 'ready',
-                'actions' => ['page_href' => $recoveryUrls['result_url']],
+                'actions' => ['page_href' => $checkoutResultHref],
             ];
         }
         $targetAttemptId = $this->trimNullableString($order->target_attempt_id ?? null);
         if ($checkoutResumeVerified && $reportProduct && $targetAttemptId !== null
-            && $recoveryUrls['result_url'] !== null && $this->orderCanMintPaymentRecoveryResultAccessToken($order, $targetAttemptId)) {
+            && is_string($checkoutResultHref) && $this->orderCanMintPaymentRecoveryResultAccessToken($order, $targetAttemptId)) {
             $exactResultEntry = [
                 'attempt_id' => $targetAttemptId,
                 'access_state' => 'ready',
                 'report_state' => 'ready',
-                'actions' => ['page_href' => $recoveryUrls['result_url']],
+                'actions' => ['page_href' => $checkoutResultHref],
             ];
         }
         $big5FormSummary = $this->big5FormSummaryForOrder($order, $request);
@@ -453,7 +520,7 @@ class CommerceController extends Controller
             $payload = $this->attachResultAccessTokenForPaymentRecovery($payload, $order, $orgId, $paymentRecoveryVerified);
         }
 
-        return response()->json($payload);
+        return response()->json($payload, 200);
     }
 
     /**
@@ -1801,7 +1868,8 @@ class CommerceController extends Controller
         foreach (['payment_recovery_token', 'paymentRecoveryToken'] as $key) {
             $candidate = $this->trimNullableString($request->query($key));
             if ($candidate !== null && strlen($candidate) <= 2048
-                && (app(PaymentRecoveryToken::class)->verify($candidate, null)['payload']['purpose'] ?? null) !== PaymentRecoveryToken::RESUME_PURPOSE) {
+                && ! in_array(app(PaymentRecoveryToken::class)->verify($candidate, null)['payload']['purpose'] ?? null,
+                    [PaymentRecoveryToken::RESUME_PURPOSE, PaymentRecoveryToken::WAFFO_BROWSER_PURPOSE, PaymentRecoveryToken::WAFFO_REPORT_PURPOSE], true)) {
                 return $candidate;
             }
         }

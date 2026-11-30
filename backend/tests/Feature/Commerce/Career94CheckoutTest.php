@@ -10,6 +10,7 @@ use App\Services\Commerce\CareerAssessmentPurchase;
 use App\Services\Commerce\Checkout\AlipayCheckoutService;
 use App\Services\Commerce\EntitlementManager;
 use App\Services\Commerce\OrderManager;
+use App\Services\Commerce\PaymentRecoveryToken;
 use App\Services\Commerce\PaymentWebhookProcessor;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\DB;
@@ -87,7 +88,47 @@ final class Career94CheckoutTest extends TestCase
             && $request['metadata']['fap_attempt_id'] === $id
             && ($guest ? ! isset($request['buyerEmail']) : filter_var($request['buyerEmail'] ?? '', FILTER_VALIDATE_EMAIL))
             && ($currency !== 'CNY' || $request['billingDetail']['country'] === 'CN'));
+        $sessions = Http::recorded(fn ($request) => str_ends_with($request->url(), '/checkout/create-session'))->pluck(0)->all();
+        $this->assertCount(2, $sessions);
+        [$firstSession, $session] = $sessions;
+        $this->assertSame($firstSession->header('X-Idempotency-Key'), $session->header('X-Idempotency-Key'));
+        $this->assertSame($firstSession['successUrl'], $session['successUrl']);
+        $this->assertNull(parse_url($session['successUrl'], PHP_URL_FRAGMENT));
+        parse_str((string) parse_url($session['successUrl'], PHP_URL_QUERY), $query);
+        $this->assertSame(['order_no' => $order], $query);
+        $this->assertStringNotContainsString($resume, $session['successUrl']);
+        $this->flushHeaders();
+        $ordersPath = '/api/v0.3/orders/'.$order;
+        $browserPath = $ordersPath.'/waffo-browser';
+        $cookieName = PaymentRecoveryToken::WAFFO_BROWSER_COOKIE;
+        $this->getJson($ordersPath)->assertNotFound();
+        $this->getJson($browserPath)->assertNotFound();
+        $this->postJson($browserPath)->assertNotFound();
+        $tokens = app(PaymentRecoveryToken::class);
+        $wrongResume = $tokens->issue('ORD_fixture_other', 60, PaymentRecoveryToken::RESUME_PURPOSE);
+        $this->postJson($browserPath, [], ['X-Payment-Recovery-Token' => $wrongResume])->assertNotFound();
+        $wrongPurpose = $tokens->issue($order);
+        $this->postJson($browserPath, [], ['X-Payment-Recovery-Token' => $wrongPurpose])->assertNotFound();
+        $expiredResume = $tokens->issue($order, 60, PaymentRecoveryToken::RESUME_PURPOSE);
+        $this->travel(2)->minutes();
+        $this->postJson($browserPath, [], ['X-Payment-Recovery-Token' => $expiredResume])->assertNotFound();
+        $this->travelBack();
+        $authorization = $this->postJson($browserPath, [], ['X-Payment-Recovery-Token' => $resume])->assertNoContent();
+        $cookie = $authorization->getCookie($cookieName, false);
+        $this->assertTrue($cookie->isSecure());
+        $this->assertTrue($cookie->isHttpOnly());
+        $this->assertSame('lax', $cookie->getSameSite());
+        $this->assertSame('/api/commerce/waffo/'.$order, $cookie->getPath());
+        $this->assertSame('', (string) $cookie->getDomain());
+        $this->withCredentials()->withUnencryptedCookie($cookieName, $cookie->getValue());
+        $this->getJson($browserPath)->assertOk()->assertHeader('Cache-Control', 'no-store, private')
+            ->assertJsonPath('status', 'pending')->assertJsonMissingPath('pay')->assertJsonMissingPath('exact_result_entry');
+        $this->getJson($ordersPath, ['X-Payment-Recovery-Token' => $cookie->getValue()])->assertForbidden();
+        $this->travel(41)->minutes();
+        $this->getJson($browserPath)->assertNotFound();
+        $this->travelBack();
         $this->assertDatabaseCount('orders', 1);
+        $this->assertCount(count($sessions), Http::recorded(fn ($request) => str_ends_with($request->url(), '/checkout/create-session')));
         $this->withToken($owner)->getJson(self::PATH.'/results/'.$id)->assertJsonPath('unlocked', false)->assertJsonMissingPath('premium');
 
         $event = [
@@ -115,6 +156,16 @@ final class Career94CheckoutTest extends TestCase
         $this->withToken($outside)->getJson(self::PATH.'/results/'.$id, ['X-Result-Access-Token' => $resume])
             ->assertOk()->assertJsonPath('unlocked', true)->assertJsonCount(6, 'premium.dimensions');
         $this->withToken($outside)->getJson(self::PATH.'/results/'.$id)->assertNotFound();
+        config(['app.frontend_url' => 'https://return-sandbox.example.test']);
+        $this->flushHeaders();
+        $this->getJson($ordersPath, ['X-Payment-Recovery-Token' => $resume])->assertOk()
+            ->assertJsonPath('exact_result_entry.actions.page_href', '/en/career/assessment/result/'.$id);
+        $reportToken = $this->getJson($browserPath)->assertOk()->assertJsonPath('exact_result_entry.attempt_id', $id)
+            ->assertJsonPath('exact_result_entry.actions.page_href', '/en/career/assessment/result/'.$id)
+            ->json('exact_result_entry.result_access_token');
+        $this->assertIsString($reportToken);
+        $this->withToken($outside)->getJson(self::PATH.'/results/'.$id, ['X-Result-Access-Token' => $reportToken])
+            ->assertOk()->assertJsonPath('unlocked', true)->assertJsonCount(6, 'premium.dimensions');
 
         $refund = array_replace($event, ['eventType' => 'refund.succeeded', 'eventId' => 'evt_refund']);
         $refund['data'] += ['refundStatus' => 'succeeded', 'refundedAmount' => '2.99', 'originalPayment' => ['total' => '2.99']];
@@ -127,6 +178,9 @@ final class Career94CheckoutTest extends TestCase
         $this->deliver($event, $key)->assertOk()->assertJsonPath('ok', true);
         $this->withToken($owner)->getJson(self::PATH.'/results/'.$id)->assertJsonPath('unlocked', false)->assertJsonMissingPath('premium');
         $this->assertDatabaseHas('orders', ['order_no' => $order, 'payment_state' => 'refunded']);
+        $this->flushHeaders();
+        $this->getJson($browserPath)->assertOk()->assertJsonPath('status', 'refunded')->assertJsonMissingPath('exact_result_entry');
+        $this->getJson(self::PATH.'/results/'.$id, ['X-Result-Access-Token' => $reportToken])->assertUnauthorized();
     }
 
     public function test_alipay_cny_checkout_and_verified_refund_revoke_only_the_owned_report(): void
@@ -349,7 +403,7 @@ final class Career94CheckoutTest extends TestCase
             ->assertJsonPath('status', $ready ? 'paid' : 'pending');
         if ($ready) {
             $response->assertJsonPath('exact_result_entry.access_state', 'ready')
-                ->assertJsonPath('exact_result_entry.actions.page_href', 'https://fermatmind.com/en/career/assessment/result/'.$id);
+                ->assertJsonPath('exact_result_entry.actions.page_href', '/en/career/assessment/result/'.$id);
         }
         $this->withToken($owner)->getJson('/api/v0.3/orders/'.$order)->assertOk();
         $this->withToken($owner)->getJson(self::PATH.'/results/'.$id)->assertJsonPath('unlocked', $ready);

@@ -4,8 +4,10 @@ declare(strict_types=1);
 
 namespace App\Services\Account;
 
+use App\Models\Attempt;
 use App\Services\Assessment\Jung\JungBank;
 use App\Services\Attempts\AttemptProgressService;
+use App\Services\Commerce\CareerAssessmentPurchase;
 use App\Services\Commerce\MembershipService;
 use Illuminate\Support\Facades\DB;
 
@@ -73,7 +75,24 @@ final class AccountAssetLinker
         });
     }
 
-    private function claimResult(string $userId, object $attempt): void
+    public function claimPaidReport(string $userId, string $attemptId, string $orderNo): void
+    {
+        DB::transaction(function () use ($userId, $attemptId, $orderNo): void {
+            $attempt = Attempt::withoutGlobalScopes()->where('org_id', 0)->whereKey($attemptId)->lockForUpdate()->firstOrFail();
+            $order = DB::table('orders')->where('org_id', 0)->where('order_no', $orderNo)
+                ->where('target_attempt_id', $attemptId)->lockForUpdate()->first();
+            abort_unless($order && ($order->user_id === null || (string) $order->user_id === $userId), 409);
+            abort_if($attempt->user_id !== null && (string) $attempt->user_id !== $userId, 409);
+            abort_unless(app(CareerAssessmentPurchase::class)->hasAccessThroughOrder($attempt, $orderNo), 409,
+                'This report no longer has an active paid order.');
+
+            $this->claimResult($userId, $attempt, $orderNo);
+            DB::table('orders')->where('id', $order->id)->where('org_id', 0)
+                ->update(['user_id' => $userId, 'updated_at' => now()]);
+        });
+    }
+
+    private function claimResult(string $userId, object $attempt, ?string $orderNo = null): void
     {
         abort_if($attempt->user_id !== null && (string) $attempt->user_id !== $userId, 409, 'This result belongs to another account.');
         abort_if(DB::table('attempt_email_bindings')->where('org_id', 0)->where('attempt_id', $attempt->id)
@@ -86,6 +105,7 @@ final class AccountAssetLinker
             })
             ->update(['bound_user_id' => $userId, 'updated_at' => now()]);
         DB::table('benefit_grants')->where('org_id', 0)->where('attempt_id', $attempt->id)
+            ->when($orderNo !== null, fn ($query) => $query->where('order_no', $orderNo))
             ->where('benefit_ref', (string) $attempt->anon_id)
             ->where(function ($q) use ($attempt): void {
                 $q->whereNull('user_id')->orWhere('user_id', (string) $attempt->anon_id);

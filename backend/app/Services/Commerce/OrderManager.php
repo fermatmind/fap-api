@@ -392,9 +392,14 @@ class OrderManager
         $normalizedPaymentRecoveryToken = $this->trimOrNull($paymentRecoveryToken);
         if (! $ownershipVerified && $normalizedPaymentRecoveryToken !== null) {
             $verified = $this->paymentRecoveryTokens->verify($normalizedPaymentRecoveryToken, $orderNo);
-            if (($verified['ok'] ?? false) === true) {
+            $claims = $verified['payload'] ?? [];
+            $purpose = $claims['purpose'] ?? null;
+            if (($verified['ok'] ?? false) === true
+                && in_array($purpose, [Order::PAYMENT_RECOVERY_PURPOSE, PaymentRecoveryToken::RESUME_PURPOSE], true)
+                && ($purpose !== PaymentRecoveryToken::RESUME_PURPOSE || $order->provider !== 'waffo'
+                    || PaymentRecoveryToken::matchesWaffoOwner($claims, $order))) {
                 $paymentRecoveryVerified = true;
-                $checkoutResumeVerified = ($verified['payload']['purpose'] ?? null) === PaymentRecoveryToken::RESUME_PURPOSE;
+                $checkoutResumeVerified = $purpose === PaymentRecoveryToken::RESUME_PURPOSE;
             } else {
                 $paymentRecoveryFailure = [
                     'ok' => false,
@@ -448,21 +453,33 @@ class OrderManager
             return null;
         }
 
-        return $this->paymentRecoveryTokens->issue($order->order_no, 1800, PaymentRecoveryToken::RESUME_PURPOSE);
+        return $order->provider === 'waffo'
+            ? $this->paymentRecoveryTokens->issueWaffoResume($order)
+            : $this->paymentRecoveryTokens->issue($order->order_no, 1800, PaymentRecoveryToken::RESUME_PURPOSE);
     }
 
     public function checkoutResumeOwner(\App\Models\Attempt $attempt, ?string $token): ?string
     {
+        return $this->checkoutReportOrder($attempt, $token) !== null
+            ? ($attempt->user_id !== null ? (string) $attempt->user_id : 'guest:'.$attempt->anon_id)
+            : null;
+    }
+
+    public function checkoutReportOrder(\App\Models\Attempt $attempt, ?string $token): ?string
+    {
         if ((int) $attempt->org_id !== 0 || $token === null || strlen($token) > 2048) {
             return null;
         }
-        $proof = $this->paymentRecoveryTokens->verify($token, null);
-        if (($proof['payload']['purpose'] ?? null) !== PaymentRecoveryToken::RESUME_PURPOSE) {
+
+        $payload = $this->paymentRecoveryTokens->verify($token, null)['payload'] ?? [];
+        $purpose = $payload['purpose'] ?? null;
+        if (! in_array($purpose, [PaymentRecoveryToken::RESUME_PURPOSE, PaymentRecoveryToken::WAFFO_REPORT_PURPOSE], true)
+            || (isset($payload['owner_binding']) && ! PaymentRecoveryToken::matchesWaffoOwner($payload, $attempt))) {
             return null;
         }
 
-        return app(CareerAssessmentPurchase::class)->hasAccessThroughOrder($attempt, $proof['payload']['order_no'])
-            ? ($attempt->user_id !== null ? (string) $attempt->user_id : 'guest:'.$attempt->anon_id)
+        return app(CareerAssessmentPurchase::class)->hasAccessThroughOrder($attempt, $payload['order_no'])
+            ? $payload['order_no']
             : null;
     }
 

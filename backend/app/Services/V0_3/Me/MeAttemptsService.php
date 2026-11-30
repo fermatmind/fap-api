@@ -9,7 +9,9 @@ use App\Models\ReportSnapshot;
 use App\Models\Result;
 use App\Models\UnifiedAccessProjection;
 use App\Services\BigFive\BigFivePublicFormSummaryBuilder;
+use App\Services\Commerce\CareerAssessmentPurchase;
 use App\Services\Commerce\EntitlementManager;
+use App\Services\Commerce\RiasecReportPurchase;
 use App\Services\Enneagram\EnneagramCompareGuardService;
 use App\Services\Enneagram\EnneagramObservationStateService;
 use App\Services\Enneagram\EnneagramPublicFormSummaryBuilder;
@@ -316,6 +318,25 @@ class MeAttemptsService
                 $presented['access_summary'] = ['access_state' => $purchase['unlocked'] ? 'ready' : 'locked',
                     'report_state' => $result ? 'ready' : 'pending', 'pdf_state' => $purchase['unlocked'] ? 'ready' : 'missing',
                     'unlock_stage' => $purchase['unlocked'] ? 'full' : 'locked', 'unlock_source' => $purchase['unlocked'] ? 'payment' : 'none'];
+                $presented['access_summary']['actions'] = $this->buildAccessSummaryActions(
+                    $attempt, $presented['access_summary']['access_state'], $presented['access_summary']['report_state'],
+                    $presented['access_summary']['pdf_state'],
+                );
+            } elseif ($userId !== null && $orgId === 0
+                && ($attempt->scale_code === CareerAssessmentPurchase::SCALE || app(RiasecReportPurchase::class)->managed($attempt))) {
+                $career = $attempt->scale_code === CareerAssessmentPurchase::SCALE;
+                $hasResult = $career ? $attempt->submitted_at !== null && ! empty($attempt->result_json) : $result instanceof Result;
+                $paid = $hasResult && app(CareerAssessmentPurchase::class)->hasAccess($attemptId, $userId);
+                $presented['has_result'] = $hasResult;
+                $presented['access_summary'] = [
+                    'access_state' => $paid ? 'ready' : 'locked',
+                    'report_state' => $hasResult ? 'ready' : 'pending',
+                    'pdf_state' => $paid && ! $career ? 'ready' : 'missing',
+                    'unlock_stage' => $paid ? 'full' : 'locked',
+                    'unlock_source' => $paid ? 'payment' : 'none',
+                    'actions' => $this->buildAccessSummaryActions($attempt, $paid ? 'ready' : 'locked', $hasResult ? 'ready' : 'pending',
+                        $paid && ! $career ? 'ready' : 'missing'),
+                ];
             }
             $items[] = $presented;
         }
@@ -1366,9 +1387,11 @@ class MeAttemptsService
     {
         $scaleCode = strtoupper(trim((string) ($attempt->scale_code ?? '')));
 
-        return in_array($scaleCode, ['SDS_20', 'CLINICAL_COMBO_68'], true)
-            ? "/attempts/{$attempt->id}/report"
-            : "/result/{$attempt->id}";
+        return match ($scaleCode) {
+            CareerAssessmentPurchase::SCALE => "/career/assessment/result/{$attempt->id}",
+            'SDS_20', 'CLINICAL_COMBO_68' => "/attempts/{$attempt->id}/report",
+            default => "/result/{$attempt->id}",
+        };
     }
 
     private function normalizeProjectionState(string $state, string $kind): string
