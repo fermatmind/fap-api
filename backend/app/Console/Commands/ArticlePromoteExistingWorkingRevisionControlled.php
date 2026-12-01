@@ -62,6 +62,7 @@ final class ArticlePromoteExistingWorkingRevisionControlled extends Command
         {--article-id= : Exact already-published article id}
         {--expected-article-state-sha256= : Optional single-article editor snapshot, rechecked under the native transaction lock}
         {--working-revision-id= : Exact approved working revision id to promote}
+        {--preserve-reviewed-counterpart : Atomically retain the existing reviewed language pair for a body-only CMS update}
         {--preserve-og-title : Keep the existing Open Graph title when promoting a new SEO title}
         {--remove-related-test-cta= : Remove the exact legacy test slug and its matching editorial CTA}
         {--current-published-revision-id= : Exact currently-published revision id lock}
@@ -94,7 +95,20 @@ final class ArticlePromoteExistingWorkingRevisionControlled extends Command
     {
         $removeTestSlug = $this->option('remove-related-test-cta');
         $preserveOgTitle = (bool) $this->option('preserve-og-title');
-        if (($removeTestSlug !== null || $preserveOgTitle)
+        $preserveReviewedCounterpart = (bool) $this->option('preserve-reviewed-counterpart');
+        if ($preserveReviewedCounterpart) {
+            $guard = (string) config('admin.guard', 'admin');
+            if (! \App\Filament\Ops\Support\ContentAccess::canRelease()
+                || ((bool) config('admin.totp.enabled', true)
+                    && (int) session('ops_admin_totp_verified_user_id', 0) !== (int) auth($guard)->id())) {
+                $this->emitSummary(['ok' => false, 'errors' => [
+                    $this->issue('hreflang', 'authenticated_release_required', 'Pair preservation requires the existing authenticated Ops release action.'),
+                ]]);
+
+                return self::FAILURE;
+            }
+        }
+        if (($removeTestSlug !== null || $preserveOgTitle || $preserveReviewedCounterpart)
             && (! filled($this->option('expected-article-state-sha256'))
                 || filled($this->option('batch')) || filled($this->option('blog-v1-file')))) {
             $this->emitSummary(['ok' => false, 'errors' => [
@@ -262,6 +276,7 @@ final class ArticlePromoteExistingWorkingRevisionControlled extends Command
                         $summary['promoted_article_id'] = (int) $committed->id;
                     },
                     preserveOgTitle: $preserveOgTitle,
+                    preserveReviewedCounterpart: $preserveReviewedCounterpart,
                 );
 
                 $this->logPromotion($auditLogger, $article, $plan, $confirmation);

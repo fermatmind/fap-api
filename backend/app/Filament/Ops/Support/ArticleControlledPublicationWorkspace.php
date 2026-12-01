@@ -8,6 +8,7 @@ use App\Console\Commands\ArticleForkPrivateTranslationLinks as TranslationFinger
 use App\Events\PublicAuthorityChanged;
 use App\Filament\Ops\Resources\ArticleResource\Support\ArticleWorkspace;
 use App\Models\Article;
+use App\Services\Cms\ArticleReviewedCounterpartService;
 use App\Services\Cms\ArticleSeoService;
 use App\Support\ArticleSourceTargetSnapshot;
 use Illuminate\Support\Facades\Artisan;
@@ -239,6 +240,7 @@ final class ArticleControlledPublicationWorkspace
                 'locale' => $article->locale,
                 'working_revision_id' => $article->working_revision_id,
                 'published_revision_id' => $article->published_revision_id,
+                'reviewed_counterpart_available' => app(ArticleReviewedCounterpartService::class)->binding($article) !== null,
                 'preview_url' => ArticleWorkspace::previewUrl($article, (int) $article->working_revision_id),
                 'ok' => $plan['ok'],
                 'errors' => $plan['errors'] ?? [],
@@ -264,7 +266,8 @@ final class ArticleControlledPublicationWorkspace
         } catch (\RuntimeException) {
             $this->reject('article_publication_state_changed');
         }
-        $summary = $this->run($article, $hash, (bool) ($data['make_indexable'] ?? false), (bool) ($data['acknowledge_claims'] ?? false), false);
+        $summary = $this->run($article, $hash, (bool) ($data['make_indexable'] ?? false), (bool) ($data['acknowledge_claims'] ?? false), false,
+            preserveReviewedCounterpart: ($data['preserve_reviewed_counterpart'] ?? false) === true);
         // A committed promotion with failed cache closeout must never be offered
         // as an uncommitted retry. The native command owns this distinction.
         if (! ($summary['ok'] ?? false) && ($summary['publication'] ?? '') !== 'committed') {
@@ -291,7 +294,7 @@ final class ArticleControlledPublicationWorkspace
         return $article;
     }
 
-    private function run(Article $article, string $hash, bool $makeIndexable, bool $acknowledgeClaims, bool $dryRun): array
+    private function run(Article $article, string $hash, bool $makeIndexable, bool $acknowledgeClaims, bool $dryRun, bool $preserveReviewedCounterpart = false): array
     {
         if ($this->isFirstTranslation($article)) {
             return $this->runTranslation($article, $hash, $makeIndexable, $dryRun);
@@ -325,6 +328,9 @@ final class ArticleControlledPublicationWorkspace
                     : app(ArticleSeoService::class)->buildCanonicalUrl((string) $article->slug, (string) $article->locale)),
                 '--revalidate-after-commit' => true,
             ];
+            if ($preserveReviewedCounterpart) {
+                $options['--preserve-reviewed-counterpart'] = true;
+            }
             if ($acknowledgeClaims) {
                 $options['--ack-claim-warning'] = (string) $article->id;
             }

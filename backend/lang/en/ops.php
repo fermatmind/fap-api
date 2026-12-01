@@ -3184,6 +3184,7 @@ return [
                 'cache_failed' => 'Cover alt saved; cache closeout failed. Inspect release diagnostics before another update.',
             ],
             'controlled_publish' => [
+                'preserve_reviewed_counterpart' => 'Keep the current reviewed language pair for this body-only revision',
                 'action' => 'Publish through native controls',
                 'description' => 'Uses the existing controlled command for this saved revision. Complete editorial review and open its authenticated preview first. Preflight below assumes new-article indexing; indexing and claim acknowledgements still require your selection. Existing article updates preserve search and URL inventory controls.',
                 'snapshot' => 'Saved article state',

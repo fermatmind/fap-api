@@ -187,6 +187,7 @@ final class ArticlePublishService
         bool $invalidateDiscoverabilityCaches = true,
         ?Closure $onCommitted = null,
         bool $preserveOgTitle = false,
+        bool $preserveReviewedCounterpart = false,
     ): Article {
         if ($articleId <= 0) {
             throw new InvalidArgumentException('article_id must be positive.');
@@ -209,7 +210,7 @@ final class ArticlePublishService
             throw new InvalidArgumentException('follow-up dispatch cannot run when release audit is held.');
         }
 
-        $article = DB::transaction(function () use ($articleId, $workingRevisionId, $currentPublishedRevisionId, $transactionGuard, $preserveOgTitle): Article {
+        $article = DB::transaction(function () use ($articleId, $workingRevisionId, $currentPublishedRevisionId, $transactionGuard, $preserveOgTitle, $preserveReviewedCounterpart): Article {
             $article = Article::query()
                 ->withoutGlobalScopes()
                 ->where('id', $articleId)
@@ -293,6 +294,17 @@ final class ArticlePublishService
 
             $this->articleBodyHeadingGuard->assertNoBodyH1((string) $workingRevision->content_md);
 
+            $resolver = app(ArticleReviewedCounterpartService::class);
+            $counterpartProjection = null;
+            if ($preserveReviewedCounterpart) {
+                foreach (['title', 'excerpt', 'seo_title', 'seo_description'] as $attribute) {
+                    if ($workingRevision->getRawOriginal($attribute) !== $previousPublishedRevision->getRawOriginal($attribute)) {
+                        throw new RuntimeException('reviewed_counterpart_requires_body_only');
+                    }
+                }
+                $counterpartProjection = $resolver->lockForRevisionPublication($article);
+            }
+
             $publishedAt = now();
 
             $article->forceFill([
@@ -343,6 +355,10 @@ final class ArticlePublishService
                 $workingRevision,
                 $publishedAt,
             );
+
+            if ($counterpartProjection !== null) {
+                $resolver->rebindAfterRevisionPublication($article, $counterpartProjection);
+            }
 
             return $article->fresh(['publishedRevision', 'workingRevision', 'seoMeta']) ?? $article;
         });

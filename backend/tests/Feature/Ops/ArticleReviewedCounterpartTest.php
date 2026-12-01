@@ -65,14 +65,8 @@ final class ArticleReviewedCounterpartTest extends TestCase
     {
         [$en, $zh] = $this->pair();
         $this->release($en, $zh);
-        $tw = $this->article('zh-TW');
         $group = $zh->translation_group_id;
-        $tw->updateQuietly(['slug' => 'reviewed-traditional', 'translation_status' => 'published',
-            'translation_group_id' => $group, 'source_locale' => 'zh-CN', 'source_article_id' => $zh->id]);
-        $tw->publishedRevision->updateQuietly(['translation_group_id' => $group,
-            'source_locale' => 'zh-CN', 'source_article_id' => $zh->id]);
-        $tw->seoMeta->updateQuietly(['canonical_url' => '/zh-TW/articles/reviewed-traditional']);
-        $this->gatePatch($tw, $tw->seoMeta->schema_json, ['enabled' => true, 'policy' => 'reciprocal_counterparts_verified']);
+        $tw = $this->traditionalEdition($zh);
         $oldTw = NativeUpdater::state($tw->fresh());
 
         $revision = $this->revision($zh, 2);
@@ -236,6 +230,87 @@ final class ArticleReviewedCounterpartTest extends TestCase
     public static function writeRejections(): array
     {
         return array_map(fn ($case): array => [$case], ['stale', 'draft', 'noindex', 'mfa', 'permission', 'review', 'third']);
+    }
+
+    public function test_opted_in_promotion_keeps_the_reviewed_counterpart_and_canonical_urls(): void
+    {
+        [$en, $zh] = $this->pair();
+        $this->release($en, $zh);
+        $tw = $this->traditionalEdition($zh);
+        $oldTw = NativeUpdater::state($tw->fresh());
+        $resolver = app(ArticleReviewedCounterpartService::class);
+        $before = array_map(fn (Article $member) => $resolver->readerLanguageSlugs($member->fresh()), [$en, $zh, $tw]);
+        $old = (int) $en->published_revision_id;
+        $draft = $this->revision($en, 2);
+        $draft->updateQuietly(['revision_status' => 'approved', 'published_at' => null, 'content_md' => "## Body\n\nReviewed public content with an extra sentence."]);
+        $en->updateQuietly(['working_revision_id' => $draft->id]);
+
+        app(\App\Services\Cms\ArticlePublishService::class)->promoteExistingWorkingRevision(
+            $en->id, $draft->id, $old, dispatchFollowUp: false, preserveReviewedCounterpart: true,
+        );
+
+        $this->assertSame($draft->id, $en->fresh()->published_revision_id);
+        $this->assertSame($before, array_map(fn (Article $member) => $resolver->readerLanguageSlugs($member->fresh()), [$en, $zh, $tw]));
+        $this->assertSame([$draft->id, $zh->published_revision_id], array_column($resolver->binding($en->fresh())['endpoints'], 'published_revision_id'));
+        $this->assertSame($resolver->binding($en->fresh()), $resolver->binding($zh->fresh()));
+        $this->assertCount(3, $resolver->resolveForSearch($en->fresh()));
+        $this->assertSame($oldTw, NativeUpdater::state($tw->fresh()));
+    }
+
+    public function test_opted_in_promotion_rolls_back_when_the_pair_cannot_be_read_after_rebinding(): void
+    {
+        [$en, $zh] = $this->pair();
+        $this->release($en, $zh);
+        $old = (int) $en->published_revision_id;
+        $resolver = app(ArticleReviewedCounterpartService::class);
+        $before = $resolver->binding($en->fresh());
+        $draft = $this->revision($en, 2);
+        $draft->updateQuietly(['revision_status' => 'approved', 'published_at' => null, 'content_md' => "## Body\n\nReviewed revision."]);
+        $en->updateQuietly(['working_revision_id' => $draft->id]);
+        ArticleSeoMeta::saving(static function (ArticleSeoMeta $meta) use ($zh): void {
+            if ($meta->article_id === $zh->id) {
+                $meta->robots = 'noindex,follow';
+            }
+        });
+
+        try {
+            app(\App\Services\Cms\ArticlePublishService::class)->promoteExistingWorkingRevision(
+                $en->id, $draft->id, $old, dispatchFollowUp: false, preserveReviewedCounterpart: true,
+            );
+            $this->fail('An incomplete post-publication pair must reject the entire promotion.');
+        } catch (RuntimeException $error) {
+            $this->assertSame('reviewed_counterpart_not_current', $error->getMessage());
+        }
+
+        $this->assertSame($old, $en->fresh()->published_revision_id);
+        $this->assertSame('approved', $draft->fresh()->revision_status);
+        $this->assertSame($before, $resolver->binding($en->fresh()));
+        $this->assertSame($before, $resolver->binding($zh->fresh()));
+        $this->assertCount(2, $resolver->resolve($en->fresh()));
+    }
+
+    public function test_pair_preservation_flag_requires_the_authenticated_ops_release_session(): void
+    {
+        $this->login();
+        session()->forget('ops_admin_totp_verified_user_id');
+        $code = \Illuminate\Support\Facades\Artisan::call('articles:promote-existing-working-revision', [
+            '--preserve-reviewed-counterpart' => true, '--dry-run' => true, '--json' => true,
+        ]);
+        $this->assertSame(1, $code);
+        $this->assertStringContainsString('authenticated_release_required', \Illuminate\Support\Facades\Artisan::output());
+    }
+
+    private function traditionalEdition(Article $zh): Article
+    {
+        $tw = $this->article('zh-TW');
+        $tw->updateQuietly(['slug' => 'reviewed-traditional', 'translation_status' => 'published',
+            'translation_group_id' => $zh->translation_group_id, 'source_locale' => 'zh-CN', 'source_article_id' => $zh->id]);
+        $tw->publishedRevision->updateQuietly(['translation_group_id' => $zh->translation_group_id,
+            'source_locale' => 'zh-CN', 'source_article_id' => $zh->id]);
+        $tw->seoMeta->updateQuietly(['canonical_url' => '/zh-TW/articles/reviewed-traditional']);
+        $this->gatePatch($tw, $tw->seoMeta->schema_json, ['enabled' => true, 'policy' => 'reciprocal_counterparts_verified']);
+
+        return $tw->fresh();
     }
 
     private function release(Article $en, Article $zh): void

@@ -243,6 +243,81 @@ final class ArticleReviewedCounterpartService
     }
 
     /** Published text and public reader semantics; private working drafts do not change this proof. */
+    /**
+     * Lock the current publication endpoints and any Traditional Chinese reader
+     * before changing a published pointer. Return the projections the caller
+     * must preserve in the same transaction.
+     */
+    public function lockForRevisionPublication(Article $article): array
+    {
+        $members = $this->resolveForSearch($article);
+        if (count($members ?? []) < 2) {
+            throw new \RuntimeException('reviewed_counterpart_not_current');
+        }
+        $ids = array_map(fn (Article $member): int => (int) $member->id, $members);
+        $expectedBinding = $this->binding($article);
+        $endpoints = array_column($expectedBinding['endpoints'] ?? [], 'article_id');
+        $locked = Article::withoutGlobalScopes()->where('org_id', 0)->whereIn('id', $ids)
+            ->orderBy('id')->lockForUpdate()->get();
+        foreach ($locked as $member) {
+            $member->setRelation('seoMeta', $member->seoMeta()->withoutGlobalScopes()->lockForUpdate()->firstOrFail());
+            $member->setRelation('publishedRevision', $member->publishedRevision()->withoutGlobalScopes()->lockForUpdate()->firstOrFail());
+            if (in_array((int) $member->id, $endpoints, true) && ! Hash::sameValue($this->binding($member), $expectedBinding)) {
+                throw new \RuntimeException('reviewed_counterpart_binding_changed');
+            }
+        }
+        $lockedEndpoints = $locked->filter(fn (Article $member): bool => in_array((int) $member->id, $endpoints, true))->values()->all();
+        if ($locked->count() !== count($ids) || count($lockedEndpoints) !== 2
+            || ! Hash::sameValue($this->createBinding($lockedEndpoints), $expectedBinding)) {
+            throw new \RuntimeException('reviewed_counterpart_binding_changed');
+        }
+
+        return $this->publicationProjection($ids);
+    }
+
+    public function rebindAfterRevisionPublication(Article $article, array $before): void
+    {
+        $ids = array_column($this->binding($article)['endpoints'] ?? [], 'article_id');
+        if (count($ids) !== 2 || ! in_array((int) $article->id, $ids, true)) {
+            throw new \RuntimeException('reviewed_counterpart_identity_changed');
+        }
+        $members = Article::withoutGlobalScopes()->where('org_id', 0)->whereIn('id', $ids)
+            ->with(['publishedRevision', 'seoMeta'])->orderBy('id')->get()->all();
+        if (count($members) !== 2) {
+            throw new \RuntimeException('reviewed_counterpart_missing');
+        }
+        $binding = $this->createBinding($members);
+        foreach ($members as $member) {
+            $schema = $member->seoMeta->schema_json;
+            $schema['editorial_package_v1']['hreflang_gate_v1']['counterpart_binding_v1'] = $binding;
+            $member->seoMeta->forceFill(['schema_json' => $schema])->save();
+        }
+
+        if ($this->publicationProjection(array_keys($before)) !== $before) {
+            throw new \RuntimeException('reviewed_counterpart_public_projection_changed');
+        }
+    }
+
+    private function publicationProjection(array $ids): array
+    {
+        $projection = [];
+        $articles = Article::withoutGlobalScopes()->where('org_id', 0)->whereIn('id', $ids)
+            ->with(['publishedRevision', 'seoMeta'])->orderBy('id')->get();
+        foreach ($articles as $member) {
+            $alternates = $this->resolveForSearch($member);
+            if (count($alternates ?? []) < 2) {
+                throw new \RuntimeException('reviewed_counterpart_not_current');
+            }
+            $projection[$member->id] = [
+                'canonical' => $member->seoMeta->canonical_url,
+                'reader' => $this->readerLanguageSlugs($member),
+                'search' => array_map(fn (Article $alternate): array => [$alternate->locale, $this->canonical($alternate)], $alternates),
+            ];
+        }
+
+        return $projection;
+    }
+
     public function createBinding(array $members): array
     {
         usort($members, fn (Article $a, Article $b): int => $a->id <=> $b->id);
