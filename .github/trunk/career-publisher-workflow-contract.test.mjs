@@ -291,6 +291,21 @@ test('hung or late failing forward readers retain the separate exact-LKG path',(
   }
 });
 
+test('directory projection failure joins the existing application LKG recovery',()=>{
+  const task=productionStep('id: career-directory-projection');
+  const recovery=productionStep('name: Restore exact LKG after Career publisher failure');
+  assert.ok(deploy.indexOf(task.block)<deploy.indexOf(recovery.block));
+  assert.equal(lateRecoveryAllowed('success','career-directory-projection'),true);
+  assert.equal(lateRecoveryAllowed('failure','career-directory-projection'),false);
+  const sim=simulation();
+  try {
+    writeFileSync(join(sim.root,'current'),candidateSha);
+    const restored=sim.run(recovery.script);
+    assert.equal(restored.status,0,restored.stderr);
+    assert.equal(sim.calls().filter(x=>x==='restore').length,1);
+  } finally {sim.close();}
+});
+
 test('every required reader is bounded and business publishers retain late recovery',()=>{
   for(const marker of ['id: career-parity','id: career-publish','name: Read production competitive evidence receipt',
     'name: Read production SEO Evidence closeout receipt','name: Read production Policy Gateway closeout receipt',

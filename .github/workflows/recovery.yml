@@ -90,6 +90,25 @@ jobs:
               [[ "$EXACT_SHA" =~ ^[0-9a-f]{40}$ ]]
               git fetch --no-tags origin "$EXACT_SHA"
               git merge-base --is-ancestor "$EXACT_SHA" origin/main
+              # Use the active release's frozen previous Event Ingest input. The
+              # Deployer validates its target SHA and environment before activation.
+              [[ "$DEPLOY_PATH" =~ ^/[A-Za-z0-9._~+/-]+$ ]]
+              EVENT_INGEST_RUNTIME_ROLLBACK_SOURCE="$(
+                ssh -T -o BatchMode=yes -o StrictHostKeyChecking=yes -o ConnectTimeout=10 \
+                  -p "$DEPLOY_PORT" "$DEPLOY_USER@$DEPLOY_HOST" "bash -s -- '$DEPLOY_PATH'" <<'REMOTE'
+          deploy_path="$1"
+          backend="$(readlink -f -- "$deploy_path/current/backend")" || exit 0
+          case "$backend" in
+            "$deploy_path"/releases/*/backend)
+              source="$backend/.event-ingest/lkg.json"
+              if test -f "$source"; then
+                printf '%s\n' "$source"
+              fi
+              ;;
+          esac
+          REMOTE
+              )"
+              export EVENT_INGEST_RUNTIME_ROLLBACK_SOURCE
               # Exact-SHA recovery is intentionally code-only; schema/content/search writes are forbidden.
               export DEPLOY_SHA="$EXACT_SHA" DEPLOY_REVISION="$EXACT_SHA" DEPLOY_MODE=code_only DEPLOY_INCIDENT_RECOVERY=true
               cleanup_lock() {

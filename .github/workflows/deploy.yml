@@ -2657,8 +2657,17 @@ jobs:
           path: ${{ runner.temp }}/public-content-53-publication/production.json
           if-no-files-found: error
           retention-days: 30
+      - id: career-directory-projection
+        name: Activate and verify the Career directory projection in production
+        if: steps.baseline.outputs.skip != 'true' && fromJSON(needs.policy.outputs.classification).operations.career_directory_projection == true
+        timeout-minutes: 25
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$DEPLOY_SHA"
+          timeout --signal=TERM --kill-after=10s 1475s php /tmp/dep.phar career:activate-directory-projection production -f deploy.php --revision "$DEPLOY_SHA" \
+            -o release_operations='${{ needs.policy.outputs.operations }}' --no-interaction
       - name: Restore exact LKG after Career publisher failure
-        if: failure() && steps.activation.outcome == 'success' && (steps.career-parity.outcome == 'failure' || steps.production-competitive.outcome == 'failure' || steps.production-evidence.outcome == 'failure' || steps.production-policy.outcome == 'failure' || steps.production-council.outcome == 'failure' || steps.career-publish.outcome == 'failure' || steps.eq-source-publish.outcome == 'failure' || steps.eq-existing-publish.outcome == 'failure' || steps.eq-english-publish.outcome == 'failure' || steps.reviewed-science-publish.outcome == 'failure' || steps.iq-public-publish.outcome == 'failure' || steps.iq-article-publish.outcome == 'failure' || steps.iq-topic-publish.outcome == 'failure' || steps.public-content-53-publish.outcome == 'failure')
+        if: failure() && steps.activation.outcome == 'success' && (steps.career-parity.outcome == 'failure' || steps.production-competitive.outcome == 'failure' || steps.production-evidence.outcome == 'failure' || steps.production-policy.outcome == 'failure' || steps.production-council.outcome == 'failure' || steps.career-publish.outcome == 'failure' || steps.career-directory-projection.outcome == 'failure' || steps.eq-source-publish.outcome == 'failure' || steps.eq-existing-publish.outcome == 'failure' || steps.eq-english-publish.outcome == 'failure' || steps.reviewed-science-publish.outcome == 'failure' || steps.iq-public-publish.outcome == 'failure' || steps.iq-article-publish.outcome == 'failure' || steps.iq-topic-publish.outcome == 'failure' || steps.public-content-53-publish.outcome == 'failure')
         timeout-minutes: 36
         shell: bash
         run: |
@@ -2783,14 +2792,6 @@ jobs:
           if-no-files-found: error
           retention-days: 90
 
-      - name: Activate and verify the Career directory projection in production
-        if: steps.baseline.outputs.skip != 'true' && fromJSON(needs.policy.outputs.classification).operations.career_directory_projection == true
-        timeout-minutes: 25
-        run: |
-          set -euo pipefail
-          test "$(git rev-parse HEAD)" = "$DEPLOY_SHA"
-          timeout --signal=TERM --kill-after=10s 1475s php /tmp/dep.phar career:activate-directory-projection production -f deploy.php --revision "$DEPLOY_SHA" \
-            -o release_operations='${{ needs.policy.outputs.operations }}' --no-interaction
       - name: Persist push-to-production timing receipt
         timeout-minutes: 1
         if: always()
