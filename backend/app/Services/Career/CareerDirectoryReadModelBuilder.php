@@ -32,8 +32,6 @@ final class CareerDirectoryReadModelBuilder
         $localePrefix = $locale === 'zh-CN' ? 'zh' : 'en';
         $familyMap = $this->familyMap($rows);
         $items = [];
-        $entries = $this->current->authority()['entries'];
-        $currentNames = [];
 
         foreach ($rows as $row) {
             if (! is_array($row) || ! $this->isDirectoryEligible($row)) {
@@ -49,21 +47,10 @@ final class CareerDirectoryReadModelBuilder
             $family = $familyUuid !== '' ? ($familyMap[$familyUuid] ?? null) : null;
             $titleEn = $this->normalizeText($row['titles']['canonical_en'] ?? null);
             $titleZh = $this->normalizeText($row['titles']['canonical_zh'] ?? null);
-            $hasCurrentName = isset($entries[$slug]['zh-CN']);
-            if ($hasCurrentName) {
-                $titleZh = self::DIRECTORY_NAME_OVERRIDES_ZH[$slug] ?? $this->current->subjectName($slug, 'zh-CN');
-                $nameKey = mb_strtolower(preg_replace('/[^\p{L}\p{N}]+/u', '', Normalizer::normalize($titleZh, Normalizer::FORM_KC)));
-                if (isset($currentNames[$nameKey]) && $currentNames[$nameKey] !== $slug) {
-                    throw new RuntimeException('CAREER_DIRECTORY_CURRENT_ZH_NAME_COLLISION: '.$currentNames[$nameKey].', '.$slug);
-                }
-                $currentNames[$nameKey] = $slug;
-            }
-
             $items[] = [
                 'slug' => $slug,
                 'title_en' => $titleEn,
                 'title_zh' => $titleZh,
-                'current_zh_title' => $hasCurrentName,
                 'title' => $locale === 'zh-CN' && $titleZh !== '' ? $titleZh : $titleEn,
                 'family' => [
                     'slug' => $family['slug'] ?? null,
@@ -80,6 +67,8 @@ final class CareerDirectoryReadModelBuilder
             ];
         }
 
+        $items = $this->projectCurrentNames($items, $locale);
+
         usort($items, static function (array $left, array $right): int {
             return strcmp(strtolower((string) ($left['title_en'] ?? '')), strtolower((string) ($right['title_en'] ?? '')))
                 ?: strcmp((string) ($left['slug'] ?? ''), (string) ($right['slug'] ?? ''));
@@ -92,6 +81,37 @@ final class CareerDirectoryReadModelBuilder
             'facets' => $this->familyFacets($items),
             'items' => $items,
         ];
+    }
+
+    /**
+     * @param  list<array<string, mixed>>  $items
+     * @return list<array<string, mixed>>
+     */
+    public function projectCurrentNames(array $items, string $locale): array
+    {
+        $entries = $this->current->authority()['entries'];
+        $currentNames = [];
+        foreach ($items as &$item) {
+            $slug = (string) $item['slug'];
+            if (! isset($entries[$slug]['zh-CN'])) {
+                continue;
+            }
+
+            $title = self::DIRECTORY_NAME_OVERRIDES_ZH[$slug] ?? $this->current->subjectName($slug, 'zh-CN');
+            $nameKey = mb_strtolower(preg_replace('/[^\p{L}\p{N}]+/u', '', Normalizer::normalize($title, Normalizer::FORM_KC)));
+            if (isset($currentNames[$nameKey]) && $currentNames[$nameKey] !== $slug) {
+                throw new RuntimeException('CAREER_DIRECTORY_CURRENT_ZH_NAME_COLLISION: '.$currentNames[$nameKey].', '.$slug);
+            }
+            $currentNames[$nameKey] = $slug;
+            $item['title_zh'] = $title;
+            $item['current_zh_title'] = true;
+            if ($locale === 'zh-CN') {
+                $item['title'] = $title;
+            }
+            $item['search_text'] = strtolower(implode(' ', array_filter([$slug, $item['title_en'], $title])));
+        }
+
+        return $items;
     }
 
     /** @param list<mixed> $rows @return array<string, array{slug: string, title_en: string, title_zh: string}> */

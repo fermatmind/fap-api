@@ -62,14 +62,17 @@ validate_readback() {
 }
 assert_release
 assert_http_release
+echo 'career_directory_projection_phase=verify_active'
 warm --verify-only > "$tmp/before"
 previous="$(paired_versions "$tmp/before" active_version)"
-warm --directory-only --dry-run > "$tmp/preview"
+echo 'career_directory_projection_phase=preview_names'
+warm --directory-only --directory-names-only --dry-run > "$tmp/preview"
 jq -e '.status == "dry-run" and all(.entries[]; .members > 0 and .detail_ready > 0)' "$tmp/preview" >/dev/null
 for locale in en zh-CN; do
     read_page "$locale" > "$tmp/$locale.before"
 done
-warm --directory-only --expect-directory-active="$previous" > "$tmp/activated"
+echo 'career_directory_projection_phase=activate_names'
+warm --directory-only --directory-names-only --expect-directory-active="$previous" > "$tmp/activated"
 active="$(jq -er '
     [.entries[] | select(.locale == "en" or .locale == "zh-CN")] | sort_by(.locale) |
     if map(.locale) == ["en","zh-CN"] and all(.[]; .status == "cached" and

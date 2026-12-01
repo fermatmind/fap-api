@@ -1562,7 +1562,6 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
         ?callable $reporter = null,
         ?array $exposureProjectionItems = null,
         bool $activateJobIndexPayloads = false,
-        ?array $expectedActive = null,
     ): array {
         $locales = array_values(array_unique(array_map(
             fn (string $locale): string => $this->normalizePublicLocale($locale),
@@ -1579,13 +1578,7 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
         try {
             $activation = $this->withDirectoryRebuildLocks(
                 $locales,
-                function () use ($locales, $exposureProjectionItems, $activateJobIndexPayloads, $expectedActive): array {
-                    foreach ($expectedActive ?? [] as $locale => $version) {
-                        if (Cache::get($this->directoryActiveVersionKey($locale)) !== $version) {
-                            throw new \RuntimeException('Career directory active version changed for '.$locale.'.');
-                        }
-                    }
-
+                function () use ($locales, $exposureProjectionItems, $activateJobIndexPayloads): array {
                     // Build from authority and inspect detail readiness only after
                     // every target-locale rebuild lock is held. A delayed older
                     // warmer therefore cannot activate a payload captured before
@@ -1640,6 +1633,43 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
         [$payloads] = $this->buildDirectoryCandidates(['en', 'zh-CN'], null);
 
         return $payloads;
+    }
+
+    public function previewDirectoryNames(): array
+    {
+        return $this->directoryNameCandidates();
+    }
+
+    /**
+     * @param  array{en: string, 'zh-CN': string}  $expectedActive
+     * @return array<string, string>
+     */
+    public function activateDirectoryNames(array $expectedActive): array
+    {
+        return $this->withDirectoryRebuildLocks(['en', 'zh-CN'], function () use ($expectedActive): array {
+            return $this->stageAndActivateDirectoryReadModels($this->directoryNameCandidates($expectedActive));
+        });
+    }
+
+    /** @param array{en: string, 'zh-CN': string}|null $expectedActive */
+    private function directoryNameCandidates(?array $expectedActive = null): array
+    {
+        $candidates = [];
+        foreach (['en', 'zh-CN'] as $locale) {
+            $version = Cache::get($this->directoryActiveVersionKey($locale));
+            if ($expectedActive !== null && $version !== $expectedActive[$locale]) {
+                throw new \RuntimeException('Career directory active version changed for '.$locale.'.');
+            }
+            $payload = is_string($version) ? Cache::get($this->directoryVersionPayloadKey($locale, $version)) : null;
+            if (! $this->validDirectoryReadModel($payload, $locale)) {
+                throw new \RuntimeException('Career directory active payload is unavailable for '.$locale.'.');
+            }
+
+            $payload['items'] = $this->careerDirectoryReadModelBuilder->projectCurrentNames($payload['items'], $locale);
+            $candidates[$locale] = $payload;
+        }
+
+        return $candidates;
     }
 
     private function buildDirectoryCandidates(array $locales, ?array $exposureProjectionItems): array

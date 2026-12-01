@@ -182,7 +182,7 @@ final class CareerDirectoryAuthorityApiTest extends TestCase
         }
         unset($payload);
         $oldVersions = $cache->publishDirectoryReadModelsAtomically($legacy);
-        $warm = ['--directory-only' => true, '--json' => true];
+        $warm = ['--directory-only' => true, '--directory-names-only' => true, '--json' => true];
 
         self::assertSame(0, Artisan::call('career:warm-public-authority-cache', $warm + ['--dry-run' => true]));
         $preview = json_decode(Artisan::output(), true, flags: JSON_THROW_ON_ERROR);
@@ -213,7 +213,10 @@ final class CareerDirectoryAuthorityApiTest extends TestCase
             $active[$locale] = $status['active_version'];
             $items = array_column($cache->directoryReadModelPayload($locale, false)['items'], null, 'slug');
             self::assertEqualsCanonicalizing(array_keys($oldNames), array_keys($items));
+            $legacyBySlug = array_column($legacy[$locale]['items'], null, 'slug');
             foreach ($items as $slug => $item) {
+                self::assertSame($legacyBySlug[$slug]['canonical_path'], $item['canonical_path']);
+                self::assertSame($legacyBySlug[$slug]['detail_ready'], $item['detail_ready']);
                 $expected = $slug === 'secondary-school-teachers-except-special-and-career-technical-education'
                     ? '普通中学学科教师'
                     : $reader->subjectName($slug, 'zh-CN');
@@ -222,7 +225,9 @@ final class CareerDirectoryAuthorityApiTest extends TestCase
                 $names[$slug] = $item['title_zh'];
             }
         }
-        self::assertSame(0, Artisan::call('career:warm-public-authority-cache', $warm));
+        self::assertSame(0, Artisan::call('career:warm-public-authority-cache', $warm + [
+            $compareActive => $active['en'].','.$active['zh-CN'],
+        ]));
         self::assertSame($active['en'], $cache->directoryCacheStatus('en')['active_version']);
         self::assertSame($active['zh-CN'], $cache->directoryCacheStatus('zh-CN')['active_version']);
 
