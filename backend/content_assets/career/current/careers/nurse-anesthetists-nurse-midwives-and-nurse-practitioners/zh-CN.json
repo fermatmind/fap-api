@@ -53,11 +53,17 @@
       "fact:us-employment-2024": {
         "status": "pending_mapping"
       },
+      "fact:us-employment-2025": {
+        "status": "mapped"
+      },
       "fact:us-employment-2034": {
         "status": "pending_mapping"
       },
       "fact:us-growth": {
         "status": "pending_mapping"
+      },
+      "fact:us-growth-2025-2035": {
+        "status": "mapped"
       },
       "fact:us-hourly-wage": {
         "status": "pending_mapping"
@@ -67,6 +73,9 @@
       },
       "fact:us-openings": {
         "status": "pending_mapping"
+      },
+      "fact:us-openings-2025-2035": {
+        "status": "mapped"
       },
       "fact:us-wage": {
         "status": "pending_mapping"
@@ -6532,7 +6541,7 @@
       },
       "hero.us_employment.display_value": {
         "ref": {
-          "id": "adjacent-boundary",
+          "id": "us-employment-2025",
           "path": [
             "display_value"
           ],
@@ -6554,7 +6563,7 @@
       },
       "hero.us_employment.market": {
         "ref": {
-          "id": "adjacent-boundary",
+          "id": "us-employment-2025",
           "path": [
             "market"
           ],
@@ -6564,7 +6573,7 @@
       },
       "hero.us_employment.measure": {
         "ref": {
-          "id": "adjacent-boundary",
+          "id": "us-employment-2025",
           "path": [
             "measure"
           ],
@@ -6574,7 +6583,7 @@
       },
       "hero.us_employment.occupation_scope": {
         "ref": {
-          "id": "adjacent-boundary",
+          "id": "us-employment-2025",
           "path": [
             "occupation_scope"
           ],
@@ -6584,7 +6593,7 @@
       },
       "hero.us_employment.period": {
         "ref": {
-          "id": "adjacent-boundary",
+          "id": "us-employment-2025",
           "path": [
             "period"
           ],
@@ -6598,7 +6607,7 @@
       },
       "hero.us_growth.display_value": {
         "ref": {
-          "id": "adjacent-boundary",
+          "id": "us-growth-2025-2035",
           "path": [
             "display_value"
           ],
@@ -6620,7 +6629,7 @@
       },
       "hero.us_growth.market": {
         "ref": {
-          "id": "adjacent-boundary",
+          "id": "us-growth-2025-2035",
           "path": [
             "market"
           ],
@@ -6630,7 +6639,7 @@
       },
       "hero.us_growth.measure": {
         "ref": {
-          "id": "adjacent-boundary",
+          "id": "us-growth-2025-2035",
           "path": [
             "measure"
           ],
@@ -6640,7 +6649,7 @@
       },
       "hero.us_growth.occupation_scope": {
         "ref": {
-          "id": "adjacent-boundary",
+          "id": "us-growth-2025-2035",
           "path": [
             "occupation_scope"
           ],
@@ -6650,7 +6659,7 @@
       },
       "hero.us_growth.period": {
         "ref": {
-          "id": "adjacent-boundary",
+          "id": "us-growth-2025-2035",
           "path": [
             "period"
           ],
@@ -6664,7 +6673,7 @@
       },
       "hero.us_openings.display_value": {
         "ref": {
-          "id": "adjacent-boundary",
+          "id": "us-openings-2025-2035",
           "path": [
             "display_value"
           ],
@@ -6686,7 +6695,7 @@
       },
       "hero.us_openings.market": {
         "ref": {
-          "id": "adjacent-boundary",
+          "id": "us-openings-2025-2035",
           "path": [
             "market"
           ],
@@ -6696,7 +6705,7 @@
       },
       "hero.us_openings.measure": {
         "ref": {
-          "id": "adjacent-boundary",
+          "id": "us-openings-2025-2035",
           "path": [
             "measure"
           ],
@@ -6706,7 +6715,7 @@
       },
       "hero.us_openings.occupation_scope": {
         "ref": {
-          "id": "adjacent-boundary",
+          "id": "us-openings-2025-2035",
           "path": [
             "occupation_scope"
           ],
@@ -6716,7 +6725,7 @@
       },
       "hero.us_openings.period": {
         "ref": {
-          "id": "adjacent-boundary",
+          "id": "us-openings-2025-2035",
           "path": [
             "period"
           ],
@@ -12055,13 +12064,14 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "第一道门槛｜先确认授权边界：谁作出诊断、谁开具处方、谁决定收治与转诊。美国该职业要求为接受过专业研究生教育的注册护士，须满足州级注册护士执照与高级实践注册护士授权及专业认证要求；中国大陆护士须经执业注册取得《护士执业证书》方可从事护理活动，不具处方权，诊疗决定权属医师，岗位职责由机构与主管部门规定确定。"
+              "第一道门槛｜先确认授权边界：谁作出诊断、谁开具处方、谁决定收治与转诊。美国该职业要求为接受过专业研究生教育的注册护士，须满足州级注册护士执照与高级实践注册护士授权及专业认证要求；中国大陆护士须依法完成执业注册。中国大陆一般护理岗位的注册资格不授予独立诊疗或处方权限。深圳符合条件的专科护士经医疗机构授权，可在专科护理门诊或社区健康服务机构，依据医师既有诊断、结合护理评估并按市目录开具相关检查、治疗申请单及外用类药品处方。"
             ]
           },
           "id": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners.quick-decision.fermat-decision-card.4",
           "source_refs": [
             "source-pack-onet-localcert",
-            "cn-nurse-regulation"
+            "cn-nurse-regulation",
+            "sz-nurse-management"
           ],
           "type": "prose"
         }
@@ -12078,7 +12088,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "执业护士（O*NET-SOC 29-1171.00，Nurse Practitioners）独立或作为医疗团队的一员诊断和治疗急性、发作性或慢性疾病，可能侧重健康促进与疾病预防；可开具、实施或解读化验与影像等诊断检查，并可在法律授权范围内开具药物处方；该职业在美国要求为接受过专业研究生教育的注册护士。工作内容包括：分析并解读病史、症状、体征与检查信息以形成诊断；依据科学依据、照护标准与专业指南制定治疗计划；诊断与治疗慢性问题（如高血压、糖尿病）与急性问题（如感染、损伤）；按年龄与性别等患者特征确定用药剂量、途径与频次并监测不良反应；开单、实施或解读全血细胞计数、心电图与影像等检查；向患者提供健康促进、风险降低与疾病预防信息并开展自我管理教育；实施缝合、夹板固定、免疫接种、取材与清创等初级保健操作；在病情超出执业范围或专业能力时转诊或会诊；维护完整详细的患者照护计划与预后记录，并督导或协调患者照护团队活动。"
+              "美国高级执业护士（NP）（O*NET-SOC 29-1171.00，Nurse Practitioners）独立或作为医疗团队的一员诊断和治疗急性、发作性或慢性疾病，可能侧重健康促进与疾病预防；可开具、实施或解读化验与影像等诊断检查，并可在法律授权范围内开具药物处方；该职业在美国要求为接受过专业研究生教育的注册护士。工作内容包括：分析并解读病史、症状、体征与检查信息以形成诊断；依据科学依据、照护标准与专业指南制定治疗计划；诊断与治疗慢性问题（如高血压、糖尿病）与急性问题（如感染、损伤）；按年龄与性别等患者特征确定用药剂量、途径与频次并监测不良反应；开单、实施或解读全血细胞计数、心电图与影像等检查；向患者提供健康促进、风险降低与疾病预防信息并开展自我管理教育；实施缝合、夹板固定、免疫接种、取材与清创等初级保健操作；在病情超出执业范围或专业能力时转诊或会诊；维护完整详细的患者照护计划与预后记录，并督导或协调患者照护团队活动。"
             ]
           },
           "id": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners.profile.definition-block.1",
@@ -12167,12 +12177,13 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "责任边界｜在美国，执业护士在其执照与州法授权范围内可诊断、开具检查与处方，并在超出范围时转诊；在中国大陆，护士不具处方权，诊疗决定权属医师，护理职责范围由机构制度与主管部门规定确定。"
+              "责任边界｜在美国，美国高级执业护士（NP）在其执照与州法授权范围内可诊断、开具检查与处方，并在超出范围时转诊；中国大陆一般护理岗位的注册资格不授予独立诊疗或处方权限。深圳符合条件的专科护士经医疗机构授权，可在专科护理门诊或社区健康服务机构，依据医师既有诊断、结合护理评估并按市目录开具相关检查、治疗申请单及外用类药品处方。"
             ]
           },
           "id": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners.profile.career-quick-answers-block.9",
           "source_refs": [
-            "cn-nurse-regulation"
+            "cn-nurse-regulation",
+            "sz-nurse-management"
           ],
           "type": "prose"
         },
@@ -12203,7 +12214,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "执业护士与医师、医师助理、注册护士、护理管理岗位等相邻方向，应按主要工作对象、诊断与处方权限以及授权边界区分，而不是按职位名称相似度判断。"
+              "美国高级执业护士（NP）与医师、医师助理、注册护士、护理管理岗位等相邻方向，应按主要工作对象、诊断与处方权限以及授权边界区分，而不是按职位名称相似度判断。"
             ]
           },
           "id": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners.direction-comparison.adjacent-career-comparison-table.1",
@@ -12217,7 +12228,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "本表比较对象来自 O*NET 29-1171.00 的官方任务与相邻职业的官方职业说明及现行制度；该职业在美国为研究生层次的高级实践注册护士；BLS 在汇总口径中把麻醉护理、助产护理与执业护理同组发布，本页事实以 29-1171.00（Nurse Practitioners）为准，引用合并口径数据时单独标注。"
+              "本表比较对象来自 O*NET 29-1171.00 的官方任务与相邻职业的官方职业说明及现行制度；该职业在美国为研究生层次的高级实践注册护士；BLS 在汇总口径中把麻醉护理、助产护理与执业护理同组发布，本表以高级执业护士细项 29-1171.00（Nurse Practitioners）为例，引用合并口径数据时单独标注。"
             ]
           },
           "id": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners.direction-comparison.adjacent-career-comparison-table.2",
@@ -12403,7 +12414,7 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "本页稳定职业对象为29-1171.00 Nurse Practitioners；美国工资就业是该精确职业单列，BLS OOH三种APRN合并介绍不等于注册护士统计大类。中国护士须依法注册，不能仅凭培训或职称推导诊断与处方权限；深圳为地方有限授权：取得规定专科护士资格及机构授权后，在专科护理门诊或社区健康服务机构、医师既有诊断基础上，按市目录开具相关检查/治疗申请与外用药，不等同美国NP或全国独立诊疗权限。"
+              "本页是美国高级执业护理职业组档案。美国工资和就业数据采用高级执业护士细项 29-1171.00（Nurse Practitioners）；BLS OOH 的三种 APRN 合并介绍覆盖不同于该细项统计的职业范围。中国护士须依法注册，不能仅凭培训或职称推导诊断与处方权限；深圳为地方有限授权：取得规定专科护士资格及机构授权后，在专科护理门诊或社区健康服务机构、医师既有诊断基础上，按市目录开具相关检查/治疗申请与外用药，不等同美国NP或全国独立诊疗权限。"
             ]
           },
           "id": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners.china-salary.career-snapshot-primary-locale.1",
@@ -12540,7 +12551,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "执业护士的实际收入需按执业范围（是否可独立执业）、专科方向、机构类型与排班核对；美国数字不能换算为中国大陆个人收入，分位区间也不能读成职级序列。"
+              "美国高级执业护士（NP）的实际收入需按执业范围（是否可独立执业）、专科方向、机构类型与排班核对；美国数字不能换算为中国大陆个人收入，分位区间也不能读成职级序列。"
             ]
           },
           "id": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners.us-salary.career-snapshot-secondary-locale.6",
@@ -13016,7 +13027,7 @@
               ],
               [
                 "高级实践护理研究生教育（美国）",
-                "进入执业护士路径的教育要求",
+                "进入美国高级执业护士（NP）路径的教育要求",
                 "由经认证的研究生项目提供",
                 "按硕士或博士层次与临床小时数核对",
                 "学历不等于认证或州级授权",
@@ -13025,7 +13036,7 @@
               ],
               [
                 "专业认证（Family／Adult-Gerontology 等）",
-                "执业护士执业的核心认证",
+                "美国高级执业护士（NP）执业的核心认证",
                 "由 AANPCB、ANA Enterprise、NCC、PNCB 等授予",
                 "按考试与持续认证要求核对",
                 "认证不等于州级执业授权",
@@ -13161,14 +13172,14 @@
               {
                 "answer": "按 O*NET 29-1171.00，核心工作包括分析并解读病史、症状、体征与检查信息以形成诊断；依据科学依据与照护标准制定治疗计划；诊断与治疗慢性病（如高血压、糖尿病）与急性病（如感染、损伤）；按患者特征确定用药剂量、途径与频次并监测不良反应；开单、实施或解读全血细胞计数、心电图与影像等检查；向患者提供健康促进与疾病预防信息并开展自我管理教育；实施缝合、夹板固定、免疫接种与伤口清创等初级保健操作；在超出执业范围时转诊或会诊；维护完整详细的照护计划与预后记录，并协调患者照护团队活动。",
                 "id": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners.faq.1",
-                "question": "执业护士每天做什么？",
+                "question": "美国高级执业护士（NP）每天做什么？",
                 "question_key": "career.faq.nurse-anesthetists-nurse-midwives-and-nurse-practitioners.daily-work",
                 "source_refs": [
                   "onet-details"
                 ]
               },
               {
-                "answer": "医师承担最终诊疗与处方决定责任；执业护士在美国为研究生层次的高级实践注册护士，在州法授权范围内可诊断、开具检查与处方，并在超出范围时转诊；医师助理同样承担诊疗职责，但多按医师监督或协作模式执业，教育与认证体系不同；注册护士以护理评估与执行医嘱为主，通常不具备独立诊断与处方权限；在中国大陆，护士不具处方权，诊疗决定权属医师。",
+                "answer": "医师承担最终诊疗与处方决定责任；美国高级执业护士（NP）在美国为研究生层次的高级实践注册护士，在州法授权范围内可诊断、开具检查与处方，并在超出范围时转诊；医师助理同样承担诊疗职责，但多按医师监督或协作模式执业，教育与认证体系不同；注册护士以护理评估与执行医嘱为主，通常不具备独立诊断与处方权限；中国大陆一般护理岗位的注册资格不授予独立诊疗或处方权限。深圳符合条件的专科护士经医疗机构授权，可在专科护理门诊或社区健康服务机构，依据医师既有诊断、结合护理评估并按市目录开具相关检查、治疗申请单及外用类药品处方。",
                 "id": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners.faq.2",
                 "question": "和医师、医师助理、注册护士有什么区别？",
                 "question_key": "career.faq.nurse-anesthetists-nurse-midwives-and-nurse-practitioners.comparison",
@@ -13179,7 +13190,7 @@
               {
                 "answer": "现有证据不支持替代结论：O*NET 未提供本职业的生成式 AI 采用率，其 Hot Technologies 显示的雇主提及软件占比最高为 Epic Systems 3%、Microsoft Office 2%，其余不超过 1%；诊断与鉴别考虑、用药决定、超出范围的判断与转诊、患者沟通与记录责任仍须由取得资格并获授权的人员承担。",
                 "id": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners.faq.3",
-                "question": "AI 会取代执业护士吗？",
+                "question": "AI 会取代美国高级执业护士（NP）吗？",
                 "question_key": "career.faq.nurse-anesthetists-nurse-midwives-and-nurse-practitioners.ai-replacement",
                 "source_refs": [
                   "source-pack-onet-hot_tech"
@@ -13204,7 +13215,7 @@
                 ]
               },
               {
-                "answer": "O*NET 展示的 2025 BLS OEWS 以精确职业 29-1171.00 给出中位年薪 132,300 美元、中位时薪 63.61 美元，年薪分位 101,340—174,420 美元；该调查不含自雇收入，也不反映夜班、待命与加班补贴，不是个人到手收入。中国大陆未单列执业护士工资，本页展示人社部 2024 年企业薪酬调查的「卫生专业技术人员」职业中类价位（中位 6.36 万元/年）与国家统计局 2025 年卫生和社会工作行业门类均值作为参照。",
+                "answer": "O*NET 展示的 2025 BLS OEWS 以精确职业 29-1171.00 给出中位年薪 132,300 美元、中位时薪 63.61 美元，年薪分位 101,340—174,420 美元；该调查不含自雇收入，也不反映夜班、待命与加班补贴，不是个人到手收入。中国大陆未单列美国高级执业护士（NP）工资，本页展示人社部 2024 年企业薪酬调查的「卫生专业技术人员」职业中类价位（中位 6.36 万元/年）与国家统计局 2025 年卫生和社会工作行业门类均值作为参照。",
                 "id": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners.faq.6",
                 "question": "工资和实际收入怎么理解？",
                 "question_key": "career.faq.nurse-anesthetists-nurse-midwives-and-nurse-practitioners.salary",
@@ -13215,7 +13226,7 @@
                 ]
               },
               {
-                "answer": "O*NET 将本职业列为 Job Zone 5（SVP 8.0 及以上），教育调查显示 65% 硕士学位、26% 博士学位、4% 学士学位；该职业要求为接受过专业研究生教育的注册护士，美国通常需完成经认证的高级实践护理研究生项目并取得专业认证。中国大陆路径为护理专业教育加护士执业注册与临床经验，国家层面未设与 O*NET 执业护士对应的独立处方与诊断授权岗位；深圳经济特区为地区例外：依《深圳经济特区医疗条例》第六十五条，符合条件的专科护士经培训考核与机构授权，可在规定范围内开具检查/治疗申请与外用药（2024 年起实施，限目录与机构授权，不等同于全国独立处方权）。",
+                "answer": "O*NET 将高级执业护士（NP）细项列为 Job Zone 5（SVP 8.0 及以上），教育调查显示 65% 硕士学位、26% 博士学位、4% 学士学位；该职业要求为接受过专业研究生教育的注册护士，美国通常需完成经认证的高级实践护理研究生项目并取得专业认证。中国大陆路径为护理专业教育加护士执业注册与临床经验，国家层面未设与 O*NET 美国高级执业护士（NP）对应的独立处方与诊断授权岗位；深圳经济特区为地区例外：依《深圳经济特区医疗条例》第六十五条，符合条件的专科护士经培训考核与机构授权，可在规定范围内开具检查/治疗申请与外用药（2024 年起实施，限目录与机构授权，不等同于全国独立处方权）。",
                 "id": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners.faq.7",
                 "question": "需要什么学历和训练？",
                 "question_key": "career.faq.nurse-anesthetists-nurse-midwives-and-nurse-practitioners.education",
@@ -13248,7 +13259,7 @@
                 ]
               },
               {
-                "answer": "把兴趣、现实条件与岗位特征放在一起判断：该职业要求高度精确并承担严重错误后果（O*NET 显示 74% 精确性极其重要、70% 错误后果极其严重、43% 对他人的健康与安全负非常高责任），同时面临 87% 每天感染暴露与 48% 每天时间压力；美国就业增长 40%（远高于平均）且年均空缺 29,500 个。下一步应核对目标州或地区的执业范围立法、教育项目认证、认证要求与机构岗位设置。",
+                "answer": "把兴趣、现实条件与岗位特征放在一起判断：该职业要求高度精确并承担严重错误后果（O*NET 显示 74% 精确性极其重要、70% 错误后果极其严重、43% 对他人的健康与安全负非常高责任），同时面临 87% 每天感染暴露与 48% 每天时间压力；美国 NP 细项预计在 2025—2035 年增长 41.0%，年均空缺 29,400 个。下一步应核对目标州或地区的执业范围立法、教育项目认证、认证要求与机构岗位设置。",
                 "id": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners.faq.10",
                 "question": "现在是否值得进入，下一步核对什么？",
                 "question_key": "career.faq.nurse-anesthetists-nurse-midwives-and-nurse-practitioners.career-worth",
@@ -13260,7 +13271,9 @@
           },
           "id": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners.sources.faq-block.1",
           "source_refs": [
-            "onet-details"
+            "onet-details",
+            "bls-ep-current",
+            "sz-nurse-management"
           ],
           "type": "faq"
         },
@@ -13293,37 +13306,37 @@
           "data": {
             "entries": [
               {
-                "entity": "执业护士",
+                "entity": "美国高级执业护士（NP）",
                 "id": "navigation-1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "执业护士",
+                "entity": "美国高级执业护士（NP）",
                 "id": "navigation-2",
                 "relation": "career.section",
                 "url": "/en/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "执业护士",
+                "entity": "美国高级执业护士（NP）",
                 "id": "navigation-3",
                 "relation": "career.section",
                 "url": "/en/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "执业护士",
+                "entity": "美国高级执业护士（NP）",
                 "id": "navigation-4",
                 "relation": "career.section",
                 "url": "/zh/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "执业护士",
+                "entity": "美国高级执业护士（NP）",
                 "id": "navigation-5",
                 "relation": "career.section",
                 "url": "/zh/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "执业护士",
+                "entity": "美国高级执业护士（NP）",
                 "id": "navigation-6",
                 "relation": "career.section",
                 "url": "/zh/career/jobs/nurse-anesthetists-nurse-midwives-and-nurse-practitioners"
@@ -13370,7 +13383,7 @@
                 ],
                 "evidence_type": "official enterprise wage survey",
                 "id": "mohrss-wage",
-                "limitation": "为企业从业人员工资价位抽样调查，未单列执业护士或护理岗位；调查对象为企业，公立医院等事业单位岗位不完全覆盖。",
+                "limitation": "为企业从业人员工资价位抽样调查，未单列美国高级执业护士（NP）或护理岗位；调查对象为企业，公立医院等事业单位岗位不完全覆盖。",
                 "market": "CN",
                 "name": "企业薪酬调查信息（2024 年）",
                 "period": "2024 年数据，2025-06-27 发布；accessed 2026-09-26",
@@ -13386,7 +13399,7 @@
                 ],
                 "evidence_type": "official industry wage statistics",
                 "id": "nbs-wages",
-                "limitation": "行业门类平均工资，不能当作执业护士职业中位数、起薪或个人收入。",
+                "limitation": "行业门类平均工资，不能当作美国高级执业护士（NP）职业中位数、起薪或个人收入。",
                 "market": "CN",
                 "name": "2025年城镇单位就业人员年平均工资情况",
                 "period": "2025 年数据，2026-05-15 发布；accessed 2026-09-26",
@@ -13814,7 +13827,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "type": "prose"
         },
-        "heading": "执业护士与相邻方向的区别",
+        "heading": "美国高级执业护理人员与相邻方向的区别",
         "intro": {
           "$item": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners.direction-comparison.adjacent-career-comparison-table.3",
           "block": "direction-comparison",
@@ -14031,7 +14044,7 @@
             "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
           }
         ],
-        "heading": "执业护士的日常任务与 AI 边界",
+        "heading": "美国高级执业护理人员的日常任务与 AI 边界",
         "method_cards": [
           {
             "含义": "依据职业任务编辑归纳病历摘要、教材草稿、检索和格式核查等候选辅助；Hot软件清单不证明生成式AI能力或临床效果，电子病历不等于生成式AI。",
@@ -14051,7 +14064,7 @@
             "回答": "现有证据不支持替代结论：O*NET 未提供本职业生成式 AI 采用率，雇主技术信号最高占比为 Epic Systems 3%；诊断与鉴别、用药决定、范围判断与转诊仍须由取得资格并获授权的人员承担。",
             "来源": "O*NET OnLine",
             "链接": "https://www.onetonline.org/link/hot_tech/29-1171.00",
-            "问题": "AI 会取代执业护士吗？"
+            "问题": "AI 会取代美国高级执业护士（NP）吗？"
           },
           {
             "回答": "病历摘要、教材草稿、检索和格式核查是编辑候选辅助，所引软件清单未测临床效果；用模拟材料练习，真实患者资料须在获准系统内处理，原始值与临床判断由具备资格权限人员复核。",
@@ -14187,7 +14200,7 @@
         "transition": "转向相邻岗位时先比较可迁移能力（临床评估、用药知识、患者沟通、记录与随访），再补齐目标方向特有的执照、认证或管理训练。"
       },
       "breadcrumb": {
-        "label": "执业护士",
+        "label": "美国高级执业护理人员",
         "slug": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners"
       },
       "career_path_block": {
@@ -14252,7 +14265,7 @@
         ],
         "direct_answer": "从受监督的临床学习开始，在取得执照、认证与机构授权后承担常规诊疗与随访，随后进入复杂与共病管理，最后参与带教、质量改进与专科方向；每一步的前提是学历与教育项目认证、注册护士执照、专业认证与执业授权。",
         "entry_heading": "从受监督学习到专科方向与质量改进",
-        "heading": "执业护士的入行、资格与职业发展路径",
+        "heading": "美国高级执业护理人员的入行、资格与职业发展路径",
         "locale_requirements": {
           "credential_boundary": "中国护士须依法注册，不能仅凭培训或职称推导诊断与处方权限；深圳为地方有限授权：取得规定专科护士资格及机构授权后，在专科护理门诊或社区健康服务机构、医师既有诊断基础上，按市目录开具相关检查/治疗申请与外用药，不等同美国NP或全国独立诊疗权限。教育、认证和州执照为不同状态；任一证书不自动授权全部诊疗。",
           "jurisdiction": "美国29-1171精确职业，目标州全部条款本轮未取得；中国2020护士条例/2021注册办法，深圳2024办法第27/28条机构权限、目录与医师既有诊断基础。",
@@ -14392,7 +14405,7 @@
       },
       "career_quick_answers_block": {
         "availability": "published",
-        "heading": "执业护士的职业画像与决策边界",
+        "heading": "美国高级执业护理人员的职业画像与决策边界",
         "items": [
           {
             "answer": {
@@ -14402,7 +14415,7 @@
               "type": "prose"
             },
             "key": "qa3",
-            "question": "做执业护士需要怎样的能力与工作方式？",
+            "question": "做美国高级执业护士（NP）需要怎样的能力与工作方式？",
             "table": {
               "rows": [
                 {
@@ -14508,7 +14521,7 @@
             }
           },
           {
-            "answer": "在美国，执业护士在其执照与州法授权范围内承担责任，并在超出范围时转诊；在中国大陆，护士不具处方权，诊疗决定权属医师，护理职责范围由机构制度与主管部门规定确定。",
+            "answer": "在美国，美国高级执业护士（NP）在其执照与州法授权范围内承担责任，并在超出范围时转诊；中国大陆一般护理岗位的注册资格不授予独立诊疗或处方权限。深圳符合条件的专科护士经医疗机构授权，可在专科护理门诊或社区健康服务机构，依据医师既有诊断、结合护理评估并按市目录开具相关检查、治疗申请单及外用类药品处方。",
             "key": "qa1",
             "question": "责任如何划分？",
             "table": {
@@ -14516,7 +14529,7 @@
                 {
                   "alternate_value": null,
                   "label": "01",
-                  "secondary_value": "执业护士（美国）",
+                  "secondary_value": "美国高级执业护士（NP）（美国）",
                   "value": "在授权范围内诊断、开单与处方"
                 },
                 {
@@ -14584,7 +14597,7 @@
           "copy_key": "career.item.career-risk-cards",
           "type": "prose"
         },
-        "heading": "执业护士的工作压力、风险与职业边界",
+        "heading": "美国高级执业护理人员的工作压力、风险与职业边界",
         "risks": [
           {
             "affected_roles": {
@@ -14752,7 +14765,7 @@
             },
             {
               "学历段": "研究生教育与专业认证（美国）",
-              "岗位方向": "进入执业护士职业路径",
+              "岗位方向": "进入美国高级执业护士（NP）职业路径",
               "说明": "美国要求研究生层次教育与专业认证及州级授权。"
             }
           ],
@@ -14851,12 +14864,12 @@
           },
           {
             "指标": "就业前景 2025—2035",
-            "数值": "远高于平均（40%）",
+            "数值": "远高于平均（41.0%）",
             "说明": "美国29-1171精确职业2025就业336,300人，2035预计474,100人，2025—2035增长41.0%，年均空缺29,400个；不是实时招聘或个人录用概率。｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
           },
           {
             "指标": "就业岗位空缺（2025—2035 年均）",
-            "数值": "29,500 个/年",
+            "数值": "29,400 个/年",
             "说明": "美国29-1171精确职业2025就业336,300人，2035预计474,100人，2025—2035增长41.0%，年均空缺29,400个；不是实时招聘或个人录用概率。｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
           }
         ],
@@ -14935,7 +14948,7 @@
           {
             "answer": {
               "$join": [
-                "O*NET 页面以 29-1171.00 单列发布执业护士的工资与就业数据。",
+                "O*NET 页面以 29-1171.00 单列发布美国高级执业护士（NP）的工资与就业数据。",
                 {
                   "$item": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners.us-salary.career-snapshot-secondary-locale.6",
                   "block": "us-salary",
@@ -14952,7 +14965,7 @@
             "question": "就业人数代表什么？"
           },
           {
-            "answer": "增长 40% 与年均空缺 29,500 个是市场信号，不是个人录用概率。",
+            "answer": "美国 NP 细项 2025—2035 年预计增长 41.0% 与年均空缺 29,400 个是市场信号，不是个人录用概率。",
             "question": "增长与空缺如何使用？"
           }
         ],
@@ -15020,7 +15033,7 @@
           }
         ]
       },
-      "definition_block": "执业护士（O*NET-SOC 29-1171.00，Nurse Practitioners）独立或作为医疗团队的一员诊断和治疗急性、发作性或慢性疾病，可能侧重健康促进与疾病预防；可开具、实施或解读化验与影像等诊断检查，并可在法律授权范围内开具药物处方；该职业在美国要求为接受过专业研究生教育的注册护士。工作内容包括分析并解读病史、症状、体征与检查信息以形成诊断，依据科学依据与照护标准制定治疗计划，诊断与治疗慢性病与急性病，按患者特征确定用药并监测不良反应，开展患者教育与自我管理指导，实施缝合、夹板固定、免疫接种与伤口清创等初级保健操作，在超出执业范围时转诊或会诊，并维护完整详细的患者照护计划与预后记录；实际可执行范围由执照、认证与执业授权决定。",
+      "definition_block": "美国高级执业护士（NP）（O*NET-SOC 29-1171.00，Nurse Practitioners）独立或作为医疗团队的一员诊断和治疗急性、发作性或慢性疾病，可能侧重健康促进与疾病预防；可开具、实施或解读化验与影像等诊断检查，并可在法律授权范围内开具药物处方；该职业在美国要求为接受过专业研究生教育的注册护士。工作内容包括分析并解读病史、症状、体征与检查信息以形成诊断，依据科学依据与照护标准制定治疗计划，诊断与治疗慢性病与急性病，按患者特征确定用药并监测不良反应，开展患者教育与自我管理指导，实施缝合、夹板固定、免疫接种与伤口清创等初级保健操作，在超出执业范围时转诊或会诊，并维护完整详细的患者照护计划与预后记录；实际可执行范围由执照、认证与执业授权决定。",
       "faq_block": {
         "items": {
           "$item": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners.sources.faq-block.1",
@@ -15037,7 +15050,7 @@
           "type": "prose"
         },
         "summary": "用虚构病例完成一次非现场演练：根据给定的主诉、体征与化验摘录写出三项鉴别考虑，列出必须核实的病史与检查、一项需要转诊或会诊的判断条件，并写出一份包含用药核对与随访安排的患者教育要点；演练不构成真实诊断、处方或临床执业资格。",
-        "title": "执业护士"
+        "title": "美国高级执业护士（NP）"
       },
       "fit_decision_checklist": {
         "boundary": {
@@ -15060,9 +15073,9 @@
         }
       },
       "hero": {
-        "h1": "执业护士",
-        "quick_answer": "执业护士独立或作为医疗团队一员诊断与治疗急性、发作性或慢性疾病，可能侧重健康促进与疾病预防：解读病史与检查信息形成诊断，制定并执行治疗计划，在授权范围内开具检查与药物处方，开展患者教育与自我管理指导，实施初级保健操作，并在超出执业范围时转诊或会诊；在美国该职业要求为接受过专业研究生教育的注册护士。",
-        "title": "执业护士"
+        "h1": "美国高级执业护理人员",
+        "quick_answer": "美国高级执业护理人员涉及多个工作方向。以下以美国高级执业护士（NP）为例。美国高级执业护士（NP）独立或作为医疗团队一员诊断与治疗急性、发作性或慢性疾病，可能侧重健康促进与疾病预防：解读病史与检查信息形成诊断，制定并执行治疗计划，在授权范围内开具检查与药物处方，开展患者教育与自我管理指导，实施初级保健操作，并在超出执业范围时转诊或会诊；在美国该职业要求为接受过专业研究生教育的注册护士。",
+        "title": "美国高级执业护理人员"
       },
       "market_signal_card": {
         "context_links": [
@@ -15081,7 +15094,7 @@
           "copy_key": "career.item.market-signal-card",
           "type": "prose"
         },
-        "heading": "执业护士的职业前景与相邻方向转向",
+        "heading": "美国高级执业护理人员的职业前景与相邻方向转向",
         "outlook_evidence": [
           {
             "geography": {
@@ -15126,7 +15139,7 @@
           {
             "geography": "中国大陆（企业调查、职业中类口径）",
             "horizon": "2025数据，2026-07-08发布",
-            "interpretation": "人社部按职业中类公布企业从业人员工资价位，未单列执业护士或护理岗位。",
+            "interpretation": "人社部按职业中类公布企业从业人员工资价位，未单列美国高级执业护士（NP）或护理岗位。",
             "limitation": "调查对象为企业，公立医院等事业单位岗位不完全覆盖，且不单列本职业。",
             "metric": "中国职业中类工资价位（代理值）",
             "occupation_scope": "企业职业中类205卫生专业技术人员",
@@ -15230,11 +15243,11 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "执业护士的职业画像与决策边界",
+        "heading": "高级执业护士（NP）细项的职业资料",
         "rows": [
           {
             "alternate_value": null,
-            "label": "职业代码",
+            "label": "NP 细项职业代码",
             "secondary_value": null,
             "value": "O*NET 29-1171.00（Nurse Practitioners）"
           },
@@ -15252,15 +15265,15 @@
           },
           {
             "alternate_value": null,
-            "label": "美国就业（2025）",
+            "label": "美国 NP 就业人数（2025）",
             "secondary_value": null,
-            "value": "320,400 人（精确职业口径）"
+            "value": "336,300 人（2025，NP 细项）"
           },
           {
             "alternate_value": null,
-            "label": "美国就业变化（2025—2035）",
+            "label": "美国 NP 就业预测（2025—2035）",
             "secondary_value": null,
-            "value": "远高于平均（40%）；年均职位空缺 29,500 个（精确职业口径）"
+            "value": "增长 41.0%；年均空缺 29,400 个（NP 细项）"
           }
         ],
         "schema_version": "career.onet_structured_fields.v1"
@@ -15284,7 +15297,7 @@
             },
             "id": "riasec",
             "label": "RIASEC 兴趣测评（霍兰德）",
-            "question": "我的兴趣类型与执业护士匹配吗？",
+            "question": "我的兴趣类型与美国高级执业护士（NP）匹配吗？",
             "signals": {
               "$item": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners.fit.riasec-fit-block.1",
               "block": "fit",
@@ -15438,7 +15451,7 @@
             "watchouts": "若你更关注职业健康与安全议题"
           }
         ],
-        "heading": "执业护士的职业适配指南",
+        "heading": "美国高级执业护理人员的职业适配指南",
         "questions": [
           {
             "answer": "结构化临床评估、检查解读与鉴别、用药与处方知识、患者沟通与教育、记录与随访管理。",
@@ -15546,7 +15559,7 @@
         ]
       },
       "primary_cta": {
-        "entry_surface": "执业护士以接诊评估、诊断与鉴别、治疗计划与处方、患者教育与随访、记录与转诊协作形成可追溯的诊疗闭环。",
+        "entry_surface": "美国高级执业护士（NP）以接诊评估、诊断与鉴别、治疗计划与处方、患者教育与随访、记录与转诊协作形成可追溯的诊疗闭环。",
         "href": {
           "$link": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners.navigation.links.1",
           "block": "navigation",
@@ -15554,7 +15567,7 @@
           "entry": "navigation-1",
           "field": "url"
         },
-        "label": "测我的职业兴趣是否适合执业护士",
+        "label": "测我的职业兴趣是否适合美国高级执业护士（NP）",
         "source_page_type": "官方职业档案、护士执业与高级实践授权制度及工资统计",
         "subject_key": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners",
         "subject_kind": "受执照、认证与执业授权约束的高级实践护理岗位",
@@ -15740,7 +15753,7 @@
       },
       {
         "derivation": null,
-        "display_value": "进入执业护士前应把学历、注册护士执照、高级实践护理教育、专业认证与州级执业授权分别核对；O*NET 教育信息描述美国从业准备，不构成中国大陆法定资格结论",
+        "display_value": "进入美国高级执业护士（NP）前应把学历、注册护士执照、高级实践护理教育、专业认证与州级执业授权分别核对；O*NET 教育信息描述美国从业准备，不构成中国大陆法定资格结论",
         "fact_id": "entry-boundary",
         "market": "美国",
         "measure": "入门资格边界",
@@ -15913,7 +15926,7 @@
         "fact_id": "cn-health-professional-wage",
         "market": "中国大陆",
         "measure": "职业中类工资价位（代理值）",
-        "occupation_scope": "卫生专业技术人员职业中类（205），非执业护士单列口径",
+        "occupation_scope": "卫生专业技术人员职业中类（205），非美国高级执业护士（NP）单列口径",
         "period": "2024 年数据，2025-06-27 发布；访问 2026-09-26",
         "source_refs": [
           "mohrss-wage"
@@ -15990,10 +16003,46 @@
         "fact_id": "fermatmind-ai-impact-estimate",
         "market": "不限定单一地区；依赖具体组织场景",
         "measure": "AI影响度（编辑估算）",
-        "occupation_scope": "执业护士",
+        "occupation_scope": "美国高级执业护士（NP）",
         "period": "2026-10-18 评估；2026年前后工具能力边界",
         "source_refs": [
           "source-fermatmind-ai-rubric"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "41.0%（2025—2035）",
+        "fact_id": "us-growth-2025-2035",
+        "market": "美国",
+        "measure": "预计就业增长率",
+        "occupation_scope": "美国高级执业护士（NP），SOC 29-1171",
+        "period": "2025—2035 年就业预测",
+        "source_refs": [
+          "bls-ep-current"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "336,300 人（2025）",
+        "fact_id": "us-employment-2025",
+        "market": "美国",
+        "measure": "就业存量",
+        "occupation_scope": "美国高级执业护士（NP），SOC 29-1171",
+        "period": "2025 年就业",
+        "source_refs": [
+          "bls-ep-current"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "29,400 个（2025—2035 年均）",
+        "fact_id": "us-openings-2025-2035",
+        "market": "美国",
+        "measure": "预计年均职位空缺",
+        "occupation_scope": "美国高级执业护士（NP），SOC 29-1171；含岗位增长与替换需求",
+        "period": "2025—2035 年就业预测",
+        "source_refs": [
+          "bls-ep-current"
         ]
       }
     ]
@@ -16015,25 +16064,25 @@
         "availability": "available",
         "fact_ref": "us-wage",
         "key": "us_pay",
-        "label": "美国薪资参考"
+        "label": "美国 NP 薪资参考"
       },
       {
         "availability": "available",
-        "fact_ref": "us-growth",
+        "fact_ref": "us-growth-2025-2035",
         "key": "us_growth",
-        "label": "美国就业增长"
+        "label": "美国 NP 就业增长"
       },
       {
         "availability": "available",
-        "fact_ref": "us-employment-2024",
+        "fact_ref": "us-employment-2025",
         "key": "us_employment",
-        "label": "美国在岗人数"
+        "label": "美国 NP 就业人数"
       },
       {
         "availability": "available",
-        "fact_ref": "us-openings",
+        "fact_ref": "us-openings-2025-2035",
         "key": "us_openings",
-        "label": "美国年均职位空缺"
+        "label": "美国 NP 年均职位空缺"
       },
       {
         "availability": "available",
@@ -16047,17 +16096,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "执业护士（O*NET 29-1171.00）诊断与治疗急慢性疾病、开具与解读检查、在授权范围内开具处方并开展健康教育：本页说明其任务、美国研究生学历与执照认证要求、中国执业护士（护理岗位）的准入边界，以及工资与就业统计口径。"
+      "text": "美国高级执业护理人员涵盖不同岗位。本页以高级执业护士（NP，O*NET 29-1171.00）为例，介绍诊疗、检查、处方与健康教育任务、美国资格及工资统计，并区分中国大陆护理岗位的准入条件。"
     },
     "title": {
       "availability": "available",
-      "text": "执业护士"
+      "text": "美国高级执业护理人员"
     }
   },
-  "source_content_sha256": "a4e0f8ebb2fca5d6444c3808cdbe4dbf24575e6872080261a133a5f3203d85f0",
+  "source_content_sha256": "02124bdfc905fd4a701bdbd97300303d6682aa4b2e0c89f5609306a0ac79f972",
   "subject": {
     "canonical_slug": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners",
-    "name": "执业护士",
-    "summary": "执业护士（O*NET-SOC 29-1171.00，Nurse Practitioners）独立或作为医疗团队一员诊断和治疗急性、发作性或慢性疾病，可能侧重健康促进与疾病预防；可开具、实施或解读化验与影像等诊断检查，并可在法律授权范围内开具药物处方；该职业在美国要求为接受过专业研究生教育的注册护士。工作内容包括采集与解读病史、症状与检查结果以形成诊断，制定治疗计划，处理慢性病与急性病、开具药物并监测不良反应，开展健康教育与自我管理指导，实施缝合、夹板固定、免疫接种等初级保健操作，在超出执业范围时转诊或会诊，并维护完整可追溯的患者记录。本页只用官方来源说明职业范围、任务、中美准入差异与统计口径。"
+    "name": "美国高级执业护理人员",
+    "summary": "美国高级执业护理人员涵盖护士麻醉、助产护理和高级执业护士等方向。本页以高级执业护士（NP，O*NET-SOC 29-1171.00）为例。高级执业护士可独立或作为医疗团队一员诊断和治疗急性、发作性或慢性疾病，可能侧重健康促进与疾病预防；可开具、实施或解读化验与影像等诊断检查，并可在法律授权范围内开具药物处方；该职业在美国要求为接受过专业研究生教育的注册护士。工作内容包括采集与解读病史、症状与检查结果以形成诊断，制定治疗计划，处理慢性病与急性病、开具药物并监测不良反应，开展健康教育与自我管理指导，实施缝合、夹板固定、免疫接种等初级保健操作，在超出执业范围时转诊或会诊，并维护完整可追溯的患者记录。本页只用官方来源说明职业范围、任务、中美准入差异与统计口径。"
   }
 }

@@ -44,6 +44,9 @@
       "fact:us-employment-2035": {
         "status": "pending_mapping"
       },
+      "fact:us-employment-projection-notes-2025-2035": {
+        "status": "pending_mapping"
+      },
       "fact:us-growth-2025-2035": {
         "status": "mapped"
       },
@@ -54,9 +57,6 @@
         "status": "pending_mapping"
       },
       "fact:us-industry-wage-federal-2025": {
-        "status": "pending_mapping"
-      },
-      "fact:us-industry-wage-instruments-2025": {
         "status": "pending_mapping"
       },
       "fact:us-industry-wage-rd-2025": {
@@ -36127,7 +36127,7 @@
       {
         "derivation": null,
         "display_value": "Current BLS table 1.2 for the exact occupation 47-5041: 2025—2035 employment 14,000→14,400, a published net increase of 400 people, growth 3.2%, and 1,400 average annual openings including replacement (the original table is in thousands); the current O*NET page also lists 14,000, average 3% to 4% and 1,400. Net increase, openings and employment size are not interchangeable and do not represent hiring or an AI causal claim.",
-        "fact_id": "us-industry-wage-instruments-2025",
+        "fact_id": "us-employment-projection-notes-2025-2035",
         "market": "United States",
         "measure": "Current exact occupation projection notes",
         "occupation_scope": "United States; continuous mining machine operators (Continuous Mining Machine Operators, 47-5041)",
@@ -36290,7 +36290,7 @@
       "text": "Continuous mining machine operator"
     }
   },
-  "source_content_sha256": "ddd4f5dc56e5e20498da0e13444eced987a0bd76bf577f0ee49448bea548bc84",
+  "source_content_sha256": "fabf6a9511471e057b46b2a5790f15b8f49ca6e4d7d93739a3bf6b0307561302",
   "subject": {
     "canonical_slug": "continuous-mining-machine-operators",
     "name": "Continuous mining machine operator",

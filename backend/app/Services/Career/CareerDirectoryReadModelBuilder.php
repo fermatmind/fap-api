@@ -4,12 +4,22 @@ declare(strict_types=1);
 
 namespace App\Services\Career;
 
+use App\Domain\Career\Display\CareerContentV3CanonicalReader;
 use App\Domain\Career\IndexStateValue;
 use App\Models\OccupationFamily;
+use Normalizer;
+use RuntimeException;
 
 final class CareerDirectoryReadModelBuilder
 {
     public const READ_MODEL_VERSION = 'career.directory_read_model.v1';
+
+    // Keep the two published teaching pages intact while disambiguating their directory entries.
+    private const DIRECTORY_NAME_OVERRIDES_ZH = [
+        'secondary-school-teachers-except-special-and-career-technical-education' => '普通中学学科教师',
+    ];
+
+    public function __construct(private readonly CareerContentV3CanonicalReader $current) {}
 
     /**
      * @param  list<mixed>  $rows
@@ -22,6 +32,8 @@ final class CareerDirectoryReadModelBuilder
         $localePrefix = $locale === 'zh-CN' ? 'zh' : 'en';
         $familyMap = $this->familyMap($rows);
         $items = [];
+        $entries = $this->current->authority()['entries'];
+        $currentNames = [];
 
         foreach ($rows as $row) {
             if (! is_array($row) || ! $this->isDirectoryEligible($row)) {
@@ -37,11 +49,21 @@ final class CareerDirectoryReadModelBuilder
             $family = $familyUuid !== '' ? ($familyMap[$familyUuid] ?? null) : null;
             $titleEn = $this->normalizeText($row['titles']['canonical_en'] ?? null);
             $titleZh = $this->normalizeText($row['titles']['canonical_zh'] ?? null);
+            $hasCurrentName = isset($entries[$slug]['zh-CN']);
+            if ($hasCurrentName) {
+                $titleZh = self::DIRECTORY_NAME_OVERRIDES_ZH[$slug] ?? $this->current->subjectName($slug, 'zh-CN');
+                $nameKey = mb_strtolower(preg_replace('/[^\p{L}\p{N}]+/u', '', Normalizer::normalize($titleZh, Normalizer::FORM_KC)));
+                if (isset($currentNames[$nameKey]) && $currentNames[$nameKey] !== $slug) {
+                    throw new RuntimeException('CAREER_DIRECTORY_CURRENT_ZH_NAME_COLLISION: '.$currentNames[$nameKey].', '.$slug);
+                }
+                $currentNames[$nameKey] = $slug;
+            }
 
             $items[] = [
                 'slug' => $slug,
                 'title_en' => $titleEn,
                 'title_zh' => $titleZh,
+                'current_zh_title' => $hasCurrentName,
                 'title' => $locale === 'zh-CN' && $titleZh !== '' ? $titleZh : $titleEn,
                 'family' => [
                     'slug' => $family['slug'] ?? null,

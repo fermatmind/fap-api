@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Console\Commands;
 
+use App\Domain\Career\Display\CareerCurrentAuthorityPackage;
 use App\Domain\Career\Publish\CareerLaunchGovernanceClosureService;
 use App\Services\Career\Bundles\CareerJobListBundleBuilder;
 use App\Services\Career\CareerDirectoryReadModelBuilder;
@@ -37,6 +38,9 @@ final class CareerWarmPublicAuthorityCache extends Command
         {--forget-job-detail : Forget targeted job detail caches before warming them}
         {--job-detail-only : Warm only targeted job detail caches}
         {--directory-only : Warm only the EN/ZH Career directory read models}
+        {--expect-directory-active= : Require the EN,ZH active versions before publishing both directory locales}
+        {--restore-directory-lkg= : Restore EN/ZH directory LKG using ACTIVE_EN,ACTIVE_ZH,PREVIOUS_EN,PREVIOUS_ZH}
+        {--dry-run : Preview directory candidates without activating them; requires --directory-only}
         {--verify-only : Verify EN/ZH directory versions without rebuilding authority}
         {--refresh-if-changed : Verify the exact authority fingerprint and rebuild only when it changed}
         {--json : Emit JSON output}';
@@ -50,6 +54,30 @@ final class CareerWarmPublicAuthorityCache extends Command
         CareerLaunchGovernanceClosureService $launchGovernanceClosureService,
     ): int {
         try {
+            if ($this->option('restore-directory-lkg') !== null) {
+                return $this->restoreDirectoryLkg($cache);
+            }
+
+            $expectedActive = $this->option('expect-directory-active');
+            if ($expectedActive !== null) {
+                $versions = explode(',', (string) $expectedActive);
+                if (! $this->option('directory-only') || $this->option('dry-run') || $this->option('verify-only')
+                    || $this->option('refresh-if-changed') || count($versions) !== 2
+                    || count(preg_grep('/^[0-9A-HJKMNP-TV-Z]{26}$/D', $versions)) !== 2) {
+                    $this->error('--expect-directory-active requires a directory-only activation and two version IDs.');
+
+                    return self::FAILURE;
+                }
+                $expectedActive = ['en' => $versions[0], 'zh-CN' => $versions[1]];
+            }
+
+            if ($this->option('dry-run') && (! $this->option('directory-only')
+                || $this->option('refresh-if-changed') || $this->option('verify-only'))) {
+                $this->error('--dry-run requires --directory-only and cannot verify or refresh existing caches.');
+
+                return self::FAILURE;
+            }
+
             if ((bool) $this->option('refresh-if-changed')) {
                 return $this->refreshIfChanged(
                     $cache,
@@ -76,6 +104,19 @@ final class CareerWarmPublicAuthorityCache extends Command
                 $this->error('--directory-only cannot be combined with job-detail warm options.');
 
                 return self::FAILURE;
+            }
+            if ($this->option('dry-run')) {
+                $summary = [];
+                foreach ($cache->previewDirectoryReadModels() as $locale => $payload) {
+                    $summary[$locale] = [
+                        'members' => count($payload['items']),
+                        'detail_ready' => count(array_filter(array_column($payload['items'], 'detail_ready'))),
+                        'titles_zh' => array_column($payload['items'], 'title_zh', 'slug'),
+                    ];
+                }
+                $this->line(json_encode(['status' => 'dry-run', 'entries' => $summary], JSON_THROW_ON_ERROR));
+
+                return self::SUCCESS;
             }
             if ($jobDetailOnly && $jobDetailSlugs === []) {
                 $this->error('--job-detail-only requires --job-detail-slugs or --job-detail-manifest.');
@@ -104,7 +145,7 @@ final class CareerWarmPublicAuthorityCache extends Command
             $summary = array_merge(
                 $summary,
                 $directoryOnly
-                    ? $cache->warmDirectoryReadModels(['en', 'zh-CN'], $reporter)
+                    ? $cache->warmDirectoryReadModels(['en', 'zh-CN'], $reporter, expectedActive: $expectedActive)
                     : ($jobDetailOnly ? [] : $cache->warm($reporter)),
             );
             $jobDetailReport = $jobDetailSlugs === [] ? null : $this->jobDetailReport(
@@ -248,7 +289,12 @@ final class CareerWarmPublicAuthorityCache extends Command
             static fn (mixed $item): array => $item->toArray(),
             $jobListBundleBuilder->build(false),
         );
+        $manifestSha = hash_file('sha256', base_path(CareerCurrentAuthorityPackage::RELATIVE_PATH.'/manifest.json'));
+        if ($manifestSha === false) {
+            throw new \RuntimeException('Career Current manifest is unavailable.');
+        }
         $authoritySummary = [
+            'current_manifest_sha256' => $manifestSha,
             'dataset_authority' => $datasetAuthorityBuilder->build()->toArray(),
             'job_list_authority' => $jobList,
             'launch_governance_authority' => $launchGovernanceClosureService->build()->toArray(),
@@ -446,6 +492,33 @@ final class CareerWarmPublicAuthorityCache extends Command
         }
 
         return $value;
+    }
+
+    private function restoreDirectoryLkg(PublicCareerAuthorityResponseCache $cache): int
+    {
+        foreach (['directory-only', 'expect-directory-active', 'dry-run', 'verify-only', 'refresh-if-changed', 'job-detail-only', 'job-detail-slugs',
+            'job-detail-manifest', 'job-detail-manifest-source', 'job-detail-locales', 'forget-job-detail'] as $option) {
+            if ($this->input->hasParameterOption('--'.$option, true)) {
+                $this->error('--restore-directory-lkg cannot be combined with --'.$option.'.');
+
+                return self::FAILURE;
+            }
+        }
+
+        $versions = explode(',', (string) $this->option('restore-directory-lkg'));
+        if (count($versions) !== 4 || count(array_filter($versions, static fn (string $version): bool => preg_match('/^[0-9A-HJKMNP-TV-Z]{26}$/D', $version) === 1)) !== 4) {
+            $this->error('--restore-directory-lkg requires ACTIVE_EN,ACTIVE_ZH,PREVIOUS_EN,PREVIOUS_ZH version IDs.');
+
+            return self::FAILURE;
+        }
+
+        $restored = $cache->restoreDirectoryLkg(
+            ['en' => $versions[0], 'zh-CN' => $versions[1]],
+            ['en' => $versions[2], 'zh-CN' => $versions[3]],
+        );
+        $this->line(json_encode(['status' => 'restored', 'active_versions' => $restored], JSON_THROW_ON_ERROR));
+
+        return self::SUCCESS;
     }
 
     private function verifyDirectoryCaches(PublicCareerAuthorityResponseCache $cache): int

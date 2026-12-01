@@ -223,6 +223,10 @@ export function classifyPaths(inputPaths) {
     career_content_only: false,
     career_first_publish: false,
     career_current_authority_release: paths.some(isCareerAuthorityReleaseBoundary),
+    career_directory_projection: paths.some((path) => [
+      'backend/app/Services/Career/CareerDirectoryReadModelBuilder.php',
+      'backend/scripts/deploy/activate_career_directory_projection.sh',
+    ].includes(path)),
     personality_current_authority_release: paths.some(isPersonalityCurrentBoundary),
     enneagram_private_result_authority_release: paths.some(
       isEnneagramPrivateResultAuthorityBoundary,

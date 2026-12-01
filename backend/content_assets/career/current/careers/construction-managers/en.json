@@ -44,6 +44,9 @@
       "fact:us-employment-2035": {
         "status": "pending_mapping"
       },
+      "fact:us-employment-projection-notes-2025-2035": {
+        "status": "pending_mapping"
+      },
       "fact:us-growth-2025-2035": {
         "status": "mapped"
       },
@@ -54,9 +57,6 @@
         "status": "pending_mapping"
       },
       "fact:us-industry-wage-federal-2025": {
-        "status": "pending_mapping"
-      },
-      "fact:us-industry-wage-instruments-2025": {
         "status": "pending_mapping"
       },
       "fact:us-industry-wage-rd-2025": {
@@ -36126,7 +36126,7 @@
       {
         "derivation": null,
         "display_value": "BLS table 1.2 for 11-9021 construction managers shows 2025—2035 employment 609,100→664,300, a published net increase of 55,200 jobs, growth 9.1%, and 49,700 average annual openings including transfers and exits; the OOH rounds growth for the same occupation to 9%. Net increase, openings and target-year employment are not interchangeable, and they do not prove individual hiring or the degree of AI substitution.",
-        "fact_id": "us-industry-wage-instruments-2025",
+        "fact_id": "us-employment-projection-notes-2025-2035",
         "market": "United States",
         "measure": "Current projections for the same occupation, with notes",
         "occupation_scope": "United States; construction managers (Construction Managers, 11-9021)",
@@ -36295,7 +36295,7 @@
       "text": "Construction Managers"
     }
   },
-  "source_content_sha256": "220bfdbe7ac5456c37341db6f56eddc59e937e20b2c759d004860cfb0a7904ab",
+  "source_content_sha256": "d83de2718ad687f6dbb5c97f3f6a4e8aa226fee87607a366ead15731ce448705",
   "subject": {
     "canonical_slug": "construction-managers",
     "name": "Construction Managers",

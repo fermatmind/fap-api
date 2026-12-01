@@ -160,7 +160,22 @@ final class CareerDirectoryAuthorityService
         $readModel = $this->responseCache->directoryReadModelPayload($publicLocale, $recordCacheState);
         $items = is_array($readModel['items'] ?? null) ? $readModel['items'] : [];
         if ($projectIdentity) {
-            $items = app(CareerCurrentIdentity::class)->projectPayload($items, $publicLocale);
+            $identity = app(CareerCurrentIdentity::class);
+            $items = array_map(static function (mixed $item) use ($identity, $publicLocale): mixed {
+                if (! is_array($item)) {
+                    return $item;
+                }
+                $projected = $identity->projectPayload($item, $publicLocale);
+                // An activated directory title is also the title returned by search.
+                if (($item['current_zh_title'] ?? false) === true && is_string($item['title_zh'] ?? null)) {
+                    $projected['title_zh'] = $item['title_zh'];
+                    if ($publicLocale === 'zh-CN' && $item['title_zh'] !== '') {
+                        $projected['title'] = $item['title_zh'];
+                    }
+                }
+
+                return $projected;
+            }, $items);
         }
         $items = $this->readyIndexableItems($items);
         $published = $this->responseCache->directoryPublishedSlugs(array_column($items, 'slug'), $publicLocale);
@@ -249,7 +264,7 @@ final class CareerDirectoryAuthorityService
     /** @param array<string, mixed> $item @return array<string, mixed> */
     private function publicItem(array $item): array
     {
-        unset($item['search_text']);
+        unset($item['search_text'], $item['current_zh_title']);
 
         return $item;
     }

@@ -14,6 +14,7 @@ use App\Services\Career\PublicCareerAuthorityResponseCache;
 use App\Support\Career\CareerVerifyOnlyRequestAuthorizer;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Carbon;
+use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Log;
 use Tests\Concerns\UsesCareerDetailCacheFixture;
@@ -138,6 +139,130 @@ final class CareerDirectoryAuthorityApiTest extends TestCase
                     ->assertJsonPath('items.0.slug', $slug);
             }
         }
+    }
+
+    public function test_step2_directory_fixture_previews_activates_reads_back_and_restores_both_locales(): void
+    {
+        $stream = fopen(base_path('tests/Fixtures/Career/step2_directory_511.csv'), 'r');
+        self::assertSame(['slug', 'priority', 'before_directory_name'], fgetcsv($stream, escape: ''));
+        $oldNames = [];
+        $families = [];
+        $priorities = [];
+        while (($row = fgetcsv($stream, escape: '')) !== false) {
+            [$slug, $priority, $legacyTitle] = $row;
+            self::assertArrayNotHasKey($slug, $oldNames);
+            $oldNames[$slug] = $legacyTitle;
+            $priorities[$priority] = ($priorities[$priority] ?? 0) + 1;
+            $family = match ($slug) {
+                'database-architects' => 'computer-and-information-technology',
+                'radiologic-technologists-and-technicians' => 'healthcare',
+                'astronomers' => 'life-physical-and-social-science',
+                default => 'step2-replay',
+            };
+            $families[$slug] = $family;
+            $this->createDirectoryOccupation($slug, $slug, $legacyTitle, $family, $family);
+        }
+        fclose($stream);
+        self::assertSame(['P0' => 39, 'P1' => 446, 'P2' => 26], $priorities);
+        $this->publishRuntimeProjection(array_keys($oldNames));
+        $cache = app(PublicCareerAuthorityResponseCache::class);
+        $reader = app(CareerContentV3CanonicalReader::class);
+
+        $legacy = $cache->previewDirectoryReadModels();
+        foreach ($legacy as $locale => &$payload) {
+            foreach ($payload['items'] as &$item) {
+                unset($item['current_zh_title']);
+                $item['title_zh'] = $oldNames[$item['slug']];
+                if ($locale === 'zh-CN') {
+                    $item['title'] = $item['title_zh'];
+                }
+                $item['search_text'] = $item['slug'].' '.$item['title_en'].' '.$item['title_zh'];
+            }
+            unset($item);
+        }
+        unset($payload);
+        $oldVersions = $cache->publishDirectoryReadModelsAtomically($legacy);
+        $warm = ['--directory-only' => true, '--json' => true];
+
+        self::assertSame(0, Artisan::call('career:warm-public-authority-cache', $warm + ['--dry-run' => true]));
+        $preview = json_decode(Artisan::output(), true, flags: JSON_THROW_ON_ERROR);
+        self::assertSame('dry-run', $preview['status']);
+        foreach ($oldVersions as $locale => $version) {
+            self::assertSame(511, $preview['entries'][$locale]['members']);
+            self::assertSame(511, $preview['entries'][$locale]['detail_ready']);
+            self::assertSame($version, $cache->directoryCacheStatus($locale)['active_version']);
+            self::assertSame($legacy[$locale], $cache->directoryReadModelPayload($locale, false));
+        }
+
+        $compareActive = '--expect-directory-active';
+        self::assertSame(1, Artisan::call('career:warm-public-authority-cache', $warm + [
+            $compareActive => $oldVersions['zh-CN'].','.$oldVersions['en'],
+        ]));
+        foreach ($oldVersions as $locale => $version) {
+            self::assertSame($version, $cache->directoryCacheStatus($locale)['active_version']);
+        }
+        self::assertSame(0, Artisan::call('career:warm-public-authority-cache', $warm + [
+            $compareActive => $oldVersions['en'].','.$oldVersions['zh-CN'],
+        ]));
+        $active = [];
+        $names = [];
+        foreach ($oldVersions as $locale => $version) {
+            $status = $cache->directoryCacheStatus($locale);
+            self::assertNotSame($version, $status['active_version']);
+            self::assertSame($version, $status['lkg_version']);
+            $active[$locale] = $status['active_version'];
+            $items = array_column($cache->directoryReadModelPayload($locale, false)['items'], null, 'slug');
+            self::assertEqualsCanonicalizing(array_keys($oldNames), array_keys($items));
+            foreach ($items as $slug => $item) {
+                $expected = $slug === 'secondary-school-teachers-except-special-and-career-technical-education'
+                    ? '普通中学学科教师'
+                    : $reader->subjectName($slug, 'zh-CN');
+                self::assertSame($expected, $item['title_zh'], $slug);
+                self::assertSame($families[$slug], $item['family']['slug']);
+                $names[$slug] = $item['title_zh'];
+            }
+        }
+        self::assertSame(0, Artisan::call('career:warm-public-authority-cache', $warm));
+        self::assertSame($active['en'], $cache->directoryCacheStatus('en')['active_version']);
+        self::assertSame($active['zh-CN'], $cache->directoryCacheStatus('zh-CN')['active_version']);
+
+        $readback = [];
+        for ($page = 1; $page <= 6; $page++) {
+            $items = $this->getJson('/api/v0.5/career/directory?locale=zh-CN&per_page=100&page='.$page)
+                ->assertOk()->assertJsonPath('pagination.total', 511)->json('items');
+            foreach ($items as $item) {
+                self::assertArrayNotHasKey($item['slug'], $readback);
+                self::assertSame($families[$item['slug']], $item['family']['slug']);
+                $readback[$item['slug']] = $item['title'];
+            }
+        }
+        self::assertEquals($names, $readback);
+        foreach (['database-architects' => '数据库架构师', 'radiologic-technologists-and-technicians' => '医学影像技师',
+            'astronomers' => '天文学家'] as $slug => $name) {
+            $this->getJson('/api/v0.5/career/directory?locale=zh-CN&q='.urlencode($name))
+                ->assertOk()->assertJsonFragment(['slug' => $slug, 'title' => $name]);
+        }
+
+        $restore = '--restore-directory-lkg';
+        self::assertSame(1, Artisan::call('career:warm-public-authority-cache', [$restore => implode(',', [...array_values($oldVersions), ...array_values($oldVersions)])]));
+        self::assertSame($active['en'], $cache->directoryCacheStatus('en')['active_version']);
+        self::assertSame($active['zh-CN'], $cache->directoryCacheStatus('zh-CN')['active_version']);
+        self::assertSame(1, Artisan::call('career:warm-public-authority-cache', [
+            $restore => implode(',', [...array_values($active), $oldVersions['zh-CN'], $oldVersions['en']]),
+        ]));
+        self::assertSame($active['en'], $cache->directoryCacheStatus('en')['active_version']);
+        self::assertSame($active['zh-CN'], $cache->directoryCacheStatus('zh-CN')['active_version']);
+        self::assertSame(0, Artisan::call('career:warm-public-authority-cache', [
+            $restore => implode(',', [...array_values($active), ...array_values($oldVersions)]),
+        ]));
+        foreach ($oldVersions as $locale => $version) {
+            $status = $cache->directoryCacheStatus($locale);
+            self::assertSame($version, $status['active_version']);
+            self::assertSame($version, $status['lkg_version']);
+            self::assertSame($legacy[$locale], $cache->directoryReadModelPayload($locale, false));
+        }
+        $this->getJson('/api/v0.5/career/directory?locale=zh-CN&q=astronomers')
+            ->assertOk()->assertJsonPath('items.0.title', '其他职业');
     }
 
     public function test_current_source_scope_survives_legacy_transport_cleanup(): void

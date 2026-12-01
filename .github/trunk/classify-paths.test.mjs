@@ -10,6 +10,14 @@ import {
 
 const has = (paths, flag) => classifyPaths(paths).flags[flag];
 
+test("directory title projection activation is scoped to its deployed implementation", () => {
+  const builder = "backend/app/Services/Career/CareerDirectoryReadModelBuilder.php";
+  const activation = "backend/scripts/deploy/activate_career_directory_projection.sh";
+  assert.equal(classifyPaths([builder]).operations.career_directory_projection, true);
+  assert.equal(classifyPaths([activation]).operations.career_directory_projection, true);
+  assert.equal(classifyPaths(["backend/content_assets/career/current/careers/actuaries/zh-CN.json"]).operations.career_directory_projection, false);
+});
+
 test("Career body and locale eligibility enters discoverability validation", () => {
   for (const path of [
     "backend/app/Domain/Career/Display/CareerContentV3CanonicalReader.php",

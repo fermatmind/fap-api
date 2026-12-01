@@ -4816,6 +4816,20 @@ BASH, [
  * Healthcheck
  * ======================================================
  */
+task('career:activate-directory-projection', function () {
+    if (get('release_operations', '') === '' || ! deployOperation('career_directory_projection')) {
+        return;
+    }
+
+    $host = deployShellArg(deploySafeHost((string) get('healthcheck_host'), 'healthcheck_host'));
+    $resolve = (bool) get('healthcheck_use_resolve', true) ? '1' : '0';
+    $command = 'bash scripts/deploy/activate_career_directory_projection.sh '
+        .deployShellArg('{{deploy_path}}').' '.deployShellArg('{{revision}}').' {{bin/php}} '.$host.' '.$resolve;
+    within('{{current_path}}/backend', static function () use ($command): void {
+        run($command, timeout: 1480);
+    });
+});
+
 task('healthcheck:public', function () {
     $host = deploySafeHost((string) get('healthcheck_host'), 'healthcheck_host');
     $resolveArg = deployCurlResolveArg($host, (bool) get('healthcheck_use_resolve', true));

@@ -1562,6 +1562,7 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
         ?callable $reporter = null,
         ?array $exposureProjectionItems = null,
         bool $activateJobIndexPayloads = false,
+        ?array $expectedActive = null,
     ): array {
         $locales = array_values(array_unique(array_map(
             fn (string $locale): string => $this->normalizePublicLocale($locale),
@@ -1578,59 +1579,18 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
         try {
             $activation = $this->withDirectoryRebuildLocks(
                 $locales,
-                function () use ($locales, $exposureProjectionItems, $activateJobIndexPayloads): array {
+                function () use ($locales, $exposureProjectionItems, $activateJobIndexPayloads, $expectedActive): array {
+                    foreach ($expectedActive ?? [] as $locale => $version) {
+                        if (Cache::get($this->directoryActiveVersionKey($locale)) !== $version) {
+                            throw new \RuntimeException('Career directory active version changed for '.$locale.'.');
+                        }
+                    }
+
                     // Build from authority and inspect detail readiness only after
                     // every target-locale rebuild lock is held. A delayed older
                     // warmer therefore cannot activate a payload captured before
                     // a newer detail warm or promotion completed.
-                    $sourceItems = CareerJobListItemResource::collection(
-                        $this->careerJobListBundleBuilder->build(false)
-                    )->resolve();
-                    $payloads = [];
-                    $jobIndexes = [];
-                    foreach ($locales as $locale) {
-                        $authorityJobIndex = $this->filterJobIndexPayloadForPublicLocale([
-                            'bundle_kind' => 'career_job_index',
-                            'bundle_version' => 'career.protocol.job_index.v1',
-                            'items' => $sourceItems,
-                        ], $locale, false);
-                        $preservedExposureItems = $this->missingActiveDirectoryExposureProjectionItems(
-                            is_array($authorityJobIndex['items'] ?? null) ? $authorityJobIndex['items'] : [],
-                            $locale,
-                        );
-                        $directoryExposureItems = array_merge(
-                            $preservedExposureItems,
-                            $exposureProjectionItems ?? [],
-                        );
-                        if ($directoryExposureItems !== []) {
-                            $authorityJobIndex['items'] = $this->mergeExposureDirectoryItems(
-                                is_array($authorityJobIndex['items'] ?? null) ? $authorityJobIndex['items'] : [],
-                                $directoryExposureItems,
-                                $locale,
-                            );
-                        }
-                        $items = is_array($authorityJobIndex['items'] ?? null) ? $authorityJobIndex['items'] : [];
-                        $slugs = $this->jobIndexSlugs($items);
-                        // Keep complete Current reader validation once per target. Resolve
-                        // publication after that work so the final decision uses fresh state.
-                        $readiness = $this->jobDetailCacheReadinessBatch(array_map(
-                            static fn (string $slug): array => ['slug' => $slug, 'locale' => $locale], $slugs,
-                        ), false);
-                        $publication = $this->publishedProjectionSnapshots($slugs, $locale);
-                        $jobIndexes[$locale] = $this->filterJobIndexPayloadForPublicLocale(
-                            $authorityJobIndex,
-                            $locale,
-                            false,
-                            $publication,
-                        );
-                        $payloads[$locale] = $this->careerDirectoryReadModelBuilder->build(
-                            $items,
-                            $locale,
-                            fn (string $slug, string $itemLocale): bool => $this->publicationReadinessIsReady(
-                                $publication[$slug] ?? null, $readiness[$slug.'|'.$itemLocale] ?? [],
-                            ),
-                        );
-                    }
+                    [$payloads, $jobIndexes] = $this->buildDirectoryCandidates($locales, $exposureProjectionItems);
 
                     return [
                         'payloads' => $payloads,
@@ -1672,6 +1632,68 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
         }
 
         return $summary;
+    }
+
+    /** Build the same candidates as a warm, without acquiring locks or updating cache state. */
+    public function previewDirectoryReadModels(): array
+    {
+        [$payloads] = $this->buildDirectoryCandidates(['en', 'zh-CN'], null);
+
+        return $payloads;
+    }
+
+    private function buildDirectoryCandidates(array $locales, ?array $exposureProjectionItems): array
+    {
+        $sourceItems = CareerJobListItemResource::collection(
+            $this->careerJobListBundleBuilder->build(false)
+        )->resolve();
+        $payloads = [];
+        $jobIndexes = [];
+        foreach ($locales as $locale) {
+            $authorityJobIndex = $this->filterJobIndexPayloadForPublicLocale([
+                'bundle_kind' => 'career_job_index',
+                'bundle_version' => 'career.protocol.job_index.v1',
+                'items' => $sourceItems,
+            ], $locale, false);
+            $preservedExposureItems = $this->missingActiveDirectoryExposureProjectionItems(
+                is_array($authorityJobIndex['items'] ?? null) ? $authorityJobIndex['items'] : [],
+                $locale,
+            );
+            $directoryExposureItems = array_merge(
+                $preservedExposureItems,
+                $exposureProjectionItems ?? [],
+            );
+            if ($directoryExposureItems !== []) {
+                $authorityJobIndex['items'] = $this->mergeExposureDirectoryItems(
+                    is_array($authorityJobIndex['items'] ?? null) ? $authorityJobIndex['items'] : [],
+                    $directoryExposureItems,
+                    $locale,
+                );
+            }
+            $items = is_array($authorityJobIndex['items'] ?? null) ? $authorityJobIndex['items'] : [];
+            $slugs = $this->jobIndexSlugs($items);
+            // Keep complete Current reader validation once per target. Resolve
+            // publication after that work so the final decision uses fresh state.
+            $readiness = $this->jobDetailCacheReadinessBatch(array_map(
+                static fn (string $slug): array => ['slug' => $slug, 'locale' => $locale], $slugs,
+            ), false);
+            $publication = $this->publishedProjectionSnapshots($slugs, $locale);
+            $jobIndexes[$locale] = $this->filterJobIndexPayloadForPublicLocale(
+                $authorityJobIndex,
+                $locale,
+                false,
+                $publication,
+            );
+            $payloads[$locale] = $this->careerDirectoryReadModelBuilder->build(
+                $items,
+                $locale,
+                fn (string $slug, string $itemLocale): bool => $this->publicationReadinessIsReady(
+                    $publication[$slug] ?? null, $readiness[$slug.'|'.$itemLocale] ?? [],
+                ),
+            );
+        }
+
+        return [$payloads, $jobIndexes];
     }
 
     /**
@@ -2071,23 +2093,7 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
             $snapshots[$locale] = $this->directoryPointerSnapshot($locale);
         }
 
-        $attempted = [];
-        try {
-            foreach ($versions as $locale => $version) {
-                $attempted[] = $locale;
-                $this->activateStagedDirectoryReadModel(
-                    $locale,
-                    $version,
-                    $snapshots[$locale]['active']['value'],
-                );
-            }
-        } catch (\Throwable $throwable) {
-            foreach (array_reverse($attempted) as $locale) {
-                $this->restoreDirectoryPointerSnapshot($locale, $snapshots[$locale]);
-            }
-
-            throw $throwable;
-        }
+        $this->switchDirectoryVersions($versions, $snapshots);
 
         foreach ($versions as $locale => $version) {
             $this->forgetLegacyDirectoryReadModelSafely($locale);
@@ -2098,6 +2104,64 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
         }
 
         return $versions;
+    }
+
+    /**
+     * @param  array{en: string, 'zh-CN': string}  $expectedActive
+     * @param  array{en: string, 'zh-CN': string}  $previous
+     * @return array{en: string, 'zh-CN': string}
+     */
+    public function restoreDirectoryLkg(array $expectedActive, array $previous): array
+    {
+        return $this->withDirectoryRebuildLocks(['en', 'zh-CN'], function () use ($expectedActive, $previous): array {
+            $versions = [];
+            foreach (['en', 'zh-CN'] as $locale) {
+                $active = Cache::get($this->directoryActiveVersionKey($locale));
+                $lkg = Cache::get($this->directoryLkgVersionKey($locale));
+                if (! is_string($active) || $active !== $expectedActive[$locale]) {
+                    throw new \RuntimeException('Career directory active version changed for '.$locale.'.');
+                }
+                $target = $previous[$locale];
+                if (($target !== $active && $target !== $lkg) || ! $this->validDirectoryReadModel(
+                    Cache::get($this->directoryVersionPayloadKey($locale, $target)),
+                    $locale,
+                )) {
+                    throw new \RuntimeException('Career directory previous version is unavailable for '.$locale.'.');
+                }
+                $versions[$locale] = $target;
+            }
+
+            $switch = array_diff_assoc($versions, $expectedActive);
+            $snapshots = [];
+            foreach (array_keys($switch) as $locale) {
+                $snapshots[$locale] = $this->directoryPointerSnapshot($locale);
+            }
+            $this->switchDirectoryVersions($switch, $snapshots, preserveActiveAsLkg: false);
+
+            return $versions;
+        });
+    }
+
+    /** @param array<string, string> $versions */
+    private function switchDirectoryVersions(array $versions, array $snapshots, bool $preserveActiveAsLkg = true): void
+    {
+        $attempted = [];
+        try {
+            foreach ($versions as $locale => $version) {
+                $attempted[] = $locale;
+                $this->activateStagedDirectoryReadModel(
+                    $locale,
+                    $version,
+                    $preserveActiveAsLkg ? $snapshots[$locale]['active']['value'] : null,
+                );
+            }
+        } catch (\Throwable $throwable) {
+            foreach (array_reverse($attempted) as $locale) {
+                $this->restoreDirectoryPointerSnapshot($locale, $snapshots[$locale]);
+            }
+
+            throw $throwable;
+        }
     }
 
     /**

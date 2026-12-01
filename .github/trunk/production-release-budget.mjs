@@ -49,6 +49,7 @@ export function requiredSeconds(deployMinutes, operations, publicContentRows = 5
   if (!operations || typeof operations !== 'object' || Array.isArray(operations)) throw new Error('OPERATIONS_INVALID');
   const consumers = {
     reviewed_science_pages_publish: 1500,
+    career_directory_projection: 1500,
     eq_new_source_articles_publish: 2600,
     eq_existing_public_pages_publish: 6000,
     eq_new_english_articles_publish: 2600,
