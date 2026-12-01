@@ -6,22 +6,31 @@ namespace Tests\Feature\Ops;
 
 use App\Console\Commands\UpdateArticlePublicReaderMetadata as NativeUpdater;
 use App\Filament\Ops\Resources\ArticleResource\Pages\EditArticle;
+use App\Filament\Ops\Support\ArticleControlledPublicationWorkspace;
 use App\Filament\Ops\Support\ArticleHreflangWorkspace;
 use App\Filament\Ops\Support\ContentReleaseFollowUp;
 use App\Models\AdminUser;
 use App\Models\Article;
+use App\Models\ArticleCategory;
+use App\Models\ArticleEditorialPackageImport;
 use App\Models\ArticleSeoMeta;
+use App\Models\ArticleTag;
 use App\Models\ArticleTranslationRevision;
 use App\Models\AuditLog;
 use App\Models\Permission;
 use App\Models\Role;
 use App\Services\Audit\AuditLogger;
+use App\Services\Cms\ArticlePublishedProvenanceBinder;
+use App\Services\Cms\ArticlePublishService;
 use App\Services\Cms\ArticleReviewedCounterpartService;
 use App\Services\Cms\ArticleSeoService;
+use App\Services\Cms\CmsEditorialReviewAttestationService;
+use App\Support\CanonicalTranslationPayloadHash as Hash;
 use Filament\Facades\Filament;
 use Filament\PanelRegistry;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Arr;
+use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Validation\ValidationException;
 use Livewire\Livewire;
@@ -287,6 +296,192 @@ final class ArticleReviewedCounterpartTest extends TestCase
         $this->assertSame($before, $resolver->binding($en->fresh()));
         $this->assertSame($before, $resolver->binding($zh->fresh()));
         $this->assertCount(2, $resolver->resolve($en->fresh()));
+    }
+
+    public function test_imported_revision_is_replaced_with_schema_provenance_and_all_language_bindings_together(): void
+    {
+        [$en, $zh, $tw, $ancestor, $import, $working, $citations] = $this->provenancePromotionFixture();
+        $seo = app(ArticleSeoService::class);
+        $alternates = $this->alternates([$en, $zh, $tw]);
+        $this->assertEqualsCanonicalizing(['en', 'zh-CN', 'zh-TW', 'zh'], array_keys($alternates[0]));
+        $this->assertSame([], $seo->generateJsonLd($en->fresh(['publishedRevision', 'seoMeta'])));
+        $twBefore = NativeUpdater::state($tw->fresh());
+
+        $this->recordExistingUpdateImport($en, $working);
+        // Exercise the same authenticated Ops action used for the live promotion.
+        $workspace = app(ArticleControlledPublicationWorkspace::class);
+        $preflight = $workspace->prepare($en->fresh());
+        $this->assertTrue($workspace->publish($en->fresh(), array_replace($preflight, [
+            'preview_approved' => true, 'preserve_reviewed_counterpart' => true,
+        ]))['ok']);
+
+        $published = $en->fresh(['publishedRevision', 'seoMeta', 'category', 'tags']);
+        $this->assertSame($working->id, $published->published_revision_id);
+        $this->assertSame($working->content_md, $published->content_md);
+        $this->assertSame($import->content_md, $published->content_md);
+        $this->assertSame('stale', $import->fresh()->revision_status);
+        $this->assertNull($import->fresh()->authority_metadata_json);
+        $this->assertSame($alternates, $this->alternates([$en, $zh, $tw]));
+        $this->assertSame($twBefore, NativeUpdater::state($tw->fresh()));
+        $this->assertSame($ancestor->authority_metadata_json, $ancestor->fresh()->authority_metadata_json);
+        $jsonld = $seo->generateJsonLd($published);
+        $this->assertArrayHasKey('@graph', $jsonld);
+        $graph = $jsonld['@graph'];
+        $this->assertSame(['Article', 'BreadcrumbList'], array_column($graph, '@type'));
+        $this->assertSame(array_column($citations, 'label'), $graph[0]['citation']);
+        $binding = $published->publishedRevision->authority_metadata_json['published_provenance_binding_v1'];
+        $this->assertSame($working->id, $binding['revision_id']);
+        $this->assertNotSame($ancestor->authority_metadata_json['published_provenance_binding_v1']['review_attestation_id'], $binding['review_attestation_id']);
+    }
+
+    public function test_native_provenance_repair_rebinds_the_current_pair_in_its_transaction(): void
+    {
+        [$en, $zh, $tw, , $import, $working, $citations] = $this->provenancePromotionFixture();
+        // Model the intermediate historical state: revision already public and paired, provenance pending.
+        app(ArticlePublishService::class)->promoteExistingWorkingRevision($en->id, $working->id, $import->id, dispatchFollowUp: false);
+        $this->release($en->fresh(), $zh);
+        $alternates = $this->alternates([$en, $zh, $tw]);
+        $article = $en->fresh();
+        $state = NativeUpdater::state($article);
+        $audit = AuditLog::query()->where('target_id', (string) $en->id)->where('action', 'editorial_review_approved')->latest('id')->firstOrFail();
+        $package = ['schema' => 'article_public_reader_metadata.v1',
+            'identity' => $article->only(['id', 'org_id', 'slug', 'locale', 'published_revision_id', 'working_revision_id']),
+            'before_sha256' => Hash::hash($state), 'candidate' => ['schema_json' => $article->seoMeta->schema_json,
+                'article_fields' => [], 'published_provenance' => ['body_sha256' => hash('sha256', $working->content_md),
+                    'editorial_review_audit_id' => $audit->id, 'citations' => $citations, 'preview_qa_acknowledged' => true]]];
+        $file = tempnam(sys_get_temp_dir(), 'paired-provenance-');
+        try {
+            $contents = json_encode($package, JSON_THROW_ON_ERROR);
+            file_put_contents($file, $contents);
+            $hash = hash('sha256', $contents);
+            $code = Artisan::call('articles:update-public-reader-metadata', ['--file' => $file, '--sha256' => $hash,
+                '--confirm' => $hash, '--execute' => true, '--admin-user-id' => (string) auth('admin')->id()]);
+            $this->assertSame(0, $code, Artisan::output());
+        } finally {
+            unlink($file);
+        }
+
+        $this->assertSame($working->id, $en->fresh()->published_revision_id);
+        $this->assertSame($alternates, $this->alternates([$en, $zh, $tw]));
+        $this->assertSame($working->id, data_get($working->fresh()->authority_metadata_json, 'published_provenance_binding_v1.revision_id'));
+    }
+
+    #[DataProvider('provenancePromotionFailures')]
+    public function test_failed_provenance_or_rebind_preserves_the_entire_publication_state(string $failure, string $error): void
+    {
+        [$en, $zh, $tw, , $import, $working] = $this->provenancePromotionFixture($failure);
+        $members = [$en, $zh, $tw];
+        $before = array_map(fn (Article $article) => NativeUpdater::state($article->fresh()), $members);
+        $alternates = $this->alternates($members);
+        if ($failure === 'rebind') {
+            ArticleSeoMeta::saving(function (ArticleSeoMeta $meta) use ($en, $working, $zh): void {
+                if ($meta->article_id === $zh->id) {
+                    $this->assertSame($working->id, $en->fresh()->published_revision_id);
+                    $this->assertSame($working->id, data_get($working->fresh()->authority_metadata_json, 'published_provenance_binding_v1.revision_id'));
+                    $meta->robots = 'noindex,follow';
+                }
+            });
+        }
+
+        try {
+            app(ArticlePublishService::class)->promoteExistingWorkingRevision(
+                $en->id, $working->id, $import->id, dispatchFollowUp: false, preserveReviewedCounterpart: true,
+            );
+            $this->fail('The publication must fail and roll back.');
+        } catch (RuntimeException $exception) {
+            $this->assertSame($error, $exception->getMessage());
+        }
+
+        $this->assertSame($before, array_map(fn (Article $article) => NativeUpdater::state($article->fresh()), $members));
+        $this->assertSame($alternates, $this->alternates($members));
+        $this->assertSame('approved', $working->fresh()->revision_status);
+        $this->assertNull($working->fresh()->authority_metadata_json);
+    }
+
+    public static function provenancePromotionFailures(): array
+    {
+        return [
+            'attestation for another body' => ['review', 'published_provenance_exact_review_evidence_missing'],
+            'inherited quote removed' => ['citation', 'published_provenance_citation_not_in_body'],
+            'language rebind after provenance write' => ['rebind', 'reviewed_counterpart_not_current'],
+        ];
+    }
+
+    private function provenancePromotionFixture(?string $failure = null): array
+    {
+        [$en, $zh] = $this->pair();
+        $actor = auth('admin')->id();
+        config(['review_governance.mode' => 'solo_owner', 'review_governance.solo_owner_admin_user_id' => $actor]);
+        $citations = [
+            ['url' => 'https://example.org/study-z', 'label' => 'Research article', 'category' => 'academic_evidence', 'body_quote' => '[Research article](https://example.org/study-z)'],
+            ['url' => 'https://example.org/guide-a', 'label' => 'Practice guide', 'category' => 'official_guidance', 'body_quote' => '[Practice guide](https://example.org/guide-a)'],
+        ];
+        $body = "## Body\n\n".implode("\n\n", array_column($citations, 'body_quote'));
+        $cover = 'https://assets.fermatmind.com/example-cover.jpg';
+        $category = ArticleCategory::withoutGlobalScopes()->create(['org_id' => 0, 'slug' => 'big-five-fixture', 'name' => 'Big Five']);
+        $tag = ArticleTag::withoutGlobalScopes()->create(['org_id' => 0, 'slug' => 'big-five-fixture', 'name' => 'Big Five']);
+        $en->tags()->attach($tag->id, ['org_id' => 0]);
+        $en->updateQuietly(['slug' => 'big-five-reviewed-body', 'author_name' => 'FermatMind Editorial', 'content_md' => $body,
+            'cover_image_url' => $cover, 'cover_image_alt' => 'Big Five illustration', 'category_id' => $category->id]);
+        $schema = $en->seoMeta->schema_json;
+        $schema['editorial_package_v1'] += ['article_schema_enabled' => true, 'breadcrumb_schema_enabled' => true, 'faq_schema_enabled' => false];
+        $en->seoMeta->updateQuietly(['canonical_url' => '/en/articles/big-five-reviewed-body', 'og_image_url' => $cover, 'schema_json' => $schema]);
+        $ancestor = $en->publishedRevision;
+        $ancestor->updateQuietly(['content_md' => $body, 'created_by' => $actor, 'reviewed_by' => $actor, 'reviewed_at' => now()->subMinute()]);
+        $audit = $this->approveProvenanceTarget($en, $ancestor, $actor);
+        $binder = app(ArticlePublishedProvenanceBinder::class);
+        $binder->apply($binder->plan($en->fresh(), ['body_sha256' => hash('sha256', $body),
+            'editorial_review_audit_id' => $audit->id, 'citations' => $citations, 'preview_qa_acknowledged' => true], false));
+        $ancestor->refresh()->updateQuietly(['revision_status' => 'stale']);
+
+        // The CLI import preserved the language graph but carried neither an authenticated creator nor structured-data provenance.
+        $import = $this->revision($en, 2);
+        $import->updateQuietly(['content_md' => $body."\n\nNew contextual link.", 'supersedes_revision_id' => $ancestor->id]);
+        $en->updateQuietly(['content_md' => $import->content_md, 'published_revision_id' => $import->id, 'working_revision_id' => $import->id]);
+        $this->release($en->fresh(), $zh);
+        $tw = $this->traditionalEdition($zh);
+        $working = $this->revision($en->fresh(), 3);
+        $working->updateQuietly(['supersedes_revision_id' => $import->id, 'published_at' => null, 'revision_status' => 'approved',
+            'created_by' => $actor, 'reviewed_by' => $actor, 'reviewed_at' => now()->subSecond()]);
+        if ($failure === 'citation') {
+            $working->updateQuietly(['content_md' => str_replace($citations[0]['body_quote'], 'Citation removed.', $working->content_md)]);
+        }
+        $en->updateQuietly(['working_revision_id' => $working->id]);
+        $this->approveProvenanceTarget($en, $working, $actor);
+        if ($failure === 'review') {
+            $working->updateQuietly(['content_md' => $working->content_md."\n\nUnreviewed addition."]);
+        }
+
+        return [$en, $zh, $tw, $ancestor, $import, $working, $citations];
+    }
+
+    private function recordExistingUpdateImport(Article $article, ArticleTranslationRevision $revision): void
+    {
+        ArticleEditorialPackageImport::withoutGlobalScopes()->create(['org_id' => 0, 'article_id' => $article->id,
+            'slug' => $article->slug, 'locale' => $article->locale, 'title' => $article->title,
+            'content_track' => 'seo_content_package_existing_article_update', 'status' => ArticleEditorialPackageImport::STATUS_IMPORTED,
+            'intended_status' => 'working_revision_human_review', 'body_hash' => hash('sha256', trim($revision->content_md)),
+            'validation_summary_json' => ['operation' => 'update_existing_article_working_revision', 'schema_hreflang_search_hold' => true],
+            'exactness_json' => ['status' => 'passed', 'canonical_url' => 'https://fermatmind.com/en/articles/big-five-reviewed-body'], 'media_json' => ['status' => 'unchanged_hold'],
+            'graph_json' => ['status' => 'unchanged_hold'], 'answer_surface_json' => ['status' => 'visible_only'],
+        ]);
+    }
+
+    private function approveProvenanceTarget(Article $article, ArticleTranslationRevision $revision, int $actor): AuditLog
+    {
+        $attestation = app(CmsEditorialReviewAttestationService::class)->bindOrCreateApproved(null,
+            'cms_editorial_review', 'article:'.$article->id.':workflow:'.$revision->id,
+            [['surface_id' => 'article_translation_revision', 'record' => $revision]], $actor);
+
+        return AuditLog::query()->create(['org_id' => 0, 'actor_admin_id' => $actor,
+            'action' => 'editorial_review_approved', 'target_type' => 'article', 'target_id' => (string) $article->id,
+            'reason' => 'cms_editorial_review', 'meta_json' => ['locale' => $article->locale, 'review_attestation_id' => $attestation->id],
+            'result' => 'success', 'created_at' => now()]);
+    }
+
+    private function alternates(array $members): array
+    {
+        return array_map(fn (Article $article): array => app(ArticleSeoService::class)->buildSeoPayload($article->fresh())['alternates'], $members);
     }
 
     public function test_pair_preservation_flag_requires_the_authenticated_ops_release_session(): void

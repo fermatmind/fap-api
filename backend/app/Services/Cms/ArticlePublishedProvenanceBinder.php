@@ -11,6 +11,7 @@ use App\Models\AuditLog;
 use App\Models\ReviewAttestationTargetEvidence;
 use App\Support\ArticleBrandByline;
 use App\Support\CanonicalTranslationPayloadHash as Hash;
+use Illuminate\Support\Arr;
 use RuntimeException;
 
 /**
@@ -21,6 +22,81 @@ use RuntimeException;
  */
 final class ArticlePublishedProvenanceBinder
 {
+    /** Revalidate inherited citations against the published candidate and its own Ops approval. */
+    public function inheritForPromotion(Article $article, ArticleTranslationRevision $previous): void
+    {
+        if (! str_starts_with((string) $article->slug, 'big-five-')) {
+            return;
+        }
+
+        // The explicit counterpart already requires an authoritative SEO row.
+        $gates = data_get($article->seoMeta?->schema_json, 'editorial_package_v1', []);
+        $requiredTypes = [];
+        foreach (['article_schema_enabled' => 'Article', 'breadcrumb_schema_enabled' => 'BreadcrumbList'] as $gate => $type) {
+            if (($gates[$gate] ?? null) === true) {
+                $requiredTypes[] = $type;
+            }
+        }
+        if ($requiredTypes === []) {
+            return;
+        }
+
+        $revision = $article->publishedRevision;
+        $auditId = AuditLog::withoutGlobalScopes()->where('target_type', 'article')->where('target_id', (string) $article->id)
+            ->where('action', 'editorial_review_approved')->where('reason', 'cms_editorial_review')->where('result', 'success')
+            ->where('actor_admin_id', $revision->reviewed_by)->where('created_at', '>=', $revision->reviewed_at)
+            ->whereNotNull('meta_json->review_attestation_id')->latest('id')->value('id');
+        $plan = $this->plan($article, [
+            'body_sha256' => hash('sha256', (string) $revision->content_md),
+            'editorial_review_audit_id' => $auditId,
+            'citations' => $this->inheritedCitations($previous),
+            'preview_qa_acknowledged' => true, // The existing Ops promotion requires approval of the exact preview.
+        ], lock: true);
+        $this->apply($plan);
+
+        $jsonld = app(ArticleSeoService::class)->generateJsonLd($article, $plan['revision']);
+        if (array_diff($requiredTypes, array_column($jsonld['@graph'] ?? ($jsonld ? [$jsonld] : []), '@type')) !== []) {
+            throw new RuntimeException('published_provenance_schema_readback_failed');
+        }
+    }
+
+    private function inheritedCitations(ArticleTranslationRevision $revision): array
+    {
+        // An imported predecessor can lack metadata. Only follow its recorded, previously
+        // published ancestry for this article, never the newest arbitrary historical draft.
+        while (! is_array($binding = data_get($revision->authority_metadata_json, 'published_provenance_binding_v1'))) {
+            $revision = ArticleTranslationRevision::withoutGlobalScopes()->whereKey($revision->supersedes_revision_id)
+                ->where('id', '<', $revision->id)->where('article_id', $revision->article_id)
+                ->where('org_id', $revision->org_id)->where('locale', $revision->locale)
+                ->where('translation_group_id', $revision->translation_group_id)->whereNotNull('published_at')
+                ->whereIn('revision_status', [ArticleTranslationRevision::STATUS_PUBLISHED, ArticleTranslationRevision::STATUS_STALE])
+                ->lockForUpdate()->first();
+            if ($revision === null) {
+                throw new RuntimeException('published_provenance_ancestor_required');
+            }
+        }
+
+        $ledger = $binding['citations'] ?? [];
+        $order = array_column(data_get($revision->authority_metadata_json, 'visible_provenance.sources', []), 'source_id');
+        if (($binding['revision_id'] ?? null) !== $revision->id
+            || ($binding['body_sha256'] ?? null) !== hash('sha256', (string) $revision->content_md)
+            || ! is_array($ledger) || count($order) !== count($ledger) || count(array_unique($order)) !== count($order)
+            || array_diff($order, array_keys($ledger)) !== []) {
+            throw new RuntimeException('published_provenance_ancestor_drift');
+        }
+
+        return array_map(function (string $sourceId) use ($ledger, $revision): array {
+            $citation = $ledger[$sourceId];
+            if (($citation['quote_sha256'] ?? null) !== hash('sha256', (string) ($citation['body_quote'] ?? ''))
+                || ! str_contains((string) $revision->content_md, (string) ($citation['body_quote'] ?? ''))
+                || $sourceId !== hash('sha256', (string) ($citation['url'] ?? ''))) {
+                throw new RuntimeException('published_provenance_ancestor_drift');
+            }
+
+            return Arr::only($citation, ['url', 'label', 'category', 'body_quote']);
+        }, $order);
+    }
+
     public function plan(Article $article, array $input, bool $lock): array
     {
         if (array_diff(array_keys($input), ['body_sha256', 'editorial_review_audit_id', 'citations', 'preview_qa_acknowledged']) !== []

@@ -357,6 +357,9 @@ final class ArticlePublishService
             );
 
             if ($counterpartProjection !== null) {
+                $article = $article->fresh(['publishedRevision', 'seoMeta']);
+                app(ArticlePublishedProvenanceBinder::class)->inheritForPromotion($article, $previousPublishedRevision);
+                // Bind only after the last revision write. Provenance is part of the fingerprint.
                 $resolver->rebindAfterRevisionPublication($article, $counterpartProjection);
             }
 

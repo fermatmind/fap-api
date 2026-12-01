@@ -12,6 +12,7 @@ use App\Models\ScaleRegistry;
 use App\Services\Audit\AuditLogger;
 use App\Services\Cms\ArticlePublicListReadCache;
 use App\Services\Cms\ArticlePublishedProvenanceBinder;
+use App\Services\Cms\ArticleReviewedCounterpartService;
 use App\Services\Cms\ArticleSeoGateRollout;
 use App\Services\Cms\ArticleSeoService;
 use App\Services\Cms\CmsEditorialReviewAttestationService;
@@ -215,6 +216,9 @@ final class UpdateArticlePublicReaderMetadata extends Command
 
                     return $preview;
                 }
+                $counterparts = app(ArticleReviewedCounterpartService::class);
+                $pair = $provenancePlan !== null && $counterparts->binding($article) !== null
+                    ? $counterparts->lockForRevisionPublication($article) : null;
                 $seo = $article->seoMeta;
                 $seo->schema_json = $schema;
                 $seo->save();
@@ -260,6 +264,9 @@ final class UpdateArticlePublicReaderMetadata extends Command
                 unset($expected['seo']['schema_json'], $after['seo']['schema_json']);
                 if (Hash::hash($expected) !== Hash::hash($after) || Hash::hash($article->seoMeta->schema_json) !== Hash::hash($schema)) {
                     throw new RuntimeException('metadata_readback_failed');
+                }
+                if ($pair !== null) {
+                    $counterparts->rebindAfterRevisionPublication($article, $pair);
                 }
                 $logger->log(Request::create('/console/articles/update-public-reader-metadata', 'POST'),
                     'article_public_reader_metadata_updated', 'article', (string) $article->id,
