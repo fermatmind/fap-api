@@ -273,10 +273,16 @@ final class BlogV1RevisionWorkspace
                     }
                 }
                 $seo = $fresh->seoMeta->getAttributes();
-                foreach (['canonical_url', 'robots', 'is_indexable', 'schema_json'] as $field) {
+                foreach (['canonical_url', 'robots', 'is_indexable'] as $field) {
                     if ($seo[$field] !== $old['seo'][$field]) {
                         throw new RuntimeException('blog_promotion_seo_hold_drift');
                     }
+                }
+                if ($seo['schema_json'] !== $old['seo']['schema_json'] && ! Hash::sameValue(
+                    ArticleReviewedCounterpartService::withoutBinding($fresh->seoMeta->schema_json),
+                    ArticleReviewedCounterpartService::withoutBinding(json_decode($old['seo']['schema_json'] ?? 'null', true, flags: JSON_THROW_ON_ERROR)),
+                )) {
+                    throw new RuntimeException('blog_promotion_seo_hold_drift');
                 }
                 $published[(string) $article->id] = $fresh->published_revision_id;
             }

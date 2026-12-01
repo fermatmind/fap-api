@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Feature\Console;
 
+use App\Models\AdminUser;
 use App\Models\Article;
 use App\Models\ArticleCategory;
 use App\Models\ArticleEditorialPackageImport;
@@ -13,10 +14,13 @@ use App\Models\ArticleTranslationRevision;
 use App\Models\AuditLog;
 use App\Services\Cms\ArticleBodyHeadingGuard;
 use App\Services\Cms\ArticlePublishService;
+use App\Services\Cms\ArticleReviewedCounterpartService;
+use App\Services\Cms\CmsEditorialReviewAttestationService;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Cache;
 use InvalidArgumentException;
+use PHPUnit\Framework\Attributes\DataProvider;
 use RuntimeException;
 use Tests\TestCase;
 
@@ -146,6 +150,81 @@ final class Seo13ArticleAtomicPromotionCommandTest extends TestCase
         $this->assertSame(0, AuditLog::query()->withoutGlobalScopes()
             ->where('action', 'content_release_publish')
             ->count());
+    }
+
+    #[DataProvider('reviewedPairBatchCases')]
+    public function test_cli_batch_uses_default_pair_protection_for_every_target(bool $reviewed): void
+    {
+        $this->createCohort();
+        config(['app.frontend_url' => 'https://fermatmind.com']);
+        $zh = Article::withoutGlobalScopes()->with(['workingRevision', 'publishedRevision', 'seoMeta'])->findOrFail(16);
+        $working = $zh->workingRevision;
+        $fields = $working->only(['title', 'excerpt', 'seo_title', 'seo_description']);
+        $zh->publishedRevision->updateQuietly($fields);
+        $zh->updateQuietly($working->only(['title', 'excerpt']));
+        $zh->seoMeta->updateQuietly($working->only(['seo_title', 'seo_description']));
+        $en = $this->publishedPairEdition($zh, 'en');
+        $tw = $this->publishedPairEdition($zh, 'zh-TW');
+        $resolver = app(ArticleReviewedCounterpartService::class);
+        $binding = $resolver->createBinding([$zh->fresh(), $en]);
+        foreach ([$zh, $en] as $endpoint) {
+            $schema = $endpoint->seoMeta->schema_json;
+            $schema['editorial_package_v1']['hreflang_gate_v1'] = ['enabled' => true,
+                'policy' => 'reciprocal_counterparts_verified', 'counterpart_binding_v1' => $binding];
+            $endpoint->seoMeta->updateQuietly(['schema_json' => $schema]);
+        }
+        $this->assertCount(3, $resolver->resolveForSearch($zh->fresh()));
+        if ($reviewed) {
+            $actor = AdminUser::create(['name' => 'Batch Reviewer', 'email' => 'batch-reviewer@example.test', 'password' => 'fixture', 'is_active' => true]);
+            config(['review_governance.mode' => 'solo_owner', 'review_governance.solo_owner_admin_user_id' => $actor->id]);
+            $working->updateQuietly(['reviewed_by' => $actor->id]);
+            $attestation = app(CmsEditorialReviewAttestationService::class)->bindOrCreateApproved(null,
+                'cms_editorial_review', 'article:'.$zh->id.':workflow:batch',
+                [['surface_id' => 'article_translation_revision', 'record' => $working]], $actor->id);
+            AuditLog::query()->create(['org_id' => 0, 'actor_admin_id' => $actor->id, 'action' => 'editorial_review_approved',
+                'target_type' => 'article', 'target_id' => (string) $zh->id, 'reason' => 'cms_editorial_review',
+                'meta_json' => ['locale' => 'zh-CN', 'review_attestation_id' => $attestation->id], 'result' => 'success', 'created_at' => now()]);
+        }
+
+        $before = $this->revisionState();
+        $dryRun = Artisan::call('articles:promote-existing-working-revision', $this->dryRunOptions());
+        $preflight = $this->jsonOutput();
+        $this->assertSame(0, $dryRun, json_encode($preflight, JSON_THROW_ON_ERROR));
+        $result = Artisan::call('articles:promote-existing-working-revision', $this->executeOptions($preflight));
+        $output = Artisan::output();
+        $this->assertSame($reviewed ? 0 : 1, $result, $output);
+        if (! $reviewed) {
+            $this->assertStringContainsString('published_provenance_review_record_missing', $output);
+            $this->assertSame($before, $this->revisionState());
+            $this->assertSame($binding, $resolver->binding($en->fresh()));
+        } else {
+            $this->assertSame($working->id, $zh->fresh()->published_revision_id);
+            $this->assertNotSame($binding, $resolver->binding($en->fresh()));
+        }
+        $this->assertSame([$zh->id, $en->id, $tw->id], array_column($resolver->resolveForSearch($zh->fresh()), 'id'));
+    }
+
+    public static function reviewedPairBatchCases(): array
+    {
+        return ['exact review' => [true], 'missing review rolls back earlier targets' => [false]];
+    }
+
+    private function publishedPairEdition(Article $zh, string $locale): Article
+    {
+        $article = $zh->replicate();
+        $article->forceFill(['slug' => 'seo13-pair-'.strtolower($locale), 'locale' => $locale,
+            'translation_group_id' => $locale === 'en' ? 'seo13-independent-en' : $zh->translation_group_id,
+            'source_article_id' => $locale === 'en' ? null : $zh->id, 'source_locale' => $locale === 'en' ? 'en' : 'zh-CN',
+            'translation_status' => $locale === 'en' ? 'source' : 'published', 'published_revision_id' => null, 'working_revision_id' => null])->save();
+        $revision = $zh->publishedRevision->replicate();
+        $revision->forceFill(['article_id' => $article->id, 'locale' => $locale, 'source_locale' => $article->source_locale,
+            'source_article_id' => $article->source_article_id ?? $article->id, 'translation_group_id' => $article->translation_group_id])->save();
+        $article->updateQuietly(['published_revision_id' => $revision->id, 'working_revision_id' => $revision->id]);
+        $seo = $zh->seoMeta->replicate();
+        $seo->forceFill(['article_id' => $article->id, 'locale' => $locale, 'canonical_url' => 'https://fermatmind.com/'.$locale.'/articles/'.$article->slug,
+            'schema_json' => ['editorial_package_v1' => ['hreflang_gate_v1' => ['enabled' => true, 'policy' => 'reciprocal_counterparts_verified']]]])->save();
+
+        return $article->fresh(['publishedRevision', 'seoMeta']);
     }
 
     public function test_batch_execute_replaces_legacy_published_body_h1_with_clean_working_revision(): void

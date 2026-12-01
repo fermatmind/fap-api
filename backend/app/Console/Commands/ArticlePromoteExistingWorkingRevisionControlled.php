@@ -13,6 +13,7 @@ use App\Models\ArticleTranslationRevision;
 use App\Services\Audit\AuditLogger;
 use App\Services\Cms\ArticleEditorialCompletenessGate;
 use App\Services\Cms\ArticlePublishService;
+use App\Services\Cms\ArticleReviewedCounterpartService;
 use App\Services\Cms\ArticleSeoService;
 use App\Services\Cms\ContentReleasePathPlanner;
 use App\Support\ArticleSourceTargetSnapshot;
@@ -62,7 +63,7 @@ final class ArticlePromoteExistingWorkingRevisionControlled extends Command
         {--article-id= : Exact already-published article id}
         {--expected-article-state-sha256= : Optional single-article editor snapshot, rechecked under the native transaction lock}
         {--working-revision-id= : Exact approved working revision id to promote}
-        {--preserve-reviewed-counterpart : Atomically retain the existing reviewed language pair for a body-only CMS update}
+        {--preserve-reviewed-counterpart : Legacy compatibility flag; existing reviewed language bindings are always protected}
         {--preserve-og-title : Keep the existing Open Graph title when promoting a new SEO title}
         {--remove-related-test-cta= : Remove the exact legacy test slug and its matching editorial CTA}
         {--current-published-revision-id= : Exact currently-published revision id lock}
@@ -276,7 +277,6 @@ final class ArticlePromoteExistingWorkingRevisionControlled extends Command
                         $summary['promoted_article_id'] = (int) $committed->id;
                     },
                     preserveOgTitle: $preserveOgTitle,
-                    preserveReviewedCounterpart: $preserveReviewedCounterpart,
                 );
 
                 $this->logPromotion($auditLogger, $article, $plan, $confirmation);
@@ -771,7 +771,7 @@ final class ArticlePromoteExistingWorkingRevisionControlled extends Command
                 'is_indexable',
                 'sitemap_eligible',
                 'llms_eligible',
-                'seo_schema_hash',
+                'seo_schema_hold_hash',
                 'seo_robots',
             ] as $heldField) {
                 if (($row[$heldField] ?? null) !== ($previous[$heldField] ?? null)) {
@@ -1234,7 +1234,11 @@ final class ArticlePromoteExistingWorkingRevisionControlled extends Command
             'post_promotion_revision_readback_failed',
             'post_promotion_hold_drift',
             'post_promotion_seo_readback_failed',
-            'previous_revision_not_stale' => $exception->getMessage(),
+            'previous_revision_not_stale',
+            'published_provenance_review_record_missing',
+            'published_provenance_exact_review_evidence_missing',
+            'reviewed_counterpart_not_current',
+            'reviewed_counterpart_requires_body_only' => $exception->getMessage(),
             default => null,
         };
 
@@ -1633,6 +1637,7 @@ final class ArticlePromoteExistingWorkingRevisionControlled extends Command
             'seo_title_hash' => $this->textHash((string) ($seoMeta?->seo_title ?? '')),
             'seo_description_hash' => $this->textHash((string) ($seoMeta?->seo_description ?? '')),
             'seo_schema_hash' => $this->jsonHash($seoMeta?->schema_json),
+            'seo_schema_hold_hash' => $this->jsonHash(ArticleReviewedCounterpartService::withoutBinding($seoMeta?->schema_json)),
             'seo_robots' => (string) ($seoMeta?->robots ?? ''),
             'import_id' => $import?->id,
             'import_status' => $import?->status,

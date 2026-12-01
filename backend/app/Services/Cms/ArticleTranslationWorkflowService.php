@@ -490,6 +490,13 @@ final class ArticleTranslationWorkflowService
                 ]);
             }
 
+            if ($locked->published_revision_id !== null
+                && app(ArticleReviewedCounterpartService::class)->publicationAnchor($locked) !== null) {
+                throw new ArticleTranslationWorkflowException('Translation publish preflight failed.', [
+                    'reviewed_counterpart_requires_controlled_promotion',
+                ]);
+            }
+
             $this->markEditorialApproved($locked);
 
             $revision->forceFill([

@@ -25,27 +25,30 @@ final class ArticlePublishedProvenanceBinder
     /** Revalidate inherited citations against the published candidate and its own Ops approval. */
     public function inheritForPromotion(Article $article, ArticleTranslationRevision $previous): void
     {
-        if (! str_starts_with((string) $article->slug, 'big-five-')) {
-            return;
-        }
-
-        // The explicit counterpart already requires an authoritative SEO row.
-        $gates = data_get($article->seoMeta?->schema_json, 'editorial_package_v1', []);
-        $requiredTypes = [];
-        foreach (['article_schema_enabled' => 'Article', 'breadcrumb_schema_enabled' => 'BreadcrumbList'] as $gate => $type) {
-            if (($gates[$gate] ?? null) === true) {
-                $requiredTypes[] = $type;
-            }
-        }
-        if ($requiredTypes === []) {
-            return;
-        }
-
         $revision = $article->publishedRevision;
+        if (! $revision->reviewed_by || ! $revision->reviewed_at || ! $revision->approved_at
+            || $revision->reviewed_at->gt($revision->published_at) || $revision->approved_at->gt($revision->published_at)) {
+            throw new RuntimeException('published_provenance_review_record_missing');
+        }
         $auditId = AuditLog::withoutGlobalScopes()->where('target_type', 'article')->where('target_id', (string) $article->id)
             ->where('action', 'editorial_review_approved')->where('reason', 'cms_editorial_review')->where('result', 'success')
             ->where('actor_admin_id', $revision->reviewed_by)->where('created_at', '>=', $revision->reviewed_at)
             ->whereNotNull('meta_json->review_attestation_id')->latest('id')->value('id');
+        $gates = data_get($article->seoMeta?->schema_json, 'editorial_package_v1', []);
+        $requiredTypes = [];
+        if (str_starts_with((string) $article->slug, 'big-five-')) {
+            foreach (['article_schema_enabled' => 'Article', 'breadcrumb_schema_enabled' => 'BreadcrumbList'] as $gate => $type) {
+                if (($gates[$gate] ?? null) === true) {
+                    $requiredTypes[] = $type;
+                }
+            }
+        }
+        if ($requiredTypes === []) {
+            $this->reviewEvidence($article, $revision, $auditId, true);
+
+            return;
+        }
+
         $plan = $this->plan($article, [
             'body_sha256' => hash('sha256', (string) $revision->content_md),
             'editorial_review_audit_id' => $auditId,
@@ -124,68 +127,7 @@ final class ArticlePublishedProvenanceBinder
                 throw new RuntimeException('published_provenance_actor_missing');
             }
         }
-        $audit = AuditLog::withoutGlobalScopes()->whereKey($input['editorial_review_audit_id'] ?? 0)
-            ->when($lock, fn ($q) => $q->lockForUpdate())->first();
-        if (! $audit instanceof AuditLog || $audit->target_type !== 'article'
-            || (string) $audit->target_id !== (string) $article->id || $audit->action !== 'editorial_review_approved'
-            || $audit->reason !== 'cms_editorial_review' || data_get($audit->meta_json, 'locale') !== $article->locale
-            || $audit->result !== 'success' || (int) $audit->actor_admin_id !== $revision->reviewed_by
-            || ! $audit->created_at || $audit->created_at->lt($revision->reviewed_at)) {
-            throw new RuntimeException('published_provenance_review_record_missing');
-        }
-        // Audit org_id is the Ops session context, not the global Article tenant.
-        // Resource org/locale/body are bound by the original exact content target below.
-        // Preserve the original exact content approval. This is a derived metadata binding,
-        // not a claim that its new metadata was present in that historical approval.
-        $reviewRevision = clone $revision;
-        $reviewMetadata = $revision->authority_metadata_json;
-        if (is_array($reviewMetadata)) {
-            unset($reviewMetadata['visible_provenance'], $reviewMetadata['published_provenance_binding_v1']);
-        }
-        $reviewRevision->authority_metadata_json = $reviewMetadata;
-        $target = app(CmsEditorialReviewAttestationService::class)->targets([
-            ['surface_id' => 'article_translation_revision', 'record' => $reviewRevision],
-        ])[0];
-        // Derived keys turn an originally null metadata value into an array. Only
-        // the existing binding's exact approved target can justify restoring null.
-        $originalTarget = data_get($revision->authority_metadata_json, 'published_provenance_binding_v1.original_approved_target');
-        if ($reviewMetadata === [] && is_array($originalTarget) && ! Hash::sameValue($target, $originalTarget)) {
-            $reviewRevision->authority_metadata_json = null;
-            $nullTarget = app(CmsEditorialReviewAttestationService::class)->targets([
-                ['surface_id' => 'article_translation_revision', 'record' => $reviewRevision],
-            ])[0];
-            if (Hash::sameValue($nullTarget, $originalTarget)) {
-                $target = $nullTarget;
-            }
-        }
-        $attestationId = data_get($audit->meta_json, 'review_attestation_id');
-        $auditSecond = $audit->created_at->utc();
-        $reviewSecond = $revision->reviewed_at->utc();
-        $legacySeconds = [$auditSecond->format('Y-m-d H:i:s')];
-        // Older Ops approvals saved the attestation and its audit in one transaction,
-        // but each write obtained its own timestamp. Require the exact reviewed
-        // second when accepting an audit that crossed the next second.
-        if ($reviewSecond->copy()->addSecond()->equalTo($auditSecond)) {
-            $legacySeconds[] = $reviewSecond->format('Y-m-d H:i:s');
-        }
-        $evidence = ReviewAttestationTargetEvidence::query()->with('attestation')
-            ->where('target_identity', $target['target_identity'])->where('target_sha256', $target['target_sha256'])
-            ->where('target_decision', 'approved')
-            ->whereHas('attestation', function ($q) use ($article, $revision, $attestationId, $legacySeconds): void {
-                $q->where('scope_type', 'cms_editorial_review')->where('scope_identity', 'like', 'article:'.$article->id.':workflow:%')
-                    ->where('review_mode', 'solo_owner')->where('decision', 'approved_all')
-                    ->where('review_source', (string) config('review_governance.attestation.review_source'))
-                    ->where('attested_by_admin_user_id', $revision->reviewed_by);
-                if ($attestationId !== null) {
-                    $q->whereKey($attestationId);
-                } else {
-                    $q->whereIn('attested_at', $legacySeconds);
-                }
-            })->when($lock, fn ($q) => $q->lockForUpdate())->limit(2)->get();
-        if ($evidence->count() !== 1) {
-            throw new RuntimeException('published_provenance_exact_review_evidence_missing');
-        }
-        $evidence = $evidence->first();
+        [$audit, $target, $evidence] = $this->reviewEvidence($article, $revision, $input['editorial_review_audit_id'] ?? null, $lock);
         $citations = $input['citations'] ?? null;
         if (! is_array($citations) || ! array_is_list($citations) || count($citations) < 1 || count($citations) > 20) {
             throw new RuntimeException('published_provenance_citations_invalid');
@@ -275,6 +217,74 @@ final class ArticlePublishedProvenanceBinder
         if (! Hash::sameValue($before, $after) || ! Hash::sameValue($plan['metadata'], $revision->authority_metadata_json)) {
             throw new RuntimeException('published_provenance_readback_failed');
         }
+    }
+
+    private function reviewEvidence(Article $article, ArticleTranslationRevision $revision, mixed $auditId, bool $lock): array
+    {
+        $audit = AuditLog::withoutGlobalScopes()->whereKey($auditId ?? 0)
+            ->when($lock, fn ($q) => $q->lockForUpdate())->first();
+        if (! $audit instanceof AuditLog || $audit->target_type !== 'article'
+            || (string) $audit->target_id !== (string) $article->id || $audit->action !== 'editorial_review_approved'
+            || $audit->reason !== 'cms_editorial_review' || data_get($audit->meta_json, 'locale') !== $article->locale
+            || $audit->result !== 'success' || (int) $audit->actor_admin_id !== $revision->reviewed_by
+            || ! $audit->created_at || $audit->created_at->lt($revision->reviewed_at)) {
+            throw new RuntimeException('published_provenance_review_record_missing');
+        }
+        // Audit org_id is the Ops session context, not the global Article tenant.
+        // Resource org/locale/body are bound by the original exact content target below.
+        // Preserve the original exact content approval. This is a derived metadata binding,
+        // not a claim that its new metadata was present in that historical approval.
+        $reviewRevision = clone $revision;
+        $reviewMetadata = $revision->authority_metadata_json;
+        if (is_array($reviewMetadata)) {
+            unset($reviewMetadata['visible_provenance'], $reviewMetadata['published_provenance_binding_v1']);
+        }
+        $reviewRevision->authority_metadata_json = $reviewMetadata;
+        $target = app(CmsEditorialReviewAttestationService::class)->targets([
+            ['surface_id' => 'article_translation_revision', 'record' => $reviewRevision],
+        ])[0];
+        // Derived keys turn an originally null metadata value into an array. Only
+        // the existing binding's exact approved target can justify restoring null.
+        $originalTarget = data_get($revision->authority_metadata_json, 'published_provenance_binding_v1.original_approved_target');
+        if ($reviewMetadata === [] && is_array($originalTarget) && ! Hash::sameValue($target, $originalTarget)) {
+            $reviewRevision->authority_metadata_json = null;
+            $nullTarget = app(CmsEditorialReviewAttestationService::class)->targets([
+                ['surface_id' => 'article_translation_revision', 'record' => $reviewRevision],
+            ])[0];
+            if (Hash::sameValue($nullTarget, $originalTarget)) {
+                $target = $nullTarget;
+            }
+        }
+        $attestationId = data_get($audit->meta_json, 'review_attestation_id');
+        $auditSecond = $audit->created_at->utc();
+        $reviewSecond = $revision->reviewed_at->utc();
+        $legacySeconds = [$auditSecond->format('Y-m-d H:i:s')];
+        // Older Ops approvals saved the attestation and its audit in one transaction,
+        // but each write obtained its own timestamp. Require the exact reviewed
+        // second when accepting an audit that crossed the next second.
+        if ($reviewSecond->copy()->addSecond()->equalTo($auditSecond)) {
+            $legacySeconds[] = $reviewSecond->format('Y-m-d H:i:s');
+        }
+        $evidence = ReviewAttestationTargetEvidence::query()->with('attestation')
+            ->where('target_identity', $target['target_identity'])->where('target_sha256', $target['target_sha256'])
+            ->where('target_decision', 'approved')
+            ->whereHas('attestation', function ($q) use ($article, $revision, $attestationId, $legacySeconds): void {
+                $q->where('scope_type', 'cms_editorial_review')->where('scope_identity', 'like', 'article:'.$article->id.':workflow:%')
+                    ->where('review_mode', 'solo_owner')->where('decision', 'approved_all')
+                    ->where('review_source', (string) config('review_governance.attestation.review_source'))
+                    ->where('attested_by_admin_user_id', $revision->reviewed_by);
+                if ($attestationId !== null) {
+                    $q->whereKey($attestationId);
+                } else {
+                    $q->whereIn('attested_at', $legacySeconds);
+                }
+            })->when($lock, fn ($q) => $q->lockForUpdate())->limit(2)->get();
+        if ($evidence->count() !== 1) {
+            throw new RuntimeException('published_provenance_exact_review_evidence_missing');
+        }
+        $evidence = $evidence->first();
+
+        return [$audit, $target, $evidence];
     }
 
     private function publicCitationUrl(string $url): bool

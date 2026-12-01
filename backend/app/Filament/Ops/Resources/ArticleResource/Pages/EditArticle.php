@@ -316,9 +316,6 @@ class EditArticle extends EditRecord
                     Textarea::make('preflight')->label(__('ops.resources.articles.controlled_publish.preflight'))->readOnly()->dehydrated(false)->rows(12),
                     Checkbox::make('preview_approved')->label(__('ops.resources.articles.controlled_publish.preview'))->accepted(),
                     Checkbox::make('acknowledge_claims')->label(__('ops.resources.articles.controlled_publish.claims')),
-                    Checkbox::make('preserve_reviewed_counterpart')
-                        ->label(__('ops.resources.articles.controlled_publish.preserve_reviewed_counterpart'))
-                        ->visible(fn (): bool => app(\App\Services\Cms\ArticleReviewedCounterpartService::class)->binding($this->getRecord()) !== null),
                     Checkbox::make('make_indexable')->label(__('ops.resources.articles.controlled_publish.indexable'))
                         ->visible(fn (): bool => $this->getRecord()->published_revision_id === null),
                 ])

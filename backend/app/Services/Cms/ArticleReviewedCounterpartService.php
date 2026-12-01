@@ -26,6 +26,32 @@ final class ArticleReviewedCounterpartService
             : null;
     }
 
+    /** Public SEO holds exclude the revision fingerprint refreshed by the publication transaction. */
+    public static function withoutBinding(?array $schema): ?array
+    {
+        unset($schema['editorial_package_v1']['hreflang_gate_v1']['counterpart_binding_v1']);
+
+        return $schema;
+    }
+
+    /** Locate the explicit binding even when its current proof has gone stale. */
+    public function publicationAnchor(Article $article): ?Article
+    {
+        if ($this->binding($article) !== null) {
+            return $article;
+        }
+        if ((int) $article->org_id !== 0 || $article->locale !== 'zh-TW' || $article->source_locale !== 'zh-CN'
+            || ! $article->source_article_id || ! $article->translation_group_id
+            || data_get($article->seoMeta?->schema_json, 'editorial_package_v1.hreflang_gate_v1.enabled') !== true
+            || data_get($article->seoMeta?->schema_json, 'editorial_package_v1.hreflang_hold')) {
+            return null;
+        }
+        $source = Article::withoutGlobalScopes()->whereKey($article->source_article_id)->where('org_id', 0)
+            ->where('locale', 'zh-CN')->where('translation_group_id', $article->translation_group_id)->with('seoMeta')->first();
+
+        return $source !== null && $this->binding($source) !== null ? $source : null;
+    }
+
     /** null means the legacy group reader applies; [] means a stale or invalid explicit pair. */
     public function resolve(Article $article): ?array
     {

@@ -241,7 +241,7 @@ final class ArticleReviewedCounterpartTest extends TestCase
         return array_map(fn ($case): array => [$case], ['stale', 'draft', 'noindex', 'mfa', 'permission', 'review', 'third']);
     }
 
-    public function test_opted_in_promotion_keeps_the_reviewed_counterpart_and_canonical_urls(): void
+    public function test_default_promotion_keeps_the_reviewed_counterpart_and_canonical_urls(): void
     {
         [$en, $zh] = $this->pair();
         $this->release($en, $zh);
@@ -253,9 +253,12 @@ final class ArticleReviewedCounterpartTest extends TestCase
         $draft = $this->revision($en, 2);
         $draft->updateQuietly(['revision_status' => 'approved', 'published_at' => null, 'content_md' => "## Body\n\nReviewed public content with an extra sentence."]);
         $en->updateQuietly(['working_revision_id' => $draft->id]);
+        $actor = auth('admin')->id();
+        $draft->updateQuietly(['reviewed_by' => $actor, 'reviewed_at' => now()->subSecond()]);
+        $this->approveProvenanceTarget($en, $draft, $actor);
 
         app(\App\Services\Cms\ArticlePublishService::class)->promoteExistingWorkingRevision(
-            $en->id, $draft->id, $old, dispatchFollowUp: false, preserveReviewedCounterpart: true,
+            $en->id, $draft->id, $old, dispatchFollowUp: false,
         );
 
         $this->assertSame($draft->id, $en->fresh()->published_revision_id);
@@ -266,7 +269,7 @@ final class ArticleReviewedCounterpartTest extends TestCase
         $this->assertSame($oldTw, NativeUpdater::state($tw->fresh()));
     }
 
-    public function test_opted_in_promotion_rolls_back_when_the_pair_cannot_be_read_after_rebinding(): void
+    public function test_default_promotion_rolls_back_when_the_pair_cannot_be_read_after_rebinding(): void
     {
         [$en, $zh] = $this->pair();
         $this->release($en, $zh);
@@ -276,6 +279,9 @@ final class ArticleReviewedCounterpartTest extends TestCase
         $draft = $this->revision($en, 2);
         $draft->updateQuietly(['revision_status' => 'approved', 'published_at' => null, 'content_md' => "## Body\n\nReviewed revision."]);
         $en->updateQuietly(['working_revision_id' => $draft->id]);
+        $actor = auth('admin')->id();
+        $draft->updateQuietly(['reviewed_by' => $actor, 'reviewed_at' => now()->subSecond()]);
+        $this->approveProvenanceTarget($en, $draft, $actor);
         ArticleSeoMeta::saving(static function (ArticleSeoMeta $meta) use ($zh): void {
             if ($meta->article_id === $zh->id) {
                 $meta->robots = 'noindex,follow';
@@ -284,7 +290,7 @@ final class ArticleReviewedCounterpartTest extends TestCase
 
         try {
             app(\App\Services\Cms\ArticlePublishService::class)->promoteExistingWorkingRevision(
-                $en->id, $draft->id, $old, dispatchFollowUp: false, preserveReviewedCounterpart: true,
+                $en->id, $draft->id, $old, dispatchFollowUp: false,
             );
             $this->fail('An incomplete post-publication pair must reject the entire promotion.');
         } catch (RuntimeException $error) {
@@ -312,7 +318,7 @@ final class ArticleReviewedCounterpartTest extends TestCase
         $workspace = app(ArticleControlledPublicationWorkspace::class);
         $preflight = $workspace->prepare($en->fresh());
         $this->assertTrue($workspace->publish($en->fresh(), array_replace($preflight, [
-            'preview_approved' => true, 'preserve_reviewed_counterpart' => true,
+            'preview_approved' => true, 'preserve_reviewed_counterpart' => false,
         ]))['ok']);
 
         $published = $en->fresh(['publishedRevision', 'seoMeta', 'category', 'tags']);
@@ -338,7 +344,9 @@ final class ArticleReviewedCounterpartTest extends TestCase
     {
         [$en, $zh, $tw, , $import, $working, $citations] = $this->provenancePromotionFixture();
         // Model the intermediate historical state: revision already public and paired, provenance pending.
-        app(ArticlePublishService::class)->promoteExistingWorkingRevision($en->id, $working->id, $import->id, dispatchFollowUp: false);
+        $import->updateQuietly(['revision_status' => 'stale']);
+        $working->updateQuietly(['revision_status' => 'published', 'published_at' => now()]);
+        $en->updateQuietly(['published_revision_id' => $working->id, 'content_md' => $working->content_md]);
         $this->release($en->fresh(), $zh);
         $alternates = $this->alternates([$en, $zh, $tw]);
         $article = $en->fresh();
@@ -385,7 +393,7 @@ final class ArticleReviewedCounterpartTest extends TestCase
 
         try {
             app(ArticlePublishService::class)->promoteExistingWorkingRevision(
-                $en->id, $working->id, $import->id, dispatchFollowUp: false, preserveReviewedCounterpart: true,
+                $en->id, $working->id, $import->id, dispatchFollowUp: false,
             );
             $this->fail('The publication must fail and roll back.');
         } catch (RuntimeException $exception) {
@@ -469,6 +477,7 @@ final class ArticleReviewedCounterpartTest extends TestCase
 
     private function approveProvenanceTarget(Article $article, ArticleTranslationRevision $revision, int $actor): AuditLog
     {
+        config(['review_governance.mode' => 'solo_owner', 'review_governance.solo_owner_admin_user_id' => $actor]);
         $attestation = app(CmsEditorialReviewAttestationService::class)->bindOrCreateApproved(null,
             'cms_editorial_review', 'article:'.$article->id.':workflow:'.$revision->id,
             [['surface_id' => 'article_translation_revision', 'record' => $revision]], $actor);
@@ -482,6 +491,33 @@ final class ArticleReviewedCounterpartTest extends TestCase
     private function alternates(array $members): array
     {
         return array_map(fn (Article $article): array => app(ArticleSeoService::class)->buildSeoPayload($article->fresh())['alternates'], $members);
+    }
+
+    public function test_traditional_edition_uses_its_source_binding_and_rejects_missing_review(): void
+    {
+        [$en, $zh] = $this->pair();
+        $this->release($en, $zh);
+        $tw = $this->traditionalEdition($zh);
+        $old = $tw->publishedRevision;
+        $draft = $old->replicate();
+        $actor = auth('admin')->id();
+        $draft->forceFill(['revision_number' => 2, 'revision_status' => 'approved', 'published_at' => null,
+            'reviewed_by' => $actor, 'reviewed_at' => now()->subSecond(), 'content_md' => 'Reviewed Traditional body.'])->save();
+        $tw->updateQuietly(['working_revision_id' => $draft->id]);
+        $alternates = $this->alternates([$en, $zh, $tw]);
+        $before = NativeUpdater::state($tw->fresh());
+        $publisher = app(ArticlePublishService::class);
+        try {
+            $publisher->promoteExistingWorkingRevision($tw->id, $draft->id, $old->id, dispatchFollowUp: false);
+            $this->fail('The Traditional edition cannot publish without exact review evidence.');
+        } catch (RuntimeException $exception) {
+            $this->assertSame('published_provenance_review_record_missing', $exception->getMessage());
+        }
+        $this->assertSame($before, NativeUpdater::state($tw->fresh()));
+        $this->approveProvenanceTarget($tw, $draft, $actor);
+        $publisher->promoteExistingWorkingRevision($tw->id, $draft->id, $old->id, dispatchFollowUp: false);
+        $this->assertSame($draft->id, $tw->fresh()->published_revision_id);
+        $this->assertSame($alternates, $this->alternates([$en, $zh, $tw]));
     }
 
     public function test_pair_preservation_flag_requires_the_authenticated_ops_release_session(): void
