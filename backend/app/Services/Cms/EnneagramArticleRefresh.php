@@ -29,6 +29,10 @@ final class EnneagramArticleRefresh
 
     public const PACKAGE_SHA256 = '5fe459bc8907968d7b52268671251da3f4d272f7d841603b6e8cb187cfc352f6';
 
+    public const RESULTS_PACKAGE = 'content_assets/enneagram_public/articles/20261201-explained-v2/package.json';
+
+    public const RESULTS_PACKAGE_SHA256 = 'afeaecb3c1e78f33262888cc34328e850fc0250550211bfe2bc003de20069875';
+
     private const SLUG = 'enneagram-personality-test-explained';
 
     private const GROUP = 'tg_article_enneagram_personality_test_explained_2026v1';
@@ -44,8 +48,18 @@ final class EnneagramArticleRefresh
 
     public function publish(bool $dryRun = false): array
     {
-        $package = $this->package();
-        $result = DB::transaction(function () use ($package, $dryRun): array {
+        return $this->publishPackage(self::PACKAGE, self::PACKAGE_SHA256, false, $dryRun);
+    }
+
+    public function publishPostTestResults(bool $dryRun = false): array
+    {
+        return $this->publishPackage(self::RESULTS_PACKAGE, self::RESULTS_PACKAGE_SHA256, true, $dryRun);
+    }
+
+    private function publishPackage(string $path, string $digest, bool $postTest, bool $dryRun): array
+    {
+        $package = $this->package($path, $digest, $postTest);
+        $result = DB::transaction(function () use ($package, $path, $digest, $postTest, $dryRun): array {
             $articles = Article::withoutGlobalScopes()->withTrashed()->where('org_id', 0)
                 ->where('slug', self::SLUG)->whereIn('locale', ['zh-CN', 'en'])
                 ->orderBy('id')->lockForUpdate()->get()->keyBy('locale');
@@ -79,14 +93,14 @@ final class EnneagramArticleRefresh
                     || $article->content_md !== $revision->content_md) {
                     throw new RuntimeException('Enneagram Article identity, hold, revision or draft drift: '.$locale);
                 }
-                $replay += $revision->authority_package_sha256 === self::PACKAGE_SHA256 ? 1 : 0;
+                $replay += $revision->authority_package_sha256 === $digest ? 1 : 0;
             }
             if ($replay === 2) {
-                $this->assertPublished($articles, $package);
+                $this->assertPublished($articles, $package, $digest, $postTest);
 
                 return ['status' => 'unchanged', 'changed' => 0];
             }
-            if ($replay !== 0 || ! $this->matchesBaseline($articles, $package['baselines'])) {
+            if ($replay !== 0 || ! $this->matchesBaseline($articles, $package['baselines'], $postTest)) {
                 throw new RuntimeException('Enneagram Article exact baseline drift.');
             }
             $owner = (int) config('review_governance.solo_owner_admin_user_id');
@@ -116,12 +130,13 @@ final class EnneagramArticleRefresh
             // Native workspace forks the public revision; no operator draft is overwritten.
             foreach (['zh-CN', 'en'] as $locale) {
                 $article = $articles[$locale];
+                $candidate = $package['candidates'][$locale];
                 $previous = (int) $article->published_revision_id;
                 $revision = $this->workspace->saveWorkingRevision($article, [
-                    'title' => $article->title, 'excerpt' => $article->excerpt,
-                    'content_md' => $package['candidates'][$locale]['content_md'],
-                    'seo_title' => $article->seoMeta->seo_title,
-                    'seo_description' => $article->seoMeta->seo_description,
+                    'title' => $candidate['title'] ?? $article->title, 'excerpt' => $article->excerpt,
+                    'content_md' => $candidate['content_md'],
+                    'seo_title' => $candidate['seo_title'] ?? $article->seoMeta->seo_title,
+                    'seo_description' => $candidate['seo_description'] ?? $article->seoMeta->seo_description,
                     'working_revision_status' => ArticleTranslationRevision::STATUS_HUMAN_REVIEW,
                 ], $owner);
                 $sourceHash = (string) $articles['zh-CN']->fresh()->source_version_hash;
@@ -129,12 +144,12 @@ final class EnneagramArticleRefresh
                     // Native promotion clears legacy HTML, including an empty string.
                     // Bind the revision to that final projection, not the old HTML value.
                     $projection = clone $article;
-                    $projection->forceFill(['content_md' => $revision->content_md, 'content_html' => null]);
+                    $projection->forceFill(['title' => $revision->title, 'content_md' => $revision->content_md, 'content_html' => null]);
                     $sourceHash = $projection->computeSourceVersionHash();
                 }
                 $revision->forceFill([
                     'source_version_hash' => $sourceHash, 'translated_from_version_hash' => $sourceHash,
-                    'authority_source_package' => self::PACKAGE, 'authority_package_sha256' => self::PACKAGE_SHA256,
+                    'authority_source_package' => $path, 'authority_package_sha256' => $digest,
                     'authority_source_hash' => $package['candidates'][$locale]['content_sha256'],
                     'authority_metadata_json' => ['review' => $package['review'], 'delivery' => 'automatic_trunk_migration'],
                 ])->saveQuietly();
@@ -159,13 +174,13 @@ final class EnneagramArticleRefresh
                     ?? new EditorialReview(['org_id' => 0, 'content_type' => 'article', 'content_id' => $article->id]);
                 $editorial->forceFill(['workflow_state' => 'approved', 'reviewed_by_admin_user_id' => null,
                     'reviewed_at' => now(), 'last_transition_at' => now(),
-                    'note' => 'Automatic exact-package review: '.self::PACKAGE_SHA256])->save();
+                    'note' => 'Automatic exact-package review: '.$digest])->save();
                 $this->reviews->bindOrCreateApproved(null, 'cms_article_review',
                     'enneagram-bilingual:'.$article->id.':revision:'.$article->published_revision_id,
                     [['surface_id' => 'article', 'record' => $article],
                         ['surface_id' => 'article_translation_revision', 'record' => $article->publishedRevision],
                         ['surface_id' => 'editorial_review', 'record' => $editorial]],
-                    $owner, self::PACKAGE_SHA256);
+                    $owner, $digest);
                 $this->reviews->assertApprovedEvidence([
                     ['surface_id' => 'article', 'record' => $article],
                     ['surface_id' => 'article_translation_revision', 'record' => $article->publishedRevision],
@@ -183,22 +198,25 @@ final class EnneagramArticleRefresh
                     $article->seoMeta->forceFill(['schema_json' => $schema])->saveQuietly();
                 }
             }
-            // Content and discoverability remain separate transitions in the same bounded lane.
-            $english = $articles['en'];
-            $english->forceFill(['is_indexable' => true, 'sitemap_eligible' => true, 'llms_eligible' => true])->saveQuietly();
-            // Native promotion already notifies both Articles after this outer
-            // transaction; those consumers read this final SEO/FAQ state.
-            $english->seoMeta->forceFill(['is_indexable' => true, 'robots' => 'index,follow'])->saveQuietly();
-            $gate = $this->seoGates->run([
-                'article_ids' => '51,190', 'expected_slugs' => self::SLUG.','.self::SLUG,
-                'translation_group_id' => self::GROUP, 'enable_hreflang' => true, 'execute' => true,
-                'no_publish' => true, 'no_search' => true, 'no_sitemap_llms_change' => true,
-                'no_content_change' => true, 'no_revalidation' => true,
-            ], notifyAuthorityChange: false); // Native promotions already notify once after the outer commit.
-            if (! $gate['ok']) {
-                throw new RuntimeException('Enneagram Article native reciprocal SEO gate failed.');
+            // Only V1 released English discoverability. V2 preserves both existing public gates.
+            if (! $postTest) {
+                // Content and discoverability remain separate transitions in the same bounded lane.
+                $english = $articles['en'];
+                $english->forceFill(['is_indexable' => true, 'sitemap_eligible' => true, 'llms_eligible' => true])->saveQuietly();
+                // Native promotion already notifies both Articles after this outer
+                // transaction; those consumers read this final SEO/FAQ state.
+                $english->seoMeta->forceFill(['is_indexable' => true, 'robots' => 'index,follow'])->saveQuietly();
+                $gate = $this->seoGates->run([
+                    'article_ids' => '51,190', 'expected_slugs' => self::SLUG.','.self::SLUG,
+                    'translation_group_id' => self::GROUP, 'enable_hreflang' => true, 'execute' => true,
+                    'no_publish' => true, 'no_search' => true, 'no_sitemap_llms_change' => true,
+                    'no_content_change' => true, 'no_revalidation' => true,
+                ], notifyAuthorityChange: false); // Native promotions already notify once after the outer commit.
+                if (! $gate['ok']) {
+                    throw new RuntimeException('Enneagram Article native reciprocal SEO gate failed.');
+                }
             }
-            $this->assertPublished($articles, $package);
+            $this->assertPublished($articles, $package, $digest, $postTest);
             foreach ($articles as $article) {
                 $article->refresh()->load(['publishedRevision', 'seoMeta']);
                 // Retain promotion history and append the final FAQ/SEO/feed state.
@@ -207,7 +225,7 @@ final class EnneagramArticleRefresh
             app(AuditLogger::class)->log(Request::create('/ops/articles/enneagram-bilingual-refresh', 'POST'),
                 'enneagram_bilingual_article_refresh', 'article', meta: [
                     'actor' => 'automatic_trunk_migration', 'article_ids' => [51, 190],
-                    'package_sha256' => self::PACKAGE_SHA256, 'review' => $package['review'],
+                    'package_sha256' => $digest, 'review' => $package['review'],
                     'source_revision_id' => $articles['zh-CN']->published_revision_id,
                     'target_revision_id' => $articles['en']->published_revision_id,
                     'search_submission' => false, 'media_changed' => false,
@@ -254,14 +272,14 @@ final class EnneagramArticleRefresh
         }
     }
 
-    private function package(): array
+    private function package(string $path, string $digest, bool $postTest): array
     {
-        $bytes = file_get_contents(base_path(self::PACKAGE));
-        if (! is_string($bytes) || ! hash_equals(self::PACKAGE_SHA256, hash('sha256', $bytes))) {
+        $bytes = file_get_contents(base_path($path));
+        if (! is_string($bytes) || ! hash_equals($digest, hash('sha256', $bytes))) {
             throw new RuntimeException('Enneagram Article package digest mismatch.');
         }
         $package = json_decode($bytes, true, 64, JSON_THROW_ON_ERROR);
-        if ($package['schema'] !== 'enneagram.bilingual_article_refresh.v1'
+        if ($package['schema'] !== ($postTest ? 'enneagram.bilingual_article_refresh.v2' : 'enneagram.bilingual_article_refresh.v1')
             || $package['review']['decision'] !== 'PASS' || $package['review']['role'] !== 'fm_independent_reviewer'
             || array_keys($package['candidates']) !== ['zh-CN', 'en']) {
             throw new RuntimeException('Enneagram Article package scope or review mismatch.');
@@ -275,7 +293,7 @@ final class EnneagramArticleRefresh
         return $package;
     }
 
-    private function matchesBaseline($articles, array $baselines): bool
+    private function matchesBaseline($articles, array $baselines, bool $postTest): bool
     {
         foreach ($baselines as $baseline) {
             $matches = true;
@@ -291,8 +309,18 @@ final class EnneagramArticleRefresh
                     && ($article->seoMeta === null) === $expected['seo_missing']
                     && $article->translation_status === $expected['translation_status']
                     && $editorial?->workflow_state === $expected['editorial_review_state']
-                    && ! filled($editorial?->note)
+                    && ($postTest
+                        ? $expected['editorial_note_sha256'] === (filled($editorial?->note) ? hash('sha256', $editorial->note) : null)
+                        : ! filled($editorial?->note))
                     && ($article->seoMeta === null || hash('sha256', (string) $article->seoMeta->getRawOriginal('schema_json')) === $expected['seo_schema_sha256']);
+                if ($postTest) {
+                    $matches = $matches && $expected['authority_package_sha256'] === $article->publishedRevision->authority_package_sha256
+                        && $expected['title_sha256'] === hash('sha256', $article->title)
+                        && $expected['seo_title_sha256'] === hash('sha256', (string) $article->seoMeta?->seo_title)
+                        && $expected['seo_description_sha256'] === hash('sha256', (string) $article->seoMeta?->seo_description)
+                        && $article->is_indexable && $article->sitemap_eligible && $article->llms_eligible
+                        && $article->seoMeta?->is_indexable && $article->seoMeta->robots === 'index,follow';
+                }
             }
             if ($matches) {
                 return true;
@@ -302,14 +330,18 @@ final class EnneagramArticleRefresh
         return false;
     }
 
-    private function assertPublished($articles, array $package): void
+    private function assertPublished($articles, array $package, string $digest, bool $postTest): void
     {
         $source = $articles['zh-CN']->fresh();
         foreach ($articles as $locale => $article) {
             $article->refresh()->load(['publishedRevision', 'seoMeta']);
             $revision = $article->publishedRevision;
-            if ($article->content_md !== $package['candidates'][$locale]['content_md']
-                || $revision->content_md !== $article->content_md || $revision->authority_package_sha256 !== self::PACKAGE_SHA256
+            $candidate = $package['candidates'][$locale];
+            if ($article->content_md !== $candidate['content_md']
+                || $revision->content_md !== $article->content_md || $revision->authority_package_sha256 !== $digest
+                || ($postTest && ($article->title !== $candidate['title'] || $revision->title !== $candidate['title']
+                    || $article->seoMeta?->seo_title !== $candidate['seo_title']
+                    || $article->seoMeta?->seo_description !== $candidate['seo_description']))
                 || $revision->source_version_hash !== $source->source_version_hash
                 || $revision->translated_from_version_hash !== $source->source_version_hash
                 || ($locale === 'en' && $article->translated_from_version_hash !== $source->source_version_hash)

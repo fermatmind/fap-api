@@ -101,6 +101,68 @@ final class EnneagramArticleRefreshTest extends TestCase
         $this->assertEquals($before, $this->state());
     }
 
+    public function test_post_test_package_dry_run_and_native_promotion_preserve_existing_public_gates(): void
+    {
+        $this->seedBaseline('production', postTest: true);
+        $refresh = app(EnneagramArticleRefresh::class);
+        $before = $this->state();
+        $this->assertSame(['status' => 'ready', 'changed' => 0], $refresh->publishPostTestResults(true));
+        $this->assertEquals($before, $this->state());
+        Http::assertNothingSent();
+
+        $this->assertSame(['status' => 'published', 'changed' => 2], $refresh->publishPostTestResults());
+        $package = json_decode(file_get_contents(base_path(EnneagramArticleRefresh::RESULTS_PACKAGE)), true);
+        $source = Article::withoutGlobalScopes()->findOrFail(51);
+        foreach (['zh-CN' => 51, 'en' => 190] as $locale => $id) {
+            $candidate = $package['candidates'][$locale];
+            $old = $before['articles'][$id];
+            $article = Article::withoutGlobalScopes()->with(['publishedRevision', 'seoMeta'])->findOrFail($id);
+            $this->assertSame($candidate['title'], $article->title);
+            $this->assertSame($candidate['seo_title'], $article->seoMeta->seo_title);
+            $this->assertSame($candidate['seo_description'], $article->seoMeta->seo_description);
+            $this->assertSame($candidate['canonical'], $article->seoMeta->canonical_url);
+            $this->assertSame($old->excerpt, $article->excerpt);
+            $this->assertSame($old->cover_image_url, $article->cover_image_url);
+            $this->assertTrue($article->is_indexable && $article->sitemap_eligible && $article->llms_eligible);
+            $this->assertSame($source->source_version_hash, $article->publishedRevision->translated_from_version_hash);
+            $this->assertSame(EnneagramArticleRefresh::RESULTS_PACKAGE_SHA256, $article->publishedRevision->authority_package_sha256);
+            $oldRevision = DB::table('article_translation_revisions')->find($old->published_revision_id);
+            $this->assertSame($old->content_md, $oldRevision->content_md);
+            $this->assertSame($candidate['content_md'], $article->content_md);
+            $this->assertStringNotContainsString('144', $article->content_md);
+            $prefix = $locale === 'zh-CN' ? '/zh' : '/en';
+            $diversion = strstr($article->content_md, ':::takeaways', true);
+            $this->assertStringContainsString(']('.$prefix.'/tests/enneagram-personality-test-nine-types)', $diversion);
+            $this->assertStringContainsString(']('.$prefix.'/personality/enneagram)', $diversion);
+            $surfaceFaq = collect(data_get($article->seoMeta->schema_json, 'editorial_package_v1.answer_surface_v1.faq_items'))
+                ->firstWhere('question', $candidate['faq']['question']);
+            $this->assertSame($candidate['faq']['answer'], $surfaceFaq['answer']);
+            $this->getJson('/api/v0.5/articles/enneagram-personality-test-explained?locale='.$locale)
+                ->assertOk()->assertJsonPath('article.title', $candidate['title'])
+                ->assertJsonPath('article.content_md', $candidate['content_md']);
+            $this->getJson('/api/v0.5/articles/enneagram-personality-test-explained/seo?locale='.$locale)
+                ->assertOk()->assertJsonPath('meta.title', $candidate['seo_title']);
+        }
+        $this->assertSame(['status' => 'unchanged', 'changed' => 0], $refresh->publishPostTestResults());
+        $this->assertSame(4, DB::table('article_translation_revisions')->count());
+        Http::assertSentCount(6);
+    }
+
+    public function test_post_test_package_fails_closed_on_editorial_note_drift(): void
+    {
+        $this->seedBaseline('production', postTest: true);
+        DB::table('editorial_reviews')->where('content_id', 51)->update(['note' => 'Operator hold']);
+        $before = $this->state();
+        try {
+            app(EnneagramArticleRefresh::class)->publishPostTestResults();
+            $this->fail('A new editorial note must block the entire package.');
+        } catch (RuntimeException $error) {
+            $this->assertSame('Enneagram Article exact baseline drift.', $error->getMessage());
+        }
+        $this->assertEquals($before, $this->state());
+        Http::assertNothingSent();
+    }
+
     public function test_native_publication_notifies_each_final_article_once_without_duplicate_seo_sync(): void
     {
         $this->seedBaseline();
@@ -301,10 +363,17 @@ final class EnneagramArticleRefreshTest extends TestCase
         return $state;
     }
 
-    private function seedBaseline(string $environment = 'production'): void
+    private function seedBaseline(string $environment = 'production', bool $postTest = false): void
     {
         $fixture = json_decode(file_get_contents(base_path('tests/Fixtures/enneagram_article_refresh_baseline.json')), true)[$environment];
-        foreach ($fixture as $row) {
+        if ($postTest) {
+            $observed = json_decode(file_get_contents(base_path('tests/Fixtures/enneagram_article_post_test_baseline.json')), true);
+            $fixture = array_replace_recursive($fixture, $observed);
+        }
+        foreach ($fixture as $locale => $row) {
+            if ($postTest) {
+                $row['seo']['locale'] = $locale;
+            }
             foreach (['articles' => $row['article'], 'article_translation_revisions' => $row['revision'],
                 'article_seo_meta' => $row['seo'], 'editorial_reviews' => $row['editorial_review']] as $table => $data) {
                 if ($data === null) {
