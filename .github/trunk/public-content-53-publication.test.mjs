@@ -718,6 +718,33 @@ test('new sample SEO requires exact reciprocal routes, environment robots, schem
  assert.throws(()=>assertDom(row,completed.replace('<article data-testid=', '<article data-iq-qa-hidden="true" data-testid='),{missing:true},'production'),/VISIBLE_BODY/);
 });
 
+test('trilingual reviewed blog verifies rendered rich text and rejects a missing verdict or alternate',()=>{
+ const slug='signed-test-blog', root='https://fermatmind.com';
+ const alternates=[[ 'en','en' ],[ 'zh-CN','zh' ],[ 'zh-TW','zh-TW' ],[ 'x-default','en' ]]
+  .map(([lang,segment])=>`<link rel="alternate" hreflang="${lang}" href="${root}/${segment}/articles/${slug}">`).join('');
+ const canonical=`${root}/en/articles/${slug}`;
+ const row={page_id:'BLOG-signed-test-blog-en',kind:'article',reviewed_blog:true,new_article:true,
+  identity:{locale:'en',slug},before:{},snapshot:{title:'Test blog',cover_image_alt:'Two paths',
+  seo_text:{seo_title:'Test blog',seo_description:'Compare two paths.',og_title:'Test blog',og_description:'Compare two paths.'},
+  content_md:['## Plan a move',':::callout title="Start here"','Build a weekly plan.',':::',
+    ':::timeline title="This week"','tag: Monday title: Ask body: Talk to your manager.',':::',
+    ':::verdict-grid title="Decide next"','tone: green title: Apply body: Try the next step.',':::',
+    ':::script-compare title="How to ask"','bad: Is it busy?','good: What worked last week?',':::'].join('\n')}};
+ const html=`<html lang="en"><head><title>Test blog | FermatMind</title><meta name="description" content="Compare two paths."><meta property="og:title" content="Test blog"><meta property="og:description" content="Compare two paths.">
+ <link rel="canonical" href="${canonical}"><meta name="robots" content="index,follow">${alternates}
+ <script type="application/ld+json">{"@type":"Article","@id":"${canonical}#article","url":"${canonical}","mainEntityOfPage":"${canonical}","headline":"Test blog"}</script>
+ <script type="application/ld+json">{"@type":"BreadcrumbList","itemListElement":[{"item":"${canonical}"}]}</script></head>
+ <body><main><h1>Test blog</h1><img alt="Two paths"><article data-testid="article-detail-content">
+ <h2>Plan a move</h2><aside><h3>Start here</h3><p>Build a weekly plan.</p></aside>
+ <h3>This week</h3><div>Monday <strong>Ask</strong> Talk to your manager.</div>
+ <h3>Decide next</h3><div><strong>Apply</strong> Try the next step.</div>
+ <h3>How to ask</h3><p>Is it busy?</p><p>What worked last week?</p></article></main></body></html>`;
+ assert.doesNotThrow(()=>assertDom(row,html,{missing:true},'production',{articleSsr:true}));
+ assert.throws(()=>assertDom(row,html.replace('Try the next step.',''),{missing:true},'production'),/VISIBLE_BODY/);
+ assert.throws(()=>assertDom(row,html.replace('hreflang="zh-TW"','hreflang="fr"'),{missing:true},'production'),/NEW_ARTICLE_SEO/);
+ assert.throws(()=>assertDom(row,html.replace('alt="Two paths"','alt=""'),{missing:true},'production'),/REVIEWED_BLOG_COVER_ALT/);
+});
+
 test('six new Article acceptance keeps API, complete raw HTML and strict browser modes separate',async()=>{
  const rows=readCandidateRows(root).candidates;
  const escape=text=>text.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');

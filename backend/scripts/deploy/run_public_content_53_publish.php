@@ -228,6 +228,6 @@ try {
             $restored = false;
         }
     }
-    echo json_encode(['ok' => false, 'error_code' => ($error instanceof DomainException && preg_match('/\Apublic_content_53_[a-z0-9_]+\z/', $error->getMessage()) ? $error->getMessage() : (class_exists(TraditionalContentPagePublication::class, false) ? TraditionalContentPagePublication::failureCode($error) : 'public_content_53_publication_failed')), 'recovery_completed' => $restored, 'sanitized' => true], JSON_THROW_ON_ERROR).PHP_EOL;
+    echo json_encode(['ok' => false, 'error_code' => ($error instanceof DomainException && preg_match('/\A(?:public_content_53|reviewed_blog)_[a-z0-9_]+\z/', $error->getMessage()) ? $error->getMessage() : (class_exists(TraditionalContentPagePublication::class, false) ? TraditionalContentPagePublication::failureCode($error) : 'public_content_53_publication_failed')), 'recovery_completed' => $restored, 'sanitized' => true], JSON_THROW_ON_ERROR).PHP_EOL;
     exit(1);
 }

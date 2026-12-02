@@ -581,6 +581,29 @@ function readerLine(line, kind) {
   const prefix = /^\s*([A-Za-z][A-Za-z0-9_-]*)\s*:\s*(.*)$/.exec(line);
   return prefix && markers.has(normalize(prefix[1])) ? prefix[2].trim() : line;
 }
+// These directives carry display metadata, not literal reader text. Keep the
+// title and all rendered fields while excluding the serialization controls.
+function reviewedBlogReaderLines(copy) {
+  let block = null;
+  return copy.split('\n').flatMap(line => {
+    const control = line.trim();
+    const start = /^:::([a-z-]+)(?: +title="([^"]*)")?$/.exec(control);
+    if (start) {
+      block = start[1];
+      return start[2] ? [start[2]] : [];
+    }
+    if (control === ':::') {
+      block = null;
+      return [];
+    }
+    if (block === 'script-compare') return [line.replace(/^\s*(?:bad|good):\s+/, '')];
+    if (block === 'timeline' || block === 'verdict-grid') {
+      const entry = /^\s*(tag|tone): (.+?) title: (.+?) body: (.+)$/.exec(line);
+      if (entry) return entry[1] === 'tag' ? entry.slice(2) : entry.slice(3);
+    }
+    return [line];
+  });
+}
 function internalTarget(href, environment) {
   try {
     const url = new URL(href,'https://fermatmind.com');
@@ -769,7 +792,7 @@ export function assertDom(row,html,before,environment, {articleSsr=false}={}) {
   // Match the article reader's stripInternalCmsSlotMarkers. These are CMS
   // placement instructions, while the API still must retain exact package bytes.
   const readerCopy = row.kind === 'article' ? copy?.replace(/(?:<!--|&lt;!--)\s*(?:FM_SLOT|body_visual):[\s\S]*?(?:-->|--&gt;)/gi,'') : copy;
-  const lines = readerCopy ? readerCopy.split('\n').map(line=>readerLine(line,row.kind)).filter(line=>line.trim() && !/^[\s|:-]+$/.test(line)).flatMap(line=>line.split('|'))
+  const lines = readerCopy ? (row.reviewed_blog ? reviewedBlogReaderLines(readerCopy) : readerCopy.split('\n')).map(line=>readerLine(line,row.kind)).filter(line=>line.trim() && !/^[\s|:-]+$/.test(line)).flatMap(line=>line.split('|'))
     : row.kind === 'profile' ? row.snapshot.sections.flatMap(s=>[s.title,s.body_md]).filter(Boolean)
       : translatedTestsHub || alignmentTestsHub ? changedStrings(reviewedBefore.payload_json.families,row.snapshot.payload_json.families)
         : translatedCategory ? ['hero','featured','allTests','differences','trust','resources','breadcrumb']

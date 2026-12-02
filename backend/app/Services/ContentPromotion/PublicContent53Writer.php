@@ -118,7 +118,10 @@ final class PublicContent53Writer
 
             return ['written_count' => count($rows), 'state' => $this->states->read($context->packageSha256, true)];
         }
-        usort($rows, static fn (array $a, array $b): int => ($a['identity']['locale'] === 'en') <=> ($b['identity']['locale'] === 'en'));
+        // Reviewed blog rows already carry each declared source before its variants.
+        if (! ($rows[0]['reviewed_blog'] ?? false)) {
+            usort($rows, static fn (array $a, array $b): int => ($a['identity']['locale'] === 'en') <=> ($b['identity']['locale'] === 'en'));
+        }
         $written = [];
         $created = 0;
         foreach ($rows as $row) {

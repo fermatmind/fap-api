@@ -63,6 +63,9 @@ final class PublicContent53FrontendRevalidator
                 $content = ['type' => 'public_content_53'];
             } elseif ($row['kind'] === 'discovery') {
                 $paths = ['/en/articles', '/zh/articles', '/sitemap.xml', '/llms.txt', '/llms-full.txt'];
+                if ($rows[0]['reviewed_blog'] ?? false) {
+                    $paths[] = '/zh-TW/articles';
+                }
                 $content = ['type' => 'public_content_53'];
             } elseif ($row['kind'] === 'article') {
                 $article = Article::query()->withoutGlobalScopes()->where($row['identity'])->firstOrFail();
@@ -74,6 +77,13 @@ final class PublicContent53FrontendRevalidator
                 }
                 if (! $revision && ($row['new_article'] ?? false) && RiasecCodeSampleArticles::isRestored($article->getRawOriginal(), (string) $article->workingRevision?->authority_package_sha256)) {
                     $revision = $article->workingRevision;
+                }
+                if (! $revision && ($row['reviewed_blog'] ?? false)) {
+                    $blog = app(ReviewedBlogPublication::class);
+                    if ($blog->isRestored($article, (string) $article->workingRevision?->authority_package_sha256)
+                        || $blog->matchesDraft($row, $article)) {
+                        $revision = $article->workingRevision;
+                    }
                 }
                 if (! $revision && ($row['blog_translation'] ?? false) && ! $article->is_public && $article->status === 'draft'
                     && $article->workingRevision?->authority_asset_key === $row['page_id']

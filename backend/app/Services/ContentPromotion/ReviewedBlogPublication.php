@@ -105,7 +105,10 @@ final class ReviewedBlogPublication
                     'snapshot' => [
                         'title' => $p['title'], 'excerpt' => $p['excerpt'], 'content_md' => $p['body_markdown'],
                         'cover_image_url' => $p['cover_image'], 'cover_image_alt' => $p['cover_image_alt'],
-                        'seo_text' => ['seo_title' => $p['seo_title'], 'seo_description' => $p['meta_description']],
+                        'seo_text' => [
+                            'seo_title' => $p['seo_title'], 'seo_description' => $p['meta_description'],
+                            'og_title' => $p['seo_title'], 'og_description' => $p['meta_description'],
+                        ],
                     ],
                 ];
             }
