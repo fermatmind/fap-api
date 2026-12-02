@@ -57,7 +57,7 @@ final class ReviewedBlogPublication
                 || ! preg_match('/\A[a-zA-Z0-9_-]{1,64}\z/', $group)
                 || ! preg_match('/\Aarticle\.'.preg_quote($slug, '/').'\.cover\.v[1-9][0-9]*\z/', $asset)
                 || ! preg_match('/\A[a-f0-9]{64}\z/', $mediaHash)
-                || ! in_array($source, ['en', 'zh-CN'], true) || $locales !== self::LOCALES
+                || ! in_array($source, self::LOCALES, true) || $locales !== self::LOCALES
                 || isset($slugs[$slug]) || isset($groups[$group])) {
                 throw new DomainException('reviewed_blog_group_invalid');
             }

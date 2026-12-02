@@ -746,8 +746,10 @@ final class ArticleSeoService
                 && ($plannedTraditionalGateId === (int) $candidate->id
                     || (data_get($candidate->seoMeta?->schema_json, 'editorial_package_v1.hreflang_gate_v1.enabled') === true
                         && ! data_get($candidate->seoMeta?->schema_json, 'editorial_package_v1.hreflang_hold')))
-                && $variants->contains(fn (Article $sibling): bool => $sibling->id === $candidate->source_article_id
-                    && $sibling->locale === $candidate->source_locale)
+                && ($candidate->isSourceArticle()
+                    ? $counterparts->signedTraditionalSourceGroup($candidate) !== []
+                    : $variants->contains(fn (Article $sibling): bool => $sibling->id === $candidate->source_article_id
+                        && $sibling->locale === $candidate->source_locale))
                 && ! $variants->contains(fn (Article $sibling): bool => $counterparts->binding($sibling) !== null);
 
             if (! $canLinkTraditional && $article->locale === 'zh-TW') {

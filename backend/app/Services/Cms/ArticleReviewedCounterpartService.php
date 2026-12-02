@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Cms;
 
 use App\Models\Article;
+use App\Services\ContentPromotion\PublicContent53Package;
 use App\Support\ArticleSourceTargetSnapshot;
 use App\Support\CanonicalFrontendUrl;
 use App\Support\CanonicalTranslationPayloadHash as Hash;
@@ -158,11 +159,59 @@ final class ArticleReviewedCounterpartService
             && preg_match('/\A[a-z0-9]+(?:-[a-z0-9]+)*\z/', (string) $article->slug) === 1;
     }
 
+    /** @return list<Article> Exact published group for a signed Traditional Chinese root. */
+    public function signedTraditionalSourceGroup(Article $article): array
+    {
+        $group = trim((string) $article->translation_group_id);
+        if ((int) $article->org_id !== 0 || $article->source_locale !== 'zh-TW' || $group === '') {
+            return [];
+        }
+
+        $locales = ArticleSourceTargetSnapshot::TRANSLATION_TARGET_LOCALES;
+        $members = Article::withoutGlobalScopes()->where('org_id', 0)->where('translation_group_id', $group)
+            ->whereIn('locale', $locales)->publiclyReadable()->with(['publishedRevision', 'seoMeta'])->limit(4)->get();
+        if ($members->count() !== count($locales) || $members->pluck('locale')->unique()->count() !== count($locales)
+            || ! $members->contains('id', $article->id)) {
+            return [];
+        }
+
+        $source = $members->firstWhere('locale', 'zh-TW');
+        $sourceVersion = $source?->publishedRevision?->source_version_hash;
+        $digest = $source?->publishedRevision?->authority_package_sha256;
+        if (! $source?->isSourceArticle() || ! filled($sourceVersion)
+            || ! preg_match('/\A[a-f0-9]{64}\z/', (string) $digest)) {
+            return [];
+        }
+
+        foreach ($members as $member) {
+            $revision = $member->publishedRevision;
+            $expectedSource = $member->id === $source->id ? null : $source->id;
+            if (! $this->readableForNavigation($member) || $this->binding($member) !== null
+                || $member->slug !== $source->slug || $member->source_locale !== 'zh-TW'
+                || $member->source_article_id !== $expectedSource || $member->translated_from_article_id !== $expectedSource
+                || $revision->translation_group_id !== $group || $revision->source_locale !== 'zh-TW'
+                || (int) $revision->source_article_id !== (int) $source->id || $revision->source_version_hash !== $sourceVersion
+                || ($expectedSource !== null && $revision->translated_from_version_hash !== $sourceVersion)
+                || $revision->authority_source_package !== PublicContent53Package::PACKAGE || $revision->authority_package_sha256 !== $digest
+                || data_get($revision->authority_metadata_json, 'approval_kind') !== 'verified_automated_exact_package'
+                || $revision->authority_source_hash !== hash('sha256', (string) $revision->content_md)) {
+                return [];
+            }
+        }
+
+        return $members->all();
+    }
+
     /** @return array<string, string> Published reader destinations, independent of search eligibility. */
     public function readerLanguageSlugs(Article $article): array
     {
         if ((int) $article->org_id !== 0 || ! in_array($article->locale, ArticleSourceTargetSnapshot::TRANSLATION_TARGET_LOCALES, true)) {
             return [];
+        }
+
+        if ($article->source_locale === 'zh-TW') {
+            return collect($this->signedTraditionalSourceGroup($article))
+                ->mapWithKeys(static fn (Article $member): array => [$member->locale => $member->slug])->all();
         }
 
         $reviewed = $article->locale === 'en' ? $this->resolve($article) : null;

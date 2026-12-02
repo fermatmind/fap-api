@@ -97,7 +97,41 @@ final class ReviewedBlogPublicationTest extends TestCase
         });
     }
 
-    private function input(int $category): array
+    public function test_signed_traditional_root_preserves_exact_lineage_and_reciprocal_readers(): void
+    {
+        $category = ArticleCategory::withoutGlobalScopes()->create(['org_id' => 0, 'name' => 'Career Development', 'slug' => 'career-development', 'is_active' => true]);
+        $this->media();
+        [$bytes, $review] = $this->input($category->id, 'zh-TW');
+        $sha = str_repeat('a', 64);
+        $rows = ReviewedBlogPublication::package($bytes, $review, $sha)['candidates'];
+        $this->assertSame('zh-TW', $rows[0]['identity']['locale']);
+        $context = new PromotionContext('/irrelevant-in-unit-test', $sha, 'W3', 'PUBLIC-CONTENT-53', str_repeat('b', 40),
+            $sha, $sha, '1', 1, $sha, 3, $sha);
+        $publisher = app(ReviewedBlogPublication::class);
+        DB::transaction(function () use ($publisher, $rows, $context): void {
+            foreach ($rows as $row) {
+                $this->assertTrue($publisher->create($row, $context));
+            }
+            $publisher->enableGates($rows);
+        });
+        $articles = Article::withoutGlobalScopes()->where('slug', 'reviewed-blog-example')->get()->keyBy('locale');
+        $counterparts = app(\App\Services\Cms\ArticleReviewedCounterpartService::class);
+        $seo = app(ArticleSeoService::class);
+        $source = $articles['zh-TW'];
+        $this->assertTrue($source->isSourceArticle());
+        foreach ($articles as $locale => $article) {
+            $this->assertSame('zh-TW', $article->source_locale);
+            $this->assertSame($locale === 'zh-TW' ? null : $source->id, $article->source_article_id);
+            $this->assertEqualsCanonicalizing(['en', 'zh-CN', 'zh-TW'], array_keys($counterparts->readerLanguageSlugs($article)));
+            $this->assertCount(4, $seo->buildAlternates($article));
+        }
+        $articles['en']->publishedRevision->forceFill(['authority_package_sha256' => str_repeat('c', 64)])->save();
+        $this->assertSame([], $counterparts->readerLanguageSlugs($source->fresh()));
+        $this->assertSame([], $seo->buildAlternates($source->fresh()));
+        $this->assertArrayNotHasKey('zh-TW', $seo->buildAlternates($articles['en']->fresh()));
+    }
+
+    private function input(int $category, string $sourceLocale = 'en'): array
     {
         $slug = 'reviewed-blog-example';
         $pages = $proof = [];
@@ -129,7 +163,7 @@ final class ReviewedBlogPublicationTest extends TestCase
             $proof["BLOG-$slug-$locale"] = ['verdict' => 'PASS', 'preview' => 'PASS', 'body_sha256' => hash('sha256', $body)];
         }
         $bytes = json_encode(['schema' => ReviewedBlogPublication::SCHEMA, 'themes' => [[
-            'slug' => $slug, 'translation_group_id' => 'article_reviewed_blog_example', 'source_locale' => 'en',
+            'slug' => $slug, 'translation_group_id' => 'article_reviewed_blog_example', 'source_locale' => $sourceLocale,
             'media_asset_key' => "article.$slug.cover.v1", 'media_sha256' => hash('sha256', 'fixture only'), 'pages' => $pages,
         ]]], JSON_THROW_ON_ERROR);
 
