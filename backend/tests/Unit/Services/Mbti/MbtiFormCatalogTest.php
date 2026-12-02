@@ -20,7 +20,7 @@ final class MbtiFormCatalogTest extends TestCase
         $this->assertSame('MBTI-CN-v0.3', $resolved['dir_version']);
         $this->assertSame('v0.3', $resolved['content_package_version']);
         $this->assertSame('mbti.cn-mainland.zh-CN.2026', $resolved['norm_version']);
-        $this->assertSame('2026.01', $resolved['scoring_spec_version']);
+        $this->assertSame('2026.12.mbti_144', $resolved['scoring_spec_version']);
         $this->assertSame('2026.01', $resolved['quality_version']);
         $this->assertSame(144, $resolved['question_count']);
     }
@@ -44,7 +44,7 @@ final class MbtiFormCatalogTest extends TestCase
         $this->assertSame('MBTI-CN-v0.3-form-93', $resolved['dir_version']);
         $this->assertSame('v0.3-form-93', $resolved['content_package_version']);
         $this->assertSame('mbti.cn-mainland.zh-CN.2026.form93.provisional', $resolved['norm_version']);
-        $this->assertSame('2026.01.mbti_93', $resolved['scoring_spec_version']);
+        $this->assertSame('2026.12.mbti_93', $resolved['scoring_spec_version']);
         $this->assertSame('2026.01.mbti_93', $resolved['quality_version']);
         $this->assertSame(93, $resolved['question_count']);
     }

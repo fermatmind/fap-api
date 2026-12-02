@@ -147,10 +147,11 @@ final class IqOwnerOriginal30PrivateScoringTest extends TestCase
     {
         $spec = app(IqOwnerOriginal30BankService::class)->runtimeScoringSpec();
         $answerKey = $this->readJson('answer_key.json');
-        $this->assertSame('owner_original_30_answer_key_2026_10_04', $answerKey['answer_key_version']);
+        $this->assertSame('owner_original_30_answer_key_2026_12_02', $answerKey['answer_key_version']);
         $this->assertSame($answerKey['answer_key_version'], $spec['answer_key_version']);
 
         $corrections = [
+            5 => ['old' => 'E', 'correct' => 'A'],
             9 => ['old' => 'E', 'correct' => 'A'],
             10 => ['old' => 'F', 'correct' => 'E'],
             18 => ['old' => 'E', 'correct' => 'A'],
@@ -176,7 +177,19 @@ final class IqOwnerOriginal30PrivateScoringTest extends TestCase
         $result = $driver->score($answers, $spec, $context);
         $this->assertSame(30.0, $result->rawScore);
         $this->assertSame(30.0, $result->finalScore);
-        $this->assertSame(25.0, $driver->score($obsoleteAnswers, $spec, $context)->rawScore);
+        $this->assertSame(30, $result->normedJson['correct_count']);
+        $this->assertSame(30, $result->normedJson['expected_item_count']);
+        $this->assertSame(100.0, 100.0 * $result->rawScore / $result->normedJson['expected_item_count']);
+        $this->assertSame($answerKey['answer_key_version'], $result->normedJson['answer_key_version']);
+
+        $this->assertSame('IQOWNER30-Q05', $answers[4]['question_id']);
+        $this->assertSame('IQOWNER30-Q05', $result->normedJson['items'][4]['question_id']);
+        $this->assertTrue($result->normedJson['items'][4]['is_correct']);
+        $answers[4]['code'] = 'E';
+        $incorrect = $driver->score($answers, $spec, $context);
+        $this->assertFalse($incorrect->normedJson['items'][4]['is_correct']);
+        $this->assertSame(29.0, $incorrect->rawScore);
+        $this->assertSame(24.0, $driver->score($obsoleteAnswers, $spec, $context)->rawScore);
         $this->assertPayloadHasNoPrivateIqFields(IqResultPayloadRedactor::redactAnswerKeys($result->toArray()));
     }
 

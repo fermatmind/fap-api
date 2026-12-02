@@ -6,6 +6,7 @@ namespace App\Services\Mbti;
 
 use App\Exceptions\Api\ApiProblemException;
 use App\Services\Content\ContentPacksIndex;
+use App\Services\Score\MbtiAttemptScorer;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Log;
 
@@ -80,6 +81,7 @@ final class MbtiFormCatalog
             $effectivePackId,
             $dirVersion
         );
+        $scoringSpec = self::activeScoringSpec($dirVersion, $scoringSpec);
         $qualityChecks = $this->readJson(
             $this->packFilePath($item, 'quality_checks.json'),
             'quality_checks.json',
@@ -117,6 +119,25 @@ final class MbtiFormCatalog
     /**
      * @return array<string, array<string, mixed>>
      */
+    public static function activeScoringSpec(string $dirVersion, array $spec): array
+    {
+        // Bind the correction to these two source specs in the application release.
+        // Deployments share the question packages and may reuse cached source specs.
+        $version = match ([$dirVersion, $spec['version'] ?? null]) {
+            ['MBTI-CN-v0.3-form-93', '2026.01.mbti_93'] => '2026.12.mbti_93',
+            ['MBTI-CN-v0.3', '2026.01'] => '2026.12.mbti_144',
+            default => null,
+        };
+
+        if ($version !== null && ($spec['schema'] ?? null) === 'fap.report.rules.v1'
+            && ($spec['engine_version'] ?? 'mbti-legacy-v1') === 'mbti-legacy-v1') {
+            $spec['version'] = $version;
+            $spec['engine_version'] = MbtiAttemptScorer::KEY_POLE_ENGINE_VERSION;
+        }
+
+        return $spec;
+    }
+
     private function formsConfig(): array
     {
         $forms = config('content_packs.mbti_forms.forms', []);

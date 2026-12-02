@@ -6,11 +6,15 @@ namespace Tests\Feature\V0_3;
 
 use App\Models\Attempt;
 use App\Models\Result;
+use App\Services\Assessment\AssessmentEngine;
+use App\Services\Assessment\Drivers\MbtiDriver;
+use App\Services\Mbti\MbtiFormCatalog;
 use Database\Seeders\ScaleRegistrySeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Str;
+use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\TestCase;
 
 final class MbtiFormVersionFlowTest extends TestCase
@@ -98,7 +102,7 @@ final class MbtiFormVersionFlowTest extends TestCase
         $response->assertJsonPath('form_code', 'mbti_93');
         $response->assertJsonPath('dir_version', 'MBTI-CN-v0.3-form-93');
         $response->assertJsonPath('content_package_version', 'v0.3-form-93');
-        $response->assertJsonPath('scoring_spec_version', '2026.01.mbti_93');
+        $response->assertJsonPath('scoring_spec_version', '2026.12.mbti_93');
         $response->assertJsonPath('norm_version', 'mbti.cn-mainland.zh-CN.2026.form93.provisional');
         $response->assertJsonPath('question_count', 93);
 
@@ -107,7 +111,7 @@ final class MbtiFormVersionFlowTest extends TestCase
 
         $this->assertSame('MBTI-CN-v0.3-form-93', (string) $attempt->dir_version);
         $this->assertSame('v0.3-form-93', (string) $attempt->content_package_version);
-        $this->assertSame('2026.01.mbti_93', (string) $attempt->scoring_spec_version);
+        $this->assertSame('2026.12.mbti_93', (string) $attempt->scoring_spec_version);
         $this->assertSame('mbti.cn-mainland.zh-CN.2026.form93.provisional', (string) $attempt->norm_version);
         $this->assertSame(93, (int) $attempt->question_count);
         $this->assertSame('mbti_93', data_get($attempt->answers_summary_json, 'meta.form_code'));
@@ -121,6 +125,80 @@ final class MbtiFormVersionFlowTest extends TestCase
         $this->assertSame('/zh-TW/tests/mbti-personality-test-16-personality-types', data_get(json_decode((string) $startEvent->meta_json, true), 'landing_path'));
 
         $this->assertSame('mbti_93', (string) data_get(json_decode((string) ($startEvent->meta_json ?? '{}'), true), 'form_code'));
+    }
+
+    public static function formLocales(): array
+    {
+        return [
+            '93 zh-CN' => ['mbti_93', 'zh-CN', 93, [56, 47, 53, 53, 45], [44, 53, 47, 47, 55]],
+            '93 en' => ['mbti_93', 'en', 93, [56, 47, 53, 53, 45], [44, 53, 47, 47, 55]],
+            '144 zh-CN' => ['mbti_144', 'zh-CN', 144, [55, 46, 52, 55, 45], [45, 54, 48, 45, 55]],
+            '144 en' => ['mbti_144', 'en', 144, [55, 46, 52, 55, 45], [45, 54, 48, 45, 55]],
+        ];
+    }
+
+    #[DataProvider('formLocales')]
+    public function test_mbti_scoring_uses_item_polarity_once_in_both_locales(
+        string $formCode,
+        string $locale,
+        int $count,
+        array $leftScores,
+        array $rightScores,
+    ): void {
+        $this->seedScales();
+        $form = app(MbtiFormCatalog::class)->resolve($formCode);
+        $pack = base_path('../content_packages/default/CN_MAINLAND/zh-CN/'.$form['dir_version']);
+        $questions = json_decode(File::get($pack.'/questions.json'), true, flags: JSON_THROW_ON_ERROR);
+        $response = $this->getJson('/api/v0.3/scales/MBTI/questions?'.http_build_query([
+            'form_code' => $formCode,
+            'locale' => $locale,
+        ]))->assertOk()->assertJsonPath('locale', $locale);
+        $publicItems = $response->json('questions.items');
+        $this->assertCount($count, $publicItems);
+        $subjects = [
+            'left' => ['ENTJ-T', $leftScores, 0],
+            'right' => ['ISFP-A', $rightScores, 4],
+            'neutral' => ['ESTJ-A', [50, 50, 50, 50, 50], 2],
+            'INFP' => ['INFP-A', [0, 0, 0, 0, 100], ['EI' => 'I', 'SN' => 'N', 'TF' => 'F', 'JP' => 'P', 'AT' => 'A']],
+            'ENTJ' => ['ENTJ-A', [100, 0, 100, 100, 100], ['EI' => 'E', 'SN' => 'N', 'TF' => 'T', 'JP' => 'J', 'AT' => 'A']],
+        ];
+        $attempt = ['scale_code' => 'MBTI', 'pack_id' => $form['pack_id'], 'dir_version' => $form['dir_version']];
+        $engine = app(AssessmentEngine::class);
+        $oldSpec = json_decode(File::get($pack.'/scoring_spec.json'), true, flags: JSON_THROW_ON_ERROR);
+        $activeSpec = MbtiFormCatalog::activeScoringSpec($form['dir_version'], $oldSpec);
+        $mbtiDriver = app(MbtiDriver::class);
+
+        foreach ($subjects as $scenario => [$type, $scores, $choice]) {
+            $answers = [];
+            foreach ($questions['items'] as $index => $item) {
+                $public = $publicItems[$index];
+                $this->assertSame($item['question_id'], $public['question_id']);
+                $this->assertSame(['A', 'B', 'C', 'D', 'E'], array_column($public['options'], 'code'));
+                $position = is_int($choice) ? $choice : ($choice[$item['dimension']] === $item['key_pole'] ? 0 : 4);
+                $answers[] = ['question_id' => $public['question_id'], 'code' => $public['options'][$position]['code']];
+            }
+            $scored = $engine->score($attempt, $answers, [
+                'locale' => $locale,
+                // An unfinished pre-release attempt must record the version actually applied at submission.
+                'scoring_spec_version' => $count === 93 ? '2026.01.mbti_93' : '2026.01',
+            ]);
+            $this->assertTrue($scored['ok'], $scenario);
+            $this->assertSame('2026.12.'.$formCode, $scored['scoring_spec_version']);
+            $this->assertSame($type, $scored['result']->typeCode, $scenario);
+            $this->assertSame(array_combine(['EI', 'SN', 'TF', 'JP', 'AT'], $scores), $scored['result']->axisScoresJson['scores_pct'], $scenario);
+            $this->assertSame('generic_scoring', $scored['driver_type']);
+
+            $direct = $mbtiDriver->score($answers, $activeSpec, ['questions' => $questions]);
+            $this->assertSame($type, $direct->typeCode);
+            $this->assertSame($scored['result']->axisScoresJson['scores_pct'], $direct->axisScoresJson['scores_pct']);
+            $this->assertSame('mbti-legacy-v1.1', $direct->axisScoresJson['engine_version']);
+
+            if ($scenario === 'left') {
+                $legacy = $mbtiDriver->score($answers, $oldSpec, ['questions' => $questions]);
+                $this->assertSame('ENTJ-A', $legacy->typeCode);
+                $this->assertSame('mbti-legacy-v1', $legacy->axisScoresJson['engine_version']);
+            }
+        }
     }
 
     public function test_mbti_submit_scores_against_93_source(): void
@@ -192,7 +270,7 @@ final class MbtiFormVersionFlowTest extends TestCase
         $this->assertNotNull($result);
         $this->assertSame('MBTI-CN-v0.3-form-93', (string) ($result->dir_version ?? ''));
         $this->assertSame('v0.3-form-93', (string) ($result->content_package_version ?? ''));
-        $this->assertSame('2026.01.mbti_93', (string) ($result->scoring_spec_version ?? ''));
+        $this->assertSame('2026.12.mbti_93', (string) ($result->scoring_spec_version ?? ''));
 
         $submitEvent = DB::table('events')
             ->where('event_code', 'test_submit')

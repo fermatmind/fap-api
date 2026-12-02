@@ -5,7 +5,9 @@ namespace App\Services\Assessment;
 use App\Services\Assessment\Drivers\DriverInterface;
 use App\Services\Content\ContentPacksIndex;
 use App\Services\Iq\IqOwnerOriginal30BankService;
+use App\Services\Mbti\MbtiFormCatalog;
 use App\Services\Scale\ScaleRegistry;
+use App\Services\Score\MbtiAttemptScorer;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\File;
 
@@ -143,9 +145,15 @@ class AssessmentEngine
             $scoringSpec = $ownerOriginalIqScoringSpec;
         }
 
+        if ($scaleCode === 'MBTI' && in_array($selectedDriverType, ['mbti', 'generic_scoring'], true)) {
+            $scoringSpec = MbtiFormCatalog::activeScoringSpec($dirVersion, $scoringSpec);
+        }
+
         $scoringSpecVersion = (string) ($scoringSpec['version'] ?? ($scoringSpec['scoring_spec_version'] ?? ''));
         $selectedSpecVersion = trim((string) ($modelSelection['scoring_spec_version'] ?? ''));
-        if ($selectedSpecVersion !== '' && $ownerOriginalIqScoringSpec === null) {
+        if (($scoringSpec['engine_version'] ?? null) === MbtiAttemptScorer::KEY_POLE_ENGINE_VERSION) {
+            $modelSelection['scoring_spec_version'] = $scoringSpecVersion;
+        } elseif ($selectedSpecVersion !== '' && $ownerOriginalIqScoringSpec === null) {
             $scoringSpecVersion = $selectedSpecVersion;
         }
         $contentPackageVersion = (string) ($pack['content_package_version'] ?? '');
