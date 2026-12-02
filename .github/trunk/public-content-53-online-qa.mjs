@@ -596,7 +596,7 @@ function reviewedBlogReaderLines(copy) {
       block = null;
       return [];
     }
-    if (block === 'script-compare') return [line.replace(/^\s*(?:bad|good):\s+/, '')];
+    if (block === 'script-compare') return [line.replace(/^\s*(?:bad|good)(?:_label)?:\s+/, '')];
     if (block === 'timeline' || block === 'verdict-grid') {
       const entry = /^\s*(tag|tone): (.+?) title: (.+?) body: (.+)$/.exec(line);
       if (entry) return entry[1] === 'tag' ? entry.slice(2) : entry.slice(3);
