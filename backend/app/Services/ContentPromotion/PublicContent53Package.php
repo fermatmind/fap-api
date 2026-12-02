@@ -380,9 +380,7 @@ final class PublicContent53Package
         if (is_file($root.'/'.self::PACKAGE.'/reviewed-blog.json')) {
             $bytes = $this->bytes($root, 'reviewed-blog.json');
             $review = $this->bytes($root, 'reviewed-blog-review.json');
-            $chain = ReviewedBlogPublication::SCHEMA."\nreviewed-blog.json\n".hash('sha256', $bytes)
-                ."\nreviewed-blog-review.json\n".hash('sha256', $review)."\n";
-            if (hash_equals($expectedSha256, hash('sha256', $chain))) {
+            if (hash_equals($expectedSha256, ReviewedBlogPublication::packageDigest($bytes, $review))) {
                 return ReviewedBlogPublication::package($bytes, $review, $expectedSha256, $environment);
             }
         }

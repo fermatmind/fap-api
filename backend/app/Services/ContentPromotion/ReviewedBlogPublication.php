@@ -183,11 +183,29 @@ final class ReviewedBlogPublication
         ];
     }
 
+    public static function packageDigest(string $bytes, string $evidence): string
+    {
+        return hash('sha256', self::SCHEMA."\nreviewed-blog.json\n".hash('sha256', $bytes)
+            ."\nreviewed-blog-review.json\n".hash('sha256', $evidence)."\n");
+    }
+
     public static function matchesContext(PromotionContext $context): bool
     {
+        $candidatePath = $context->packageDirectory.'/reviewed-blog.json';
+        $evidencePath = $context->packageDirectory.'/reviewed-blog-review.json';
+        if (! is_file($candidatePath) || ! is_file($evidencePath)) {
+            return false;
+        }
+        $candidate = file_get_contents($candidatePath);
+        $evidence = file_get_contents($evidencePath);
+        if (! is_string($candidate) || ! is_string($evidence)
+            || ! hash_equals($context->packageSha256, self::packageDigest($candidate, $evidence))) {
+            return false;
+        }
+
         $rows = app(PublicContent53Package::class)->read(base_path(), $context->packageSha256)['candidates'];
 
-        return ($rows[0]['reviewed_blog'] ?? false) === true && count($rows) === $context->expectedRowCount;
+        return count($rows) === $context->expectedRowCount;
     }
 
     public function create(array $row, PromotionContext $context): bool
