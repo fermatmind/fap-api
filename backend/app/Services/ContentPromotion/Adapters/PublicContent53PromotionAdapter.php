@@ -15,6 +15,7 @@ use App\Services\ContentPromotion\PromotionTargetSet;
 use App\Services\ContentPromotion\PublicContent53Package;
 use App\Services\ContentPromotion\PublicContent53State;
 use App\Services\ContentPromotion\PublicContent53Writer;
+use App\Services\ContentPromotion\ReviewedBlogPublication;
 use App\Services\ContentPromotion\TraditionalArticleIndexPackage;
 use App\Services\ContentPromotion\TraditionalCmsIndexRelease;
 use App\Services\SEO\SeoDiscoverabilityCacheInvalidator;
@@ -141,6 +142,9 @@ final class PublicContent53PromotionAdapter implements ExactPackagePromotionAdap
             throw new DomainException('public_content_53_live_state_drift');
         }
         $this->states->assertPublished($rows, $state);
+        if ($rows[0]['reviewed_blog'] ?? false) {
+            app(ReviewedBlogPublication::class)->assertPublicCovers($rows);
+        }
 
         return $this->result($context, 0, $context->expectedRowCount, null, $state);
     }

@@ -8,7 +8,7 @@ import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { selectPublicContentPackage, packageDigest, executorPaths, inspectPackage, readCandidateRows, isPublic53OnlyPromotionRegistration, isPublic53OnlyContextFactoryChange } from './public-content-53-package.mjs';
 import { buildExecution, publish, recoveryFailure, recoverPreviousStagingIndex, PUBLIC_CONTENT_53_TRANSPORT_TIMEOUT_MS, TRADITIONAL_INDEX_PUBLISH_TIMEOUT_MS } from './public-content-53-publish.mjs';
-import { assertNewArticleDiscovery, assertDom, domOf, pathFor, read, projection, readOnlinePrestate, verifyOnlineCandidates, verifyReviewedBlogCover } from './public-content-53-online-qa.mjs';
+import { assertNewArticleDiscovery, assertDom, domOf, pathFor, read, projection, readOnlinePrestate, verifyOnlineCandidates } from './public-content-53-online-qa.mjs';
 import { phpConsumers } from './impact-consumers.mjs';
 test('support contact selects ten existing bilingual pages with only approved email changes',()=>{
  const paths=['backend/content_assets/public_content_53/support-contact.json','backend/content_assets/public_content_53/support-contact-review.json'];
@@ -718,19 +718,17 @@ test('new sample SEO requires exact reciprocal routes, environment robots, schem
  assert.throws(()=>assertDom(row,completed.replace('<article data-testid=', '<article data-iq-qa-hidden="true" data-testid='),{missing:true},'production'),/VISIBLE_BODY/);
 });
 
-test('reviewed blog cover retries transport errors and still rejects invalid images', async () => {
- const cover = 'https://assets.fermatmind.com/cover.webp';
- let calls = 0;
- await verifyReviewedBlogCover(cover, async (url, options) => {
-  assert.equal(url, cover);
-  assert.equal(options.redirect, 'error');
-  if (++calls === 1) throw new DOMException('transport exceeded the timeout', 'TimeoutError');
-  return new Response(new Uint8Array([1]), {headers: {'content-type':'image/webp'}});
- });
- assert.equal(calls, 2);
- await assert.rejects(verifyReviewedBlogCover(cover, async () => new Response('missing', {status:404})), /COVER_RESPONSE/);
- await assert.rejects(verifyReviewedBlogCover(cover, async () => new Response(null, {headers:{'content-type':'image/webp'}})), /COVER_RESPONSE/);
- await assert.rejects(verifyReviewedBlogCover(cover, async () => { throw new Error('invalid URL'); }), /COVER_TRANSPORT/);
+test('reviewed Taiwan blog requires sitemap and archive membership under current llms scope', () => {
+ const slug = 'signed-test-blog', base = 'https://fermatmind.com';
+ const rows = ['en','zh-CN','zh-TW'].map(locale => ({kind:'article',reviewed_blog:true,identity:{locale,slug}}));
+ const [english, chinese, traditional] = rows.map(pathFor);
+ const documents = {sitemap:rows.map(row => '<loc>'+base+pathFor(row)+'</loc>').join(''),
+  llms:base+english+' '+base+chinese, archiveEn:'<main><a href="'+english+'">Read</a></main>',
+  archiveZh:'<main><a href="'+chinese+'">Read</a></main>', archiveTw:'<main><a href="'+traditional+'">Read</a></main>'};
+ assert.doesNotThrow(() => assertNewArticleDiscovery(rows,documents));
+ assert.throws(() => assertNewArticleDiscovery(rows,{...documents,archiveTw:'<main></main>'}),/NEW_ARTICLE_DISCOVERY/);
+ assert.throws(() => assertNewArticleDiscovery(rows,{...documents,sitemap:documents.sitemap.replace(base+traditional,'')}),/NEW_ARTICLE_DISCOVERY/);
+ assert.throws(() => assertNewArticleDiscovery(rows,{...documents,llms:base+english}),/NEW_ARTICLE_DISCOVERY/);
 });
 
 test('trilingual reviewed blog verifies rendered rich text and rejects a missing verdict or alternate',()=>{

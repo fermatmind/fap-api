@@ -31,6 +31,22 @@ final class ReviewedBlogPublicationTest extends TestCase
         ReviewedBlogPublication::package(str_replace('Cover illustration', 'Different cover', $bytes), $review, str_repeat('a', 64));
     }
 
+    public function test_public_cover_readback_checks_shared_image_once_and_rejects_html(): void
+    {
+        $cover = 'https://assets.fermatmind.com/storage/media-library/signed-cover.webp';
+        $rows = array_fill(0, 3, ['snapshot' => ['cover_image_url' => $cover]]);
+        Http::preventStrayRequests();
+        Http::fake([$cover => Http::sequence()
+            ->push('webp-image', 200, ['Content-Type' => 'image/webp'])
+            ->push('<html>Unavailable</html>', 200, ['Content-Type' => 'text/html'])]);
+
+        $publisher = app(ReviewedBlogPublication::class);
+        $publisher->assertPublicCovers($rows);
+        Http::assertSentCount(1);
+        $this->expectExceptionMessage('reviewed_blog_public_cover_unavailable');
+        $publisher->assertPublicCovers($rows);
+    }
+
     public function test_three_revisions_publish_and_can_be_restored_without_personal_attestation(): void
     {
         $category = ArticleCategory::withoutGlobalScopes()->create(['org_id' => 0, 'name' => 'Career Development', 'slug' => 'career-development', 'is_active' => true]);
@@ -121,6 +137,9 @@ final class ReviewedBlogPublicationTest extends TestCase
         $this->assertTrue($source->isSourceArticle());
         foreach ($articles as $locale => $article) {
             $this->assertSame('zh-TW', $article->source_locale);
+            $this->assertTrue($article->is_indexable);
+            $this->assertTrue($article->sitemap_eligible);
+            $this->assertSame($locale !== 'zh-TW', $article->llms_eligible);
             $this->assertSame($locale === 'zh-TW' ? null : $source->id, $article->source_article_id);
             $this->assertEqualsCanonicalizing(['en', 'zh-CN', 'zh-TW'], array_keys($counterparts->readerLanguageSlugs($article)));
             $this->assertCount(4, $seo->buildAlternates($article));

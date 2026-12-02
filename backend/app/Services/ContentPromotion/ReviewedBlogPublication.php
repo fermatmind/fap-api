@@ -186,6 +186,21 @@ final class ReviewedBlogPublication
         ];
     }
 
+    public function assertPublicCovers(array $rows): void
+    {
+        $covers = array_unique(array_column(array_column($rows, 'snapshot'), 'cover_image_url'));
+        foreach ($covers as $cover) {
+            $origin = PublicMediaUrlGuard::DEFAULT_ASSET_ORIGIN.'/storage/media-library/';
+            if (! str_starts_with($cover, $origin) || PublicMediaUrlGuard::sanitizeNullableUrl($cover) !== $cover) {
+                throw new DomainException('reviewed_blog_public_cover_invalid');
+            }
+            $response = Http::connectTimeout(5)->timeout(12)->withoutRedirecting()->get($cover);
+            if (! $response->ok() || ! str_starts_with((string) $response->header('Content-Type'), 'image/') || $response->body() === '') {
+                throw new DomainException('reviewed_blog_public_cover_unavailable');
+            }
+        }
+    }
+
     public static function packageDigest(string $bytes, string $evidence): string
     {
         return hash('sha256', self::SCHEMA."\nreviewed-blog.json\n".hash('sha256', $bytes)
@@ -271,7 +286,7 @@ final class ReviewedBlogPublication
             'translation_status' => $source ? Article::TRANSLATION_STATUS_PUBLISHED : Article::TRANSLATION_STATUS_SOURCE,
             'cover_image_width' => $cover['cover_image_width'], 'cover_image_height' => $cover['cover_image_height'],
             'cover_image_variants' => array_replace($article->cover_image_variants, $cover['cover_image_variants']),
-            'is_indexable' => true, 'sitemap_eligible' => true, 'llms_eligible' => true,
+            'is_indexable' => true, 'sitemap_eligible' => true, 'llms_eligible' => $p['locale'] !== 'zh-TW',
         ])->saveQuietly();
         ArticleSeoMeta::withoutGlobalScopes()->where('article_id', $article->id)->firstOrFail()->forceFill([
             'og_image_url' => $cover['cover_image_variants']['og']['url'], 'is_indexable' => true, 'robots' => 'index,follow',

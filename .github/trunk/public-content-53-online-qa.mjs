@@ -711,7 +711,7 @@ export function assertDom(row,html,before,environment, {articleSsr=false}={}) {
     const publicTitle = title => row.new_traditional_article && row.identity.slug.startsWith('big-five-')
       ? (title.trim().replace(/(?:\s*\|\s*FermatMind)+\s*$/iu, '').trim() || title.trim()) : title;
     const documentTitle = row.kind === 'guide' ? guideDocumentTitle(seo.seo_title,row.new_traditional_guide ? '費馬測試' : 'FermatMind')
-      : `${publicTitle(seo.seo_title)} | ${row.new_traditional_article && !row.blog_translation ? '費馬測試' : 'FermatMind'}`;
+      : `${publicTitle(seo.seo_title)} | ${(row.new_traditional_article && !row.blog_translation) || (row.reviewed_blog && row.identity.locale === 'zh-TW') ? '費馬測試' : 'FermatMind'}`;
     if (!equal(dom.title.map(compact),[compact(documentTitle)])
       || !equal(dom.description.map(compact),[compact(seo.seo_description)])
       || !equal(dom.og_title.map(compact),[compact(publicTitle(seo.og_title))])
@@ -885,8 +885,12 @@ export function assertDom(row,html,before,environment, {articleSsr=false}={}) {
     const languages=dom.alternate_entries.filter(entry=>entry.hreflang).map(entry=>[entry.hreflang,entry.href]).sort();
     const expected=[['en',`https://fermatmind.com/en/articles/${row.identity.slug}`],['zh-CN',`https://fermatmind.com/zh/articles/${row.identity.slug}`],['x-default',`https://fermatmind.com/en/articles/${row.identity.slug}`]];
     if (row.reviewed_blog && !dom.image_alts.includes(row.snapshot.cover_image_alt)) throw new Error('PUBLIC_CONTENT_53_REVIEWED_BLOG_COVER_ALT');
-    if (row.reviewed_blog) expected.push(['zh-TW',`https://fermatmind.com/zh-TW/articles/${row.identity.slug}`]);
-    expected.sort();
+    const traditional = row.reviewed_blog && row.identity.locale === 'zh-TW';
+    const protectedStage = traditional && environment === 'staging';
+    if (row.reviewed_blog && environment === 'production') {
+      expected.push(['zh-TW',`https://fermatmind.com/zh-TW/articles/${row.identity.slug}`]);
+    }
+    const projected = protectedStage ? [] : expected.filter(([language]) => !traditional || language !== 'x-default').sort();
     const robots=dom.robots.join(',').toLowerCase().split(',').map(x=>x.trim());
     const nodes=[];
     const walk=value=>{if(!value || typeof value !== 'object')return;if(!Array.isArray(value) && Object.hasOwn(value,'@type'))nodes.push(value);for(const child of Object.values(value))walk(child);};
@@ -896,8 +900,8 @@ export function assertDom(row,html,before,environment, {articleSsr=false}={}) {
     const url='https://fermatmind.com'+pathFor(row);
     const article=nodes.some(node=>typed(node,'Article') && node.url === url && identity(node.mainEntityOfPage) === url && node['@id'] === url+'#article' && compact(node.headline) === compact(row.snapshot.seo_text.seo_title));
     const breadcrumb=nodes.some(node=>typed(node,'BreadcrumbList') && Array.isArray(node.itemListElement) && identity(node.itemListElement.at(-1)?.item) === url);
-    if (!equal(languages,expected) || (environment === 'production' ? !robots.includes('index') || robots.includes('noindex') : !robots.includes('noindex'))
-      || !article || !breadcrumb) throw new Error(`PUBLIC_CONTENT_53_NEW_ARTICLE_SEO_${row.page_id}`);
+    if (!equal(languages,projected) || (environment === 'production' ? !robots.includes('index') || robots.includes('noindex') : !robots.includes('noindex'))
+      || (protectedStage ? article || breadcrumb : !article || !breadcrumb)) throw new Error(`PUBLIC_CONTENT_53_NEW_ARTICLE_SEO_${row.page_id}`);
   }
   const reviewedHreflang = row.enable_hreflang === true;
   if (reviewedHreflang) {
@@ -949,38 +953,18 @@ export function assertDom(row,html,before,environment, {articleSsr=false}={}) {
       || cta.searchParams.get('target_test_slug') !== 'big-five-personality-test-ocean-model' || cta.searchParams.get('source_slug') !== 'big-five') throw new Error('PUBLIC_CONTENT_53_BIG5_TRACKING');
   }
 }
+// The public llms.txt article inventory currently consumes English and Simplified Chinese.
+const articleLlmsEligible = row => !row.reviewed_blog || row.identity.locale !== 'zh-TW';
+
 export function assertNewArticleDiscovery(rows,documents,environment='production') {
   const {sitemap,llms,archiveEn,archiveZh,archiveTw}=documents;
   const links={en:domOf(archiveEn).links,'zh-CN':domOf(archiveZh).links,'zh-TW':archiveTw ? domOf(archiveTw).links : []};
   for(const row of rows) {
     const path=pathFor(row),url='https://fermatmind.com'+path;
-    if (!sitemap.includes(`<loc>${url}</loc>`) || !llms.includes(url)
+    if (!sitemap.includes(`<loc>${url}</loc>`) || llms.includes(url) !== articleLlmsEligible(row)
       || !links[row.identity.locale].some(href=>internalTarget(href,environment)?.pathname === path)) throw new Error('PUBLIC_CONTENT_53_NEW_ARTICLE_DISCOVERY');
   }
 }
-export async function verifyReviewedBlogCover(url, fetcher) {
-  for (let attempt = 0; attempt < 3; attempt++) {
-    let response;
-    try {
-      response = await fetcher(url, {redirect:'error', signal:AbortSignal.timeout(15000)});
-      if (response.status === 200 && response.headers.get('content-type')?.startsWith('image/')) {
-        if ((await response.arrayBuffer()).byteLength > 0) return;
-      } else {
-        await response.body?.cancel().catch(() => {});
-      }
-    } catch (error) {
-      const code = error?.cause?.code ?? error?.name;
-      if (attempt < 2 && ['UND_ERR_SOCKET','UND_ERR_CONNECT_TIMEOUT','UND_ERR_HEADERS_TIMEOUT',
-        'ECONNRESET','ETIMEDOUT','EAI_AGAIN','TimeoutError','AbortError'].includes(code)) {
-        await new Promise(resolve => setTimeout(resolve, 750));
-        continue;
-      }
-      throw new Error('PUBLIC_CONTENT_53_REVIEWED_BLOG_COVER_TRANSPORT', {cause:error});
-    }
-    throw new Error('PUBLIC_CONTENT_53_REVIEWED_BLOG_COVER_RESPONSE');
-  }
-}
-
 export async function verifyOnlineCandidates(environment,backendRoot,fetcher=fetch,renderer=renderPage,prestate,packageSha256) {
   const [api,web]=hosts(environment);if(!prestate) throw new Error('PUBLIC_CONTENT_53_PRESTATE_REQUIRED');
   const rows = readCandidateRows(backendRoot,packageSha256,environment).candidates.map(row=>environment === 'staging' && row.staging_snapshot ? {...row,snapshot:row.staging_snapshot} : row);
@@ -988,7 +972,6 @@ export async function verifyOnlineCandidates(environment,backendRoot,fetcher=fet
   if (rows[0]?.traditional_cms_index) return verifyTraditionalCmsIndexAfterCache(rows,environment,fetcher,prestate);
   if (rows[0]?.traditional_article_index) return traditionalIndexOnline(rows,environment,fetcher,renderer,prestate);
   const originalIds=new Map();
-  const verifiedCovers=new Set();
   for (const row of rows) {
     if (row.staging_article_original) {
       const source=row.staging_article_original;
@@ -1087,19 +1070,13 @@ export async function verifyOnlineCandidates(environment,backendRoot,fetcher=fet
       || (native.category?.slug ?? null) !== row.taxonomy_display.category.slug
       || !equal((native.tags ?? []).map(tag=>[tag.id,tag.slug]).sort(),row.taxonomy_display.tags.map(tag=>[tag.id,tag.slug]).sort())))
       throw new Error(`PUBLIC_CONTENT_53_TRADITIONAL_ARTICLE_TAXONOMY_${row.page_id}`);
-    if (row.new_article === true && (!['is_indexable','sitemap_eligible','llms_eligible'].every(key=>native[key] === true)
+    if (row.new_article === true && (!['is_indexable','sitemap_eligible'].every(key=>native[key] === true) || native.llms_eligible !== articleLlmsEligible(row)
       || native.translation_group_id !== row.source_identity.translation_group_id || !Number.isInteger(native.published_revision_id))) throw new Error(`PUBLIC_CONTENT_53_NEW_ARTICLE_QUALIFICATION_${row.page_id}`);
     if(!before || !equal(projection(row,data),row.snapshot)
       || (createdStaging ? native.is_indexable !== row.staging_bootstrap.is_indexable || native.translation_group_id !== row.staging_source_identity.translation_group_id
         : !createdArticle && !createdTraditional && (native.id !== before.id || Object.entries(before.flags).some(([k,v])=>!equal(native[k],v))))) throw new Error(`PUBLIC_CONTENT_53_NATIVE_READBACK_${row.page_id}`);
-    if (row.reviewed_blog) {
-      const cover = row.snapshot.cover_image_url;
-      if (!verifiedCovers.has(cover)) {
-        await verifyReviewedBlogCover(cover, fetcher);
-        verifiedCovers.add(cover);
-      }
-      if (row.production_draft && native.published_revision_id !== row.production_draft.revision_id) throw new Error('PUBLIC_CONTENT_53_REVIEWED_BLOG_REVISION');
-    }
+    if (row.reviewed_blog && row.production_draft && native.published_revision_id !== row.production_draft.revision_id)
+      throw new Error('PUBLIC_CONTENT_53_REVIEWED_BLOG_REVISION');
     // One publication only. Existing 300-second public fetch caches can settle
     // while exact candidate DOM assertions remain strict and bounded.
     const deadline=Date.now()+360000;let last;
