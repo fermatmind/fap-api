@@ -99,7 +99,7 @@ final class ReviewedBlogPublication
                     'page_id' => $key, 'kind' => 'article', 'new_article' => true, 'reviewed_blog' => true,
                     'identity' => ['org_id' => 0, 'slug' => $slug, 'locale' => $locale],
                     'source_identity' => ['source_locale' => $source, 'translation_group_id' => $group],
-                    'package' => $p, 'category_id' => $item['category_id'], 'media_asset_key' => $asset,
+                    'package' => $p, 'category_id' => $item['category_id'], 'media_asset_key' => $asset, 'package_sha256' => $sha,
                     'media_sha256' => $mediaHash, 'staging_media' => $environment === 'staging' ? $stagingMedia : null, 'production_draft' => $environment === 'production' ? $baseline : null,
                     'before' => [], 'staging_before' => [],
                     'snapshot' => [
@@ -300,6 +300,29 @@ final class ReviewedBlogPublication
         }
 
         return $existing === null;
+    }
+
+    public function matchesStagedPublication(array $row, Article $article): bool
+    {
+        if (PublicContent53Package::environment() !== 'staging') {
+            return false;
+        }
+        $p = $row['package'];
+        $revision = $article->publishedRevision;
+
+        return $revision instanceof ArticleTranslationRevision && $revision->isPubliclyReadableForArticle($article)
+            && $article->working_revision_id === $revision->id && ! $article->trashed()
+            && (int) $article->org_id === 0 && $article->is_public && $article->is_indexable && $article->sitemap_eligible
+            && $article->slug === $p['slug'] && $article->locale === $p['locale']
+            && $article->translation_group_id === $p['translation_group_id'] && $revision->translation_group_id === $p['translation_group_id']
+            && $article->source_locale === $row['source_identity']['source_locale'] && $revision->source_locale === $article->source_locale
+            && $article->category_id === $row['category_id'] && $article->author_name === $p['author']
+            && $article->cover_image_url === $p['cover_image'] && $article->cover_image_alt === $p['cover_image_alt']
+            && $revision->authority_source_package === PublicContent53Package::PACKAGE
+            && $revision->authority_package_sha256 === $row['package_sha256']
+            && data_get($revision->authority_metadata_json, 'approval_kind') === 'verified_automated_exact_package'
+            && $revision->authority_source_hash === hash('sha256', $p['body_markdown'])
+            && $revision->content_md === $p['body_markdown'];
     }
 
     public function matchesDraft(array $row, Article $article): bool

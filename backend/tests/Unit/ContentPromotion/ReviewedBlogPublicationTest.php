@@ -11,6 +11,7 @@ use App\Services\Cms\ArticleSeoService;
 use App\Services\Cms\MediaVariantGenerator;
 use App\Services\ContentPromotion\PromotionContext;
 use App\Services\ContentPromotion\PublicContent53FrontendRevalidator;
+use App\Services\ContentPromotion\PublicContent53State;
 use App\Services\ContentPromotion\ReviewedBlogPublication;
 use DomainException;
 use Illuminate\Foundation\Testing\RefreshDatabase;
@@ -144,7 +145,22 @@ final class ReviewedBlogPublicationTest extends TestCase
             $this->assertEqualsCanonicalizing(['en', 'zh-CN', 'zh-TW'], array_keys($counterparts->readerLanguageSlugs($article)));
             $this->assertCount(4, $seo->buildAlternates($article));
         }
+        $state = app(PublicContent53State::class);
+        $locked = [];
+        foreach ($rows as $row) {
+            $article = $articles[$row['identity']['locale']];
+            $locked[$row['page_id']] = ['values' => $article->getRawOriginal(),
+                'published' => $article->publishedRevision->getRawOriginal(),
+                'relations' => ['article_seo_meta' => [$article->seoMeta->getRawOriginal()]]];
+            $this->assertFalse($publisher->matchesStagedPublication($row, $article));
+        }
+        config(['content_promotion.public_content_53_environment' => 'staging']);
+        $state->assertBaseline($rows);
+        $state->assertLockedBaseline($rows, $locked);
+        $this->assertTrue($publisher->matchesStagedPublication($rows[0], $source->fresh()));
+
         $articles['en']->publishedRevision->forceFill(['authority_package_sha256' => str_repeat('c', 64)])->save();
+        $this->assertFalse($publisher->matchesStagedPublication($rows[1], $articles['en']->fresh()));
         $this->assertSame([], $counterparts->readerLanguageSlugs($source->fresh()));
         $this->assertSame([], $seo->buildAlternates($source->fresh()));
         $this->assertArrayNotHasKey('zh-TW', $seo->buildAlternates($articles['en']->fresh()));

@@ -323,10 +323,14 @@ final class PublicContent53State
                 continue;
             }
             if ($row['reviewed_blog'] ?? false) {
-                $revision = Article::withoutGlobalScopes()->where($row['identity'])->first()?->workingRevision;
-                $record = DB::table('articles')->where($row['identity'])->first();
-                if (! $record || ($revision && $this->restoredArticle($row, (array) $record, (string) $revision->authority_package_sha256))) {
-                    app(ReviewedBlogPublication::class)->validate($row, false);
+                $article = Article::withoutGlobalScopes()->where($row['identity'])->first();
+                $blog = app(ReviewedBlogPublication::class);
+                if ($article && $blog->matchesStagedPublication($row, $article)) {
+                    continue;
+                }
+                $revision = $article?->workingRevision;
+                if (! $article || ($revision && $this->restoredArticle($row, $article->getAttributes(), (string) $revision->authority_package_sha256))) {
+                    $blog->validate($row, false);
 
                     continue;
                 }
@@ -411,6 +415,16 @@ final class PublicContent53State
             if (($row['new_article'] ?? false) && (($saved['missing'] ?? false) || ($saved['retained_draft'] ?? false))) {
                 continue;
             }
+            if ($row['reviewed_blog'] ?? false) {
+                $article = new Article;
+                $article->setRawAttributes($saved['values'], true);
+                $revision = new ArticleTranslationRevision;
+                $revision->setRawAttributes($saved['published'], true);
+                $article->setRelation('publishedRevision', $revision);
+                if (! app(ReviewedBlogPublication::class)->matchesStagedPublication($row, $article)) {
+                    throw new DomainException('reviewed_blog_article_collision');
+                }
+            }
             if (isset($row['featured_targets'])) {
                 $this->assertBlogFeaturedSelection($row, $saved);
             }
@@ -461,7 +475,9 @@ final class PublicContent53State
 
                         continue;
                     }
-                    $value = $values[$field] ?? null;
+                    $value = ($row['reviewed_blog'] ?? false) && in_array($field, ['cover_image_url', 'cover_image_alt'], true)
+                        ? ($saved['values'][$field] ?? null)
+                        : ($values[$field] ?? null);
                     if ($row['kind'] === 'article' && $field === 'content_md') {
                         // Match the public reader's legacy heading/newline projection.
                         // The full raw revision remains in the locked CAS/rollback state.
