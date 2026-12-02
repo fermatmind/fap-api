@@ -7,7 +7,6 @@ use App\Services\Content\ContentPacksIndex;
 use App\Services\Iq\IqOwnerOriginal30BankService;
 use App\Services\Mbti\MbtiFormCatalog;
 use App\Services\Scale\ScaleRegistry;
-use App\Services\Score\MbtiAttemptScorer;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\File;
 
@@ -151,7 +150,9 @@ class AssessmentEngine
 
         $scoringSpecVersion = (string) ($scoringSpec['version'] ?? ($scoringSpec['scoring_spec_version'] ?? ''));
         $selectedSpecVersion = trim((string) ($modelSelection['scoring_spec_version'] ?? ''));
-        if (($scoringSpec['engine_version'] ?? null) === MbtiAttemptScorer::KEY_POLE_ENGINE_VERSION) {
+        $useMbtiKeyPole = $scaleCode === 'MBTI'
+            && ($scoringSpec['engine_version'] ?? null) === MbtiFormCatalog::KEY_POLE_ENGINE_VERSION;
+        if ($useMbtiKeyPole) {
             $modelSelection['scoring_spec_version'] = $scoringSpecVersion;
         } elseif ($selectedSpecVersion !== '' && $ownerOriginalIqScoringSpec === null) {
             $scoringSpecVersion = $selectedSpecVersion;
@@ -177,6 +178,14 @@ class AssessmentEngine
             'questions.json'
         );
         if (is_array($questions)) {
+            if ($useMbtiKeyPole && is_array($questions['items'] ?? null)) {
+                // The drivers receive agreement scores keyed solely by the item pole.
+                foreach ($questions['items'] as $index => $item) {
+                    if (is_array($item)) {
+                        $questions['items'][$index]['direction'] = 1;
+                    }
+                }
+            }
             $ctxMerged['questions'] = $questions;
         }
 

@@ -6,12 +6,13 @@ namespace App\Services\Mbti;
 
 use App\Exceptions\Api\ApiProblemException;
 use App\Services\Content\ContentPacksIndex;
-use App\Services\Score\MbtiAttemptScorer;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Log;
 
 final class MbtiFormCatalog
 {
+    public const KEY_POLE_ENGINE_VERSION = 'mbti-legacy-v1.1';
+
     /**
      * @var array<string, array<string, mixed>>
      */
@@ -132,7 +133,7 @@ final class MbtiFormCatalog
         if ($version !== null && ($spec['schema'] ?? null) === 'fap.report.rules.v1'
             && ($spec['engine_version'] ?? 'mbti-legacy-v1') === 'mbti-legacy-v1') {
             $spec['version'] = $version;
-            $spec['engine_version'] = MbtiAttemptScorer::KEY_POLE_ENGINE_VERSION;
+            $spec['engine_version'] = self::KEY_POLE_ENGINE_VERSION;
         }
 
         return $spec;

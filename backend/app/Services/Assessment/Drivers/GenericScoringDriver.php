@@ -3,7 +3,6 @@
 namespace App\Services\Assessment\Drivers;
 
 use App\Services\Assessment\ScoreResult;
-use App\Services\Score\MbtiAttemptScorer;
 use RuntimeException;
 
 class GenericScoringDriver implements DriverInterface
@@ -31,8 +30,7 @@ class GenericScoringDriver implements DriverInterface
         }
 
         $fallbackScoreMap = $this->normalizeScoreMap($spec['score_map'] ?? ($spec['scoreMap'] ?? null));
-        $useKeyPoleOnly = ($spec['engine_version'] ?? null) === MbtiAttemptScorer::KEY_POLE_ENGINE_VERSION;
-        $questionIndex = $this->buildQuestionIndex($items, $dimensions, $fallbackScoreMap, $useKeyPoleOnly);
+        $questionIndex = $this->buildQuestionIndex($items, $dimensions, $fallbackScoreMap);
         if (empty($questionIndex)) {
             throw new RuntimeException('questions index empty');
         }
@@ -327,7 +325,7 @@ class GenericScoringDriver implements DriverInterface
         return $out;
     }
 
-    private function buildQuestionIndex(array $items, array $dimensions, array $fallbackScoreMap, bool $useKeyPoleOnly): array
+    private function buildQuestionIndex(array $items, array $dimensions, array $fallbackScoreMap): array
     {
         $index = [];
         foreach ($items as $item) {
@@ -346,7 +344,7 @@ class GenericScoringDriver implements DriverInterface
                 continue;
             }
 
-            $direction = $useKeyPoleOnly ? 1 : (int) ($item['direction'] ?? 1);
+            $direction = (int) ($item['direction'] ?? 1);
             $direction = $direction === 0 ? 1 : $direction;
             $keyPole = strtoupper(trim((string) ($item['key_pole'] ?? '')));
 

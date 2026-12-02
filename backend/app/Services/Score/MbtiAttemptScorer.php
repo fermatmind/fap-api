@@ -4,8 +4,6 @@ namespace App\Services\Score;
 
 class MbtiAttemptScorer
 {
-    public const KEY_POLE_ENGINE_VERSION = 'mbti-legacy-v1.1';
-
     /**
      * @param  array  $answers  [ ['question_id'=>'Q1','code'=>'A'], ... ]
      * @param  array  $questionsIndex  question_id => ['dimension','key_pole','direction','score_map','weight','code']
@@ -90,7 +88,7 @@ class MbtiAttemptScorer
             }
 
             $rawScore = (int) ($scoreMap[$code] ?? 0);
-            $direction = $engineVersion === self::KEY_POLE_ENGINE_VERSION ? 1 : (int) ($meta['direction'] ?? 1);
+            $direction = (int) ($meta['direction'] ?? 1);
             $keyPole = (string) ($meta['key_pole'] ?? '');
 
             $signed = $rawScore * (($direction === 0) ? 1 : $direction);

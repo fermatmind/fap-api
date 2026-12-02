@@ -165,7 +165,6 @@ final class MbtiFormVersionFlowTest extends TestCase
         $attempt = ['scale_code' => 'MBTI', 'pack_id' => $form['pack_id'], 'dir_version' => $form['dir_version']];
         $engine = app(AssessmentEngine::class);
         $oldSpec = json_decode(File::get($pack.'/scoring_spec.json'), true, flags: JSON_THROW_ON_ERROR);
-        $activeSpec = MbtiFormCatalog::activeScoringSpec($form['dir_version'], $oldSpec);
         $mbtiDriver = app(MbtiDriver::class);
 
         foreach ($subjects as $scenario => [$type, $scores, $choice]) {
@@ -187,11 +186,6 @@ final class MbtiFormVersionFlowTest extends TestCase
             $this->assertSame($type, $scored['result']->typeCode, $scenario);
             $this->assertSame(array_combine(['EI', 'SN', 'TF', 'JP', 'AT'], $scores), $scored['result']->axisScoresJson['scores_pct'], $scenario);
             $this->assertSame('generic_scoring', $scored['driver_type']);
-
-            $direct = $mbtiDriver->score($answers, $activeSpec, ['questions' => $questions]);
-            $this->assertSame($type, $direct->typeCode);
-            $this->assertSame($scored['result']->axisScoresJson['scores_pct'], $direct->axisScoresJson['scores_pct']);
-            $this->assertSame('mbti-legacy-v1.1', $direct->axisScoresJson['engine_version']);
 
             if ($scenario === 'left') {
                 $legacy = $mbtiDriver->score($answers, $oldSpec, ['questions' => $questions]);
