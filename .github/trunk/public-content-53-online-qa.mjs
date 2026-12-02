@@ -958,6 +958,29 @@ export function assertNewArticleDiscovery(rows,documents,environment='production
       || !links[row.identity.locale].some(href=>internalTarget(href,environment)?.pathname === path)) throw new Error('PUBLIC_CONTENT_53_NEW_ARTICLE_DISCOVERY');
   }
 }
+export async function verifyReviewedBlogCover(url, fetcher) {
+  for (let attempt = 0; attempt < 3; attempt++) {
+    let response;
+    try {
+      response = await fetcher(url, {redirect:'error', signal:AbortSignal.timeout(15000)});
+      if (response.status === 200 && response.headers.get('content-type')?.startsWith('image/')) {
+        if ((await response.arrayBuffer()).byteLength > 0) return;
+      } else {
+        await response.body?.cancel().catch(() => {});
+      }
+    } catch (error) {
+      const code = error?.cause?.code ?? error?.name;
+      if (attempt < 2 && ['UND_ERR_SOCKET','UND_ERR_CONNECT_TIMEOUT','UND_ERR_HEADERS_TIMEOUT',
+        'ECONNRESET','ETIMEDOUT','EAI_AGAIN','TimeoutError','AbortError'].includes(code)) {
+        await new Promise(resolve => setTimeout(resolve, 750));
+        continue;
+      }
+      throw new Error('PUBLIC_CONTENT_53_REVIEWED_BLOG_COVER_TRANSPORT', {cause:error});
+    }
+    throw new Error('PUBLIC_CONTENT_53_REVIEWED_BLOG_COVER_RESPONSE');
+  }
+}
+
 export async function verifyOnlineCandidates(environment,backendRoot,fetcher=fetch,renderer=renderPage,prestate,packageSha256) {
   const [api,web]=hosts(environment);if(!prestate) throw new Error('PUBLIC_CONTENT_53_PRESTATE_REQUIRED');
   const rows = readCandidateRows(backendRoot,packageSha256,environment).candidates.map(row=>environment === 'staging' && row.staging_snapshot ? {...row,snapshot:row.staging_snapshot} : row);
@@ -965,6 +988,7 @@ export async function verifyOnlineCandidates(environment,backendRoot,fetcher=fet
   if (rows[0]?.traditional_cms_index) return verifyTraditionalCmsIndexAfterCache(rows,environment,fetcher,prestate);
   if (rows[0]?.traditional_article_index) return traditionalIndexOnline(rows,environment,fetcher,renderer,prestate);
   const originalIds=new Map();
+  const verifiedCovers=new Set();
   for (const row of rows) {
     if (row.staging_article_original) {
       const source=row.staging_article_original;
@@ -1069,10 +1093,12 @@ export async function verifyOnlineCandidates(environment,backendRoot,fetcher=fet
       || (createdStaging ? native.is_indexable !== row.staging_bootstrap.is_indexable || native.translation_group_id !== row.staging_source_identity.translation_group_id
         : !createdArticle && !createdTraditional && (native.id !== before.id || Object.entries(before.flags).some(([k,v])=>!equal(native[k],v))))) throw new Error(`PUBLIC_CONTENT_53_NATIVE_READBACK_${row.page_id}`);
     if (row.reviewed_blog) {
-      const image = await fetcher(row.snapshot.cover_image_url, {redirect:'error',signal:AbortSignal.timeout(15000)});
-      if (image.status !== 200 || !image.headers.get('content-type')?.startsWith('image/')) throw new Error('PUBLIC_CONTENT_53_REVIEWED_BLOG_COVER_RESPONSE');
+      const cover = row.snapshot.cover_image_url;
+      if (!verifiedCovers.has(cover)) {
+        await verifyReviewedBlogCover(cover, fetcher);
+        verifiedCovers.add(cover);
+      }
       if (row.production_draft && native.published_revision_id !== row.production_draft.revision_id) throw new Error('PUBLIC_CONTENT_53_REVIEWED_BLOG_REVISION');
-      await image.body?.cancel();
     }
     // One publication only. Existing 300-second public fetch caches can settle
     // while exact candidate DOM assertions remain strict and bounded.

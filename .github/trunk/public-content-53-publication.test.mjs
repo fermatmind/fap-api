@@ -8,7 +8,7 @@ import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { selectPublicContentPackage, packageDigest, executorPaths, inspectPackage, readCandidateRows, isPublic53OnlyPromotionRegistration, isPublic53OnlyContextFactoryChange } from './public-content-53-package.mjs';
 import { buildExecution, publish, recoveryFailure, recoverPreviousStagingIndex, PUBLIC_CONTENT_53_TRANSPORT_TIMEOUT_MS, TRADITIONAL_INDEX_PUBLISH_TIMEOUT_MS } from './public-content-53-publish.mjs';
-import { assertNewArticleDiscovery, assertDom, domOf, pathFor, read, projection, readOnlinePrestate, verifyOnlineCandidates } from './public-content-53-online-qa.mjs';
+import { assertNewArticleDiscovery, assertDom, domOf, pathFor, read, projection, readOnlinePrestate, verifyOnlineCandidates, verifyReviewedBlogCover } from './public-content-53-online-qa.mjs';
 import { phpConsumers } from './impact-consumers.mjs';
 test('support contact selects ten existing bilingual pages with only approved email changes',()=>{
  const paths=['backend/content_assets/public_content_53/support-contact.json','backend/content_assets/public_content_53/support-contact-review.json'];
@@ -716,6 +716,21 @@ test('new sample SEO requires exact reciprocal routes, environment robots, schem
  for(const absent of [completed.replace(/<main>[\s\S]*<\/main>/,'<main>Loading article</main>'),completed.replace(/<main>[\s\S]*<\/main>/,'<main>Loading article</main><script>Keep the result.</script>')])
   assert.throws(()=>assertDom(row,absent,{missing:true},'production',{articleSsr:true}),/DOM_STRUCTURE/);
  assert.throws(()=>assertDom(row,completed.replace('<article data-testid=', '<article data-iq-qa-hidden="true" data-testid='),{missing:true},'production'),/VISIBLE_BODY/);
+});
+
+test('reviewed blog cover retries transport errors and still rejects invalid images', async () => {
+ const cover = 'https://assets.fermatmind.com/cover.webp';
+ let calls = 0;
+ await verifyReviewedBlogCover(cover, async (url, options) => {
+  assert.equal(url, cover);
+  assert.equal(options.redirect, 'error');
+  if (++calls === 1) throw new DOMException('transport exceeded the timeout', 'TimeoutError');
+  return new Response(new Uint8Array([1]), {headers: {'content-type':'image/webp'}});
+ });
+ assert.equal(calls, 2);
+ await assert.rejects(verifyReviewedBlogCover(cover, async () => new Response('missing', {status:404})), /COVER_RESPONSE/);
+ await assert.rejects(verifyReviewedBlogCover(cover, async () => new Response(null, {headers:{'content-type':'image/webp'}})), /COVER_RESPONSE/);
+ await assert.rejects(verifyReviewedBlogCover(cover, async () => { throw new Error('invalid URL'); }), /COVER_TRANSPORT/);
 });
 
 test('trilingual reviewed blog verifies rendered rich text and rejects a missing verdict or alternate',()=>{
