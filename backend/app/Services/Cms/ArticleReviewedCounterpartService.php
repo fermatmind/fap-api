@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace App\Services\Cms;
 
 use App\Models\Article;
-use App\Services\ContentPromotion\PublicContent53Package;
 use App\Support\ArticleSourceTargetSnapshot;
 use App\Support\CanonicalFrontendUrl;
 use App\Support\CanonicalTranslationPayloadHash as Hash;
@@ -17,6 +16,9 @@ use Throwable;
 /** Published-language correspondence is independent of historical translation ownership. */
 final class ArticleReviewedCounterpartService
 {
+    // Read the stored authority identity without pulling promotion writers into public readers.
+    private const REVIEWED_BLOG_AUTHORITY_PACKAGE = 'content_assets/public_content_53';
+
     public function binding(Article $article): ?array
     {
         $article->loadMissing('seoMeta');
@@ -192,7 +194,7 @@ final class ArticleReviewedCounterpartService
                 || $revision->translation_group_id !== $group || $revision->source_locale !== 'zh-TW'
                 || (int) $revision->source_article_id !== (int) $source->id || $revision->source_version_hash !== $sourceVersion
                 || ($expectedSource !== null && $revision->translated_from_version_hash !== $sourceVersion)
-                || $revision->authority_source_package !== PublicContent53Package::PACKAGE || $revision->authority_package_sha256 !== $digest
+                || $revision->authority_source_package !== self::REVIEWED_BLOG_AUTHORITY_PACKAGE || $revision->authority_package_sha256 !== $digest
                 || data_get($revision->authority_metadata_json, 'approval_kind') !== 'verified_automated_exact_package'
                 || $revision->authority_source_hash !== hash('sha256', (string) $revision->content_md)) {
                 return [];
