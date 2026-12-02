@@ -50,7 +50,9 @@ final class PublicContent53FrontendRevalidator
             $requests[] = ['kind' => 'discovery', 'identity' => ['locale' => 'en', 'slug' => 'articles']];
         }
         foreach ($requests as $row) {
-            if ((($row['new_traditional_article'] ?? false) && ! ($row['blog_translation'] ?? false)) || ($row['new_traditional_guide'] ?? false) || ($row['new_traditional_topic'] ?? false)) {
+            if ((($row['new_traditional_article'] ?? false) && ! ($row['blog_translation'] ?? false))
+                || (($row['reviewed_blog'] ?? false) && $row['identity']['locale'] === 'zh-TW')
+                || ($row['new_traditional_guide'] ?? false) || ($row['new_traditional_topic'] ?? false)) {
                 // The zh-TW page uses no-store. Its original readers are handled above.
                 continue;
             }
@@ -63,9 +65,6 @@ final class PublicContent53FrontendRevalidator
                 $content = ['type' => 'public_content_53'];
             } elseif ($row['kind'] === 'discovery') {
                 $paths = ['/en/articles', '/zh/articles', '/sitemap.xml', '/llms.txt', '/llms-full.txt'];
-                if ($rows[0]['reviewed_blog'] ?? false) {
-                    $paths[] = '/zh-TW/articles';
-                }
                 $content = ['type' => 'public_content_53'];
             } elseif ($row['kind'] === 'article') {
                 $article = Article::query()->withoutGlobalScopes()->where($row['identity'])->firstOrFail();

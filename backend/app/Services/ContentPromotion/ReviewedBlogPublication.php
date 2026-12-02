@@ -276,7 +276,10 @@ final class ReviewedBlogPublication
         ArticleSeoMeta::withoutGlobalScopes()->where('article_id', $article->id)->firstOrFail()->forceFill([
             'og_image_url' => $cover['cover_image_variants']['og']['url'], 'is_indexable' => true, 'robots' => 'index,follow',
         ])->save();
-        $published = app(ArticlePublishService::class)->publishArticle($article->id, 'verified_reviewed_blog_package', dispatchFollowUp: false);
+        // The batch adapter invalidates the shared reader caches once after commit.
+        $published = app(ArticlePublishService::class)->publishArticle(
+            $article->id, 'verified_reviewed_blog_package', dispatchFollowUp: false, invalidateDiscoverability: false,
+        );
         if ($published->published_revision_id !== $revision->id || $published->publishedRevision?->content_md !== $p['body_markdown']) {
             throw new DomainException('reviewed_blog_revision_readback_failed');
         }

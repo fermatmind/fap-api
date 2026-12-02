@@ -88,8 +88,12 @@ final class ArticlePublishService
             && hash_equals((string) $import->body_hash, $bodyHash((string) $working->content_md));
     }
 
-    public function publishArticle(int $articleId, string $source = 'article_publish_service', bool $dispatchFollowUp = true): Article
-    {
+    public function publishArticle(
+        int $articleId,
+        string $source = 'article_publish_service',
+        bool $dispatchFollowUp = true,
+        bool $invalidateDiscoverability = true,
+    ): Article {
         if ($articleId <= 0) {
             throw new InvalidArgumentException('article_id must be positive.');
         }
@@ -136,11 +140,13 @@ final class ArticlePublishService
         // Keep the database audit inside a possible outer bilingual transaction.
         // Only its external follow-up and reader side effects wait for commit.
         ContentReleaseAudit::log('article', $article, $source, dispatchFollowUp: false);
-        DB::afterCommit(function () use ($article, $source, $dispatchFollowUp): void {
+        DB::afterCommit(function () use ($article, $source, $dispatchFollowUp, $invalidateDiscoverability): void {
             if ($dispatchFollowUp) {
                 ContentReleaseFollowUp::dispatch('article', $article, $source);
             }
-            $this->seoDiscoverabilityCacheInvalidator->flushArticleDiscoverabilityCaches();
+            if ($invalidateDiscoverability) {
+                $this->seoDiscoverabilityCacheInvalidator->flushArticleDiscoverabilityCaches();
+            }
             $this->dispatchUrlTruthChange($article, 'publish');
         });
 

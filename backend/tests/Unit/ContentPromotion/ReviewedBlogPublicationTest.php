@@ -10,10 +10,12 @@ use App\Models\MediaAsset;
 use App\Services\Cms\ArticleSeoService;
 use App\Services\Cms\MediaVariantGenerator;
 use App\Services\ContentPromotion\PromotionContext;
+use App\Services\ContentPromotion\PublicContent53FrontendRevalidator;
 use App\Services\ContentPromotion\ReviewedBlogPublication;
 use DomainException;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Storage;
 use Tests\TestCase;
 
@@ -59,6 +61,26 @@ final class ReviewedBlogPublicationTest extends TestCase
             $this->assertCount(4, app(ArticleSeoService::class)->buildAlternates($article));
         }
         $this->assertDatabaseCount('review_attestations', 0);
+
+        config(['ops.content_release_observability.hmac_revalidation_url' => 'https://example.test/api/content-release/revalidate',
+            'ops.content_release_observability.hmac_revalidation_secret' => 'fixture-only-key']);
+        $paths = [];
+        Http::fake(['*' => function ($request) use (&$paths) {
+            $data = $request->data();
+            $content = $data['content'];
+            $requested = $data['cache_signal']['paths'];
+            array_push($paths, ...$requested);
+            $tags = $content['type'] === 'article' ? [
+                'article-detail:'.$content['locale'].':'.$content['slug'],
+                'article-seo:'.$content['locale'].':'.$content['slug'],
+            ] : [];
+
+            return Http::response(['ok' => true, 'revalidated_paths' => $requested, 'rejected_paths' => [], 'invalidated_tags' => $tags]);
+        }]);
+        app(PublicContent53FrontendRevalidator::class)->revalidate($rows);
+        $this->assertContains('/en/articles/reviewed-blog-example', $paths);
+        $this->assertContains('/zh/articles/reviewed-blog-example', $paths);
+        $this->assertFalse(collect($paths)->contains(fn ($p) => str_starts_with($p, '/zh-TW/')));
 
         try {
             DB::transaction(fn () => $publisher->create($rows[0], $context));
