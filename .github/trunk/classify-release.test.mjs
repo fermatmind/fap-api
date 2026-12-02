@@ -56,6 +56,24 @@ test('push paths remain checked even when they cancel an unreleased change', () 
   assert.equal(result.scope.validation_base_sha, before);
 });
 
+test('withdrawing both unreleased blog inputs preserves checks without selecting publication', () => {
+  const inputs = ['reviewed-blog.json', 'reviewed-blog-review.json']
+    .map(name => `backend/content_assets/public_content_53/${name}`);
+  const service = 'backend/app/Services/ContentPromotion/ReviewedBlogPublication.php';
+  const policy = (pushed, remaining) => classifyRelease({
+    pushBase: before, head, baseline: { sha: prod, runId: 7 },
+    isAncestor: () => true,
+    diffPaths: (base, candidate) => base === before ? pushed : candidate === before ? [...inputs, service] : remaining,
+  });
+  const withdrawal = policy(inputs, [service]);
+  assert.equal(withdrawal.deploy, true);
+  assert.equal(withdrawal.operations.public_content_53_checks, true);
+  assert.equal(withdrawal.operations.public_content_53_publish, false);
+  assert.equal(withdrawal.operations.public_content_53_package, null);
+  assert.equal(policy(inputs, [inputs[1], service]).operations.public_content_53_package, 'reviewed-blog');
+  assert.equal(policy([inputs[0]], [inputs[1], service]).operations.public_content_53_package, 'reviewed-blog');
+});
+
 test('unknown, zero, and non-forward baselines fail closed', () => {
   for (const sha of ['unknown', '0'.repeat(40), prod]) {
     assert.throws(() => classifyRelease({ pushBase: before, head, baseline: { sha }, isAncestor: () => false }), /baseline/);

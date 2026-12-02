@@ -2,11 +2,14 @@ import { selectOperations } from './impact-consumers.mjs';
 import { githubProductionEvidence } from './production-evidence.mjs';
 import { execFileSync, spawnSync } from 'node:child_process';
 import { classifyPaths } from './classify-paths.mjs';
+import { packagePath } from './public-content-53-package.mjs';
 import { analyzeCareerContentOnlyFromGit } from './classify-career-content-only.mjs';
 import { writeFileSync } from 'node:fs';
 
 const productionJob = 'Production exact-SHA activation, smoke, and LKG fallback';
 const activationStep = 'Deploy once and automatically restore LKG after committed smoke failure';
+const reviewedBlogInputs = ['reviewed-blog.json', 'reviewed-blog-review.json']
+  .map(name => `backend/${packagePath}/${name}`);
 const validSha = (value) => /^[a-f0-9]{40}$/.test(value ?? '') && value !== '0'.repeat(40);
 
 export async function productionBaseline({ listRuns, listJobs, candidateSha, skipEvidence }) {
@@ -54,6 +57,17 @@ export function classifyRelease({ pushBase, head, baseline, diffPaths, isAncesto
   const pendingPaths = diffPaths(baseline.sha, pushBase);
   const pendingRuntime = pendingPaths.length > 0 && classifyPaths(pendingPaths).deploy;
   const classification = pendingRuntime ? classifyPaths([...pushPaths, ...pendingPaths]) : push;
+  // A full withdrawal cancels this unpublished batch while retaining the union of CI checks.
+  if (classification.operations.public_content_53_package === 'reviewed-blog'
+    && isAncestor(baseline.sha, pushBase)
+    && reviewedBlogInputs.every(path => pushPaths.includes(path) && pendingPaths.includes(path))) {
+    const productionChanges = new Set(diffPaths(baseline.sha, head));
+    if (reviewedBlogInputs.every(path => !productionChanges.has(path))) {
+      classification.operations.public_content_53_publish = false;
+      classification.operations.public_content_53_package = null;
+    }
+  }
+
   return {
     ...classification,
     scope: {

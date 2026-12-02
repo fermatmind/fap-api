@@ -8,6 +8,7 @@ import socket
 import socketserver
 import struct
 import threading
+import urllib.error
 import urllib.parse
 import subprocess
 import tempfile
@@ -155,22 +156,18 @@ class CareerGzipTransformTest(unittest.TestCase):
 class CareerGzipWireTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.directory = tempfile.TemporaryDirectory()
+        cls.directory = tempfile.TemporaryDirectory(dir="/tmp")
+        cls.addClassCleanup(cls.directory.cleanup)
         cls.root = Path(cls.directory.name)
         cls.payload = json.dumps({'bundle_kind': 'career_job_index', 'bundle_version': 'career.protocol.job_index.v1', 'items': [{'identity': {'canonical_slug': 'role-' + str(i)}, 'titles': {'canonical_en': 'Public role ' + str(i), 'canonical_zh': '公开职业' + str(i)}} for i in range(1046)]}, ensure_ascii=False).encode()
         # Transport fixtures, not production business acceptance.
         (cls.root / 'body.json').write_bytes(cls.payload)
         (cls.root / 'body.json.gz').write_bytes(gzip.compress(cls.payload))
-        sock = socket.socket();sock.bind(('127.0.0.1', 0));cls.port = sock.getsockname()[1];sock.close()
         prefix = str(cls.root) + '/'
-        handler = 'location ~ \\.php$ {\n fastcgi_param SCRIPT_FILENAME $realpath_root$fastcgi_script_name;\n fastcgi_pass unix:/unused;\n}'
-        source = 'server {\nlisten 443 ssl;\nserver_name api.fermatmind.com;\n' + handler + '\n}\n'
-        candidate = module.transform(source, 'api.fermatmind.com', lambda _: '')
-        start = candidate.index(module.BEGIN);end = candidate.index(module.END) + len(module.END)
-        exact = candidate[start:end]
-        exact = exact[:exact.index('        rewrite ^')] + '''        proxy_pass http://127.0.0.1:UPSTREAM/index.php$is_args$args;
-    }
-'''
+        with socket.socket() as listener:
+            listener.bind(('127.0.0.1', 0))
+            cls.port = listener.getsockname()[1]
+
         def record(kind, content):
             return struct.pack('!BBHHBB', 1, kind, 1, len(content), 0, 0) + content
         def read_exact(stream, count):
@@ -197,6 +194,7 @@ class CareerGzipWireTest(unittest.TestCase):
             return params
         class Handler(socketserver.BaseRequestHandler):
             def handle(self):
+                self.request.settimeout(3)
                 parameters = b''
                 while True:
                     _, kind, _, size, padding, _ = struct.unpack('!BBHHBB', read_exact(self.request, 8))
@@ -216,9 +214,14 @@ class CareerGzipWireTest(unittest.TestCase):
                 response = headers + body
                 for offset in range(0, len(response), 60000):self.request.sendall(record(6, response[offset:offset + 60000]))
                 self.request.sendall(record(6, b'') + record(3, b'\0' * 8))
-        cls.upstream = socketserver.TCPServer(('127.0.0.1', 0), Handler)
-        cls.thread = threading.Thread(target=cls.upstream.serve_forever, daemon=True);cls.thread.start()
-        handler = HANDLER.replace('    include fastcgi_params;', '    fastcgi_param QUERY_STRING $query_string;\n    fastcgi_param REQUEST_URI $request_uri;').replace('unix:/run/php/existing-fpm.sock', '127.0.0.1:' + str(cls.upstream.server_address[1]))
+        upstream_path = cls.root / 'fastcgi.sock'
+        upstream = socketserver.UnixStreamServer(str(upstream_path), Handler)
+        cls.addClassCleanup(upstream.server_close)
+        thread = threading.Thread(target=upstream.serve_forever, daemon=True)
+        thread.start()
+        cls.addClassCleanup(thread.join, 1)
+        cls.addClassCleanup(upstream.shutdown)
+        handler = HANDLER.replace('    include fastcgi_params;', '    fastcgi_param QUERY_STRING $query_string;\n    fastcgi_param REQUEST_URI $request_uri;').replace('unix:/run/php/existing-fpm.sock', f'unix:{upstream_path}')
         source = 'server {\nlisten 443 ssl;\nserver_name api.fermatmind.com;\n' + handler + '\n}\n'
         candidate = module.transform(source, 'api.fermatmind.com', lambda _: '')
         exact = candidate[candidate.index(module.BEGIN):candidate.index(module.END)]
@@ -241,21 +244,34 @@ http {{
 '''
         (cls.root / 'index.php').write_text('transport fixture')
         cls.config = cls.root / 'nginx.conf';cls.config.write_text(config)
-        subprocess.run(['nginx', '-t', '-p', prefix, '-c', str(cls.config)], check=True, capture_output=True)
+        subprocess.run(['nginx', '-t', '-p', prefix, '-c', str(cls.config)], check=True, capture_output=True, timeout=5)
         cls.process = subprocess.Popen(['nginx', '-p', prefix, '-c', str(cls.config), '-g', 'daemon off;'], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        cls.addClassCleanup(cls.stop_nginx)
         for _ in range(50):
+            if cls.process.poll() is not None:
+                break
             try:
-                with socket.create_connection(('127.0.0.1', cls.port), timeout=.1):break
-            except OSError:time.sleep(.05)
+                with socket.create_connection(('127.0.0.1', cls.port), timeout=.1):
+                    if cls.process.poll() is None:
+                        return
+            except OSError:
+                time.sleep(.05)
+        raise RuntimeError('Nginx wire fixture did not start')
 
     @classmethod
-    def tearDownClass(cls):
-        cls.process.terminate();cls.process.wait(timeout=5);cls.upstream.shutdown();cls.upstream.server_close();cls.thread.join();cls.directory.cleanup()
+    def stop_nginx(cls):
+        if cls.process.poll() is None:
+            cls.process.terminate()
+            try:
+                cls.process.wait(timeout=5)
+            except subprocess.TimeoutExpired:
+                cls.process.kill()
+                cls.process.wait(timeout=5)
 
     def read(self, encoding=None, suffix='?locale=en', route=module.ROUTE):
         headers = {} if encoding is None else {'Accept-Encoding': encoding}
         try:
-            response = urllib.request.urlopen(urllib.request.Request(f'http://127.0.0.1:{self.port}' + route + suffix, headers=headers))
+            response = urllib.request.urlopen(urllib.request.Request(f'http://127.0.0.1:{self.port}' + route + suffix, headers=headers), timeout=5)
         except urllib.error.HTTPError as error:
             response = error
         with response:
