@@ -724,9 +724,9 @@ test('reviewed Taiwan blog requires sitemap and archive membership under current
  const [english, chinese, traditional] = rows.map(pathFor);
  const documents = {sitemap:rows.map(row => '<loc>'+base+pathFor(row)+'</loc>').join(''),
   llms:base+english+' '+base+chinese, archiveEn:'<main><a href="'+english+'">Read</a></main>',
-  archiveZh:'<main><a href="'+chinese+'">Read</a></main>', archiveTw:'<main><a href="'+traditional+'">Read</a></main>'};
+  archiveZh:'<main><a href="'+chinese+'">Read</a></main>', archiveTw:'<section aria-labelledby="blog-latest-title"><article><a href="'+traditional+'">Read</a></article></section>'};
  assert.doesNotThrow(() => assertNewArticleDiscovery(rows,documents));
- assert.throws(() => assertNewArticleDiscovery(rows,{...documents,archiveTw:'<main></main>'}),/NEW_ARTICLE_DISCOVERY/);
+ assert.throws(() => assertNewArticleDiscovery(rows,{...documents,archiveTw:'<section aria-labelledby="blog-latest-title"><article hidden><a href="'+traditional+'">Hidden</a></article></section><footer><a href="'+traditional+'">Footer</a></footer>'}),/NEW_ARTICLE_DISCOVERY/);
  assert.throws(() => assertNewArticleDiscovery(rows,{...documents,sitemap:documents.sitemap.replace(base+traditional,'')}),/NEW_ARTICLE_DISCOVERY/);
  assert.throws(() => assertNewArticleDiscovery(rows,{...documents,llms:base+english}),/NEW_ARTICLE_DISCOVERY/);
 });

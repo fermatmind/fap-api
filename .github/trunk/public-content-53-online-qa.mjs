@@ -60,7 +60,7 @@ export async function read(url, fetcher, allowStagingBootstrap404 = false, heade
 const parseApi = bytes => {
   try { return JSON.parse(bytes); } catch { throw new Error('PUBLIC_CONTENT_53_API_JSON_INVALID'); }
 };
-export function domOf(html, {articleSsr=false}={}) {
+export function domOf(html, {articleSsr=false, traditionalBlogArchive=false}={}) {
   const code = String.raw`
 $doc = new DOMDocument; libxml_use_internal_errors(true);
 if (!$doc->loadHTML(stream_get_contents(STDIN), LIBXML_NONET)) throw new RuntimeException('invalid DOM');
@@ -68,9 +68,11 @@ $xp = new DOMXPath($doc);
 // A completed Next.js stream still contains its loading main and a hidden
 // React transport segment. Raw acceptance selects the real Article subtree;
 // the separate browser pass retains the unique visible-main requirement.
-$mainQuery = $argv[1] === 'article_ssr'
- ? '//main[not(ancestor::main) and .//article[@data-testid="article-detail-content"]]'
- : '//main[not(ancestor::main)]';
+$mainQuery = match ($argv[1]) {
+ 'article_ssr' => '//main[not(ancestor::main) and .//article[@data-testid="article-detail-content"]]',
+ 'traditional_blog_archive' => '//section[@aria-labelledby="blog-latest-title" and not(@hidden) and not(@aria-hidden="true")]',
+ default => '//main[not(ancestor::main)]',
+};
 $walk = function($node) use (&$walk) {
  if ($node instanceof DOMElement && (in_array($node->tagName,['script','style','template','noscript']) || $node->getAttribute('data-iq-qa-hidden') === 'true' || $node->hasAttribute('hidden') || $node->getAttribute('aria-hidden') === 'true')) return '';
  if ($node instanceof DOMText) return $node->nodeValue;
@@ -110,7 +112,8 @@ echo json_encode(['language'=>$doc->documentElement->getAttribute('lang'),'link_
  'og_title'=>$values('//meta[@property="og:title"]','content'),'og_description'=>$values('//meta[@property="og:description"]','content'),
  'canonical'=>$canonicalLinks,'robots'=>$values('//meta[@name="robots"]','content'),
  'alternates'=>$alternateLinks,'alternate_entries'=>$alternateEntries],JSON_THROW_ON_ERROR);`;
-  return JSON.parse(execFileSync('php',['-r',code,articleSsr?'article_ssr':'dom'],{input:html,encoding:'utf8',maxBuffer:3000000,timeout:15000,stdio:['pipe','pipe','pipe']}));
+  const surface = traditionalBlogArchive ? 'traditional_blog_archive' : articleSsr ? 'article_ssr' : 'dom';
+  return JSON.parse(execFileSync('php',['-r',code,surface],{input:html,encoding:'utf8',maxBuffer:3000000,timeout:15000,stdio:['pipe','pipe','pipe']}));
 }
 export function projection(row,data) {
   const value = data[row.kind];
@@ -958,7 +961,7 @@ const articleLlmsEligible = row => !row.reviewed_blog || row.identity.locale !==
 
 export function assertNewArticleDiscovery(rows,documents,environment='production') {
   const {sitemap,llms,archiveEn,archiveZh,archiveTw}=documents;
-  const links={en:domOf(archiveEn).links,'zh-CN':domOf(archiveZh).links,'zh-TW':archiveTw ? domOf(archiveTw).links : []};
+  const links={en:domOf(archiveEn).links,'zh-CN':domOf(archiveZh).links,'zh-TW':archiveTw ? Object.keys(domOf(archiveTw, {traditionalBlogArchive:true}).link_labels) : []};
   for(const row of rows) {
     const path=pathFor(row),url='https://fermatmind.com'+path;
     if (!sitemap.includes(`<loc>${url}</loc>`) || llms.includes(url) !== articleLlmsEligible(row)
