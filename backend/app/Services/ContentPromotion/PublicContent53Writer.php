@@ -162,7 +162,8 @@ final class PublicContent53Writer
                 continue;
             }
             if (($row['new_article'] ?? false) && (($saved['missing'] ?? false) || ($saved['retained_draft'] ?? false))) {
-                $created += app(RiasecCodeSampleArticles::class)->create($row, $context) ? 1 : 0;
+                $creator = ($row['reviewed_blog'] ?? false) ? ReviewedBlogPublication::class : RiasecCodeSampleArticles::class;
+                $created += app($creator)->create($row, $context) ? 1 : 0;
                 $written[$row['page_id']] = true;
 
                 continue;
@@ -184,7 +185,11 @@ final class PublicContent53Writer
             $written[$row['page_id']] = true;
         }
 
-        app(RiasecCodeSampleArticles::class)->enableGates($rows, $written);
+        app(RiasecCodeSampleArticles::class)->enableGates(array_filter($rows, static fn (array $row): bool => ! ($row['reviewed_blog'] ?? false)), $written);
+        $writtenBlogs = array_filter($rows, static fn (array $row): bool => ($row['reviewed_blog'] ?? false) && isset($written[$row['page_id']]));
+        if ($writtenBlogs !== []) {
+            app(ReviewedBlogPublication::class)->enableGates($writtenBlogs);
+        }
         foreach ($this->enableReviewedHreflang($rows) as $pageId) {
             $written[$pageId] = true;
         }
@@ -325,7 +330,18 @@ final class PublicContent53Writer
                 continue;
             }
             if (($saved['missing'] ?? false) || ($saved['retained_draft'] ?? false)) {
-                app(RiasecCodeSampleArticles::class)->unpublish($after[$id], $context);
+                if (($rows[$id]['reviewed_blog'] ?? false) && $rows[$id]['production_draft'] !== null) {
+                    $this->restoreValues('articles', $saved['values']);
+                    $this->restoreValues('article_translation_revisions', $saved['working'][0]);
+                    $this->restoreValues('article_seo_meta', $saved['relations']['article_seo_meta'][0]);
+                    $article = Article::withoutGlobalScopes()->findOrFail($saved['values']['id']);
+                    $decision = $this->material->recordUnpublished($article, now());
+                    event(new \App\Events\PublicAuthorityChanged('article', (string) $article->id, $article->locale, $decision->material_fingerprint, 'unpublish'));
+
+                    continue;
+                }
+                $publisher = ($rows[$id]['reviewed_blog'] ?? false) ? ReviewedBlogPublication::class : RiasecCodeSampleArticles::class;
+                app($publisher)->unpublish($after[$id], $context);
 
                 continue;
             }

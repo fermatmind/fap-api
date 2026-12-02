@@ -99,17 +99,23 @@ final class PublicContent53State
                 unset($where['slug']);
             }
             $records = $this->query($table, $where, $lock);
+            if (($row['reviewed_blog'] ?? false) && $records === [] && $row['production_draft'] !== null) {
+                throw new DomainException('reviewed_blog_baseline_missing');
+            }
             if (($row['new_article'] ?? false) && $records === []) {
                 $state[$row['page_id']] = ['table' => 'articles', 'missing' => true, 'values' => [], 'relations' => []];
 
                 continue;
             }
-            if (($row['new_article'] ?? false) && count($records) === 1 && RiasecCodeSampleArticles::isRestored($records[0], $sha)) {
+            if (($row['new_article'] ?? false) && count($records) === 1 && $this->restoredArticle($row, $records[0], $sha)) {
                 $values = $records[0];
                 $state[$row['page_id']] = ['table' => 'articles', 'retained_draft' => true, 'values' => $values,
                     'working' => $this->query('article_translation_revisions', ['id' => $values['working_revision_id']], $lock),
                     'source' => $this->query('articles', ['id' => $values['source_article_id'] ?? $values['id']], $lock),
                     'relations' => ['article_seo_meta' => $this->query('article_seo_meta', ['article_id' => $values['id']], $lock)]];
+                if ($row['reviewed_blog'] ?? false) {
+                    $state[$row['page_id']]['review'] = $this->query('editorial_reviews', ['org_id' => 0, 'content_type' => 'article', 'content_id' => $values['id']], $lock);
+                }
 
                 continue;
             }
@@ -315,6 +321,16 @@ final class PublicContent53State
                 $native->assertBaseline($row, $native->read(false, $row));
 
                 continue;
+            }
+            if ($row['reviewed_blog'] ?? false) {
+                $revision = Article::withoutGlobalScopes()->where($row['identity'])->first()?->workingRevision;
+                $record = DB::table('articles')->where($row['identity'])->first();
+                if (! $record || ($revision && $this->restoredArticle($row, (array) $record, (string) $revision->authority_package_sha256))) {
+                    app(ReviewedBlogPublication::class)->validate($row, false);
+
+                    continue;
+                }
+                throw new DomainException('reviewed_blog_article_collision');
             }
             if (($row['new_article'] ?? false) && ! DB::table('articles')->where($row['identity'])->exists()) {
                 continue;
@@ -609,6 +625,19 @@ final class PublicContent53State
         }
 
         return $result;
+    }
+
+    private function restoredArticle(array $row, array $values, string $sha): bool
+    {
+        if (! ($row['reviewed_blog'] ?? false)) {
+            return RiasecCodeSampleArticles::isRestored($values, $sha);
+        }
+        $article = new Article;
+        $article->setRawAttributes($values, true);
+
+        $blog = app(ReviewedBlogPublication::class);
+
+        return $blog->isRestored($article, $sha) || $blog->matchesDraft($row, $article);
     }
 
     private function query(string $table, array $where, bool $lock, bool $hasId = true): array

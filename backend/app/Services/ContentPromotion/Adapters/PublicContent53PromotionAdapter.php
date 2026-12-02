@@ -284,7 +284,8 @@ final class PublicContent53PromotionAdapter implements ExactPackagePromotionAdap
             $result = array_replace($result, TraditionalArticleIndexPackage::mutationCounts($context)
                 ?? TraditionalCmsIndexRelease::mutationCounts($context) ?? []);
         }
-        if ($published > 0 && $written > 0 && \App\Services\ContentPromotion\RiasecCodeSampleArticles::matchesContext($context)) {
+        if ($published > 0 && $written > 0 && (\App\Services\ContentPromotion\RiasecCodeSampleArticles::matchesContext($context)
+            || \App\Services\ContentPromotion\ReviewedBlogPublication::matchesContext($context))) {
             $result['created_count'] = $created;
             $result['updated_count'] = $written - $created;
             foreach (['indexability_mutation_count', 'sitemap_mutation_count', 'llms_mutation_count'] as $field) {

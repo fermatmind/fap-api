@@ -103,6 +103,7 @@ $homeJsonLd=[]; foreach($xp->query('//script[@type="application/ld+json"]') as $
 echo json_encode(['language'=>$doc->documentElement->getAttribute('lang'),'link_labels'=>$labels,'body'=>$values($mainQuery),'h1'=>$values($mainQuery.'//h1'),'links'=>$values($mainQuery.'//a','href'),
  'home_jsonld'=>$homeJsonLd,'home_iq_cards'=>$values('//main//article[.//a[contains(@href,"iq-test-intelligence-quotient-assessment")]]'),
  'tests_quickstart_jsonld'=>$quickstart,'article_body'=>$values('//main//article[@data-testid="article-detail-content"]'),
+ 'image_alts'=>$values($mainQuery.'//img','alt'),
  'article_images'=>$values('//main//article[@data-testid="article-detail-content"]//img[normalize-space(@alt)!=""]','src'),
  'blog_featured_links'=>$values($mainQuery.'//*[@data-testid="articles-featured-grid"]//article[@data-article-layout="featured"]/a','href'),
  'h1_names'=>$values($mainQuery.'//h1','aria-label'),'title'=>$documentTitles,'description'=>$values('//meta[@name="description"]','content'),
@@ -859,7 +860,10 @@ export function assertDom(row,html,before,environment, {articleSsr=false}={}) {
   }
   if (newArticle) {
     const languages=dom.alternate_entries.filter(entry=>entry.hreflang).map(entry=>[entry.hreflang,entry.href]).sort();
-    const expected=[['en',`https://fermatmind.com/en/articles/${row.identity.slug}`],['zh-CN',`https://fermatmind.com/zh/articles/${row.identity.slug}`],['x-default',`https://fermatmind.com/en/articles/${row.identity.slug}`]].sort();
+    const expected=[['en',`https://fermatmind.com/en/articles/${row.identity.slug}`],['zh-CN',`https://fermatmind.com/zh/articles/${row.identity.slug}`],['x-default',`https://fermatmind.com/en/articles/${row.identity.slug}`]];
+    if (row.reviewed_blog && !dom.image_alts.includes(row.snapshot.cover_image_alt)) throw new Error('PUBLIC_CONTENT_53_REVIEWED_BLOG_COVER_ALT');
+    if (row.reviewed_blog) expected.push(['zh-TW',`https://fermatmind.com/zh-TW/articles/${row.identity.slug}`]);
+    expected.sort();
     const robots=dom.robots.join(',').toLowerCase().split(',').map(x=>x.trim());
     const nodes=[];
     const walk=value=>{if(!value || typeof value !== 'object')return;if(!Array.isArray(value) && Object.hasOwn(value,'@type'))nodes.push(value);for(const child of Object.values(value))walk(child);};
@@ -923,8 +927,8 @@ export function assertDom(row,html,before,environment, {articleSsr=false}={}) {
   }
 }
 export function assertNewArticleDiscovery(rows,documents,environment='production') {
-  const {sitemap,llms,archiveEn,archiveZh}=documents;
-  const links={en:domOf(archiveEn).links,'zh-CN':domOf(archiveZh).links};
+  const {sitemap,llms,archiveEn,archiveZh,archiveTw}=documents;
+  const links={en:domOf(archiveEn).links,'zh-CN':domOf(archiveZh).links,'zh-TW':archiveTw ? domOf(archiveTw).links : []};
   for(const row of rows) {
     const path=pathFor(row),url='https://fermatmind.com'+path;
     if (!sitemap.includes(`<loc>${url}</loc>`) || !llms.includes(url)
@@ -1041,6 +1045,12 @@ export async function verifyOnlineCandidates(environment,backendRoot,fetcher=fet
     if(!before || !equal(projection(row,data),row.snapshot)
       || (createdStaging ? native.is_indexable !== row.staging_bootstrap.is_indexable || native.translation_group_id !== row.staging_source_identity.translation_group_id
         : !createdArticle && !createdTraditional && (native.id !== before.id || Object.entries(before.flags).some(([k,v])=>!equal(native[k],v))))) throw new Error(`PUBLIC_CONTENT_53_NATIVE_READBACK_${row.page_id}`);
+    if (row.reviewed_blog) {
+      const image = await fetcher(row.snapshot.cover_image_url, {redirect:'error',signal:AbortSignal.timeout(15000)});
+      if (image.status !== 200 || !image.headers.get('content-type')?.startsWith('image/')) throw new Error('PUBLIC_CONTENT_53_REVIEWED_BLOG_COVER_RESPONSE');
+      if (row.production_draft && native.published_revision_id !== row.production_draft.revision_id) throw new Error('PUBLIC_CONTENT_53_REVIEWED_BLOG_REVISION');
+      await image.body?.cancel();
+    }
     // One publication only. Existing 300-second public fetch caches can settle
     // while exact candidate DOM assertions remain strict and bounded.
     const deadline=Date.now()+360000;let last;
@@ -1074,8 +1084,10 @@ export async function verifyOnlineCandidates(environment,backendRoot,fetcher=fet
     const deadline=Date.now()+360000;
     while(true) {
       try {
-        const [sitemap,llms,archiveEn,archiveZh]=await Promise.all(['/sitemap.xml','/llms.txt','/en/articles','/zh/articles'].map(path=>read(web+path,fetcher)));
-        assertNewArticleDiscovery(newRows,{sitemap,llms,archiveEn,archiveZh},environment);
+        const paths=['/sitemap.xml','/llms.txt','/en/articles','/zh/articles'];
+        if (newRows.some(row=>row.identity.locale === 'zh-TW')) paths.push('/zh-TW/articles');
+        const [sitemap,llms,archiveEn,archiveZh,archiveTw]=await Promise.all(paths.map(path=>read(web+path,fetcher)));
+        assertNewArticleDiscovery(newRows,{sitemap,llms,archiveEn,archiveZh,archiveTw},environment);
         break;
       } catch(error) {if(Date.now()>=deadline) throw new Error('PUBLIC_CONTENT_53_NEW_ARTICLE_DISCOVERY');await new Promise(resolve=>setTimeout(resolve,10000));}
     }

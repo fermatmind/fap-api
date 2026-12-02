@@ -282,6 +282,11 @@ final class ExactPackagePromotionService
             && $phase === 'publish';
         $riasecSamples = $adapter instanceof \App\Services\ContentPromotion\Adapters\PublicContent53PromotionAdapter
             && $phase === 'publish' && RiasecCodeSampleArticles::matchesContext($context);
+        $reviewedBlog = $adapter instanceof PublicContent53PromotionAdapter
+            && $phase === 'publish' && ReviewedBlogPublication::matchesContext($context);
+        if ($reviewedBlog && ! in_array($written, [0, $expected], true)) {
+            throw new DomainException('reviewed_blog_partial_publication');
+        }
         $traditionalIndex = $adapter instanceof \App\Services\ContentPromotion\Adapters\PublicContent53PromotionAdapter
             && $phase === 'publish' ? TraditionalArticleIndexPackage::mutationCounts($context) : null;
         if ($traditionalIndex !== null && ! in_array($written, [0, $expected], true)) {
@@ -301,6 +306,9 @@ final class ExactPackagePromotionService
                     throw new DomainException('riasec_code_sample_partial_publication');
                 }
                 $allowed = 6;
+            }
+            if ($reviewedBlog && $written > 0 && in_array($boundary, ['indexability_mutation_count', 'sitemap_mutation_count', 'llms_mutation_count'], true)) {
+                $allowed = $expected;
             }
             if ($traditionalIndex !== null && $written > 0) {
                 $allowed = $traditionalIndex[$boundary] ?? 0;

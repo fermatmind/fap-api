@@ -377,6 +377,15 @@ final class PublicContent53Package
                 return $this->readEnglishCareerGuides($root, $expectedSha256);
             }
         }
+        if (is_file($root.'/'.self::PACKAGE.'/reviewed-blog.json')) {
+            $bytes = $this->bytes($root, 'reviewed-blog.json');
+            $review = $this->bytes($root, 'reviewed-blog-review.json');
+            $chain = ReviewedBlogPublication::SCHEMA."\nreviewed-blog.json\n".hash('sha256', $bytes)
+                ."\nreviewed-blog-review.json\n".hash('sha256', $review)."\n";
+            if (hash_equals($expectedSha256, hash('sha256', $chain))) {
+                return ReviewedBlogPublication::package($bytes, $review, $expectedSha256, $environment);
+            }
+        }
         if (is_file($root.'/'.self::PACKAGE.'/riasec-code-samples.json')) {
             $chain = "fermatmind.riasec_code_samples.v1\n";
             foreach (['riasec-code-samples.json', 'riasec-code-samples-review.json'] as $name) {

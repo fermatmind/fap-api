@@ -71,7 +71,7 @@ final class RiasecCodeSampleArticles
         }
         $rows = app(PublicContent53Package::class)->read(base_path(), $context->packageSha256)['candidates'];
 
-        return count($rows) === 6 && count(array_filter($rows, static fn ($row): bool => ($row['new_article'] ?? false) === true)) === 6;
+        return count($rows) === 6 && count(array_filter($rows, static fn ($row): bool => ($row['new_article'] ?? false) === true && ! ($row['reviewed_blog'] ?? false))) === 6;
     }
 
     public static function sourceIdentity(string $slug): array

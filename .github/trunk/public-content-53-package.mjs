@@ -7,6 +7,7 @@ import { canonical } from './iq-public-scale-package.mjs';
 export const packagePath = 'content_assets/public_content_53';
 // Selection comes from the existing exact-range classifier, never file presence.
 const packages = {
+  'reviewed-blog': ['fermatmind.reviewed_blog_publication.v1', ['reviewed-blog.json','reviewed-blog-review.json']],
   'blog-missing-translations': ['fermatmind.blog_missing_translations.v1', ['blog-missing-translations.json']],
   'traditional-article-stage-parity': ['fermatmind.traditional_article_stage_parity.v1', ['traditional-article-stage-parity.json']],
   'science-cms-index': ['fermatmind.traditional_cms_index.v1', ['science-cms-index.json']],
@@ -121,6 +122,13 @@ export const executorPaths = [
   "app/Services/ContentPromotion/PromotionTargetSet.php",
   "app/Services/ContentPromotion/PublicContent53FrontendRevalidator.php",
   "app/Services/ContentPromotion/PublicContent53Package.php",
+  "app/Services/ContentPromotion/ReviewedBlogPublication.php",
+  "app/Filament/Ops/Resources/ArticleResource.php",
+  "app/Services/Cms/ArticlePublishService.php",
+  "app/Services/Cms/EditorialPackage/EditorialPackageDraftImporter.php",
+  "app/Support/PublicMediaUrlGuard.php",
+  "app/Models/MediaAsset.php",
+  "app/Models/MediaVariant.php",
   "app/Services/ContentPromotion/PublicContent53State.php",
   "app/Services/ContentPromotion/PublicContent53Writer.php",
   "app/Services/ContentPromotion/StagingArticleOriginals.php",
@@ -151,7 +159,7 @@ export const executorPaths = [
 ].sort();
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 export function readCandidateRows(backendRoot, digest = packageDigest(backendRoot), environment = 'production') {
-  const code = 'require $argv[1]."/app/Services/ContentPromotion/PromotionContextFactory.php"; require $argv[1]."/app/Services/ContentPromotion/RiasecCodeSampleArticles.php"; require $argv[1]."/app/Services/ContentPromotion/PublicContent53MbtiResultCopy.php"; require $argv[1]."/app/Services/ContentPromotion/StagingArticleOriginals.php"; require $argv[1]."/app/Services/ContentPromotion/TraditionalArticleIndexPackage.php"; require $argv[1]."/app/Services/ContentPromotion/TraditionalArticleStageParity.php"; require $argv[1]."/app/Services/ContentPromotion/TraditionalCmsIndexRelease.php"; require $argv[1]."/app/Services/ContentPromotion/TraditionalArticlePublication.php"; require $argv[1]."/app/Services/Cms/StructuredContentPagePolicy.php"; require $argv[1]."/app/Services/ContentPromotion/TraditionalContentPagePublication.php"; require $argv[1]."/app/Services/ContentPromotion/TraditionalLandingSurfacePublication.php"; require $argv[1]."/app/Services/ContentPromotion/PublicContent53Package.php"; echo json_encode((new App\\Services\\ContentPromotion\\PublicContent53Package)->read($argv[1],$argv[2],$argv[3]), JSON_THROW_ON_ERROR);';
+  const code = 'require $argv[1]."/app/Services/ContentPromotion/PromotionContextFactory.php"; require $argv[1]."/app/Services/ContentPromotion/RiasecCodeSampleArticles.php"; require $argv[1]."/app/Services/ContentPromotion/PublicContent53MbtiResultCopy.php"; require $argv[1]."/app/Services/ContentPromotion/StagingArticleOriginals.php"; require $argv[1]."/app/Services/ContentPromotion/TraditionalArticleIndexPackage.php"; require $argv[1]."/app/Services/ContentPromotion/TraditionalArticleStageParity.php"; require $argv[1]."/app/Services/ContentPromotion/TraditionalCmsIndexRelease.php"; require $argv[1]."/app/Services/ContentPromotion/TraditionalArticlePublication.php"; require $argv[1]."/app/Services/Cms/StructuredContentPagePolicy.php"; require $argv[1]."/app/Services/ContentPromotion/TraditionalContentPagePublication.php"; require $argv[1]."/app/Services/ContentPromotion/TraditionalLandingSurfacePublication.php"; require $argv[1]."/app/Services/ContentPromotion/ReviewedBlogPublication.php"; require $argv[1]."/app/Services/ContentPromotion/PublicContent53Package.php"; echo json_encode((new App\\Services\\ContentPromotion\\PublicContent53Package)->read($argv[1],$argv[2],$argv[3]), JSON_THROW_ON_ERROR);';
   return JSON.parse(execFileSync('php', ['-r', code, realpathSync(backendRoot), digest, environment], { encoding: 'utf8', timeout: 30000, maxBuffer: 4000000, stdio: ['pipe', 'pipe', 'pipe'] }));
 }
 export function inspectPackage(backendRoot, selection = process.env.PUBLIC_CONTENT_53_PACKAGE_NAME) {
