@@ -234,6 +234,66 @@ final class ResearchAssetBackendMvpTest extends TestCase
         ]);
     }
 
+    public function test_traditional_chinese_research_is_separate_and_requires_publication(): void
+    {
+        $slug = 'locale-separated-research';
+        $canonicalPath = '/zh-TW/research/'.$slug;
+        $publicPath = '/api/v0.5/research/'.$slug;
+        $internalPath = '/api/v0.5/internal/research-reports/'.$slug;
+        $settings = ['title' => '臺灣研究報告', 'locale' => 'zh-TW', 'canonical_path' => $canonicalPath];
+
+        $this->createReport([
+            'slug' => $slug,
+            'locale' => 'zh-CN',
+            'title' => '简体中文研究报告',
+            'status' => ResearchReport::STATUS_PUBLISHED,
+            'review_state' => ResearchReport::REVIEW_APPROVED,
+            'is_public' => true,
+            'is_indexable' => true,
+        ]);
+
+        $this->putJson($internalPath, $this->researchUpdatePayload($settings))->assertUnauthorized();
+        $this->getJson($publicPath.'?locale=zh-TW')->assertNotFound();
+
+        $admin = $this->createAdminWithPermissions([
+            PermissionNames::ADMIN_CONTENT_READ,
+            PermissionNames::ADMIN_CONTENT_WRITE,
+        ]);
+        $this->withSession(['ops_org_id' => 0])->actingAs($admin, (string) config('admin.guard', 'admin'));
+
+        $this->putJson($internalPath, $this->researchUpdatePayload($settings))
+            ->assertOk()
+            ->assertJsonPath('report.locale', 'zh-TW');
+        $this->getJson($internalPath.'?locale=zh-TW')
+            ->assertOk()
+            ->assertJsonPath('report.title', '臺灣研究報告');
+        $this->getJson('/api/v0.5/internal/research-reports?locale=zh-TW')
+            ->assertOk()
+            ->assertJsonCount(1, 'items');
+        $this->getJson($publicPath.'?locale=zh-TW')->assertNotFound();
+
+        $this->putJson($internalPath, $this->researchUpdatePayload(array_merge($settings, [
+            'status' => ResearchReport::STATUS_PUBLISHED,
+            'review_state' => ResearchReport::REVIEW_APPROVED,
+            'is_public' => true,
+            'is_indexable' => true,
+            'published_at' => now()->subMinute()->toISOString(),
+        ])))->assertOk();
+
+        $this->getJson($publicPath.'?locale=zh-TW')
+            ->assertOk()
+            ->assertJsonPath('report.locale', 'zh-TW')
+            ->assertJsonPath('report.canonical_path', $canonicalPath);
+        $this->getJson('/api/v0.5/research?locale=zh-TW')
+            ->assertOk()
+            ->assertJsonCount(1, 'items')
+            ->assertJsonPath('items.0.title', '臺灣研究報告');
+        $this->getJson($publicPath.'?locale=zh-CN')
+            ->assertOk()
+            ->assertJsonPath('report.title', '简体中文研究报告');
+        $this->getJson($publicPath.'?locale=xx')->assertUnprocessable();
+    }
+
     public function test_research_artifact_records_no_publish_or_search_exposure_in_this_pr(): void
     {
         $artifact = json_decode((string) file_get_contents(base_path('docs/seo/generated/research-asset-backend-mvp.v1.json')), true);

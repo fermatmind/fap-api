@@ -15,6 +15,8 @@ use Illuminate\Validation\Rule;
 /** @review-surface research_report */
 final class ResearchReportController extends Controller
 {
+    private const SUPPORTED_LOCALES = ['en', 'zh-CN', 'zh-TW'];
+
     public function __construct(
         private readonly PublicReviewContract $publicReviewContract,
     ) {}
@@ -134,7 +136,7 @@ final class ResearchReportController extends Controller
             'references' => ['nullable', 'array'],
             'references.*' => ['string', 'max:1000'],
             'downloadable_asset_placeholder' => ['nullable', 'string', 'max:255'],
-            'locale' => ['required', 'string', Rule::in(['en', 'zh-CN'])],
+            'locale' => ['required', 'string', Rule::in(self::SUPPORTED_LOCALES)],
             'status' => ['required', Rule::in([
                 ResearchReport::STATUS_DRAFT,
                 ResearchReport::STATUS_PUBLISHED,
@@ -237,7 +239,7 @@ final class ResearchReportController extends Controller
     private function validateInternalReadQuery(Request $request): array|JsonResponse
     {
         $validator = Validator::make($request->all(), [
-            'locale' => ['nullable', 'string', Rule::in(['en', 'zh-CN'])],
+            'locale' => ['nullable', 'string', Rule::in(self::SUPPORTED_LOCALES)],
         ]);
 
         if ($validator->fails()) {
@@ -262,7 +264,7 @@ final class ResearchReportController extends Controller
     private function validateReadQuery(Request $request): array|JsonResponse
     {
         $validator = Validator::make($request->all(), [
-            'locale' => ['nullable', 'string', Rule::in(['en', 'zh-CN'])],
+            'locale' => ['nullable', 'string', Rule::in(self::SUPPORTED_LOCALES)],
             'org_id' => ['nullable', 'integer', 'min:0'],
         ]);
 
