@@ -2,6 +2,7 @@
 
 return [
     'research_release' => [
+        'file' => 'Upload the reviewed JSON file',
         'title' => 'Research report release',
         'package' => 'Reviewed three-language JSON package',
         'draft' => 'Save private drafts',

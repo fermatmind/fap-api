@@ -14,10 +14,14 @@ use Illuminate\Support\Facades\DB;
 use Illuminate\Validation\ValidationException;
 use JsonException;
 use Livewire\Attributes\Locked;
+use Livewire\Features\SupportFileUploads\TemporaryUploadedFile;
+use Livewire\WithFileUploads;
 
 /** @review-surface research_report */
 final class ResearchReportReleasePage extends Page
 {
+    use WithFileUploads;
+
     private const LOCALES = ['zh-CN' => 'zh', 'en' => 'en', 'zh-TW' => 'zh-TW'];
 
     protected static ?string $slug = 'research-report-release';
@@ -27,6 +31,8 @@ final class ResearchReportReleasePage extends Page
     protected static string $view = 'filament.ops.pages.research-report-release';
 
     public string $packageJson = '';
+
+    public ?TemporaryUploadedFile $packageFile = null;
 
     #[Locked]
     public string $draftPackageHash = '';
@@ -65,6 +71,11 @@ final class ResearchReportReleasePage extends Page
     public function saveDraft(ResearchReportController $controller): void
     {
         abort_unless(self::canAccess(), 403);
+        if ($this->packageFile !== null) {
+            $this->validate(['packageFile' => ['file', 'max:250', 'mimetypes:application/json,text/plain']]);
+            $this->packageJson = (string) $this->packageFile->get();
+            $this->packageFile = null;
+        }
         $package = $this->package();
         $titles = DB::transaction(function () use ($package, $controller): array {
             $titles = [];

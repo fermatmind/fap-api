@@ -2,6 +2,7 @@
 
 return [
     'research_release' => [
+        'file' => '上传已审阅的 JSON 文件',
         'title' => '研究报告发布',
         'package' => '已审阅的三语 JSON 包',
         'draft' => '保存私有草稿',

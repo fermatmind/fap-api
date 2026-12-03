@@ -13,6 +13,7 @@ use App\Support\Rbac\PermissionNames;
 use Filament\Facades\Filament;
 use Filament\PanelRegistry;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Str;
 use Livewire\Livewire;
@@ -325,7 +326,7 @@ final class ResearchAssetBackendMvpTest extends TestCase
         Filament::setCurrentPanel(app(PanelRegistry::class)->get('ops'));
         $page = Livewire::test(ResearchReportReleasePage::class)
             ->assertOk()
-            ->set('packageJson', $package)
+            ->set('packageFile', UploadedFile::fake()->createWithContent('research.json', $package))
             ->call('saveDraft')
             ->assertHasNoErrors()
             ->assertSet('draftPackageHash', hash('sha256', $package));
