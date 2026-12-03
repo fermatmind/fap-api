@@ -15,6 +15,8 @@ final class PublicProjectionMigration
 
     public const HOST_MEMORY_HEADROOM_FAILURE = 1002;
 
+    public const REDIS_ISOLATION_FAILURE = 1003;
+
     public static function headroom(int $additionalBytes = 0): void
     {
         if (PHP_OS_FAMILY !== 'Linux' && app()->environment('testing')) {
@@ -32,7 +34,7 @@ final class PublicProjectionMigration
     {
         $store = Cache::store($target ? 'public_projection' : null)->getStore();
         if (! $store instanceof RedisStore || ! ($client = $store->connection()->client()) instanceof \Redis) {
-            throw new \RuntimeException('Public projections require phpredis stores.');
+            throw new \RuntimeException('Public projections require phpredis stores.', self::REDIS_ISOLATION_FAILURE);
         }
 
         return [$client, (string) $client->getOption(\Redis::OPT_PREFIX).$store->getPrefix()];
@@ -61,7 +63,7 @@ final class PublicProjectionMigration
             || (int) ($info['maxmemory'] ?? 0) !== (int) config('public_projection_cache.maxmemory_bytes')
             || ($info['maxmemory_policy'] ?? null) !== 'noeviction'
             || (int) ($target->info('persistence')['aof_enabled'] ?? 0) !== 1) {
-            throw new \RuntimeException('Public projection Redis isolation contract failed.');
+            throw new \RuntimeException('Public projection Redis isolation contract failed.', self::REDIS_ISOLATION_FAILURE);
         }
         self::headroom();
         Projection::mutation(function (): void {

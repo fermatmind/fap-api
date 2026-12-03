@@ -79,6 +79,46 @@ final class PublicProjectionMigrationTest extends TestCase
         return $base;
     }
 
+    public function test_activation_reports_host_memory_headroom_without_creating_state(): void
+    {
+        // Exercise the deployed host guard even on non-Linux test runners.
+        $this->app['env'] = 'staging';
+        config(['public_projection_cache.minimum_available_bytes' => PHP_INT_MAX]);
+
+        $this->artisan('cache:public-projection activate')
+            ->expectsOutput('public_projection_error=HOST_MEMORY_HEADROOM')
+            ->assertFailed();
+
+        self::assertFileDoesNotExist(Projection::statePath());
+    }
+
+    public function test_activation_reports_redis_isolation_without_creating_state(): void
+    {
+        config(['public_projection_cache.maxmemory_bytes' => 1]);
+
+        $this->artisan('cache:public-projection activate')
+            ->expectsOutput('public_projection_error=REDIS_ISOLATION')
+            ->assertFailed();
+
+        self::assertFileDoesNotExist(Projection::statePath());
+    }
+
+    public function test_activation_sanitizes_an_unclassified_error_without_replacing_state(): void
+    {
+        config(['public_projection_cache.phase' => 'activate']);
+        File::ensureDirectoryExists(dirname(Projection::statePath()));
+        $invalidState = '{"private":"fixture-only-marker"}';
+        File::put(Projection::statePath(), $invalidState);
+
+        $this->artisan('cache:public-projection activate')
+            ->expectsOutput('public_projection_error=UNEXPECTED_FAILURE')
+            ->doesntExpectOutputToContain('Public projection migration state invalid.')
+            ->doesntExpectOutputToContain('fixture-only-marker')
+            ->assertFailed();
+
+        self::assertSame($invalidState, File::get(Projection::statePath()));
+    }
+
     public function test_sitemap_release_identities_remain_isolated_in_the_serving_store(): void
     {
         Projection::mutation(fn () => Projection::writeState(['version' => 1, 'mode' => 'isolated']));
