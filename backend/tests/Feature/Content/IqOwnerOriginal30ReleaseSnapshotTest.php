@@ -25,14 +25,19 @@ final class IqOwnerOriginal30ReleaseSnapshotTest extends TestCase
             $snapshot = $root.'/backend/resources/iq_owner_original30';
             $keyPath = $snapshot.'/banks/IQ_OWNER_ORIGINAL_30/answer_key.json';
             $key = json_decode(File::get($keyPath), true, flags: JSON_THROW_ON_ERROR);
-            $key['answer_key_version'] = 'release_snapshot_fixture';
+            $this->assertSame('owner_original_30_answer_key_2026_12_02', $key['answer_key_version']);
+            $this->assertSame('A', $key['answers']['IQ_OWNER_ORIGINAL_30_05']['correct_answer']);
+
+            // Simulate the retained previous release with its previous Q05 key.
+            $key['answer_key_version'] = 'owner_original_30_answer_key_2026_10_04';
+            $key['answers']['IQ_OWNER_ORIGINAL_30_05']['correct_answer'] = 'E';
             File::put($keyPath, json_encode($key, JSON_THROW_ON_ERROR));
             File::deleteDirectory($root.'/content_packages');
             symlink(base_path('../content_packages'), $root.'/content_packages');
 
             $this->app->setBasePath($root.'/backend');
             $service = new IqOwnerOriginal30BankService;
-            $this->assertSame('release_snapshot_fixture', $service->runtimeScoringSpec()['answer_key_version']);
+            $this->assertSame('owner_original_30_answer_key_2026_10_04', $service->runtimeScoringSpec()['answer_key_version']);
             $asset = $service->publicAsset('iq_owner_original_30/q02/q2-option-b.webp');
             $this->assertStringStartsWith(realpath($snapshot).'/assets/', $asset['absolute_path']);
             $this->assertSame(hash_file('sha256', $source.'/assets/iq_owner_original_30/q02/q2-option-b.webp'), hash_file('sha256', $asset['absolute_path']));
@@ -40,20 +45,20 @@ final class IqOwnerOriginal30ReleaseSnapshotTest extends TestCase
             // A late snapshot operation must never capture stale shared files.
             $process->run();
             $this->assertFalse($process->isSuccessful());
-            $this->assertSame('release_snapshot_fixture', $service->runtimeScoringSpec()['answer_key_version']);
+            $this->assertSame('owner_original_30_answer_key_2026_10_04', $service->runtimeScoringSpec()['answer_key_version']);
 
             // Career-only incremental materialization copies the accepted snapshot.
             $inherited = new Process(['bash', $originalBase.'/scripts/iq/freeze_iq_owner30_release.sh', $root, '--inherited-snapshot']);
             $inherited->mustRun();
-            $this->assertSame('release_snapshot_fixture', $service->runtimeScoringSpec()['answer_key_version']);
+            $this->assertSame('owner_original_30_answer_key_2026_10_04', $service->runtimeScoringSpec()['answer_key_version']);
             $this->assertSame(hash_file('sha256', $source.'/assets/iq_owner_original_30/q02/q2-option-b.webp'), hash_file('sha256', $asset['absolute_path']));
             File::delete($snapshot.'/banks/IQ_OWNER_ORIGINAL_30/manifest.json');
             $inherited->run();
             $this->assertFalse($inherited->isSuccessful());
-            $this->assertSame('release_snapshot_fixture', $service->runtimeScoringSpec()['answer_key_version']);
+            $this->assertSame('owner_original_30_answer_key_2026_10_04', $service->runtimeScoringSpec()['answer_key_version']);
 
             $this->app->setBasePath($originalBase);
-            $this->assertSame('owner_original_30_answer_key_2026_10_04', $service->runtimeScoringSpec()['answer_key_version']);
+            $this->assertSame('owner_original_30_answer_key_2026_12_02', $service->runtimeScoringSpec()['answer_key_version']);
         } finally {
             $this->app->setBasePath($originalBase);
             if (is_link($root.'/content_packages')) {
