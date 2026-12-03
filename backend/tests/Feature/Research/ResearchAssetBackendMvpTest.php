@@ -4,14 +4,18 @@ declare(strict_types=1);
 
 namespace Tests\Feature\Research;
 
+use App\Filament\Ops\Pages\ResearchReportReleasePage;
 use App\Models\AdminUser;
 use App\Models\Permission;
 use App\Models\ResearchReport;
 use App\Models\Role;
 use App\Support\Rbac\PermissionNames;
+use Filament\Facades\Filament;
+use Filament\PanelRegistry;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Str;
+use Livewire\Livewire;
 use Tests\TestCase;
 
 final class ResearchAssetBackendMvpTest extends TestCase
@@ -292,6 +296,56 @@ final class ResearchAssetBackendMvpTest extends TestCase
             ->assertOk()
             ->assertJsonPath('report.title', '简体中文研究报告');
         $this->getJson($publicPath.'?locale=xx')->assertUnprocessable();
+    }
+
+    public function test_owner_can_publish_a_frozen_three_locale_research_package(): void
+    {
+        $author = $this->createAdminWithPermissions([PermissionNames::ADMIN_CONTENT_WRITE]);
+        $owner = $this->createAdminWithPermissions([PermissionNames::ADMIN_OWNER]);
+        config([
+            'review_governance.mode' => 'solo_owner',
+            'review_governance.solo_owner_admin_user_id' => $owner->id,
+        ]);
+        $guard = (string) config('admin.guard', 'admin');
+        $this->withSession(['ops_org_id' => 0])->actingAs($author, $guard);
+        $this->assertFalse(ResearchReportReleasePage::canAccess());
+        $this->actingAs($owner, $guard);
+
+        $slug = 'research-package';
+        $reports = [];
+        foreach (['en' => 'en', 'zh-CN' => 'zh', 'zh-TW' => 'zh-TW'] as $locale => $segment) {
+            $reports[] = array_diff_key($this->researchUpdatePayload([
+                'locale' => $locale,
+                'canonical_path' => '/'.$segment.'/research/'.$slug,
+                'seo_title' => 'Research',
+                'seo_description' => 'Aggregate research.',
+            ]), array_flip(['status', 'review_state', 'is_public', 'is_indexable', 'reviewer_name']));
+        }
+        $package = json_encode(['slug' => $slug, 'reports' => $reports], JSON_THROW_ON_ERROR);
+        Filament::setCurrentPanel(app(PanelRegistry::class)->get('ops'));
+        $page = Livewire::test(ResearchReportReleasePage::class)
+            ->assertOk()
+            ->set('packageJson', $package)
+            ->call('saveDraft')
+            ->assertHasNoErrors()
+            ->assertSet('draftPackageHash', hash('sha256', $package));
+        $this->getJson('/api/v0.5/research/'.$slug.'?locale=zh-TW')->assertNotFound();
+
+        $page->set('packageJson', $package.' ')->call('publish')->assertHasErrors('packageJson');
+        $page->set('packageJson', $package)->call('publish')->assertHasNoErrors()->assertSet('published', true);
+
+        foreach (['en', 'zh-CN', 'zh-TW'] as $locale) {
+            $this->getJson('/api/v0.5/research/'.$slug.'?locale='.$locale)
+                ->assertOk()
+                ->assertJsonPath('report.locale', $locale)
+                ->assertJsonPath('report.review_state', 'approved');
+        }
+        $this->assertDatabaseHas('review_attestations', [
+            'scope_identity' => 'research_report:'.$slug,
+            'target_count' => 3,
+            'package_sha256' => hash('sha256', $package),
+            'attested_by_admin_user_id' => $owner->id,
+        ]);
     }
 
     public function test_research_artifact_records_no_publish_or_search_exposure_in_this_pr(): void

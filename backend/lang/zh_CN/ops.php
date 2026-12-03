@@ -1,6 +1,15 @@
 <?php
 
 return [
+    'research_release' => [
+        'title' => '研究报告发布',
+        'package' => '已审阅的三语 JSON 包',
+        'draft' => '保存私有草稿',
+        'publish' => '批准并发布这三份草稿',
+        'published' => '三语报告均已发布。',
+        'invalid' => '研究报告包格式有误。',
+        'changed' => '当前文件与已保存的草稿不一致，或报告已经发布。',
+    ],
     'locale' => [
         'switcher_label' => '界面语言',
         'english_short' => 'EN',

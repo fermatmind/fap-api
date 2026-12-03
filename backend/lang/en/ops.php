@@ -1,6 +1,15 @@
 <?php
 
 return [
+    'research_release' => [
+        'title' => 'Research report release',
+        'package' => 'Reviewed three-language JSON package',
+        'draft' => 'Save private drafts',
+        'publish' => 'Approve and publish these drafts',
+        'published' => 'All three reports were published.',
+        'invalid' => 'The research report package is invalid.',
+        'changed' => 'The package differs from the saved drafts or a report is already published.',
+    ],
     'locale' => [
         'switcher_label' => 'Interface language',
         'english_short' => 'EN',
