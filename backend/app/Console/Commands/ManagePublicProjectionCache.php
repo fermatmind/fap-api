@@ -33,6 +33,13 @@ final class ManagePublicProjectionCache extends Command
 
             return self::SUCCESS;
         } catch (\Throwable $error) {
+            $reason = match ($error->getCode()) {
+                PublicProjectionMigration::HOST_MEMORY_HEADROOM_FAILURE => 'HOST_MEMORY_HEADROOM',
+                PublicProjectionMigration::REDIS_ISOLATION_FAILURE => 'REDIS_ISOLATION',
+                PublicProjectionMigration::INTEGRITY_FAILURE => 'PROJECTION_INTEGRITY',
+                default => 'UNEXPECTED_FAILURE',
+            };
+            $this->error('public_projection_error='.$reason);
             if ($error->getCode() !== PublicProjectionMigration::INTEGRITY_FAILURE) {
                 app(CacheLifecycleAlerts::class)->observe('redis_capacity', false, true);
             }
