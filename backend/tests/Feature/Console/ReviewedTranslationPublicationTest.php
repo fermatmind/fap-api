@@ -124,6 +124,28 @@ final class ReviewedTranslationPublicationTest extends TestCase
         $this->assertSame($sourceBefore, F::sourceHash($s->fresh()));
     }
 
+    public function test_traditional_source_publishes_a_reviewed_english_translation(): void
+    {
+        $this->assertTraditionalSourcePublication('en');
+    }
+
+    public function test_traditional_source_publishes_a_reviewed_simplified_translation(): void
+    {
+        $this->assertTraditionalSourcePublication('zh-CN');
+    }
+
+    private function assertTraditionalSourcePublication(string $locale): void
+    {
+        [$source, $target, $package] = $this->fixture('zh-TW', $locale);
+        $before = $source->publishedRevision->getAttributes();
+        $this->assertSame(0, $this->runPublish($package), Artisan::output());
+        $this->assertNull($target->fresh()->published_revision_id);
+        $this->assertSame(0, $this->runPublish($package, true), Artisan::output());
+        $this->assertSame($package['working_revision_id'], $target->fresh()->published_revision_id);
+        $this->assertSame('zh-TW', $target->fresh()->source_locale);
+        $this->assertSame($before, $source->fresh()->publishedRevision->getAttributes());
+    }
+
     public function test_traditional_publication_locks_the_selected_translation_alongside_english(): void
     {
         [$s, $t, $p] = $this->fixture('zh-CN', 'zh-TW');

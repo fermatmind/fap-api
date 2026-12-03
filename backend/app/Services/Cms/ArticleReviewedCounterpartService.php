@@ -161,8 +161,8 @@ final class ArticleReviewedCounterpartService
             && preg_match('/\A[a-z0-9]+(?:-[a-z0-9]+)*\z/', (string) $article->slug) === 1;
     }
 
-    /** @return list<Article> Exact published group for a signed Traditional Chinese root. */
-    public function signedTraditionalSourceGroup(Article $article): array
+    /** @return list<Article> Exact reviewed published group for a Traditional Chinese root. */
+    public function traditionalSourceGroup(Article $article): array
     {
         $group = trim((string) $article->translation_group_id);
         if ((int) $article->org_id !== 0 || $article->source_locale !== 'zh-TW' || $group === '') {
@@ -180,11 +180,15 @@ final class ArticleReviewedCounterpartService
         $source = $members->firstWhere('locale', 'zh-TW');
         $sourceVersion = $source?->publishedRevision?->source_version_hash;
         $digest = $source?->publishedRevision?->authority_package_sha256;
-        if (! $source?->isSourceArticle() || ! filled($sourceVersion)
-            || ! preg_match('/\A[a-f0-9]{64}\z/', (string) $digest)) {
+        if (! $source?->isSourceArticle() || ! filled($sourceVersion)) {
             return [];
         }
 
+        $signed = $source->publishedRevision->authority_source_package === self::REVIEWED_BLOG_AUTHORITY_PACKAGE;
+        if ($signed && ! preg_match('/\A[a-f0-9]{64}\z/', (string) $digest)) {
+            return [];
+        }
+        $reviews = app(CmsEditorialReviewAttestationService::class);
         foreach ($members as $member) {
             $revision = $member->publishedRevision;
             $expectedSource = $member->id === $source->id ? null : $source->id;
@@ -193,10 +197,20 @@ final class ArticleReviewedCounterpartService
                 || $member->source_article_id !== $expectedSource || $member->translated_from_article_id !== $expectedSource
                 || $revision->translation_group_id !== $group || $revision->source_locale !== 'zh-TW'
                 || (int) $revision->source_article_id !== (int) $source->id || $revision->source_version_hash !== $sourceVersion
-                || ($expectedSource !== null && $revision->translated_from_version_hash !== $sourceVersion)
-                || $revision->authority_source_package !== self::REVIEWED_BLOG_AUTHORITY_PACKAGE || $revision->authority_package_sha256 !== $digest
-                || data_get($revision->authority_metadata_json, 'approval_kind') !== 'verified_automated_exact_package'
-                || $revision->authority_source_hash !== hash('sha256', (string) $revision->content_md)) {
+                || ($expectedSource !== null && $revision->translated_from_version_hash !== $sourceVersion)) {
+                return [];
+            }
+
+            if ($signed) {
+                if ($revision->authority_source_package !== self::REVIEWED_BLOG_AUTHORITY_PACKAGE
+                    || $revision->authority_package_sha256 !== $digest
+                    || data_get($revision->authority_metadata_json, 'approval_kind') !== 'verified_automated_exact_package'
+                    || $revision->authority_source_hash !== hash('sha256', (string) $revision->content_md)) {
+                    return [];
+                }
+            } elseif ((int) $revision->org_id !== 0 || (int) $revision->article_id !== (int) $member->id
+                || $revision->locale !== $member->locale || $member->content_md !== $revision->content_md
+                || ! $reviews->hasFormalArticleApproval($member, $revision)) {
                 return [];
             }
         }
@@ -212,7 +226,7 @@ final class ArticleReviewedCounterpartService
         }
 
         if ($article->source_locale === 'zh-TW') {
-            return collect($this->signedTraditionalSourceGroup($article))
+            return collect($this->traditionalSourceGroup($article))
                 ->mapWithKeys(static fn (Article $member): array => [$member->locale => $member->slug])->all();
         }
 

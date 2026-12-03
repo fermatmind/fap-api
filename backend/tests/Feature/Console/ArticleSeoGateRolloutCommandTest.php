@@ -4,10 +4,14 @@ declare(strict_types=1);
 
 namespace Tests\Feature\Console;
 
+use App\Models\AdminUser;
 use App\Models\Article;
 use App\Models\ArticleSeoMeta;
 use App\Models\ArticleTranslationRevision;
 use App\Models\AuditLog;
+use App\Services\Cms\ArticleReviewedCounterpartService;
+use App\Services\Cms\ArticleSeoService;
+use App\Services\Cms\CmsEditorialReviewAttestationService;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\Artisan;
@@ -342,6 +346,60 @@ final class ArticleSeoGateRolloutCommandTest extends TestCase
                 'zh-TW' => 'https://fermatmind.com/zh-TW/articles/career-comparison',
             ], $links);
         }
+    }
+
+    public function test_native_traditional_source_requires_a_complete_reviewed_group_before_reciprocal_hreflang(): void
+    {
+        config(['app.frontend_url' => 'https://fermatmind.com', 'review_governance.mode' => 'solo_owner']);
+        $owner = AdminUser::create(['name' => 'Owner', 'email' => 'owner@example.test', 'password' => bcrypt('test'), 'is_active' => 1]);
+        config(['review_governance.solo_owner_admin_user_id' => $owner->id]);
+        $this->actingAs($owner, (string) config('admin.guard', 'admin'));
+
+        $common = ['slug' => 'traditional-root', 'translation_group_id' => 'traditional-root', 'source_locale' => 'zh-TW'];
+        $source = $this->createArticle($common + ['locale' => 'zh-TW']);
+        $lineage = [
+            'source_article_id' => $source->id, 'translated_from_article_id' => $source->id,
+            'translated_from_version_hash' => $source->publishedRevision->source_version_hash,
+            'translation_status' => Article::TRANSLATION_STATUS_PUBLISHED,
+        ];
+        $en = $this->createArticle($common + $lineage + ['locale' => 'en']);
+        $zh = $this->createArticle($common + $lineage + ['locale' => 'zh-CN']);
+        foreach ([$en, $zh] as $target) {
+            $target->publishedRevision->forceFill(['source_version_hash' => $source->publishedRevision->source_version_hash])->save();
+        }
+        $this->createSeoMeta($source, ['canonical_url' => 'https://fermatmind.com/zh-TW/articles/traditional-root']);
+        $this->createSeoMeta($en);
+        $this->createSeoMeta($zh);
+
+        $options = [
+            '--article-ids' => implode(',', [$source->id, $en->id, $zh->id]),
+            '--translation-group-id' => 'traditional-root', '--expected-slugs' => 'traditional-root,traditional-root,traditional-root',
+            '--enable-hreflang' => true, '--json' => true,
+        ];
+        self::assertSame(1, Artisan::call('articles:seo-gate-rollout', $options + ['--dry-run' => true]));
+        foreach ([$source, $en, $zh] as $article) {
+            app(CmsEditorialReviewAttestationService::class)->bindOrCreateApproved(null, 'cms_article_review', 'test:article:'.$article->id, [
+                ['surface_id' => 'article', 'record' => $article],
+                ['surface_id' => 'article_translation_revision', 'record' => $article->publishedRevision],
+            ], $owner->id);
+        }
+
+        self::assertSame(0, Artisan::call('articles:seo-gate-rollout', $options + [
+            '--execute' => true, '--no-publish' => true, '--no-search' => true,
+            '--no-sitemap-llms-change' => true, '--no-content-change' => true, '--no-revalidation' => true,
+        ]), Artisan::output());
+        foreach ([$source, $en, $zh] as $article) {
+            $fresh = $article->fresh(['publishedRevision', 'seoMeta']);
+            self::assertEquals([
+                'en' => 'https://fermatmind.com/en/articles/traditional-root',
+                'zh-CN' => 'https://fermatmind.com/zh/articles/traditional-root',
+                'zh-TW' => 'https://fermatmind.com/zh-TW/articles/traditional-root',
+            ], data_get(app(ArticleSeoService::class)->buildSeoPayload($fresh), 'article_authority_v1.alternate_eligibility.alternates'));
+            self::assertSame($article->published_revision_id, $fresh->published_revision_id);
+        }
+        $en->publishedRevision->forceFill(['translated_from_version_hash' => str_repeat('0', 64)])->save();
+        self::assertSame([], app(ArticleReviewedCounterpartService::class)->readerLanguageSlugs($source));
+        self::assertSame([], app(ArticleSeoService::class)->buildAlternates($source->fresh()));
     }
 
     public function test_enable_hreflang_blocks_simultaneous_translation_group_change(): void

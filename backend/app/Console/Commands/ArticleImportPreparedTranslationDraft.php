@@ -264,7 +264,7 @@ final class ArticleImportPreparedTranslationDraft extends Command
         $copy = $package['translation'];
         if (! is_int($source['article_id']) || $source['article_id'] <= 0
             || ! is_int($source['published_revision_id']) || $source['published_revision_id'] <= 0
-            || ! in_array($source['locale'], ['en', 'zh-CN'], true)
+            || ! in_array($source['locale'], ArticleSourceTargetSnapshot::TRANSLATION_TARGET_LOCALES, true)
             || ! in_array($copy['locale'], ArticleSourceTargetSnapshot::TRANSLATION_TARGET_LOCALES, true)
             || $source['locale'] === $copy['locale']
             || ! preg_match('/^[0-9a-f]{64}$/', (string) $source['source_version_hash'])

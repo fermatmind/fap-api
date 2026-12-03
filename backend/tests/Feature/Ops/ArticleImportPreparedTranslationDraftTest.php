@@ -248,6 +248,43 @@ final class ArticleImportPreparedTranslationDraftTest extends TestCase
         }
     }
 
+    public function test_traditional_source_imports_both_prepared_translations_without_changing_source(): void
+    {
+        $source = $this->source('traditional-source', 'zh-TW');
+        $published = $source->publishedRevision->getAttributes();
+
+        foreach (['en' => 'English', 'zh-CN' => 'zh-CN'] as $locale => $confirmationLocale) {
+            [$path] = $this->package($source);
+            try {
+                $package = json_decode(file_get_contents($path), true, 32, JSON_THROW_ON_ERROR);
+                $package['translation']['locale'] = $locale;
+                if ($locale === 'zh-CN') {
+                    $package['translation']['title'] = '已审简中标题';
+                    $package['translation']['content_md'] = "## 正文\n\n已冻结的简中稿。";
+                }
+                file_put_contents($path, json_encode($package, JSON_THROW_ON_ERROR));
+                $sha = hash_file('sha256', $path);
+                $args = ['--file' => $path, '--sha256' => $sha, '--json' => true];
+                $this->assertSame(0, Artisan::call('articles:import-prepared-translation-draft', $args + ['--dry-run' => true]), Artisan::output());
+                $this->assertFalse(Article::withoutGlobalScopes()->where('slug', $source->slug)->where('locale', $locale)->exists());
+                $this->assertSame(0, Artisan::call('articles:import-prepared-translation-draft', $args + [
+                    '--execute' => true,
+                    '--confirm' => sprintf('Import private %s draft for source %d in group %s with package %s.', $confirmationLocale, $source->id, $source->translation_group_id, $sha),
+                ]), Artisan::output());
+
+                $target = Article::withoutGlobalScopes()->where('slug', $source->slug)->where('locale', $locale)->sole();
+                $this->assertSame('zh-TW', $target->source_locale);
+                $this->assertSame($source->id, $target->source_article_id);
+                $this->assertSame($package['translation']['content_md'], $target->workingRevision->content_md);
+                $this->assertNull($target->published_revision_id);
+                $this->assertSame($published, $source->fresh()->publishedRevision->getAttributes());
+                $this->assertSame(1, Artisan::call('articles:import-prepared-translation-draft', $args + ['--dry-run' => true]));
+            } finally {
+                unlink($path);
+            }
+        }
+    }
+
     public function test_same_or_unsupported_locale_and_chinese_in_english_target_are_rejected(): void
     {
         $source = $this->source('invalid-locale-direction');

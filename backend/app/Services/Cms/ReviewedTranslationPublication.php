@@ -101,7 +101,7 @@ final readonly class ReviewedTranslationPublication
         $rows = ($lock ? $q->lockForUpdate() : $q)->get()->keyBy('id');
         $s = $rows->get($p['source_id']);
         $t = $rows->get($p['target_id']);
-        if (! $s instanceof Article || ! $t instanceof Article || ! in_array($s->locale, ['en', 'zh-CN'], true) || ! in_array($t->locale, ArticleSourceTargetSnapshot::TRANSLATION_TARGET_LOCALES, true) || $s->locale === $t->locale || ! $s->isSourceArticle()
+        if (! $s instanceof Article || ! $t instanceof Article || ! in_array($s->locale, ArticleSourceTargetSnapshot::TRANSLATION_TARGET_LOCALES, true) || ! in_array($t->locale, ArticleSourceTargetSnapshot::TRANSLATION_TARGET_LOCALES, true) || $s->locale === $t->locale || ! $s->isSourceArticle()
             || $s->published_revision_id !== $p['source_published_revision_id']
             || ($s->working_revision_id !== $s->published_revision_id
                 && ! app(ArticlePublishedSourceReviewService::class)->hasCurrentIndependentReview($t))

@@ -134,7 +134,7 @@ final class ArticleSourceTargetSnapshot
     /** @return list<array{article_id:int,sha256:string}> */
     public static function capture(Article $source, bool $lock = false, ?string $targetLocale = null, ?string $targetSlug = null): array
     {
-        if (! in_array($source->locale, ['en', 'zh-CN'], true)) {
+        if (! in_array($source->locale, self::TRANSLATION_TARGET_LOCALES, true)) {
             throw new RuntimeException('source_locale_unsupported');
         }
         $targetLocale ??= $source->locale === 'en' ? 'zh-CN' : 'en';
