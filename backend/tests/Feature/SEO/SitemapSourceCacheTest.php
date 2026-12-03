@@ -6,10 +6,12 @@ namespace Tests\Feature\SEO;
 
 use App\Console\Commands\CareerPublicResolutionTypeMatrix;
 use App\Domain\Career\Publish\CareerRuntimePublishProjectionService;
+use App\Http\Controllers\API\V0_5\SEO\SitemapSourceController;
 use App\Models\CareerJobDisplayAsset;
 use App\Models\Occupation;
 use App\Models\OccupationFamily;
 use App\Services\Career\PublicCareerAuthorityResponseCache;
+use App\Services\Career\PublicProjectionMigration;
 use App\Services\SEO\SitemapGenerator;
 use App\Support\PublicProjectionCache as Projection;
 use Illuminate\Foundation\Testing\RefreshDatabase;
@@ -278,6 +280,52 @@ class SitemapSourceCacheTest extends TestCase
         $next = Cache::lock(Projection::physicalKey('seo:sitemap-source:v2:lock'), 120);
         self::assertTrue($next->get());
         self::assertTrue($next->release());
+    }
+
+    public function test_deployment_rebuild_retries_low_headroom_with_a_new_lease_and_fresh_authority(): void
+    {
+        $before = [['loc' => 'https://fermatmind.com/zh/tests', 'lastmod' => '2026-10-10T18:00:00Z']];
+        $after = [['loc' => 'https://fermatmind.com/en/tests', 'lastmod' => '2026-10-10T18:00:00Z']];
+        $this->mock(SitemapGenerator::class)->shouldReceive('generateSitemapUrls')->twice()->andReturn($before, $after);
+        $controller = $this->partialMock(SitemapSourceController::class);
+        $controller->shouldReceive('storeCache')->once()->ordered()
+            ->andThrow(new \RuntimeException('Host memory pressure', PublicProjectionMigration::HOST_MEMORY_HEADROOM_FAILURE));
+        $controller->shouldReceive('storeCache')->once()->ordered()
+            ->andReturnUsing(static fn (array $payload) => (new SitemapSourceController)->storeCache($payload));
+
+        Sleep::fake();
+        Sleep::whenFakingSleep(static function (): void {
+            $other = Cache::lock(Projection::physicalKey(SitemapSourceController::CACHE_KEY_LOCK), 120);
+            self::assertTrue($other->get());
+            self::assertTrue($other->release());
+        });
+
+        $this->runRefreshIfChanged('rebuilt');
+
+        Sleep::assertSleptTimes(1);
+        self::assertSame($after, Projection::get(SitemapSourceController::CACHE_KEY_FRESH)['items']);
+        self::assertMatchesRegularExpression('/^[a-f0-9]{64}$/', Projection::get(\App\Console\Commands\WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY)['fingerprint_sha256']);
+    }
+
+    public function test_persistent_host_memory_pressure_fails_closed_with_a_specific_reason(): void
+    {
+        $original = $this->originalSitemapPayload();
+        Projection::put(SitemapSourceController::CACHE_KEY_FRESH, $original, 600);
+        $this->mock(SitemapGenerator::class)->shouldReceive('generateSitemapUrls')->times(8)
+            ->andReturn([['loc' => 'https://fermatmind.com/zh/tests', 'lastmod' => '2026-10-10T18:00:00Z']]);
+        $this->partialMock(SitemapSourceController::class)->shouldReceive('storeCache')->times(8)
+            ->andThrow(new \RuntimeException('Host memory pressure', PublicProjectionMigration::HOST_MEMORY_HEADROOM_FAILURE));
+
+        Sleep::fake();
+        $this->artisan('seo:warm-sitemap-source-cache --json')
+            ->expectsOutputToContain('"error":"HOST_MEMORY_HEADROOM"')->assertFailed();
+        Sleep::assertSleptTimes(0);
+
+        $this->artisan('seo:warm-sitemap-source-cache --refresh-if-changed --json')
+            ->expectsOutputToContain('"error":"HOST_MEMORY_HEADROOM"')->assertFailed();
+        Sleep::assertSleptTimes(6);
+        self::assertSame($original, Projection::get(SitemapSourceController::CACHE_KEY_FRESH));
+        self::assertNull(Projection::get(\App\Console\Commands\WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY));
     }
 
     public function test_scheduler_busy_and_deployment_wait_timeout_preserve_the_live_owner_and_previous_payload(): void

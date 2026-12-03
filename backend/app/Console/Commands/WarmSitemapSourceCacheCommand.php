@@ -5,10 +5,12 @@ declare(strict_types=1);
 namespace App\Console\Commands;
 
 use App\Http\Controllers\API\V0_5\SEO\SitemapSourceController;
+use App\Services\Career\PublicProjectionMigration;
 use App\Support\PublicProjectionCache as Cache;
 use Illuminate\Cache\Lock;
 use Illuminate\Console\Command;
 use Illuminate\Contracts\Cache\LockTimeoutException;
+use Illuminate\Support\Sleep;
 
 final class WarmSitemapSourceCacheCommand extends Command
 {
@@ -19,6 +21,10 @@ final class WarmSitemapSourceCacheCommand extends Command
     private const PUBLIC_ENUMERATION_AUTHORITY_VERSION = 'fermatmind.backend-sitemap-generator.v1';
 
     private const CACHE_SCHEMA_VERSION = 'seo.sitemap-source.v1';
+
+    private const MEMORY_RETRY_DELAY_SECONDS = 5;
+
+    private const MEMORY_RETRY_BUDGET_SECONDS = 30;
 
     private const CODE_FINGERPRINT_PATHS = [
         'app/Console/Commands/WarmSitemapSourceCacheCommand.php',
@@ -37,53 +43,73 @@ final class WarmSitemapSourceCacheCommand extends Command
     public function handle(): int
     {
         $start = microtime(true);
-        $this->fingerprintDiagnostics = [];
+        $refresh = (bool) $this->option('refresh-if-changed');
+        $deadline = hrtime(true) + self::MEMORY_RETRY_BUDGET_SECONDS * 1_000_000_000;
+        $maxRetries = intdiv(self::MEMORY_RETRY_BUDGET_SECONDS, self::MEMORY_RETRY_DELAY_SECONDS);
 
-        try {
-            $lock = Cache::lock(SitemapSourceController::CACHE_KEY_LOCK, SitemapSourceController::LOCK_TTL_SECONDS);
+        for ($attempt = 0; ; $attempt++) {
+            $this->fingerprintDiagnostics = [];
             try {
-                // Deployment refresh must coordinate with the five-minute warmer.
-                // Wait at most one existing lease; ordinary scheduler ticks stay nonblocking.
-                $acquired = (bool) $this->option('refresh-if-changed')
-                    ? $lock->block(SitemapSourceController::LOCK_TTL_SECONDS)
-                    : $lock->get();
-            } catch (LockTimeoutException) {
-                $acquired = false;
-            }
-            if (! $acquired) {
-                $this->emitResult('locked', 0, round(microtime(true) - $start, 3));
+                return $this->warm($start, $refresh);
+            } catch (\Throwable $error) {
+                $memoryPressure = $error instanceof \RuntimeException
+                    && $error->getCode() === PublicProjectionMigration::HOST_MEMORY_HEADROOM_FAILURE;
+                if ($refresh && $memoryPressure && $attempt < $maxRetries
+                    && hrtime(true) + self::MEMORY_RETRY_DELAY_SECONDS * 1_000_000_000 <= $deadline) {
+                    // The previous attempt released its lease. Re-read authority after waiting.
+                    Sleep::for(self::MEMORY_RETRY_DELAY_SECONDS)->seconds();
+
+                    continue;
+                }
+
+                $reason = match (true) {
+                    $memoryPressure => 'HOST_MEMORY_HEADROOM',
+                    str_contains($error->getMessage(), 'OOM') => 'REDIS_OOM',
+                    default => get_class($error),
+                };
+                $this->emitResult('failed', 0, round(microtime(true) - $start, 3), $reason);
 
                 return self::FAILURE;
             }
+        }
+    }
 
-            try {
-                // Resolve authority readers after contention, so waiting cannot bind an old projection.
-                $controller = app(SitemapSourceController::class);
-                $generator = app(\App\Services\SEO\SitemapGenerator::class);
-                $projection = app(\App\Domain\Career\Publish\CareerRuntimePublishProjectionLookup::class);
-                $authorityUrls = $generator->generateSitemapUrls();
-                $payload = $controller->buildPayloadFromAuthorityUrls($authorityUrls, $projection);
-                if ((int) ($payload['count'] ?? 0) < 1) {
-                    throw new \RuntimeException('Generated sitemap-source payload was empty.');
-                }
-
-                if ((bool) $this->option('refresh-if-changed')) {
-                    return $this->refreshIfChanged($controller, $payload, $authorityUrls, $start, $lock);
-                }
-
-                $this->assertPublicationLease($lock);
-                $controller->storeCache($payload);
-
-                return $this->emitResult('warmed', (int) ($payload['count'] ?? 0), round(microtime(true) - $start, 3));
-            } finally {
-                $lock->release();
-            }
-        } catch (\Throwable $throwable) {
-            $elapsed = round(microtime(true) - $start, 3);
-            // A failed rebuild must never replace authority with a static fallback.
-            $this->emitResult('failed', 0, $elapsed, (str_contains($throwable->getMessage(), 'OOM') ? 'REDIS_OOM' : get_class($throwable)));
+    private function warm(float $start, bool $refresh): int
+    {
+        $lock = Cache::lock(SitemapSourceController::CACHE_KEY_LOCK, SitemapSourceController::LOCK_TTL_SECONDS);
+        try {
+            // Wait at most the scheduler lease; ordinary scheduler ticks stay nonblocking.
+            $acquired = $refresh ? $lock->block(SitemapSourceController::LOCK_TTL_SECONDS) : $lock->get();
+        } catch (LockTimeoutException) {
+            $acquired = false;
+        }
+        if (! $acquired) {
+            $this->emitResult('locked', 0, round(microtime(true) - $start, 3));
 
             return self::FAILURE;
+        }
+
+        try {
+            // Resolve authority readers after contention, so waiting cannot bind an old projection.
+            $controller = app(SitemapSourceController::class);
+            $generator = app(\App\Services\SEO\SitemapGenerator::class);
+            $projection = app(\App\Domain\Career\Publish\CareerRuntimePublishProjectionLookup::class);
+            $authorityUrls = $generator->generateSitemapUrls();
+            $payload = $controller->buildPayloadFromAuthorityUrls($authorityUrls, $projection);
+            if ((int) ($payload['count'] ?? 0) < 1) {
+                throw new \RuntimeException('Generated sitemap-source payload was empty.');
+            }
+
+            if ($refresh) {
+                return $this->refreshIfChanged($controller, $payload, $authorityUrls, $start, $lock);
+            }
+
+            $this->assertPublicationLease($lock);
+            $controller->storeCache($payload);
+
+            return $this->emitResult('warmed', (int) ($payload['count'] ?? 0), round(microtime(true) - $start, 3));
+        } finally {
+            $lock->release();
         }
     }
 
