@@ -13,6 +13,8 @@ final class PublicProjectionMigration
 {
     public const INTEGRITY_FAILURE = 1001;
 
+    public const HOST_MEMORY_HEADROOM_FAILURE = 1002;
+
     public static function headroom(int $additionalBytes = 0): void
     {
         if (PHP_OS_FAMILY !== 'Linux' && app()->environment('testing')) {
@@ -21,7 +23,7 @@ final class PublicProjectionMigration
         $memory = @file_get_contents('/proc/meminfo');
         if (! is_string($memory) || ! preg_match('/^MemAvailable:\s+(\d+) kB/m', $memory, $match)
             || (int) $match[1] * 1024 < (int) config('public_projection_cache.minimum_available_bytes') + $additionalBytes) {
-            throw new \RuntimeException('Insufficient host memory for public projection candidate.');
+            throw new \RuntimeException('Insufficient host memory for public projection candidate.', self::HOST_MEMORY_HEADROOM_FAILURE);
         }
     }
 
