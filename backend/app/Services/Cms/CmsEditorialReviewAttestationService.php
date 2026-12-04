@@ -16,6 +16,7 @@ use App\Models\ReviewAttestationTargetEvidence;
 use App\Models\SupportArticle;
 use App\Services\ReviewGovernance\ReviewAttestationCanonicalizer;
 use App\Services\ReviewGovernance\ReviewAttestationFactory;
+use App\Services\ReviewGovernance\ReviewAttestationSchema;
 use App\Services\ReviewGovernance\ReviewAttestationService;
 use App\Services\ReviewGovernance\ReviewAttestationValidationException;
 use Illuminate\Database\Eloquent\Model;
@@ -168,7 +169,26 @@ final readonly class CmsEditorialReviewAttestationService
     {
         $target = $this->targets([['surface_id' => $surfaceId, 'record' => $record]])[0];
 
-        return $this->hasApprovedTarget($target);
+        if ($this->hasApprovedTarget($target)) {
+            return true;
+        }
+
+        if ($surfaceId !== 'article_translation_revision' || ! $record instanceof ArticleTranslationRevision) {
+            return false;
+        }
+
+        $article = $record->article()->withoutGlobalScopes()->first();
+
+        return $article instanceof Article && $this->hasDelegatedArticleApproval($article, $record);
+    }
+
+    public function requiresDelegatedArticleApproval(ArticleTranslationRevision $revision): bool
+    {
+        $target = $this->targets([['surface_id' => 'article_translation_revision', 'record' => $revision]])[0];
+
+        return $this->delegatedArticleAttestations()
+            ->whereHas('targetEvidences', fn ($query) => $query->where('target_identity', $target['target_identity']))
+            ->exists();
     }
 
     public function hasFormalArticleApproval(Article $article, ArticleTranslationRevision $revision): bool
@@ -178,8 +198,38 @@ final readonly class CmsEditorialReviewAttestationService
             ['surface_id' => 'article_translation_revision', 'record' => $revision],
         ]);
 
-        return $this->hasApprovedTarget($targets[0], self::ARTICLE_APPROVAL_SCOPES)
-            && $this->hasApprovedTarget($targets[1], self::ARTICLE_APPROVAL_SCOPES);
+        return ($this->hasApprovedTarget($targets[0], self::ARTICLE_APPROVAL_SCOPES)
+            && $this->hasApprovedTarget($targets[1], self::ARTICLE_APPROVAL_SCOPES))
+            || $this->hasDelegatedArticleApproval($article, $revision);
+    }
+
+    private function hasDelegatedArticleApproval(Article $article, ArticleTranslationRevision $revision): bool
+    {
+        $targets = $this->targets([
+            ['surface_id' => 'article', 'record' => $article],
+            ['surface_id' => 'article_translation_revision', 'record' => $revision],
+        ]);
+
+        return $this->delegatedArticleAttestations()
+            ->whereHas('targetEvidences', fn ($query) => $query
+                ->where('target_identity', $targets[0]['target_identity'])
+                ->where('target_sha256', $targets[0]['target_sha256'])
+                ->where('target_decision', 'approved'))
+            ->whereHas('targetEvidences', fn ($query) => $query
+                ->where('target_identity', $targets[1]['target_identity'])
+                ->where('target_sha256', $targets[1]['target_sha256'])
+                ->where('target_decision', 'approved'))
+            ->exists();
+    }
+
+    private function delegatedArticleAttestations(): \Illuminate\Database\Eloquent\Builder
+    {
+        return ReviewAttestation::query()
+            ->where('review_mode', ReviewAttestationSchema::DELEGATED_BLOG_MODE)
+            ->where('review_source', ReviewAttestationSchema::DELEGATED_BLOG_SOURCE)
+            ->where('scope_type', ReviewAttestationSchema::DELEGATED_BLOG_SCOPE)
+            ->where('decision', 'approved_all')
+            ->where('target_count', 2);
     }
 
     /**

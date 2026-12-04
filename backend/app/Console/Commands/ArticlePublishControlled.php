@@ -12,6 +12,7 @@ use App\Models\ArticleTranslationRevision;
 use App\Services\Audit\AuditLogger;
 use App\Services\Cms\ArticleEditorialCompletenessGate;
 use App\Services\Cms\ArticlePublishService;
+use App\Services\Cms\CmsEditorialReviewAttestationService;
 use App\Support\ArticleSourceTargetSnapshot;
 use Illuminate\Console\Command;
 use Illuminate\Http\Request;
@@ -333,6 +334,12 @@ final class ArticlePublishControlled extends Command
         }
 
         if ($revision instanceof ArticleTranslationRevision && (string) $revision->revision_status === ArticleTranslationRevision::STATUS_APPROVED) {
+            $reviewEvidence = app(CmsEditorialReviewAttestationService::class);
+            if ($reviewEvidence->requiresDelegatedArticleApproval($revision)
+                && ! $reviewEvidence->hasFormalArticleApproval($article, $revision)) {
+                $errors[] = $this->issue('working_revision.review', 'delegated_review_evidence_stale', 'Delegated review must still match the exact article and working revision.');
+            }
+
             if ((int) ($revision->reviewed_by ?? 0) <= 0 || $revision->reviewed_at === null) {
                 $errors[] = $this->issue('working_revision.review', 'revision_review_missing', 'Approved working revision must include review actor and timestamp.');
             }

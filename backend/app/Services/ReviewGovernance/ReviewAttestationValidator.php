@@ -22,9 +22,10 @@ final readonly class ReviewAttestationValidator
         array $payload,
         ReviewTargetSet $targetSet,
         ?string $expectedPackageSha256 = null,
+        bool $delegatedBlog = false,
     ): ValidatedReviewAttestation {
         $this->assertExactFields($payload);
-        $this->assertConfiguredContract($payload);
+        $this->assertConfiguredContract($payload, $delegatedBlog);
         $this->assertScope($payload);
         $this->assertTargetSet($payload, $targetSet);
         $this->assertPackage($payload, $expectedPackageSha256);
@@ -56,17 +57,32 @@ final readonly class ReviewAttestationValidator
     /**
      * @param  array<string, mixed>  $payload
      */
-    private function assertConfiguredContract(array $payload): void
+    private function assertConfiguredContract(array $payload, bool $delegatedBlog): void
     {
+        $mode = $delegatedBlog ? ReviewAttestationSchema::DELEGATED_BLOG_MODE : ReviewAttestationSchema::REVIEW_MODE;
+        $source = $delegatedBlog ? ReviewAttestationSchema::DELEGATED_BLOG_SOURCE : config('review_governance.attestation.review_source');
         if (config('review_governance.mode') !== ReviewAttestationSchema::REVIEW_MODE
-            || $payload['review_mode'] !== ReviewAttestationSchema::REVIEW_MODE
+            || $payload['review_mode'] !== $mode
             || $payload['schema_version'] !== config('review_governance.attestation.schema_version')
-            || $payload['review_source'] !== config('review_governance.attestation.review_source')
+            || $payload['review_source'] !== $source
             || $payload['statement_version'] !== config('review_governance.attestation.statement_version')) {
             throw new ReviewAttestationValidationException('Attestation governance mode, schema, source, or statement version is not configured for solo-owner review.');
         }
 
         $configuredAdminUserId = (int) config('review_governance.solo_owner_admin_user_id');
+        if ($delegatedBlog) {
+            $delegate = (int) config('review_governance.delegated_blog.admin_user_id');
+            if ($configuredAdminUserId <= 0 || $delegate <= 0 || $delegate === $configuredAdminUserId
+                || $payload['attested_by_admin_user_id'] !== $delegate
+                || $payload['scope_type'] !== ReviewAttestationSchema::DELEGATED_BLOG_SCOPE
+                || $payload['decision'] !== 'approved_all' || $payload['target_count'] !== 2
+                || $payload['package_sha256'] === null) {
+                throw new ReviewAttestationValidationException('Delegated blog attestation does not match the configured grant.');
+            }
+
+            return;
+        }
+
         if ($configuredAdminUserId <= 0 || $payload['attested_by_admin_user_id'] !== $configuredAdminUserId) {
             throw new ReviewAttestationValidationException('Attestation actor is not the configured solo owner.');
         }

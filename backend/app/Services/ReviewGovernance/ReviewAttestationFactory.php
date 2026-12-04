@@ -29,6 +29,7 @@ final readonly class ReviewAttestationFactory
         array $exceptions = [],
         ?CarbonImmutable $attestedAt = null,
         ?int $adminUserId = null,
+        bool $delegatedBlog = false,
     ): array {
         $targetSet = ReviewTargetSet::fromArray($targets, $this->canonicalizer);
         $configuredAdminUserId = (int) config('review_governance.solo_owner_admin_user_id', 1);
@@ -44,8 +45,8 @@ final readonly class ReviewAttestationFactory
 
         $payload = [
             'schema_version' => (string) config('review_governance.attestation.schema_version'),
-            'review_mode' => ReviewAttestationSchema::REVIEW_MODE,
-            'review_source' => (string) config('review_governance.attestation.review_source'),
+            'review_mode' => $delegatedBlog ? ReviewAttestationSchema::DELEGATED_BLOG_MODE : ReviewAttestationSchema::REVIEW_MODE,
+            'review_source' => $delegatedBlog ? ReviewAttestationSchema::DELEGATED_BLOG_SOURCE : (string) config('review_governance.attestation.review_source'),
             'scope_type' => $scopeType,
             'scope_identity' => $scopeIdentity,
             'decision' => $decision,

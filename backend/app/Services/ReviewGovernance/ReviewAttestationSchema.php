@@ -14,6 +14,12 @@ final class ReviewAttestationSchema
 
     public const STATEMENT_VERSION = 'solo-owner-attestation.v1';
 
+    public const DELEGATED_BLOG_MODE = 'delegated_blog';
+
+    public const DELEGATED_BLOG_SOURCE = 'owner_delegated_blog_operator';
+
+    public const DELEGATED_BLOG_SCOPE = 'cms_delegated_blog_review';
+
     public const DECISIONS = [
         'approved_all',
         'approved_with_exceptions',

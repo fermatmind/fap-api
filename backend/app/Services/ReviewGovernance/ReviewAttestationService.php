@@ -41,8 +41,22 @@ final readonly class ReviewAttestationService
         array $targets,
         ?string $expectedPackageSha256 = null,
     ): ReviewAttestation {
-        $validated = $this->validate($attestation, $targets, $expectedPackageSha256);
+        return $this->persist($this->validate($attestation, $targets, $expectedPackageSha256));
+    }
 
+    /**
+     * @param  array<string, mixed>  $attestation
+     * @param  list<array<string, mixed>|ReviewTarget>  $targets
+     */
+    public function bindDelegatedBlog(array $attestation, array $targets, string $packageSha256): ReviewAttestation
+    {
+        $targetSet = ReviewTargetSet::fromArray($targets, $this->canonicalizer);
+
+        return $this->persist($this->validator->validate($attestation, $targetSet, $packageSha256, delegatedBlog: true));
+    }
+
+    private function persist(ValidatedReviewAttestation $validated): ReviewAttestation
+    {
         return DB::transaction(function () use ($validated): ReviewAttestation {
             $record = ReviewAttestation::query()->createOrFirst(
                 ['evidence_sha256' => $validated->payload['evidence_sha256']],
