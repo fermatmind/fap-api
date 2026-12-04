@@ -2,6 +2,9 @@
 
 namespace App\Services\Commerce\PaymentGateway;
 
+use DateMalformedStringException;
+use DateTimeImmutable;
+use DateTimeZone;
 use Illuminate\Http\Request;
 
 class AlipayGateway implements PaymentGatewayInterface
@@ -55,19 +58,47 @@ class AlipayGateway implements PaymentGatewayInterface
             $currency = 'CNY';
         }
 
-        $paidAt = $this->resolveString($payload, ['gmt_payment', 'paid_at']);
-
         return [
             'provider_event_id' => $providerEventId,
             'order_no' => $orderNo,
             'external_trade_no' => $externalTradeNo !== '' ? $externalTradeNo : null,
-            'paid_at' => $paidAt !== '' ? $paidAt : null,
+            'paid_at' => self::normalizePaidAt($payload),
             'amount_cents' => $amountCents,
             'currency' => strtoupper($currency),
             'event_type' => strtolower($eventType),
             'refund_amount_cents' => $refundAmountCents,
             'refund_reason' => $refundReason,
         ];
+    }
+
+    public static function normalizePaidAt(array $payload): ?string
+    {
+        // Alipay's gmt_payment is local time. The legacy paid_at alias defaults to UTC.
+        return self::parsePaidAt($payload['gmt_payment'] ?? null, 'Asia/Shanghai')
+            ?? self::parsePaidAt($payload['paid_at'] ?? null, 'UTC');
+    }
+
+    private static function parsePaidAt(mixed $value, string $defaultTimezone): ?string
+    {
+        if (! is_string($value)) {
+            return null;
+        }
+
+        $value = trim($value);
+        if (preg_match('/\A[1-9]\d{3}-\d{2}-\d{2}[ T](?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d(?:\.\d{1,6})?(?:Z|[+-](?:[01]\d|2[0-3]):?[0-5]\d)?\z/', $value) !== 1) {
+            return null;
+        }
+
+        try {
+            $date = new DateTimeImmutable($value, new DateTimeZone($defaultTimezone));
+        } catch (DateMalformedStringException) {
+            return null;
+        }
+        if (DateTimeImmutable::getLastErrors() !== false) {
+            return null;
+        }
+
+        return $date->setTimezone(new DateTimeZone('UTC'))->format('Y-m-d H:i:s');
     }
 
     private function resolveString(array $payload, array $keys): string

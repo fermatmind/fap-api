@@ -34,6 +34,52 @@ final class AlipayReturnRecoveryEndpointTest extends TestCase
         parent::tearDown();
     }
 
+    public function test_signed_alipay_webhook_writes_utc_payment_time_and_preserves_it_on_later_callback(): void
+    {
+        ['private' => $privateKey, 'public' => $publicKey] = $this->generateRsaKeyPair();
+        config([
+            'payments.providers.alipay.enabled' => true,
+            'pay.alipay.default.alipay_public_cert_path' => $publicKey,
+        ]);
+        (new Pr19CommerceSeeder)->run();
+
+        $anonId = 'anon_alipay_webhook_payment_time';
+        $orderNo = $this->insertOrder($anonId, [
+            'sku' => 'MBTI_REPORT_FULL_199',
+            'item_sku' => 'MBTI_REPORT_FULL_199',
+            'target_attempt_id' => $this->insertAttempt($anonId),
+            'amount_cents' => 199,
+            'amount_total' => 199,
+            'status' => Order::STATUS_PENDING,
+            'payment_state' => Order::PAYMENT_STATE_PENDING,
+            'grant_state' => Order::GRANT_STATE_NOT_STARTED,
+        ]);
+        $payload = [
+            'out_trade_no' => $orderNo,
+            'trade_no' => 'ali_trade_webhook_payment_time',
+            'trade_status' => 'TRADE_SUCCESS',
+            'total_amount' => '1.99',
+            'sign_type' => 'RSA2',
+        ];
+        $order = DB::table('orders')->where('order_no', $orderNo);
+
+        foreach (['first' => '2026-04-02 00:30:00', 'second' => '2026-04-02T01:00:00+08:00'] as $notice => $paidAt) {
+            $payload['notify_id'] = 'alipay_payment_time_'.$notice;
+            $payload['gmt_payment'] = $paidAt;
+            $payload['sign'] = $this->buildAlipaySignature($payload, $privateKey);
+
+            $response = $this->post('/api/v0.3/webhooks/payment/alipay', $payload, [
+                'Content-Type' => 'application/x-www-form-urlencoded',
+            ]);
+
+            $response->assertOk()->assertContent('success');
+            $this->assertSame('2026-04-01 16:30:00', $order->value('paid_at'));
+            $this->assertSame(Order::STATUS_FULFILLED, $order->value('status'));
+        }
+
+        $this->assertSame(1, DB::table('benefit_grants')->where('order_no', $orderNo)->where('status', 'active')->count());
+    }
+
     public function test_recover_alipay_return_returns_tokenized_wait_context_for_valid_signed_query(): void
     {
         ['private' => $privateKey, 'public' => $publicKey] = $this->generateRsaKeyPair();
@@ -107,7 +153,7 @@ final class AlipayReturnRecoveryEndpointTest extends TestCase
                 return [
                     'trade_status' => 'TRADE_SUCCESS',
                     'trade_no' => 'ali_trade_return_recovery_compensate',
-                    'gmt_payment' => '2026-04-02 12:00:00',
+                    'gmt_payment' => '2026-04-02 00:15:00',
                 ];
             }
         });
@@ -136,6 +182,7 @@ final class AlipayReturnRecoveryEndpointTest extends TestCase
         $this->assertSame(Order::PAYMENT_STATE_PAID, (string) ($freshOrder->payment_state ?? ''));
         $this->assertSame(Order::GRANT_STATE_GRANTED, (string) ($freshOrder->grant_state ?? ''));
         $this->assertSame(Order::STATUS_FULFILLED, (string) ($freshOrder->status ?? ''));
+        $this->assertSame('2026-04-01 16:15:00', $freshOrder->paid_at);
         $this->assertSame('ali_trade_return_recovery_compensate', (string) ($freshOrder->provider_trade_no ?? ''));
         $this->assertNotNull($freshOrder->last_reconciled_at ?? null);
         $this->assertSame(1, DB::table('benefit_grants')->where('order_no', $orderNo)->where('status', 'active')->count());
