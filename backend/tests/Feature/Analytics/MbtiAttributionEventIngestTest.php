@@ -383,6 +383,85 @@ final class MbtiAttributionEventIngestTest extends TestCase
         $this->assertStringNotContainsString('raw_attempt', json_encode($meta, JSON_THROW_ON_ERROR));
     }
 
+    public function test_history_attribution_persists_bounded_fields_and_traditional_chinese(): void
+    {
+        config()->set('fap.events.ingest_token', 'ingest_test_token');
+
+        $person = '/zh-TW/tests/explore/global-history-quiz/results/wu-zetian';
+        $destination = '/zh-TW/tests/career-planning-and-work-style-test';
+        foreach (['landing_pv', 'article_to_test_click', 'start_test', 'complete_test'] as $event) {
+            $path = in_array($event, ['landing_pv', 'article_to_test_click'], true) ? $person : $destination.'/take';
+            $payload = [
+                'url' => 'https://fermatmind.com'.$path.'?token=fixture-only',
+                'source_url' => $person,
+                'referral_source' => 'perplexity',
+                'source_path' => $person,
+                'destination_path' => $destination,
+            ];
+            if ($event !== 'landing_pv') {
+                $payload['locale'] = 'zh-TW';
+                $payload['lang'] = 'zh-TW';
+            }
+            $this->withToken('ingest_test_token')->postJson('/api/v0.5/seo/attribution/events', [
+                'eventName' => $event,
+                'path' => $path,
+                'payload' => $payload,
+            ])->assertStatus(202);
+
+            $row = DB::table('events')->where('event_code', $event)->sole();
+            $meta = json_decode($row->meta_json, true, flags: JSON_THROW_ON_ERROR);
+            $this->assertSame('zh-TW', $row->locale);
+            $this->assertSame('zh-TW', $meta['seo_conversion']['lang']);
+            $this->assertSame('perplexity', $meta['seo_conversion']['referral_source']);
+            $this->assertSame($person, $meta['seo_conversion']['source_path']);
+            $this->assertSame($destination, $meta['seo_conversion']['destination_path']);
+            $this->assertStringNotContainsString('fixture-only', $row->meta_json);
+        }
+    }
+
+    public function test_history_attribution_rejects_unbounded_fields_and_keeps_private_url_protection(): void
+    {
+        config()->set('fap.events.ingest_token', 'ingest_test_token');
+
+        $endpoint = '/api/v0.5/seo/attribution/events';
+        $atlas = '/en/tests/explore/global-history-quiz/personality-atlas';
+        $invalid = [
+            ['referral_source', 'person@example.com'],
+            ['referral_source', 'Perplexity'],
+            ['source_path', '/en/tests/play/global-history-quiz/results/napoleon-bonaparte'],
+            ['source_path', $atlas.'?token=fixture-only'],
+            ['destination_path', '/en/tests/eq-test-emotional-intelligence-assessment'],
+            ['destination_path', '/en/tests/iq-test-intelligence-quotient-assessment?email=person@example.com'],
+            ['attempt_id', 'raw-attempt'],
+        ];
+        foreach ($invalid as [$key, $value]) {
+            $this->withToken('ingest_test_token')->postJson($endpoint, [
+                'eventName' => 'article_to_test_click',
+                'path' => $atlas,
+                'payload' => [$key => $value],
+            ])->assertUnprocessable();
+        }
+
+        foreach (['result', 'results', 'order', 'share', 'pay', 'payment', 'history'] as $segment) {
+            $this->withToken('ingest_test_token')->postJson($endpoint, [
+                'eventName' => 'landing_pv',
+                'path' => '/en/'.$segment.'/private-id',
+            ])->assertUnprocessable();
+        }
+        foreach ([
+            '/en/tests/play/global-history-quiz/results/napoleon-bonaparte',
+            '/en/tests/explore/global-history-quiz/results/napoleon-bonaparte/private',
+            'https://example.com/en/tests/explore/global-history-quiz/results/napoleon-bonaparte',
+        ] as $path) {
+            $this->withToken('ingest_test_token')->postJson($endpoint, [
+                'eventName' => 'article_to_test_click',
+                'path' => $atlas,
+                'payload' => ['source_url' => $path],
+            ])->assertUnprocessable();
+        }
+        $this->assertSame(0, DB::table('events')->count());
+    }
+
     public function test_seo_attribution_endpoint_rejects_private_paths_and_raw_business_identifiers(): void
     {
         config()->set('fap.events.ingest_token', 'ingest_test_token');

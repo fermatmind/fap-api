@@ -100,6 +100,9 @@ final class MbtiAttributionEventController extends Controller
         'endpoint_class',
         'retry_bucket',
         'source_engine',
+        'referral_source',
+        'source_path',
+        'destination_path',
         'consent_state',
         'is_internal',
         'is_qa',
@@ -149,6 +152,16 @@ final class MbtiAttributionEventController extends Controller
         'return_public_content',
     ];
 
+    private const HISTORY_REFERRAL_SOURCE_RULE = 'in:doubao,perplexity,chatgpt,gemini,deepseek,yuanbao,zenodo,github,kaggle,huggingface,tianchi,openaire,other_external,direct,unknown';
+
+    private const HISTORY_PUBLIC_ROOT = '/(?:zh|zh-TW|en)/tests/explore/global-history-quiz';
+
+    private const HISTORY_SOURCE_PATH = '#\A'.self::HISTORY_PUBLIC_ROOT.'(?:/(?:personality-atlas|cox-1926|results/[a-z0-9-]+))?\z#';
+
+    private const HISTORY_PERSON_PATH = '#\A'.self::HISTORY_PUBLIC_ROOT.'/results/[a-z0-9-]+\z#';
+
+    private const HISTORY_DESTINATION_PATH = '#\A/(?:zh|zh-TW|en)/tests/(?:mbti-personality-test-16-personality-types|iq-test-intelligence-quotient-assessment|holland-career-interest-test-riasec|career-planning-and-work-style-test)\z#';
+
     /**
      * @var list<string>
      */
@@ -183,7 +196,7 @@ final class MbtiAttributionEventController extends Controller
             $this->rejectUnexpectedKeys($payloadInput, self::PAYLOAD_KEYS, 'payload');
         }
 
-        $localeRule = $this->isSeoPrivacyIngest($request) && $request->input('eventName') === 'article_to_test_click'
+        $localeRule = in_array($request->input('eventName'), self::SEO_CONVERSION_EVENT_NAMES, true)
             ? 'in:en,zh,zh-cn,zh-CN,zh-TW'
             : 'in:en,zh,zh-cn,zh-CN';
 
@@ -257,6 +270,9 @@ final class MbtiAttributionEventController extends Controller
             'payload.endpoint_class' => ['nullable', 'string', 'max:32'],
             'payload.retry_bucket' => ['nullable', 'string', 'max:32'],
             'payload.source_engine' => ['nullable', 'string', 'max:32'],
+            'payload.referral_source' => ['nullable', 'string', self::HISTORY_REFERRAL_SOURCE_RULE],
+            'payload.source_path' => ['nullable', 'string', 'max:512', 'regex:'.self::HISTORY_SOURCE_PATH],
+            'payload.destination_path' => ['nullable', 'string', 'max:512', 'regex:'.self::HISTORY_DESTINATION_PATH],
             'payload.consent_state' => ['nullable', 'string', 'max:32'],
             'payload.is_internal' => ['nullable', 'boolean'],
             'payload.is_qa' => ['nullable', 'boolean'],
@@ -346,7 +362,7 @@ final class MbtiAttributionEventController extends Controller
                 'event_name' => $eventName,
                 'url' => $this->normalizeOptionalString($payload['url'] ?? null, 512) ?? $path,
                 'lang' => $this->normalizeOptionalString($payload['lang'] ?? $payload['locale'] ?? null, 16)
-                    ?? ($path !== '' && str_starts_with($path, '/zh') ? 'zh' : 'en'),
+                    ?? $this->localeFromPath($path),
                 'page_type' => $this->normalizeOptionalString($payload['page_type'] ?? $payload['source_page_type'] ?? null, 64) ?? 'unknown',
                 'source_url' => $this->normalizeOptionalString($payload['source_url'] ?? null, 512),
                 'source_article' => $this->normalizeOptionalString($payload['source_article'] ?? null, 128),
@@ -355,13 +371,13 @@ final class MbtiAttributionEventController extends Controller
                 'form_id' => $this->normalizeOptionalString($payload['form_id'] ?? $payload['form_code'] ?? null, 64),
                 'session_id' => $this->normalizeOptionalString($payload['session_id'] ?? null, 128),
                 'referrer' => $this->normalizeOptionalString($payload['referrer'] ?? null, 512),
-            ];
+            ] + array_intersect_key($payload, array_flip(['referral_source', 'source_path', 'destination_path']));
         }
 
         $locale = $isFailureMeasurementEvent
             ? (string) ($meta['locale'] ?? 'unknown')
             : ($this->normalizeOptionalString($payload['locale'] ?? $payload['lang'] ?? null, 16)
-                ?? ($path !== '' && str_starts_with($path, '/zh') ? 'zh' : 'en'));
+                ?? $this->localeFromPath($path));
 
         $orgId = $this->resolveOrgId($request);
         $scaleCode = $isFailureMeasurementEvent
@@ -596,7 +612,7 @@ final class MbtiAttributionEventController extends Controller
             $path = '/'.$path;
         }
 
-        if ($this->isPrivateAnalyticsPath($this->decodePath($path))) {
+        if ($this->isPrivateAnalyticsPath($path, strtolower((string) ($parts['host'] ?? '')))) {
             throw ValidationException::withMessages([
                 $field => 'Canonical SEO conversion ingest does not accept private result, order, share, pay, or history paths.',
             ]);
@@ -617,9 +633,24 @@ final class MbtiAttributionEventController extends Controller
         return $path;
     }
 
-    private function isPrivateAnalyticsPath(string $path): bool
+    private function isPrivateAnalyticsPath(string $path, string $host): bool
     {
-        return preg_match('#(^|/)(result|results|order|orders|share|shares|pay|payment|history)(/|$)#i', $path) === 1;
+        if (in_array($host, ['', 'fermatmind.com'], true) && preg_match(self::HISTORY_PERSON_PATH, $path) === 1) {
+            return false;
+        }
+
+        return preg_match('#(^|/)(result|results|order|orders|share|shares|pay|payment|history)(/|$)#i', $this->decodePath($path)) === 1;
+    }
+
+    private function localeFromPath(string $url): string
+    {
+        $path = (string) parse_url($url, PHP_URL_PATH);
+
+        return match (explode('/', $path)[1] ?? '') {
+            'zh-TW' => 'zh-TW',
+            'zh' => 'zh',
+            default => 'en',
+        };
     }
 
     private function assertPublicReturnSurface(mixed $pageType, string $path): void
