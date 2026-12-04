@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Commerce\Compensation\Gateways;
 
 use App\Services\Commerce\Compensation\Contracts\PaymentLifecycleGatewayInterface;
+use App\Services\Commerce\PaymentGateway\AlipayGateway;
 use Illuminate\Support\Arr;
 use Yansongda\Pay\Pay;
 
@@ -57,7 +58,7 @@ class AlipayLifecycleGateway implements PaymentLifecycleGatewayInterface
             'supported' => true,
             'status' => $status,
             'provider_trade_no' => $this->trimOrNull((string) Arr::get($payload, 'trade_no', '')),
-            'paid_at' => $this->trimOrNull((string) Arr::get($payload, 'gmt_payment', Arr::get($payload, 'paid_at', ''))),
+            'paid_at' => AlipayGateway::normalizePaidAt($payload),
             'queried_at' => $queriedAt,
             'raw_state' => $rawState !== '' ? $rawState : null,
             'is_terminal' => in_array($status, ['paid', 'canceled'], true),
