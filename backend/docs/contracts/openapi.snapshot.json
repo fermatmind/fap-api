@@ -3572,6 +3572,25 @@
                 ]
             }
         },
+        "/api/v0.5/career-assessment/complimentary-report": {
+            "get": {
+                "operationId": "get_api_v0_5_career_assessment_complimentary_report",
+                "tags": [
+                    "api:v0.5"
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                },
+                "x-laravel-action": "App\\Http\\Controllers\\API\\V0_5\\Career\\CareerAssessmentController@complimentaryReport",
+                "x-laravel-middleware": [
+                    "api",
+                    "App\\Http\\Middleware\\FmTokenAuth",
+                    "Illuminate\\Routing\\Middleware\\ThrottleRequests:api_public"
+                ]
+            }
+        },
         "/api/v0.5/career-assessment/orders/{orderNo}/refund": {
             "delete": {
                 "operationId": "delete_api_v0_5_career_assessment_orders_orderno_refund",
