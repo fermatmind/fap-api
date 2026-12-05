@@ -1435,6 +1435,7 @@ final class RiasecDeepCopySlotRegistry
             'atlas_score_panels',
             'desktop_insight_by_decile',
             'desktop_atlas_by_decile',
+            'activity_reading_by_band',
             'work_activity_examples',
             'interest_activity_focus',
             'possible_drains',

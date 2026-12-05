@@ -41,13 +41,15 @@ final class RiasecEnglishSelectedSourceReleaseTest extends TestCase
                     $this->assertSame($source['source_binding']['source_evidence_level'], $slot['source_evidence_level']);
                     $this->assertSame($slot['source_evidence_level'], $slot['evidence_level']);
                     $legacyContent = Arr::except($slot['content'], [
-                        'desktop_insight_reading', 'atlas_reading', 'atlas_examples', 'atlas_next_step', 'atlas_next_steps', 'desktop_insight_questions', 'atlas_profile_focus',
+                        'desktop_insight_reading', 'atlas_reading', 'atlas_job_check', 'atlas_examples', 'atlas_next_step', 'atlas_next_steps', 'desktop_insight_questions', 'atlas_profile_focus',
                     ]);
                     foreach ($legacyContent as $field => $value) {
                         $this->assertSame($source[$field], $value, $code.':'.$field);
                     }
-                    $atlas = $source['desktop_atlas_by_decile'][min(9, (int) floor($projection['scores']['dimensions'][array_search($selection['dimension_code'], array_column($projection['scores']['dimensions'], 'code'))]['score'] / 10))];
-                    $this->assertSame($atlas['next_steps'], $slot['content']['atlas_next_steps']);
+                    $activities = $source['activity_reading_by_band'][$selection['score_band']];
+                    $this->assertSame($activities['meaning'], $slot['content']['atlas_reading']);
+                    $this->assertSame($activities['check'], $slot['content']['atlas_job_check']);
+                    $this->assertSame($activities['watchouts'], $slot['content']['atlas_next_steps']);
                     $this->assertSame($source['validation_questions'], $slot['content']['desktop_insight_questions']);
                     $this->assertCount(3, $slot['content']['desktop_insight_questions']);
                     $this->assertSame($source[$selection['selected_detail_key']], $slot['content'][$selection['selected_detail_key']]);

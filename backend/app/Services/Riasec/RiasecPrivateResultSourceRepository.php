@@ -62,6 +62,13 @@ final class RiasecPrivateResultSourceRepository
         }
     }
 
+    public function traditionalDimensionReadings(): array
+    {
+        $asset = $this->loaded()['payload']['assets']['dimension_deep_copy_v1.zh-TW.json'] ?? [];
+
+        return array_column($asset['dimensions'] ?? [], 'activity_reading_by_band', 'dimension_code');
+    }
+
     /** @return array<string,mixed> */
     public function authority(): array
     {

@@ -256,6 +256,23 @@ final class RiasecPrivateResultCompileService
                 throw new RuntimeException('RIASEC desktop atlas copy is duplicated across score intervals.');
             }
 
+            foreach (['low', 'medium', 'high'] as $band) {
+                $reading = $row['activity_reading_by_band'][$band] ?? [];
+                foreach (['meaning', 'check'] as $key) {
+                    if (! is_string($reading[$key] ?? null) || trim($reading[$key]) === '') {
+                        throw new RuntimeException('RIASEC interest activity reading is incomplete.');
+                    }
+                }
+                foreach (['contributions', 'watchouts'] as $key) {
+                    $items = $reading[$key] ?? null;
+                    if (! is_array($items) || ! array_is_list($items) || count($items) !== 4
+                        || count(array_filter($items, static fn (mixed $text): bool => is_string($text) && trim($text) !== '')) !== 4
+                        || count(array_unique($items)) !== 4) {
+                        throw new RuntimeException('RIASEC interest activity examples or role checks are incomplete.');
+                    }
+                }
+            }
+
             if ($locale === 'en') {
                 $focus = $row['desktop_focus_by_band'] ?? [];
                 foreach (['low', 'medium', 'high'] as $band) {

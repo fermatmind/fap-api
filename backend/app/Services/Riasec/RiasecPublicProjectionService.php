@@ -649,6 +649,10 @@ final class RiasecPublicProjectionService
             $previousRank = $rank;
         }
 
+        $isHolland60 = data_get($projection, 'form.score_space_version') === 'riasec_60_likert5_activity_sum_space.v1';
+        $traditionalDimensions = $isHolland60 && str_starts_with(strtolower($locale), 'zh')
+            ? $this->privateResultSource->traditionalDimensionReadings()
+            : [];
         $slots = [];
         foreach ($scoreRows as $row) {
             $dimensionCode = (string) $row['code'];
@@ -676,6 +680,10 @@ final class RiasecPublicProjectionService
                 $decile = min(9, (int) floor($score / 10));
                 $slot['desktop_insight_reading'] = $slot['desktop_insight_by_decile'][$decile] ?? null;
                 $slot['desktop_atlas'] = $slot['desktop_atlas_by_decile'][$decile] ?? null;
+                if ($isHolland60) {
+                    $slot['activity_reading'] = $slot['activity_reading_by_band'][$scoreBand] ?? null;
+                    $slot['activity_reading_zh_tw'] = $traditionalDimensions[$dimensionCode][$scoreBand] ?? null;
+                }
             }
             $slots[] = $slot;
         }
@@ -731,6 +739,17 @@ final class RiasecPublicProjectionService
         }
 
         return $selected;
+    }
+
+    private function activityAtlas(array $reading): array
+    {
+        return [
+            'atlas_reading' => $reading['meaning'],
+            'atlas_job_check' => $reading['check'],
+            'atlas_examples' => $reading['contributions'],
+            'atlas_next_step' => $reading['watchouts'][0],
+            'atlas_next_steps' => $reading['watchouts'],
+        ];
     }
 
     private function selectedTop3Key(string $topCode): ?string
@@ -1116,6 +1135,13 @@ final class RiasecPublicProjectionService
             }
             if (is_string($atlas) && trim($atlas) !== '') {
                 $content['atlas_reading'] = $atlas;
+            }
+
+            if (is_array($slot['activity_reading'] ?? null)) {
+                $content = array_replace($content, $this->activityAtlas($slot['activity_reading']));
+                if (is_array($slot['activity_reading_zh_tw'] ?? null)) {
+                    $content['atlas_zh_tw'] = $this->activityAtlas($slot['activity_reading_zh_tw']);
+                }
             }
         }
 

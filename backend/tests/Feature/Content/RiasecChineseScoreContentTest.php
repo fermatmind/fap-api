@@ -64,10 +64,12 @@ final class RiasecChineseScoreContentTest extends TestCase
                 $this->assertSame($band, $slot['selection_v1']['score_band']);
                 $reading = $slot['selection_v1']['selected_detail_key'];
                 $this->assertSame($dimensions[$code][$reading], $slot['content'][$reading]);
-                $atlas = $dimensions[$code]['desktop_atlas_by_decile'][min(9, (int) floor($scores[$code] / 10))];
-                $this->assertSame($atlas['examples'], $slot['content']['atlas_examples']);
-                $this->assertSame($atlas['next_step'], $slot['content']['atlas_next_step']);
-                $this->assertSame($atlas['next_steps'], $slot['content']['atlas_next_steps']);
+                $this->assertActivityCopy($dimensions[$code]['activity_reading_by_band'][$band], $slot['content']);
+                if ($locale === 'zh-CN') {
+                    $this->assertActivityCopy($repository->traditionalDimensionReadings()[$code][$band], $slot['content']['atlas_zh_tw']);
+                } else {
+                    $this->assertArrayNotHasKey('atlas_zh_tw', $slot['content']);
+                }
                 $this->assertCount(4, $slot['content']['atlas_examples']);
                 $this->assertCount(4, $slot['content']['atlas_next_steps']);
                 $this->assertSame($dimensions[$code]['validation_questions'], $slot['content']['desktop_insight_questions']);
@@ -117,11 +119,7 @@ final class RiasecChineseScoreContentTest extends TestCase
                 $band = $score >= 67 ? 'high' : ($score >= 34 ? 'medium' : 'low');
                 $this->assertSame($band, $slot['selection_v1']['score_band']);
                 $this->assertSame($dimensions[$code]['desktop_insight_by_decile'][$interval], $slot['content']['desktop_insight_reading']);
-                $atlas = $dimensions[$code]['desktop_atlas_by_decile'][$interval];
-                $this->assertSame($atlas['reading'], $slot['content']['atlas_reading']);
-                $this->assertSame($atlas['examples'], $slot['content']['atlas_examples']);
-                $this->assertSame($atlas['next_step'], $slot['content']['atlas_next_step']);
-                $this->assertSame($atlas['next_steps'], $slot['content']['atlas_next_steps']);
+                $this->assertActivityCopy($dimensions[$code]['activity_reading_by_band'][$band], $slot['content']);
                 $this->assertCount(4, $slot['content']['atlas_examples']);
                 $this->assertCount(4, $slot['content']['atlas_next_steps']);
                 $this->assertSame($dimensions[$code]['validation_questions'], $slot['content']['desktop_insight_questions']);
@@ -135,8 +133,18 @@ final class RiasecChineseScoreContentTest extends TestCase
             ->where('slot_key', 'dimension_deep_copy')->keyBy('selection_v1.dimension_code');
         foreach (['I' => 9, 'A' => 9, 'S' => 8, 'R' => 4, 'E' => 3, 'C' => 0] as $code => $index) {
             $this->assertSame($dimensions[$code]['desktop_insight_by_decile'][$index], $slots[$code]['content']['desktop_insight_reading']);
-            $this->assertSame($dimensions[$code]['desktop_atlas_by_decile'][$index]['reading'], $slots[$code]['content']['atlas_reading']);
+            $band = $slots[$code]['selection_v1']['score_band'];
+            $this->assertActivityCopy($dimensions[$code]['activity_reading_by_band'][$band], $slots[$code]['content']);
         }
+    }
+
+    private function assertActivityCopy(array $source, array $content): void
+    {
+        $this->assertSame($source['meaning'], $content['atlas_reading']);
+        $this->assertSame($source['check'], $content['atlas_job_check']);
+        $this->assertSame($source['contributions'], $content['atlas_examples']);
+        $this->assertSame($source['watchouts'][0], $content['atlas_next_step']);
+        $this->assertSame($source['watchouts'], $content['atlas_next_steps']);
     }
 
     public static function desktopLocaleCodes(): array
