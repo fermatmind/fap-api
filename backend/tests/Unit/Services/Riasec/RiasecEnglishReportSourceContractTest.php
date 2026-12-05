@@ -283,6 +283,7 @@ final class RiasecEnglishReportSourceContractTest extends TestCase
                     $dimension['desktop_insight_by_decile'],
                     $dimension['desktop_atlas_by_decile'],
                     $dimension['desktop_focus_by_band'],
+                    $dimension['activity_reading_by_band'],
                 );
             }
             unset($dimension);
