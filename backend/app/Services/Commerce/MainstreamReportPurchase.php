@@ -126,23 +126,26 @@ final class MainstreamReportPurchase
 
     public function purchase(Request $request, Attempt $attempt): array
     {
-        return $this->purchaseForOwner($attempt, $this->owner($request, $attempt));
+        return $this->purchaseForOwner($attempt, $this->owner($request, $attempt), PurchaseRequestActor::from($request)->userId);
     }
 
     public function purchaseForActor(PurchaseActor $actor, Attempt $attempt): array
     {
-        return $this->purchaseForOwner($attempt, $this->ownerForActor($actor, $attempt));
+        return $this->purchaseForOwner($attempt, $this->ownerForActor($actor, $attempt), $actor->userId);
     }
 
-    private function purchaseForOwner(Attempt $attempt, string $owner): array
+    private function purchaseForOwner(Attempt $attempt, string $owner, ?string $authenticatedUser): array
     {
         $commerce = app(CareerAssessmentPurchase::class);
-        $unlocked = $commerce->hasAccess((string) $attempt->id, $owner);
+        $eligible = $this->eligible($attempt);
+        $complimentary = $eligible && $commerce->hasComplimentaryReportAccess($attempt, $owner, $authenticatedUser);
+        $unlocked = $complimentary || $commerce->hasAccess((string) $attempt->id, $owner);
         $order = $commerce->latestOrder((string) $attempt->id);
         $state = $order ? Order::normalizePaymentState($order->payment_state, $order->status) : null;
 
         return ['attempt_id' => $attempt->id, 'unlocked' => $unlocked, 'order_no' => $order->order_no ?? null,
-            'payment_state' => $state, 'offers' => ! $unlocked && (! $order || $state === 'canceled') && $this->eligible($attempt)
+            ...($complimentary ? ['complimentary' => true] : []),
+            'payment_state' => $state, 'offers' => ! $unlocked && (! $order || $state === 'canceled') && $eligible
                 ? $commerce->offers((string) $attempt->region, (string) $attempt->scale_code) : []];
     }
 
@@ -224,7 +227,7 @@ final class MainstreamReportPurchase
             'report_state' => $complete ? 'ready' : 'pending', 'pdf_state' => $paid ? 'ready' : 'missing',
             'complete_pdf' => $complete && $paid && CompleteAssessmentPdf::supports((string) $attempt->scale_code),
             ...(ReportPdfDocumentService::supportsTraditionalReportPdf($attempt) ? ['pdf_display_locales' => ['zh-TW']] : []),
-            'projection_version' => 1, 'reason_code' => $paid ? 'payment_verified' : 'payment_required',
+            'projection_version' => 1, 'reason_code' => ($purchase['complimentary'] ?? false) ? 'complimentary_account' : ($paid ? 'payment_verified' : 'payment_required'),
             'actions' => ['page_href' => '/result/'.$attempt->id, 'pdf_href' => $paid ? '/api/v0.3/attempts/'.$attempt->id.'/report.pdf' : null, 'wait_href' => $complete ? null : '/result/'.$attempt->id, 'history_href' => null, 'lookup_href' => '/orders/lookup'],
             'report_purchase' => $purchase,
             'payload' => ['locked' => ! $paid, 'paywall_suppressed' => false, 'free_full_report_mode' => false]];

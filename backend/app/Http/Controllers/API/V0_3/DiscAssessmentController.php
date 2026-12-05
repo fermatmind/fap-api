@@ -8,6 +8,7 @@ use App\Http\Requests\PurchaseRequestActor;
 use App\Models\Attempt;
 use App\Models\Result;
 use App\Services\Assessment\DiscReport;
+use App\Services\Commerce\ComplimentaryReportAccess;
 use App\Services\Commerce\MainstreamReportPurchase;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
@@ -20,7 +21,9 @@ final class DiscAssessmentController
     public function store(Request $request, DiscReport $reports, MainstreamReportPurchase $commerce): JsonResponse
     {
         $data = $request->validate(['answers' => 'required|array|size:24', 'locale' => 'required|in:zh-CN,zh-TW,en', 'client_ref' => 'required|uuid']);
-        abort_unless((int) $request->attributes->get('fm_org_id', 0) === 0 && config('payments.career94.enabled'), 404);
+        $actor = PurchaseRequestActor::from($request);
+        abort_unless($actor->orgId === 0 && (config('payments.career94.enabled')
+            || app(ComplimentaryReportAccess::class)->allowsAccount($actor->orgId, $actor->userId)), 404);
         $user = $request->attributes->get('fm_user_id');
         $anon = $request->attributes->get('fm_anon_id');
         $private = PurchaseRequestActor::guestAnonId($request);

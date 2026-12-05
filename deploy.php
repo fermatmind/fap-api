@@ -1260,6 +1260,25 @@ task('artisan:storage:link', function () {
 });
 
 task('artisan:config:cache', function () {
+    $accountHashes = (string) (getenv('COMPLIMENTARY_REPORT_ACCOUNT_HASHES') ?: '');
+    if ($accountHashes !== '') {
+        if (preg_match('/\A[0-9a-f]{64}(?:,[0-9a-f]{64})*\z/D', $accountHashes) !== 1) {
+            throw new \RuntimeException('COMPLIMENTARY_REPORT_ACCOUNTS_INVALID');
+        }
+        $input = tempnam(sys_get_temp_dir(), 'complimentary-report-accounts-');
+        if (! is_string($input)) {
+            throw new \RuntimeException('COMPLIMENTARY_REPORT_ACCOUNTS_TEMP_FAILED');
+        }
+        try {
+            if (! chmod($input, 0600) || file_put_contents($input, $accountHashes) !== strlen($accountHashes)) {
+                throw new \RuntimeException('COMPLIMENTARY_REPORT_ACCOUNTS_WRITE_FAILED');
+            }
+            upload($input, '{{release_path}}/backend/.complimentary-report-accounts');
+            run('chmod 0600 '.deployPlaceholderPathArg('{{release_path}}', 'backend/.complimentary-report-accounts'));
+        } finally {
+            @unlink($input);
+        }
+    }
     $intent = (string) (getenv('EVENT_INGEST_ENABLED') ?: '');
     // getenv('0') is false-like; retain an explicit disable intention.
     if (getenv('EVENT_INGEST_ENABLED') === '0') {

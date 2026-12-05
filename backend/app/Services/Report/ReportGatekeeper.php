@@ -82,19 +82,15 @@ class ReportGatekeeper
         $webPurchase = app(\App\Services\Commerce\MainstreamReportPurchase::class);
         if ($webPurchase->managed($attempt)) {
             $owner = $webPurchase->ownerForReport($purchaseActor, $attempt);
-            $paid = app(\App\Services\Commerce\CareerAssessmentPurchase::class)->hasAccess((string) $attempt->id, $owner);
 
-            return ['ok' => true, 'locked' => ! $paid, 'access_source' => 'payment',
-                'free_full_report_mode' => false, 'paywall_suppressed' => false];
+            return $this->resolvePurchasedReportAccess($attempt, $owner, $purchaseActor->userId);
         }
 
         $riasecPurchase = app(\App\Services\Commerce\RiasecReportPurchase::class);
         if ($riasecPurchase->managed($attempt)) {
             $owner = $riasecPurchase->ownerForActor($purchaseActor, $attempt);
-            $paid = app(\App\Services\Commerce\CareerAssessmentPurchase::class)->hasAccess((string) $attempt->id, $owner);
 
-            return ['ok' => true, 'locked' => ! $paid, 'access_source' => 'payment',
-                'free_full_report_mode' => false, 'paywall_suppressed' => false];
+            return $this->resolvePurchasedReportAccess($attempt, $owner, $purchaseActor->userId);
         }
 
         $scaleCode = strtoupper((string) ($attempt->scale_code ?? ''));
@@ -138,6 +134,16 @@ class ReportGatekeeper
         ];
     }
 
+    private function resolvePurchasedReportAccess(Attempt $attempt, string $owner, ?string $authenticatedUser): array
+    {
+        $commerce = app(\App\Services\Commerce\CareerAssessmentPurchase::class);
+        $complimentary = $commerce->hasComplimentaryReportAccess($attempt, $owner, $authenticatedUser);
+        $unlocked = $complimentary || $commerce->hasAccess((string) $attempt->id, $owner);
+
+        return ['ok' => true, 'locked' => ! $unlocked, 'access_source' => $complimentary ? 'complimentary_account' : 'payment',
+            'free_full_report_mode' => false, 'paywall_suppressed' => false];
+    }
+
     public function resolve(
         int $orgId,
         string $attemptId,
@@ -176,15 +182,18 @@ class ReportGatekeeper
 
         $webPurchase = app(\App\Services\Commerce\MainstreamReportPurchase::class);
         $managedWebPurchase = $webPurchase->managed($attempt);
+        $webAccessSource = 'payment';
         if (! $forceSystemAccess && $managedWebPurchase) {
             $owner = $webPurchase->ownerForReport($purchaseActor, $attempt);
-            abort_unless(app(\App\Services\Commerce\CareerAssessmentPurchase::class)->hasAccess((string) $attempt->id, $owner), 403, 'Payment is required.');
+            $webAccess = $this->resolvePurchasedReportAccess($attempt, $owner, $purchaseActor->userId);
+            abort_if($webAccess['locked'], 403, 'Payment is required.');
+            $webAccessSource = $webAccess['access_source'];
         }
 
         $riasecPurchase = app(\App\Services\Commerce\RiasecReportPurchase::class);
         if (! $forceSystemAccess && $riasecPurchase->managed($attempt)) {
             $owner = $trustedOwner ?? $riasecPurchase->ownerForActor($purchaseActor, $attempt);
-            abort_unless(app(\App\Services\Commerce\CareerAssessmentPurchase::class)->hasAccess((string) $attempt->id, $owner), 403, 'Payment is required.');
+            abort_unless(app(\App\Services\Commerce\CareerAssessmentPurchase::class)->hasReportAccess($attempt, $owner, $purchaseActor->userId), 403, 'Payment is required.');
         }
 
         $scaleCode = strtoupper((string) ($attempt->scale_code ?? ''));
@@ -313,7 +322,7 @@ class ReportGatekeeper
             $hasPaidModuleAccess = true;
             $modulesAllowed = $this->fullRuntimeModulesForScale($scaleCode);
             $modulesPreview = [];
-            $accessSource = 'payment';
+            $accessSource = $webAccessSource;
             $freeFullReportMode = false;
             $paywallSuppressed = false;
         }

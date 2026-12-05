@@ -66,7 +66,7 @@ final class RiasecReportPurchase
         abort_unless($this->eligible($attempt), 404);
         $owner = $this->owner($request, $attempt);
         $purchase = app(CareerAssessmentPurchase::class);
-        $unlocked = $purchase->hasAccess((string) $attempt->id, $owner);
+        $unlocked = $purchase->hasReportAccess($attempt, $owner, PurchaseRequestActor::from($request)->userId);
         $result = Result::withoutGlobalScopes()->where('org_id', 0)->where('attempt_id', $attempt->id)->where('scale_code', 'RIASEC')->firstOrFail();
         $projection = app(RiasecPublicProjectionService::class)->buildV2FromResult($result, $attempt->locale, true, true);
         if (! $unlocked) {

@@ -1074,7 +1074,9 @@ class AttemptReadController extends Controller
         $riasecPurchase = app(\App\Services\Commerce\RiasecReportPurchase::class);
         if ($riasecPurchase->managed($attempt) && $riasecPurchase->eligible($attempt)) {
             $owner = $riasecPurchase->owner($request, $attempt);
-            $unlocked = app(\App\Services\Commerce\CareerAssessmentPurchase::class)->hasAccess((string) $attempt->id, $owner);
+            $commerce = app(\App\Services\Commerce\CareerAssessmentPurchase::class);
+            $complimentary = $commerce->hasComplimentaryReportAccess($attempt, $owner, PurchaseRequestActor::from($request)->userId);
+            $unlocked = $complimentary || $commerce->hasAccess((string) $attempt->id, $owner);
 
             return $this->privateNoStoreJson([
                 'ok' => true, 'attempt_id' => $attempt->id,
@@ -1082,7 +1084,7 @@ class AttemptReadController extends Controller
                 'pdf_state' => $unlocked ? 'ready' : 'missing', 'projection_version' => 1,
                 'complete_pdf' => $unlocked,
                 ...(ReportPdfDocumentService::supportsTraditionalReportPdf($attempt) ? ['pdf_display_locales' => ['zh-TW']] : []),
-                'reason_code' => $unlocked ? 'payment_verified' : 'payment_required',
+                'reason_code' => $complimentary ? 'complimentary_account' : ($unlocked ? 'payment_verified' : 'payment_required'),
                 'actions' => $this->reportAccessActions($attempt, $unlocked ? 'ready' : 'locked', 'ready', $unlocked ? 'ready' : 'missing'),
                 'payload' => ['locked' => ! $unlocked, 'paywall_suppressed' => false, 'free_full_report_mode' => false],
             ]);
@@ -3180,7 +3182,7 @@ class AttemptReadController extends Controller
             $riasecPurchase = app(\App\Services\Commerce\RiasecReportPurchase::class);
             if ($riasecPurchase->managed($attempt)) {
                 $owner = $riasecPurchase->owner($request, $attempt);
-                abort_unless(app(\App\Services\Commerce\CareerAssessmentPurchase::class)->hasAccess((string) $attempt->id, $owner), 403);
+                abort_unless(app(\App\Services\Commerce\CareerAssessmentPurchase::class)->hasReportAccess($attempt, $owner, PurchaseRequestActor::from($request)->userId), 403);
             }
         } catch (ApiProblemException $e) {
             if (($scaleCode !== 'MBTI' && ! ReportAccess::isIqScale($scaleCode)) || $e->getStatusCode() !== 404) {

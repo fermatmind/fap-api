@@ -10,6 +10,7 @@ use App\Models\Order;
 use App\Services\Assessment\CareerAssessmentDeepReport;
 use App\Services\Assessment\Scorers\CareerAssessmentScorer;
 use App\Services\Commerce\CareerAssessmentPurchase;
+use App\Services\Commerce\ComplimentaryReportAccess;
 use App\Services\Riasec\RiasecPublicProjectionService;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
@@ -32,6 +33,13 @@ final class CareerAssessmentController
     public function store(Request $request, CareerAssessmentScorer $scorer): JsonResponse
     {
         return $this->submit($request, $scorer, true);
+    }
+
+    public function complimentaryReport(Request $request, ComplimentaryReportAccess $access): JsonResponse
+    {
+        $actor = PurchaseRequestActor::from($request);
+
+        return $this->respond(['available' => $access->allowsAccount($actor->orgId, $actor->userId)]);
     }
 
     public function show(Request $request, string $id, CareerAssessmentPurchase $purchase): JsonResponse
@@ -58,7 +66,9 @@ final class CareerAssessmentController
             return $this->respond(['error_code' => 'ASSESSMENT_NOT_FOUND'], 404);
         }
 
-        return $this->respond($this->publicResult($attempt, $purchase, $purchase->hasAccess((string) $attempt->id, $userId)));
+        $actor = PurchaseRequestActor::from($request);
+
+        return $this->respond($this->publicResult($attempt, $purchase, $purchase->hasReportAccess($attempt, $userId, $actor->userId)));
     }
 
     private function submit(Request $request, CareerAssessmentScorer $scorer, bool $persist): JsonResponse

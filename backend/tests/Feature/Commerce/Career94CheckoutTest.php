@@ -52,6 +52,45 @@ final class Career94CheckoutTest extends TestCase
         ];
     }
 
+    public function test_complimentary_reports_require_the_verified_account_that_owns_the_attempt(): void
+    {
+        $owner = $this->token();
+        $other = $this->token();
+        $userId = DB::table('auth_tokens')->where('token_hash', hash('sha256', $owner))->value('user_id');
+        $email = DB::table('users')->where('id', $userId)->value('email');
+        config([
+            'complimentary_reports.account_email_hashes' => [hash('sha256', strtolower($email))],
+            'payments.career94.enabled' => false,
+        ]);
+
+        DB::table('users')->where('id', $userId)->update(['email_verified_at' => null]);
+        $this->withToken($owner)->getJson(self::PATH.'/complimentary-report')->assertOk()->assertJsonPath('available', false);
+        DB::table('users')->where('id', $userId)->update(['email_verified_at' => now()]);
+        $this->withToken($owner)->getJson(self::PATH.'/complimentary-report')->assertOk()->assertJsonPath('available', true);
+        $this->withToken($other)->getJson(self::PATH.'/complimentary-report')->assertOk()->assertJsonPath('available', false);
+
+        $id = $this->withToken($owner)->postJson(self::PATH.'/results', $this->submission('INTERNATIONAL'))
+            ->assertOk()->assertJsonPath('unlocked', true)->assertJsonPath('order_no', null)
+            ->assertJsonStructure(['premium'])->json('attempt_id');
+        $this->withToken($other)->getJson(self::PATH.'/results/'.$id)->assertNotFound();
+        $this->withToken($other)->postJson(self::PATH.'/results', $this->submission('INTERNATIONAL'))
+            ->assertOk()->assertJsonPath('unlocked', false)->assertJsonMissingPath('premium');
+        $this->assertDatabaseMissing('orders', ['target_attempt_id' => $id]);
+
+        $bank = app(\App\Services\Assessment\DiscReport::class)->source();
+        $answers = [];
+        foreach ($bank['questions'] as $question) {
+            $answers[$question['id']] = $question['options'][0]['id'];
+        }
+        $disc = ['answers' => $answers, 'locale' => 'zh-CN', 'client_ref' => (string) Str::uuid()];
+        $this->withToken($other)->postJson('/api/v0.3/disc-assessment/results', $disc)->assertNotFound();
+        $discId = $this->withToken($owner)->postJson('/api/v0.3/disc-assessment/results', $disc)
+            ->assertOk()->assertJsonPath('report_purchase.unlocked', true)->json('attempt_id');
+        $this->withToken($owner)->getJson('/api/v0.3/attempts/'.$discId.'/report-access')
+            ->assertOk()->assertJsonPath('access_state', 'ready')->assertJsonPath('complete_pdf', true);
+        $this->withToken($other)->getJson('/api/v0.3/attempts/'.$discId.'/report-access')->assertNotFound();
+    }
+
     #[DataProvider('markets')]
     public function test_order_and_signed_refund_are_bound_to_the_saved_result(string $market, string $currency, array $methods, bool $guest = false): void
     {

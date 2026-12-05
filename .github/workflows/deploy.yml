@@ -588,6 +588,7 @@ jobs:
     env:
       PUBLIC_CONTENT_53_PACKAGE_NAME: ${{ fromJSON(needs.policy.outputs.classification).operations.public_content_53_package }}
       STAGING_MBTI_PDF_ENABLED: ${{ vars.STAGING_MBTI_PDF_ENABLED }}
+      COMPLIMENTARY_REPORT_ACCOUNT_HASHES: ${{ secrets.COMPLIMENTARY_REPORT_ACCOUNT_HASHES }}
       TARGET: staging
       DEPLOY_USER: ${{ secrets.STAGING_DEPLOY_USER }}
       DEPLOY_PORT: ${{ secrets.STAGING_DEPLOY_PORT }}
@@ -1494,6 +1495,7 @@ jobs:
       FULL_SCAN: ${{ needs.policy.outputs.career_current_full_scan == 'true' && '1' || '0' }}
       CAREER_CONTENT_PACKAGE: ${{ needs.policy.outputs.career_package }}
       TARGET: production
+      COMPLIMENTARY_REPORT_ACCOUNT_HASHES: ${{ secrets.COMPLIMENTARY_REPORT_ACCOUNT_HASHES }}
       DEPLOY_USER: ${{ secrets.PRODUCTION_DEPLOY_USER }}
       DEPLOY_PORT: ${{ secrets.PRODUCTION_DEPLOY_PORT }}
       DEPLOY_HOST: ${{ secrets.PRODUCTION_DEPLOY_HOST }}

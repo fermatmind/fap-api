@@ -104,6 +104,18 @@ final class CareerAssessmentPurchase
         return $this->activeReportGrantQuery($attemptId, $userId)->exists();
     }
 
+    public function hasReportAccess(Attempt $attempt, string $owner, ?string $authenticatedUser): bool
+    {
+        return $this->hasAccess((string) $attempt->id, $owner)
+            || $this->hasComplimentaryReportAccess($attempt, $owner, $authenticatedUser);
+    }
+
+    public function hasComplimentaryReportAccess(Attempt $attempt, string $owner, ?string $authenticatedUser): bool
+    {
+        return $owner === $authenticatedUser
+            && app(ComplimentaryReportAccess::class)->allowsReport($attempt, $authenticatedUser);
+    }
+
     public function hasAccessThroughOrder(Attempt $attempt, string $orderNo): bool
     {
         $skus = match ($attempt->scale_code) {
