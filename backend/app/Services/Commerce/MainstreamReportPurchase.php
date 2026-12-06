@@ -10,6 +10,7 @@ use App\Models\Attempt;
 use App\Models\Order;
 use App\Models\Result;
 use App\Services\Analytics\ResultVisibilityObservation;
+use App\Services\Iq\Iq52ShadowScore;
 use App\Services\Iq\IqBetaReferenceScore;
 use App\Services\Report\Pdf\CompleteAssessmentPdf;
 use App\Services\Report\Pdf\ReportPdfDocumentService;
@@ -20,7 +21,7 @@ final class MainstreamReportPurchase
 {
     public const COUNTS = [
         'MBTI' => [93, 144], 'BIG5_OCEAN' => [90, 120], 'ENNEAGRAM' => [105, 144],
-        'IQ_RAVEN' => [30, 40], 'IQ_INTELLIGENCE_QUOTIENT' => [30, 40], 'EQ_60' => [60],
+        'IQ_RAVEN' => [30, 40, 52], 'IQ_INTELLIGENCE_QUOTIENT' => [30, 40, 52], 'EQ_60' => [60],
         'JUNG_ARCHETYPES' => [48], 'JUNG_COGNITIVE_FUNCTIONS' => [64], 'DISC_BEHAVIOR' => [24],
     ];
 
@@ -180,12 +181,28 @@ final class MainstreamReportPurchase
                 $summary['correct'] = (int) $correct;
                 $summary['total'] = (int) $total;
                 $summary['percent_correct'] = round($correct / $total * 100, 1);
-                $reference = $result?->is_valid !== false
-                    ? app(IqBetaReferenceScore::class)->fromScore($score)
-                    : null;
-                if ($reference !== null && $reference['raw_score'] === $summary['correct']
-                    && $attempt->question_count === $summary['total']) {
-                    $summary['model_reference_score'] = $reference['display_score'];
+                if ($summary['total'] === 52 && array_key_exists('irt_reference', $score)) {
+                    $irt = is_array($score['irt_reference']) ? $score['irt_reference'] : [];
+                    $status = $irt['status'] ?? 'unavailable';
+                    $label = $irt['display_score'] ?? null;
+                    $summary['irt_reference'] = [
+                        'model_version' => $irt['model_version'] ?? null,
+                        'status' => $status,
+                        'display_score' => $result?->is_valid !== false
+                            && $attempt->question_count === 52
+                            && ($irt['model_version'] ?? null) === Iq52ShadowScore::VERSION
+                            && in_array($status, ['valid', 'caution'], true)
+                            && is_string($label)
+                            && preg_match('/^(<70|145\+|[0-9]{2,3})$/D', $label) === 1
+                                ? $label
+                                : null,
+                    ];
+                } elseif ($result?->is_valid !== false) {
+                    $reference = app(IqBetaReferenceScore::class)->fromScore($score);
+                    if ($reference !== null && $reference['raw_score'] === $summary['correct']
+                        && $attempt->question_count === $summary['total']) {
+                        $summary['model_reference_score'] = $reference['display_score'];
+                    }
                 }
             }
         }

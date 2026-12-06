@@ -47,7 +47,7 @@ final class MainstreamReportCheckoutTest extends TestCase
 
     public static function versions(): array
     {
-        $versions = ['MBTI' => [93, 144], 'BIG5_OCEAN' => [90, 120], 'ENNEAGRAM' => [105, 144], 'IQ_RAVEN' => [30, 40],
+        $versions = ['MBTI' => [93, 144], 'BIG5_OCEAN' => [90, 120], 'ENNEAGRAM' => [105, 144], 'IQ_RAVEN' => [30, 40, 52],
             'EQ_60' => [60], 'JUNG_ARCHETYPES' => [48], 'JUNG_COGNITIVE_FUNCTIONS' => [64], 'DISC_BEHAVIOR' => [24]];
         $cases = [];
         foreach ($versions as $scale => $counts) {
@@ -285,6 +285,41 @@ final class MainstreamReportCheckoutTest extends TestCase
         $this->withHeader('X-Career-Guest-Token', '')->postJson($path, $body + [
             'guest_purchase_token' => $this->guestKeys[$token],
         ])->assertNotFound();
+    }
+
+    public function test_iq52_locked_overview_preserves_irt_status_without_exposing_full_report(): void
+    {
+        $token = $this->token(true);
+        $id = $this->fixture($token, 'IQ_RAVEN', 52, 'zh-CN');
+        $score = ['bank_id' => 'IQ_MIXED_52', 'status' => 'scored', 'correct_count' => 34, 'raw_score' => 34,
+            'expected_item_count' => 52, 'answer_count' => 52];
+        foreach (['valid' => '105', 'caution' => '<70', 'invalid' => null] as $status => $label) {
+            $score['irt_reference'] = ['model_version' => 'iq52-irt-v1.1', 'status' => $status,
+                'display_score' => $label, 'interval95' => [95, 116], 'model_percentile' => 63];
+            DB::table('results')->where('attempt_id', $id)->update(['is_valid' => true,
+                'result_json' => json_encode(['breakdown_json' => ['score_result' => $score]], JSON_THROW_ON_ERROR)]);
+            $this->withToken($token)->getJson('/api/v0.3/attempts/'.$id.'/report')->assertOk()
+                ->assertJsonPath('result.summary.correct', 34)
+                ->assertJsonPath('result.summary.irt_reference', ['model_version' => 'iq52-irt-v1.1',
+                    'status' => $status, 'display_score' => $label])
+                ->assertJsonMissingPath('result.summary.model_reference_score')
+                ->assertJsonMissingPath('report');
+        }
+    }
+
+    public function test_iq52_start_enrolls_in_existing_web_report_purchase(): void
+    {
+        $this->seed(\Database\Seeders\ScaleRegistrySeeder::class);
+        config(['payments.career94.enabled' => true]);
+        $token = $this->token(true);
+        $id = $this->withToken($token)->postJson('/api/v0.3/attempts/start', [
+            'scale_code' => 'IQ_INTELLIGENCE_QUOTIENT',
+            'form_code' => 'IQ_MIXED_52',
+            'locale' => 'en',
+        ])->assertOk()->json('attempt_id');
+        $attempt = \App\Models\Attempt::withoutGlobalScopes()->findOrFail($id);
+        $this->assertSame(52, $attempt->question_count);
+        $this->assertTrue(app(\App\Services\Commerce\MainstreamReportPurchase::class)->managed($attempt));
     }
 
     public function test_native_public_forms_receive_server_owned_enrollment(): void
