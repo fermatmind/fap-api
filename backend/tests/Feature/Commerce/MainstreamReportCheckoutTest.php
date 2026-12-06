@@ -307,21 +307,6 @@ final class MainstreamReportCheckoutTest extends TestCase
         }
     }
 
-    public function test_iq52_start_enrolls_in_existing_web_report_purchase(): void
-    {
-        $this->seed(\Database\Seeders\ScaleRegistrySeeder::class);
-        config(['payments.career94.enabled' => true]);
-        $token = $this->token(true);
-        $id = $this->withToken($token)->postJson('/api/v0.3/attempts/start', [
-            'scale_code' => 'IQ_INTELLIGENCE_QUOTIENT',
-            'form_code' => 'IQ_MIXED_52',
-            'locale' => 'en',
-        ])->assertOk()->json('attempt_id');
-        $attempt = \App\Models\Attempt::withoutGlobalScopes()->findOrFail($id);
-        $this->assertSame(52, $attempt->question_count);
-        $this->assertTrue(app(\App\Services\Commerce\MainstreamReportPurchase::class)->managed($attempt));
-    }
-
     public function test_native_public_forms_receive_server_owned_enrollment(): void
     {
         $this->seed(\Database\Seeders\ScaleRegistrySeeder::class);
@@ -330,7 +315,8 @@ final class MainstreamReportCheckoutTest extends TestCase
         $token = $this->token(true);
         $forms = ['MBTI' => ['mbti_93' => 93, 'mbti_144' => 144], 'BIG5_OCEAN' => ['big5_90' => 90],
             'ENNEAGRAM' => ['enneagram_likert_105' => 105],
-            'IQ_RAVEN' => ['IQ_OWNER_ORIGINAL_30' => 30, 'IQ_MERGED_40' => 40], 'EQ_60' => ['eq_60' => 60],
+            'IQ_RAVEN' => ['IQ_MIXED_52' => 52], 'IQ_INTELLIGENCE_QUOTIENT' => ['IQ_MIXED_52' => 52],
+            'EQ_60' => ['eq_60' => 60],
             'JUNG_ARCHETYPES' => ['jung_archetypes_48' => 48], 'JUNG_COGNITIVE_FUNCTIONS' => ['jung_cognitive_functions_64' => 64]];
         foreach ($forms as $scale => $versions) {
             foreach ($versions as $form => $count) {
@@ -344,22 +330,21 @@ final class MainstreamReportCheckoutTest extends TestCase
         }
     }
 
-    public function test_native_jung_and_both_iq_forms_keep_existing_full_reports_after_payment(): void
+    public function test_native_jung_and_current_iq_keep_full_reports_after_payment(): void
     {
         $this->seed(\Database\Seeders\ScaleRegistrySeeder::class);
         $this->seed(\Database\Seeders\JungAssessmentIndexabilitySeeder::class);
         config(['payments.career94.enabled' => true, 'payments.providers.alipay.enabled' => true,
             'pay.alipay.default.app_id' => 'fixture', 'pay.alipay.default.seller_id' => 'fixture']);
         $token = $this->token(true);
-        foreach (['JUNG_ARCHETYPES' => 'jung_archetypes_48', 'JUNG_COGNITIVE_FUNCTIONS' => 'jung_cognitive_functions_64', 'IQ_RAVEN' => 'IQ_OWNER_ORIGINAL_30', 'IQ_INTELLIGENCE_QUOTIENT' => 'IQ_MERGED_40'] as $scale => $form) {
+        foreach (['JUNG_ARCHETYPES' => 'jung_archetypes_48', 'JUNG_COGNITIVE_FUNCTIONS' => 'jung_cognitive_functions_64', 'IQ_INTELLIGENCE_QUOTIENT' => 'IQ_MIXED_52'] as $scale => $form) {
             $id = $this->withToken($token)->postJson('/api/v0.3/attempts/start', ['scale_code' => $scale, 'form_code' => $form, 'locale' => 'en'])->assertOk()->json('attempt_id');
             $attempt = \App\Models\Attempt::withoutGlobalScopes()->findOrFail($id);
             $answers = [];
             if (str_starts_with($scale, 'IQ_')) {
-                $bank = app(\App\Services\Iq\IqOwnerOriginal30BankService::class)->forAttempt($attempt);
-                for ($index = 0; $index < $attempt->question_count; $index++) {
-                    $item = $bank->publicQuestionPayload($attempt, $index)['questions']['items'][0];
-                    $answers[] = ['question_id' => $item['question_id'], 'code' => $item['options'][$index % count($item['options'])]['code']];
+                $key = json_decode(file_get_contents(resource_path('iq_mixed52/banks/IQ_MIXED_52/answer_key.json')), true, 512, JSON_THROW_ON_ERROR);
+                foreach ($key['answers'] as $item) {
+                    $answers[] = ['question_id' => $item['question_id'], 'code' => $item['correct_answer']];
                 }
             } else {
                 $bank = new \App\Services\Assessment\Jung\JungBank($scale);
@@ -370,12 +355,10 @@ final class MainstreamReportCheckoutTest extends TestCase
             $this->withToken($token)->postJson('/api/v0.3/attempts/submit', ['attempt_id' => $id, 'duration_ms' => 600000, 'answers' => $answers])->assertOk()
                 ->assertJsonPath('report_purchase.unlocked', false)->assertJsonMissingPath('report');
             if (str_starts_with($scale, 'IQ_')) {
-                $stored = app(\App\Services\Commerce\MainstreamReportPurchase::class)->result($attempt);
-                $score = data_get($stored->result_json, 'breakdown_json.score_result', data_get($stored->result_json, 'axis_scores_json.score_result', $stored->result_json));
-                $reference = app(\App\Services\Iq\IqBetaReferenceScore::class)->fromScore($score);
-                $this->assertNotNull($reference);
                 $this->withToken($token)->getJson('/api/v0.3/attempts/'.$id.'/report')->assertOk()
-                    ->assertJsonPath('result.summary.model_reference_score', $reference['display_score'])
+                    ->assertJsonPath('result.summary.irt_reference.display_score', '145+')
+                    ->assertJsonMissingPath('result.summary.irt_reference.interval95')
+                    ->assertJsonMissingPath('result.summary.model_reference_score')
                     ->assertJsonMissingPath('report.dimensions')
                     ->assertJsonMissingPath('result.breakdown_json');
             }
@@ -401,7 +384,8 @@ final class MainstreamReportCheckoutTest extends TestCase
             if (str_starts_with($scale, 'JUNG_')) {
                 $report->assertJsonStructure(['report' => ['jung' => ['scores', 'reading' => ['archetypes', 'functions']]]]);
             } else {
-                $this->assertArrayHasKey('summary', $report->json('report') ?? [], json_encode(['scale' => $scale, 'keys' => array_keys($report->json('report') ?? []), 'meta' => $report->json('meta'), 'generating' => $report->json('generating')]));
+                $report->assertJsonPath('report.summary.irt_reference.display_score', '145+')
+                    ->assertJsonCount(2, 'report.summary.irt_reference.interval95');
             }
         }
     }
