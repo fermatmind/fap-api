@@ -127,6 +127,19 @@ class IqReportPdfRenderer
         $r = $v['reference'];
         if ($r === null) {
             $h .= '<p class="note">'.$l('未提供合格参照分；有效正确数和本题本表现仍可阅读。缺失参照不表示零分。', 'An eligible reference score was not provided. Valid correct-answer counts and form-specific performance remain readable. Missing references do not mean zero.').'</p>';
+        } elseif ($r['kind'] === 'irt_reference') {
+            $h .= '<h3>'.$l('模型估算参考分', 'Model-estimated reference score').'</h3>'
+                .'<p>'.$l('基于 3PL-IRT 预设参数的参考量尺，尚无人群常模。', 'Reference scale based on preset 3PL-IRT parameters, without population norms.').'</p>';
+            if ($r['label'] === null) {
+                $h .= '<p>'.$l('本次作答暂不估算参考分。', 'A reference score is unavailable for this attempt.').'</p>';
+            } else {
+                $h .= '<p class="metric">'.$this->escape($r['label']).'</p>'
+                    .'<p>'.$l('95% 模型估算区间：', '95% model interval: ').implode('–', $r['interval']).'</p>'
+                    .'<p>'.$l('模型参考百分位：', 'Model-reference percentile: ').$this->escape($this->percent($r['percentile'])).'</p>';
+                if ($r['status'] === 'caution') {
+                    $h .= '<p>'.$l('单次估算波动较大，建议复测确认。', 'This estimate may vary. Consider retaking the test.').'</p>';
+                }
+            }
         } else {
             $beta = $r['kind'] === 'beta_reference';
             $title = $beta ? $l('Beta参考分', 'Beta reference score') : $l('推理标准分', 'Reasoning standard score');

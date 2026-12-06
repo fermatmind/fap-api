@@ -278,6 +278,7 @@ final class IqReportBuilder
         $claimWarnings = $this->normalizeStringList($norms['claim_warnings'] ?? ($claimPolicy['claim_warnings'] ?? []));
 
         return [
+            ...(is_array($score['irt_reference'] ?? null) ? ['irt_reference' => $score['irt_reference']] : []),
             'raw_score' => $scored ? $this->floatOrNull($score['raw_score'] ?? null) : null,
             'beta_reference' => app(IqBetaReferenceScore::class)->withCurrentInterpretation($score)['beta_reference'] ?? null,
             'iq_estimate' => $scored && $hasNormAuthority ? $this->floatOrNull($norms['iq_estimate'] ?? null) : null,

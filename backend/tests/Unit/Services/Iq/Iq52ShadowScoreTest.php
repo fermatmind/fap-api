@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Unit\Services\Iq;
 
+use App\Services\Assessment\Drivers\IqTestDriver;
 use App\Services\Iq\Iq52ShadowScore;
 use App\Services\Iq\IqOwnerOriginal30BankService;
 use PHPUnit\Framework\Attributes\DataProvider;
@@ -65,6 +66,56 @@ final class Iq52ShadowScoreTest extends TestCase
         $this->assertGreaterThan($shadow['v11_ci95'][0], $shadow['v11_ci95'][1]);
         $this->assertSame($status === 'invalid', $shadow['v11_iq_display'] === null);
         $this->assertSame([29, 8, 10, 5], array_map(static fn ($key) => $shadow['domains'][$key]['total'], ['fluid', 'spatial', 'executive', 'verbal']));
+    }
+
+    public function test_200_synthetic_answer_sheets_against_the_live_bank(): void
+    {
+        $bank = (new IqOwnerOriginal30BankService)->forRequest('IQ_MIXED_52');
+        $spec = $bank->runtimeScoringSpec();
+        $optionCounts = array_column($bank->shadowItemDefinitions(), 'options_count', 'question_id');
+        $random = new \Random\Randomizer(new \Random\Engine\Mt19937(52011));
+        $driver = new IqTestDriver;
+        $model = new Iq52ShadowScore;
+        $statusCounts = ['valid' => 0, 'caution' => 0, 'invalid' => 0];
+
+        for ($i = 0; $i < 200; $i++) {
+            $target = $i < 160 ? $i % 53 : $random->getInt(20, 50);
+            $correctItems = array_fill_keys(array_slice($random->shuffleArray(array_keys($spec['items'])), 0, $target), true);
+            $answers = [];
+            foreach ($spec['items'] as $index => $item) {
+                $id = $item['question_id'];
+                $correct = $item['correct_answer'];
+                $options = array_slice(['A', 'B', 'C', 'D', 'E', 'F'], 0, $optionCounts[$id]);
+                $distractors = array_values(array_diff($options, [$correct]));
+                $answers[] = [
+                    'question_id' => $id,
+                    'code' => isset($correctItems[$index]) ? $correct : $distractors[$random->getInt(0, count($distractors) - 1)],
+                    'elapsed_ms' => $i >= 180 && $index < 21 ? 1000 : 5300,
+                ];
+            }
+            $duration = $i >= 160 && $i < 180 ? 179999 : 252000;
+            $scored = $driver->score($answers, $spec, ['duration_ms' => $duration]);
+            $snapshot = $model->calculate($scored->normedJson, $answers, $duration);
+            $this->assertNotNull($snapshot);
+            $this->assertSame($target, $snapshot['total_correct']);
+            $reference = $model->reference($snapshot);
+            $status = $i >= 160 || $target <= 12 ? 'invalid' : ($target <= 15 ? 'caution' : 'valid');
+            $this->assertSame($status, $reference['status'], "Synthetic submission {$i}");
+            $statusCounts[$status]++;
+
+            if ($status === 'invalid') {
+                $this->assertNull($reference['display_score']);
+                $this->assertNull($reference['interval95']);
+                $this->assertNull($reference['model_percentile']);
+            } else {
+                $this->assertMatchesRegularExpression('/^(<70|[0-9]{2,3}|145\+)$/', $reference['display_score']);
+                $this->assertLessThan($reference['interval95'][1], $reference['interval95'][0]);
+                $this->assertGreaterThanOrEqual(0.1, $reference['model_percentile']);
+                $this->assertLessThanOrEqual(99.9, $reference['model_percentile']);
+            }
+        }
+
+        $this->assertSame(['valid' => 111, 'caution' => 9, 'invalid' => 80], $statusCounts);
     }
 
     public static function cases(): array

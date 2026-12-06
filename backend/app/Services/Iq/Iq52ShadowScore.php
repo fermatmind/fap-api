@@ -119,6 +119,20 @@ final class Iq52ShadowScore
         ];
     }
 
+    public function reference(?array $snapshot): array
+    {
+        $label = $snapshot['v11_iq_display'] ?? null;
+        $status = $snapshot['validity_status'] ?? 'unavailable';
+
+        return [
+            'model_version' => self::VERSION,
+            'status' => $status,
+            'display_score' => $label,
+            'interval95' => $label === null ? null : $snapshot['v11_ci95'],
+            'model_percentile' => $label === null ? null : max(0.1, min(99.9, 100 * IqBetaReferenceScore::normalCdf($snapshot['v11_theta']))),
+        ];
+    }
+
     private function formatScore(float $raw): string
     {
         if ($raw < 70) {

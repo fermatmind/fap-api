@@ -7,6 +7,7 @@ namespace App\Services\Report\Pdf;
 use App\Exceptions\Api\ApiProblemException;
 use App\Models\Attempt;
 use App\Models\Result;
+use App\Services\Iq\Iq52ShadowScore;
 use App\Services\Iq\IqBetaReferenceScore;
 use App\Services\Iq\IqOwnerOriginal30BankService;
 use App\Services\Report\ReportAccess;
@@ -126,6 +127,22 @@ final class IqReportPdfProjection
 
             return null;
         };
+        $irt = $atomic('irt_reference');
+        if ($itemCount === 52 && ($irt['model_version'] ?? null) === Iq52ShadowScore::VERSION) {
+            $status = $irt['status'] ?? null;
+            $label = $irt['display_score'] ?? null;
+            $interval = $irt['interval95'] ?? null;
+            $modelPercentile = $this->number($irt['model_percentile'] ?? null);
+            $available = in_array($status, ['valid', 'caution'], true) && is_string($label)
+                && preg_match('/^(<70|145\+|[0-9]{2,3})$/D', $label) === 1
+                && is_array($interval) && array_is_list($interval) && count($interval) === 2
+                && is_int($interval[0]) && is_int($interval[1]) && $interval[0] <= $interval[1]
+                && $modelPercentile !== null && $modelPercentile >= 0.1 && $modelPercentile <= 99.9;
+
+            return ['kind' => 'irt_reference', 'label' => $available ? $label : null, 'status' => $status,
+                'interval' => $available ? $interval : null, 'percentile' => $available ? $modelPercentile : null];
+        }
+
         $beta = $atomic('beta_reference');
         $value = $this->number($beta['standard_score'] ?? null);
         $display = $this->count($beta['display_score'] ?? null);

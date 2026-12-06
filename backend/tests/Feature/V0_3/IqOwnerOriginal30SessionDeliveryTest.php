@@ -5,7 +5,10 @@ declare(strict_types=1);
 namespace Tests\Feature\V0_3;
 
 use App\Models\Attempt;
+use App\Models\Result;
 use App\Services\Iq\IqOwnerOriginal30BankService;
+use App\Services\Report\IqReportBuilder;
+use App\Services\Report\ReportSnapshotStore;
 use Database\Seeders\ScaleRegistrySeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\Request;
@@ -192,8 +195,9 @@ final class IqOwnerOriginal30SessionDeliveryTest extends TestCase
         $response = $this->postJson('/api/v0.3/attempts/submit?mode=sync_legacy', $body + ['iq_profile' => $profile])
             ->assertOk()
             ->assertJsonPath('result.raw_score', 52)
-            ->assertJsonPath('result.normed_json.beta_reference.display_score', 145)
-            ->assertJsonPath('result.normed_json.beta_reference.model_version', 'mixed52_design_anchors_v1')
+            ->assertJsonPath('result.normed_json.irt_reference.display_score', '145+')
+            ->assertJsonPath('result.normed_json.irt_reference.model_version', 'iq52-irt-v1.1')
+            ->assertJsonMissingPath('result.normed_json.beta_reference')
             ->assertJsonPath('result.normed_json.norms.iq_estimate', null)
             ->assertJsonPath('result.normed_json.dimension_scores.WMR.correct_count', 4)
             ->assertJsonMissingPath('iq_profile')
@@ -210,7 +214,7 @@ final class IqOwnerOriginal30SessionDeliveryTest extends TestCase
         $retry = $body;
         $retry['answers'][0]['elapsed_ms'] = 1024;
         $this->postJson('/api/v0.3/attempts/submit?mode=sync_legacy', $retry)
-            ->assertOk()->assertJsonPath('result.normed_json.beta_reference.display_score', 145);
+            ->assertOk()->assertJsonPath('result.normed_json.irt_reference.display_score', '145+');
         $this->assertSame($shadow, Attempt::findOrFail($attemptId)->calculation_snapshot_json['iq52_shadow']);
         $dimensions = $response->json('result.normed_json.dimension_scores');
         $this->assertCount(8, $dimensions);
@@ -233,6 +237,45 @@ final class IqOwnerOriginal30SessionDeliveryTest extends TestCase
         $this->postJson('/api/v0.3/attempts/submit?mode=sync_legacy', array_replace($body, ['attempt_id' => $skipped]))
             ->assertOk()->assertJsonPath('result.raw_score', 52);
         $this->assertArrayNotHasKey('iq_profile', Attempt::findOrFail($skipped)->answers_summary_json);
+
+        $this->getJson("/api/v0.3/attempts/{$attemptId}/result")->assertOk()
+            ->assertJsonPath('result.normed_json.irt_reference.display_score', '145+');
+        $report = app(IqReportBuilder::class)->build(
+            Attempt::findOrFail($attemptId),
+            Result::where('attempt_id', $attemptId)->firstOrFail(),
+        );
+        $this->assertSame('145+', $report['summary']['irt_reference']['display_score']);
+        $this->assertNull($report['summary']['beta_reference']);
+
+        $publication = app(ReportSnapshotStore::class)->createSnapshotForAttempt([
+            'org_id' => 0,
+            'attempt_id' => $attemptId,
+            'anon_id' => $anonId,
+            'trigger_source' => 'attempt_submit',
+        ]);
+        $this->assertTrue($publication['ok']);
+        $this->getJson("/api/v0.3/attempts/{$attemptId}/report")->assertOk()
+            ->assertJsonPath('report.summary.irt_reference.display_score', '145+');
+        $pdf = $this->get("/api/v0.3/attempts/{$attemptId}/report.pdf")->assertOk()
+            ->assertHeader('Content-Type', 'application/pdf');
+        $this->assertStringStartsWith('%PDF-', $pdf->getContent());
+
+        $fast = $startNew();
+        $this->postJson('/api/v0.3/attempts/submit?mode=sync_legacy', array_replace($body, [
+            'attempt_id' => $fast,
+            'duration_ms' => 179999,
+        ]))->assertOk()
+            ->assertJsonPath('result.raw_score', 52)
+            ->assertJsonPath('result.normed_json.irt_reference.status', 'invalid')
+            ->assertJsonPath('result.normed_json.irt_reference.display_score', null)
+            ->assertJsonPath('result.normed_json.irt_reference.interval95', null)
+            ->assertJsonPath('result.normed_json.irt_reference.model_percentile', null)
+            ->assertJsonMissingPath('result.normed_json.beta_reference')
+            ->assertJsonMissingPath('result.breakdown_json.score_result.beta_reference')
+            ->assertJsonMissingPath('result.axis_scores_json.score_result.beta_reference');
+        $stored = Result::where('attempt_id', $fast)->firstOrFail()->result_json;
+        $this->assertArrayNotHasKey('beta_reference', data_get($stored, 'axis_scores_json.score_result'));
+
     }
 
     #[Test]

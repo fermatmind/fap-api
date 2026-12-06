@@ -63,7 +63,7 @@ final class IqBetaReferenceScore
             'standard_score' => $standardScore,
             'display_score' => (int) round($standardScore, 0, PHP_ROUND_HALF_UP),
             // CDF uses the unrounded score, not the displayed integer.
-            'percentile' => 100.0 * $this->normalCdf(($standardScore - 100.0) / 15.0),
+            'percentile' => 100.0 * self::normalCdf(($standardScore - 100.0) / 15.0),
             'reference_mean' => 100,
             'reference_sd' => 15,
             'display_min' => 73,
@@ -77,6 +77,11 @@ final class IqBetaReferenceScore
     /** Read-time interpretation is additive; stored legacy fields remain unchanged. */
     public function withCurrentInterpretation(array $payload): array
     {
+        if (array_key_exists('irt_reference', $payload)
+            || (is_array($payload['summary'] ?? null) && array_key_exists('irt_reference', $payload['summary']))) {
+            return $payload;
+        }
+
         $isReport = ($payload['schema_version'] ?? null) === 'iq.report.v1';
         $bank = $isReport ? ($payload['scoring']['bank_id'] ?? null) : ($payload['bank_id'] ?? null);
         $supportsAdditiveReference = in_array($bank, [
@@ -112,7 +117,7 @@ final class IqBetaReferenceScore
     }
 
     /** Abramowitz–Stegun 26.2.17, absolute error below 7.5e-8. */
-    private function normalCdf(float $z): float
+    public static function normalCdf(float $z): float
     {
         if ($z === 0.0) {
             return 0.5;

@@ -366,18 +366,22 @@ class AttemptSubmitTxService
             }
             $locked->answers_summary_json = $answersSummary;
 
+            $irtReference = null;
             $iqScore = $scoreResult->normedJson ?? [];
             if (($iqScore['bank_id'] ?? null) === IqOwnerOriginal30BankService::MIXED52_FORM_CODE) {
+                $irtScorer = app(Iq52ShadowScore::class);
+                $shadow = null;
                 try {
-                    $shadow = app(Iq52ShadowScore::class)->calculate($iqScore, $mergedAnswers, $durationMs);
+                    $shadow = $irtScorer->calculate($iqScore, $mergedAnswers, $durationMs);
                     if ($shadow !== null) {
                         $snapshot = (array) $locked->calculation_snapshot_json;
                         $snapshot['iq52_shadow'] = $shadow;
                         $locked->calculation_snapshot_json = $snapshot;
                     }
                 } catch (\Throwable $exception) {
-                    logger()->warning('IQ52_SHADOW_SCORE_FAILED', ['exception_type' => $exception::class]);
+                    logger()->warning('IQ52_IRT_SCORE_FAILED', ['exception_type' => $exception::class]);
                 }
+                $irtReference = $irtScorer->reference($shadow);
             }
 
             $locked->save();
@@ -397,6 +401,16 @@ class AttemptSubmitTxService
             $axisStates = $axisScores['axis_states'] ?? null;
 
             $resultJson = $scoreResult->toArray();
+            if ($irtReference !== null) {
+                unset(
+                    $resultJson['normed_json']['beta_reference'],
+                    $resultJson['breakdown_json']['score_result']['beta_reference'],
+                    $resultJson['axis_scores_json']['score_result']['beta_reference'],
+                );
+                $resultJson['normed_json']['irt_reference'] = $irtReference;
+                $resultJson['breakdown_json']['score_result']['irt_reference'] = $irtReference;
+                $resultJson['axis_scores_json']['score_result']['irt_reference'] = $irtReference;
+            }
             if (in_array($scaleCode, ['BIG5_OCEAN', 'SDS_20', 'EQ_60', 'ENNEAGRAM', 'RIASEC'], true) && is_array($resultJson['normed_json'] ?? null)) {
                 $resultJson = array_merge($resultJson, $resultJson['normed_json']);
             }
