@@ -152,6 +152,7 @@ final class IqOwnerOriginal30SessionDeliveryTest extends TestCase
 
         $attemptId = $startNew();
         $answers = $this->perfectAnswers('IQ_MIXED_52', 52);
+        $answers[0]['elapsed_ms'] = 4096;
         foreach ($answers as $index => $answer) {
             foreach (['en', 'zh-CN', 'zh-TW'] as $locale) {
                 $question = $this->getJson("/api/v0.3/attempts/{$attemptId}/questions?index={$index}&locale={$locale}")
@@ -196,7 +197,21 @@ final class IqOwnerOriginal30SessionDeliveryTest extends TestCase
             ->assertJsonPath('result.normed_json.norms.iq_estimate', null)
             ->assertJsonPath('result.normed_json.dimension_scores.WMR.correct_count', 4)
             ->assertJsonMissingPath('iq_profile')
-            ->assertJsonMissingPath('result.normed_json.iq_profile');
+            ->assertJsonMissingPath('result.normed_json.iq_profile')
+            ->assertJsonMissingPath('result.normed_json.iq52_shadow');
+        $shadow = Attempt::findOrFail($attemptId)->calculation_snapshot_json['iq52_shadow'];
+        $this->assertSame('iq52-irt-v1.1', $shadow['scoring_shadow_version']);
+        $this->assertSame(145, $shadow['beta_score']);
+        $this->assertCount(52, $shadow['items']);
+        $this->assertSame(4096, $shadow['items'][0]['elapsed_ms']);
+        $this->assertNull($shadow['items'][1]['elapsed_ms']);
+        $this->assertSame(['item_timing_incomplete'], $shadow['validity_flags']);
+
+        $retry = $body;
+        $retry['answers'][0]['elapsed_ms'] = 1024;
+        $this->postJson('/api/v0.3/attempts/submit?mode=sync_legacy', $retry)
+            ->assertOk()->assertJsonPath('result.normed_json.beta_reference.display_score', 145);
+        $this->assertSame($shadow, Attempt::findOrFail($attemptId)->calculation_snapshot_json['iq52_shadow']);
         $dimensions = $response->json('result.normed_json.dimension_scores');
         $this->assertCount(8, $dimensions);
         $this->assertSame(52, array_sum(array_column($dimensions, 'item_count')));

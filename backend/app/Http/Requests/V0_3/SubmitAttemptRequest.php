@@ -50,6 +50,7 @@ class SubmitAttemptRequest extends FormRequest
             'answers.*.code' => ['nullable', 'string', 'max:128'],
             'answers.*.question_type' => ['nullable', 'string', 'max:32'],
             'answers.*.question_index' => ['nullable', 'integer', 'min:0'],
+            'answers.*.elapsed_ms' => ['nullable', 'integer', 'min:0', 'max:86400000'],
             'validity_items' => ['nullable', 'array'],
             'validity_items.*.item_id' => ['required_with:validity_items', 'string', 'max:64'],
             'validity_items.*.code' => ['required_with:validity_items'],

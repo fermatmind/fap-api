@@ -251,6 +251,20 @@ final class IqOwnerOriginal30BankService
         ];
     }
 
+    /** @return list<array{item_id: string, question_id: string, dimension: string, difficulty: int, options_count: int}> */
+    public function shadowItemDefinitions(): array
+    {
+        $optionCodes = $this->optionCodesByQuestionId();
+
+        return array_map(static fn (array $item): array => [
+            'item_id' => $item['item_id'],
+            'question_id' => $item['question_id'],
+            'dimension' => $item['dimension'],
+            'difficulty' => (int) substr($item['difficulty_level'], strlen('level_')),
+            'options_count' => count($optionCodes[$item['question_id']] ?? []),
+        ], $this->runtimeScoringSpec()['items']);
+    }
+
     public function validateSubmit(Attempt $attempt, SubmitAttemptDTO $dto): void
     {
         if (! $this->isOwnerOriginalAttempt($attempt)) {

@@ -485,6 +485,8 @@ class LegacyReportService
             $snapshot = [];
         }
 
+        unset($snapshot['iq52_shadow']);
+
         $resultPayload = is_array($result->result_json ?? null) ? $result->result_json : [];
         $quality = $resultPayload['quality'] ?? null;
         if (! is_array($quality)) {

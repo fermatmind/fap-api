@@ -4,6 +4,7 @@ namespace App\Services\Attempts;
 
 use App\Exceptions\Api\ApiProblemException;
 use App\Models\Result;
+use App\Services\Iq\Iq52ShadowScore;
 use App\Services\Iq\IqOwnerOriginal30BankService;
 use App\Support\OrgContext;
 use Illuminate\Support\Facades\DB;
@@ -364,6 +365,20 @@ class AttemptSubmitTxService
                 $answersSummary['iq_profile'] = $iqProfile;
             }
             $locked->answers_summary_json = $answersSummary;
+
+            $iqScore = $scoreResult->normedJson ?? [];
+            if (($iqScore['bank_id'] ?? null) === IqOwnerOriginal30BankService::MIXED52_FORM_CODE) {
+                try {
+                    $shadow = app(Iq52ShadowScore::class)->calculate($iqScore, $mergedAnswers, $durationMs);
+                    if ($shadow !== null) {
+                        $snapshot = (array) $locked->calculation_snapshot_json;
+                        $snapshot['iq52_shadow'] = $shadow;
+                        $locked->calculation_snapshot_json = $snapshot;
+                    }
+                } catch (\Throwable $exception) {
+                    logger()->warning('IQ52_SHADOW_SCORE_FAILED', ['exception_type' => $exception::class]);
+                }
+            }
 
             $locked->save();
 
