@@ -54,6 +54,7 @@ final class IqOwnerOriginal30SessionDeliveryTest extends TestCase
     #[Test]
     public function owner_original_start_binds_attempt_to_bank_metadata(): void
     {
+        config(['content_packs.iq_forms.default_form_code' => 'IQ_OWNER_ORIGINAL_30']);
         (new ScaleRegistrySeeder)->run();
 
         $anonId = 'anon_iq_owner_start';
@@ -81,6 +82,7 @@ final class IqOwnerOriginal30SessionDeliveryTest extends TestCase
     #[Test]
     public function merged_form_delivers_and_scores_forty_questions(): void
     {
+        config(['content_packs.iq_forms.default_form_code' => 'IQ_OWNER_ORIGINAL_30']);
         (new ScaleRegistrySeeder)->run();
 
         $anonId = 'anon_iq_merged_runtime';
@@ -193,12 +195,38 @@ final class IqOwnerOriginal30SessionDeliveryTest extends TestCase
         $dimensions = $response->json('result.normed_json.dimension_scores');
         $this->assertCount(8, $dimensions);
         $this->assertSame(52, array_sum(array_column($dimensions, 'item_count')));
-        $this->assertSame($profile, Attempt::findOrFail($attemptId)->answers_summary_json['iq_profile']);
+        $storedProfile = Attempt::findOrFail($attemptId)->answers_summary_json['iq_profile'];
+        $this->assertCount(count($profile), $storedProfile);
+        foreach ($profile as $field => $value) {
+            $this->assertSame($value, $storedProfile[$field] ?? null);
+        }
 
         $skipped = $startNew();
         $this->postJson('/api/v0.3/attempts/submit?mode=sync_legacy', array_replace($body, ['attempt_id' => $skipped]))
             ->assertOk()->assertJsonPath('result.raw_score', 52);
         $this->assertArrayNotHasKey('iq_profile', Attempt::findOrFail($skipped)->answers_summary_json);
+    }
+
+    #[Test]
+    public function new_iq_starts_use_52_and_retired_forms_can_still_submit_existing_attempts(): void
+    {
+        (new ScaleRegistrySeeder)->run();
+        $anonId = 'anon_iq_retired_start';
+        $existing = $this->createOwnerAttempt($anonId);
+        $this->withHeaders([
+            'X-Anon-Id' => $anonId,
+            'Authorization' => 'Bearer '.$this->issueAnonToken($anonId),
+        ]);
+        $body = ['scale_code' => 'IQ_INTELLIGENCE_QUOTIENT', 'anon_id' => $anonId];
+        $this->postJson('/api/v0.3/attempts/start', $body)
+            ->assertOk()->assertJsonPath('form_code', 'IQ_MIXED_52')->assertJsonPath('question_count', 52);
+        foreach (['IQ_OWNER_ORIGINAL_30', 'IQ_MERGED_40'] as $formCode) {
+            $this->postJson('/api/v0.3/attempts/start', $body + ['form_code' => $formCode])
+                ->assertStatus(410)->assertJsonPath('error_code', 'FORM_RETIRED');
+        }
+        $this->postJson('/api/v0.3/attempts/submit?mode=sync_legacy', [
+            'attempt_id' => (string) $existing->id, 'answers' => $this->perfectAnswers(), 'duration_ms' => 250000,
+        ])->assertOk()->assertJsonPath('result.raw_score', 30);
     }
 
     #[Test]

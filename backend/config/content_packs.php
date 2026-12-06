@@ -279,23 +279,23 @@ return [
         ],
     ],
     'iq_forms' => [
-        'default_form_code' => 'IQ_OWNER_ORIGINAL_30',
+        'default_form_code' => 'IQ_MIXED_52',
         'forms' => [
-            'IQ_OWNER_ORIGINAL_30' => [
+            'IQ_MIXED_52' => [
                 'dir_version' => 'IQ_INTELLIGENCE_QUOTIENT-CN-v0.3.0-DEMO',
-                'question_count' => 30,
-                'form_kind' => 'matrix_reasoning',
+                'question_count' => 52,
+                'form_kind' => 'mixed_reasoning',
                 'aliases' => [],
                 'public' => [
                     'label' => [
-                        'zh' => '30题正式版',
-                        'en' => '30-question official version',
+                        'zh' => '52题综合推理',
+                        'en' => '52-question mixed reasoning',
                     ],
                     'short_label' => [
-                        'zh' => '30题',
-                        'en' => '30 questions',
+                        'zh' => '52题',
+                        'en' => '52 questions',
                     ],
-                    'estimated_minutes' => 20,
+                    'estimated_minutes' => 30,
                 ],
             ],
         ],

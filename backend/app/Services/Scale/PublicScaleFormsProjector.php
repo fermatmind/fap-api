@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Scale;
 
 use App\Services\Assessment\Jung\JungBank;
+use App\Services\Iq\IqOwnerOriginal30BankService;
 
 final class PublicScaleFormsProjector
 {
@@ -56,7 +57,7 @@ final class PublicScaleFormsProjector
             $formCodes = array_keys($configuredForms);
         }
 
-        if ($scaleCode === 'BIG5_OCEAN') {
+        if (in_array($scaleCode, ['BIG5_OCEAN', IqOwnerOriginal30BankService::LEGACY_SCALE_CODE, IqOwnerOriginal30BankService::SCALE_CODE], true)) {
             $formCodes = array_keys($configuredForms);
             $defaultFormCode = $configuredDefault;
         }
@@ -138,7 +139,7 @@ final class PublicScaleFormsProjector
             'BIG5_OCEAN' => 'content_packs.big5_forms',
             'ENNEAGRAM' => 'content_packs.enneagram_forms',
             'RIASEC' => 'content_packs.riasec_forms',
-            'IQ_RAVEN' => 'content_packs.iq_forms',
+            IqOwnerOriginal30BankService::LEGACY_SCALE_CODE, IqOwnerOriginal30BankService::SCALE_CODE => 'content_packs.iq_forms',
             'EQ_60' => 'content_packs.eq60_forms',
             default => null,
         };

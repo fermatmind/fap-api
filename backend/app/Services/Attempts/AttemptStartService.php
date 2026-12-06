@@ -203,8 +203,19 @@ class AttemptStartService
             || strtoupper($scaleCode) === IqOwnerOriginal30BankService::SCALE_CODE
         ) {
             $requestedBankId = is_array($dto->meta ?? null) ? (string) ($dto->meta['bank_id'] ?? '') : '';
-            $iqBank = $this->iqOwnerOriginal30Bank()->forRequest($dto->formCode, $requestedBankId);
-            if ($iqBank->isOwnerOriginalRequest($dto->formCode, $requestedBankId)) {
+            $iqForm = strtoupper(trim((string) ($dto->formCode ?: $requestedBankId)));
+            $iqDefault = (string) config('content_packs.iq_forms.default_form_code');
+            if ($iqDefault === IqOwnerOriginal30BankService::MIXED52_FORM_CODE) {
+                if (in_array($iqForm, [IqOwnerOriginal30BankService::FORM_CODE, IqOwnerOriginal30BankService::MERGED_FORM_CODE], true)) {
+                    throw new ApiProblemException(410, 'FORM_RETIRED', 'This assessment form no longer accepts new attempts.');
+                }
+                $iqForm = $iqForm ?: $iqDefault;
+                if ($iqForm !== $iqDefault) {
+                    throw new ApiProblemException(422, 'INVALID_FORM', 'Invalid IQ form.');
+                }
+            }
+            $iqBank = $this->iqOwnerOriginal30Bank()->forRequest($iqForm);
+            if ($iqBank->isOwnerOriginalRequest($iqForm)) {
                 $dirVersion = IqOwnerOriginal30BankService::DIR_VERSION;
                 $resolvedFormCode = $iqBank->formCode();
                 $resolvedQuestionCount = $iqBank->questionCount();

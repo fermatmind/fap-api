@@ -331,11 +331,14 @@ class ScalesLookupController extends Controller
     {
         $capabilities = $this->toArray($row['capabilities_json'] ?? null);
         $scaleCode = strtoupper(trim((string) ($row['code'] ?? '')));
-        if (! $this->isFreeOnlyAssessment($scaleCode)) {
+        $freeOnly = $this->isFreeOnlyAssessment($scaleCode);
+        if (! $freeOnly && ! in_array($scaleCode, ['IQ_RAVEN', 'IQ_INTELLIGENCE_QUOTIENT'], true)) {
             return $capabilities !== [] ? $capabilities : null;
         }
 
-        $capabilities['paywall_mode'] = 'free_only';
+        if ($freeOnly) {
+            $capabilities['paywall_mode'] = 'free_only';
+        }
         $capabilities['forms'] = array_values(array_map(
             static fn (array $form): string => (string) ($form['form_code'] ?? ''),
             $forms

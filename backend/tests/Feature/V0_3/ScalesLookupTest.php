@@ -157,7 +157,7 @@ class ScalesLookupTest extends TestCase
                 ['riasec_60', true, 60, 8],
             ],
             'iq-test-intelligence-quotient-assessment' => [
-                ['IQ_OWNER_ORIGINAL_30', true, 30, 20],
+                ['IQ_MIXED_52', true, 52, 30],
             ],
             'eq-test-emotional-intelligence-assessment' => [
                 ['eq_60', true, 60, 10],
@@ -289,10 +289,10 @@ class ScalesLookupTest extends TestCase
 
         $iq = $items->firstWhere('slug', 'iq-test-intelligence-quotient-assessment');
         $this->assertIsArray($iq);
-        $this->assertSame(30, $iq['questions_count']);
-        $this->assertSame(20, $iq['time_minutes']);
+        $this->assertSame(52, $iq['questions_count']);
+        $this->assertSame(30, $iq['time_minutes']);
         $this->assertSame(0, $iq['highlight_rating']);
-        $this->assertSame('IQ_OWNER_ORIGINAL_30', data_get($iq, 'forms.0.form_code'));
+        $this->assertSame('IQ_MIXED_52', data_get($iq, 'forms.0.form_code'));
         $this->assertCount(1, $iq['forms']);
 
         $eq = $items->firstWhere('slug', 'eq-test-emotional-intelligence-assessment');
