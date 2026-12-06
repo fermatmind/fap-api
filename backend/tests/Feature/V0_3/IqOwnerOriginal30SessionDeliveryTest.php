@@ -134,6 +134,74 @@ final class IqOwnerOriginal30SessionDeliveryTest extends TestCase
     }
 
     #[Test]
+    public function mixed_form_delivers_all_questions_and_scores_without_profile_adjustments(): void
+    {
+        (new ScaleRegistrySeeder)->run();
+        $anonId = 'anon_iq_mixed52_runtime';
+        $this->withHeaders([
+            'X-Anon-Id' => $anonId,
+            'Authorization' => 'Bearer '.$this->issueAnonToken($anonId),
+        ]);
+        $startNew = fn () => $this->postJson('/api/v0.3/attempts/start', [
+            'scale_code' => 'IQ_INTELLIGENCE_QUOTIENT',
+            'anon_id' => $anonId,
+            'form_code' => 'IQ_MIXED_52',
+        ])->assertOk()->assertJsonPath('form_code', 'IQ_MIXED_52')->assertJsonPath('question_count', 52)->json('attempt_id');
+
+        $attemptId = $startNew();
+        $answers = $this->perfectAnswers('IQ_MIXED_52', 52);
+        foreach ($answers as $index => $answer) {
+            foreach (['en', 'zh-CN', 'zh-TW'] as $locale) {
+                $question = $this->getJson("/api/v0.3/attempts/{$attemptId}/questions?index={$index}&locale={$locale}")
+                    ->assertOk()
+                    ->assertJsonPath('locale', $locale)
+                    ->assertJsonPath('question_count', 52)
+                    ->assertJsonPath('questions.items.0.question_id', $answer['question_id']);
+                $item = $question->json('questions.items.0');
+                $this->assertContains($answer['code'], array_column($item['options'], 'code'));
+                $this->assertPayloadHasNoPrivateIqFields($question->json());
+                if ($index === 0 && $locale === 'en') {
+                    $this->get($item['stem']['src'])->assertOk()->assertHeader('Content-Type', 'image/png');
+                }
+                if ($index >= 42 && $index < 46) {
+                    $this->assertNotEmpty($item['memory_stimulus']);
+                }
+            }
+        }
+
+        $body = [
+            'attempt_id' => $attemptId,
+            'answers' => $answers,
+            'duration_ms' => 252000,
+        ];
+        $this->postJson('/api/v0.3/attempts/submit?mode=sync_legacy', array_replace($body, [
+            'iq_profile' => ['age_band' => 'unexpected'],
+        ]))->assertUnprocessable();
+        $this->postJson('/api/v0.3/attempts/submit?mode=sync_legacy', array_replace($body, [
+            'answers' => array_slice($answers, 0, -1),
+        ]))->assertUnprocessable()->assertJsonPath('error_code', 'IQ_OWNER_SUBMIT_MISSING_QUESTION');
+
+        $profile = ['age_band' => '65_plus', 'primary_status' => 'retired', 'gender' => 'woman'];
+        $response = $this->postJson('/api/v0.3/attempts/submit?mode=sync_legacy', $body + ['iq_profile' => $profile])
+            ->assertOk()
+            ->assertJsonPath('result.raw_score', 52)
+            ->assertJsonPath('result.normed_json.beta_reference', null)
+            ->assertJsonPath('result.normed_json.norms.iq_estimate', null)
+            ->assertJsonPath('result.normed_json.dimension_scores.WMR.correct_count', 4)
+            ->assertJsonMissingPath('iq_profile')
+            ->assertJsonMissingPath('result.normed_json.iq_profile');
+        $dimensions = $response->json('result.normed_json.dimension_scores');
+        $this->assertCount(8, $dimensions);
+        $this->assertSame(52, array_sum(array_column($dimensions, 'item_count')));
+        $this->assertSame($profile, Attempt::findOrFail($attemptId)->answers_summary_json['iq_profile']);
+
+        $skipped = $startNew();
+        $this->postJson('/api/v0.3/attempts/submit?mode=sync_legacy', array_replace($body, ['attempt_id' => $skipped]))
+            ->assertOk()->assertJsonPath('result.raw_score', 52);
+        $this->assertArrayNotHasKey('iq_profile', Attempt::findOrFail($skipped)->answers_summary_json);
+    }
+
+    #[Test]
     public function current_question_delivery_returns_one_public_safe_question(): void
     {
         $anonId = 'anon_iq_owner_delivery';
@@ -557,6 +625,9 @@ final class IqOwnerOriginal30SessionDeliveryTest extends TestCase
         $path = base_path('../content_packages/default/CN_MAINLAND/zh-CN/IQ_INTELLIGENCE_QUOTIENT-CN-v0.3.0-DEMO/banks/IQ_OWNER_ORIGINAL_30/answer_key.json');
         if ($bankId === 'IQ_MERGED_40') {
             $path = resource_path('iq_merged40/banks/IQ_MERGED_40/answer_key.json');
+        }
+        if ($bankId === 'IQ_MIXED_52') {
+            $path = resource_path('iq_mixed52/banks/IQ_MIXED_52/answer_key.json');
         }
         $doc = json_decode((string) file_get_contents($path), true);
         $this->assertIsArray($doc);

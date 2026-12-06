@@ -88,6 +88,7 @@ class AttemptSubmitGuardService
             'dto' => $dto,
             'answers' => $answers,
             'validity_items' => $validityItems,
+            'iq_profile' => $dto->iqProfile,
             'duration_ms' => $durationMs,
             'invite_token' => $inviteToken,
             'share_id' => $shareId,

@@ -69,11 +69,13 @@ class IqReportPdfRenderer
 
     private function title(array $view, ?string $displayLocale): string
     {
-        if ($view['total'] === 40) {
+        if (in_array($view['total'], [40, 52], true)) {
+            $total = (int) $view['total'];
+
             return match ($displayLocale ?? $view['locale']) {
-                'zh-TW' => '40 題推理報告',
-                'zh-CN' => '40题推理报告',
-                default => '40-item reasoning report',
+                'zh-TW' => $total.' 題推理報告',
+                'zh-CN' => $total.'题推理报告',
+                default => $total.'-item reasoning report',
             };
         }
 
@@ -95,10 +97,16 @@ class IqReportPdfRenderer
             : $text;
         $unknown = $l('未提供', 'Not provided');
         $duration = $v['duration_ms'] === null ? $unknown : sprintf('%02d:%02d', (int) floor($v['duration_ms'] / 60000), (int) floor($v['duration_ms'] / 1000) % 60);
+        $mixed = $v['total'] === 52;
+        $mixedNote = match ($locale) {
+            'en' => 'Each correct answer earns one point. The report describes performance on this form.',
+            'zh-TW' => '每題答對計 1 分。報告呈現這次各題型的作答表現。',
+            default => '每题答对计 1 分。报告呈现本次各题型的作答表现。',
+        };
         $h = '<!doctype html><html lang="'.$locale.'"><head><meta charset="utf-8"><style>body{font-family:'.($zh ? 'sun-exta' : 'dejavusans').';color:#172b29;font-size:11pt;line-height:1.55}h1{font-size:25pt;color:#145344}h2{font-size:17pt;border-bottom:1px solid #bed8cf;padding-bottom:7px;page-break-after:avoid}h3{font-size:12pt;page-break-after:avoid}.note{background:#eff6f2;padding:12px}.metric{font-size:19pt;color:#145344}table{width:100%;border-collapse:collapse;margin:12px 0}td,th{padding:9px;border-bottom:1px solid #d5e3df;text-align:left}p{margin:8px 0}tr{page-break-inside:avoid}</style></head><body><p>FermatMind</p><h1>'
             .$this->escape($this->title($v, $displayLocale)).'</h1><h2>'.$l('本题本表现', 'Performance on this form').'</h2>'
             .'<p class="metric">'.$v['correct'].' / '.$v['total'].' · '.$this->escape($this->percent($v['percent'])).'</p><p>'.$l('实际用时（分:秒）：', 'Elapsed time (mm:ss): ').$duration.'</p>'
-            .'<p class="note">'.$l('正确率描述本次题目表现，不代表人群排名。逻辑与言语未独立测量；未测不等于0分。用时仅在返回时显示，不是强制时限。', 'Accuracy describes these items, not population rank. Logic and verbal ability were not separately measured; unmeasured is not zero. Elapsed time is shown only when supplied and is not a time limit.').'</p>'
+            .'<p class="note">'.($mixed ? $mixedNote : $l('正确率描述本次题目表现，不代表人群排名。逻辑与言语未独立测量；未测不等于0分。用时仅在返回时显示，不是强制时限。', 'Accuracy describes these items, not population rank. Logic and verbal ability were not separately measured; unmeasured is not zero. Elapsed time is shown only when supplied and is not a time limit.')).'</p>'
             .'<h2>'.$l('已测类别的正确率', 'Accuracy in the measured categories').'</h2><p>'.$l('图表范围：0-100%；不是能力百分位。', 'Chart range: 0-100% accuracy; not ability percentiles.').'</p>';
         foreach ($v['dimensions'] as $row) {
             $width = $row['percent'] * 4;
@@ -112,7 +120,10 @@ class IqReportPdfRenderer
         foreach ($v['unmeasured_dimensions'] ?? [] as $label) {
             $h .= '<tr><td>'.$this->escape($displayText($label)).'</td><td colspan="2">'.$l('未独立测量', 'Not separately measured').'</td></tr>';
         }
-        $h .= '<tr><td>'.$l('逻辑 / 言语', 'Logic / verbal').'</td><td colspan="2">'.$l('未独立测量', 'Not separately measured').'</td></tr></tbody></table><pagebreak /><h2>'.$l('参照与适用范围', 'Reference and scope').'</h2>';
+        if (! $mixed) {
+            $h .= '<tr><td>'.$l('逻辑 / 言语', 'Logic / verbal').'</td><td colspan="2">'.$l('未独立测量', 'Not separately measured').'</td></tr>';
+        }
+        $h .= '</tbody></table><pagebreak /><h2>'.$l('参照与适用范围', 'Reference and scope').'</h2>';
         $r = $v['reference'];
         if ($r === null) {
             $h .= '<p class="note">'.$l('未提供合格参照分；有效正确数和本题本表现仍可阅读。缺失参照不表示零分。', 'An eligible reference score was not provided. Valid correct-answer counts and form-specific performance remain readable. Missing references do not mean zero.').'</p>';
@@ -139,7 +150,8 @@ class IqReportPdfRenderer
         $h .= '<p>'.$l('稳定性状态：', 'Stability status: ').$this->escape($v['stability'] ?? $unknown).'</p><p>'.$l('计分版本：', 'Scoring version: ').$this->escape($v['scoring_version'] ?? $unknown).'</p>'
             .'<p>'.$l('质量说明缺失不表示质量良好；请结合实际作答条件阅读。', 'Missing quality information does not establish good response quality; consider the conditions of this attempt.').'</p>'
             .'<h2>'.$l('解释限制', 'Interpretation limits').'</h2><p>'.$l('正确率只描述本次题目表现。Beta设计参考分/模型百分位不是人口排名、正式IQ或门萨资格；合格常模解释也限本报告来源。未提供信息为未知，不由旧字段换算。', 'Accuracy describes this form only. Designed Beta scores/model percentiles are not population ranks, formal IQ or Mensa eligibility. Eligible normative interpretation is limited to this report’s source. Missing information is unknown and is not derived from legacy fields.').'</p>'
-            .'<p>'.$l('中断、疲劳、图形显示及类似题型经验需由本人补充。逻辑、言语等未测能力不可推断；图表可访问性不证明等价非视觉智测。原题、答卷和答案键均不导出。', 'The user may add interruptions, fatigue, display issues and similar-task experience. Do not infer unmeasured logic or verbal ability. Accessible charts do not establish an equivalent nonvisual test. No questions, responses or answer keys are exported.').'</p></body></html>';
+            .($mixed ? '' : '<p>'.$l('中断、疲劳、图形显示及类似题型经验需由本人补充。逻辑、言语等未测能力不可推断；图表可访问性不证明等价非视觉智测。原题、答卷和答案键均不导出。', 'The user may add interruptions, fatigue, display issues and similar-task experience. Do not infer unmeasured logic or verbal ability. Accessible charts do not establish an equivalent nonvisual test. No questions, responses or answer keys are exported.').'</p>')
+            .'</body></html>';
 
         return $h;
     }

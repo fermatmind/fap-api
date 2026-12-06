@@ -7,6 +7,7 @@ namespace App\Services\Report;
 use App\Models\Attempt;
 use App\Models\Result;
 use App\Services\Iq\IqBetaReferenceScore;
+use App\Services\Iq\IqOwnerOriginal30BankService;
 
 final class IqReportBuilder
 {
@@ -21,6 +22,17 @@ final class IqReportBuilder
         'VSI' => ['key' => 'visual_spatial_insight'],
         'VSPR' => ['key' => 'visual_spatial_pattern_reasoning'],
         'NPR' => ['key' => 'numerical_pattern_reasoning'],
+    ];
+
+    private const MIXED52_LABELS = [
+        'VSPR' => ['visual_spatial_pattern_reasoning', '模式识别', 'Pattern recognition'],
+        'VSI' => ['visual_spatial_insight', '视觉空间', 'Visual-spatial reasoning'],
+        'NPR' => ['numerical_pattern_reasoning', '数值推理', 'Numerical reasoning'],
+        'LGR' => ['logical_reasoning', '逻辑推理', 'Logical reasoning'],
+        'VRB' => ['verbal_reasoning', '语言推理', 'Verbal reasoning'],
+        'WMR' => ['working_memory', '工作记忆', 'Working memory'],
+        'PLN' => ['planning', '规划', 'Planning'],
+        'ATN' => ['attention', '注意辨别', 'Attention to detail'],
     ];
 
     /**
@@ -362,11 +374,14 @@ final class IqReportBuilder
         $rawDimensions = is_array($score['dimension_scores'] ?? null) ? $score['dimension_scores'] : [];
         $dimensions = [];
 
-        foreach (self::DIMENSIONS as $code => $meta) {
+        $mixed = ($score['bank_id'] ?? null) === IqOwnerOriginal30BankService::MIXED52_FORM_CODE;
+        $dimensionsToRender = $mixed ? self::MIXED52_LABELS : self::DIMENSIONS;
+        foreach ($dimensionsToRender as $code => $meta) {
+            $key = $mixed ? $meta[0] : $meta['key'];
             $row = is_array($rawDimensions[$code] ?? null) ? $rawDimensions[$code] : [];
-            $dimensions[$meta['key']] = [
+            $dimensions[$key] = [
                 'dimension_code' => $code,
-                'dimension_name' => $this->dimensionLabel($meta['key'], $locale),
+                'dimension_name' => $mixed ? $meta[$locale === 'en' ? 2 : 1] : $this->dimensionLabel($key, $locale),
                 'raw_score' => $this->floatOrNull($row['raw_score'] ?? null),
                 'percent_correct' => $this->floatOrNull($row['percent_correct'] ?? null),
                 'item_count' => $this->intOrNull($row['item_count'] ?? null),

@@ -23,6 +23,11 @@ class IqTestDriver implements DriverInterface
         'VSPR' => '视觉空间模式推理',
         'VSI' => '视觉空间洞察',
         'NPR' => '数字规律推理',
+        'LGR' => '逻辑推理',
+        'VRB' => '语言推理',
+        'WMR' => '工作记忆',
+        'PLN' => '规划',
+        'ATN' => '注意辨别',
     ];
 
     public function score(array $answers, array $spec, array $ctx): ScoreResult
@@ -47,7 +52,7 @@ class IqTestDriver implements DriverInterface
         }
 
         $scoredItems = $this->scoreItems($normalizedItems, $contract['items']);
-        $dimensionScores = $this->buildDimensionScores($contract['items'], $scoredItems);
+        $dimensionScores = $this->buildDimensionScores($contract['items'], $scoredItems, $this->dimensions($contract['bank_id']));
         $rawScore = array_reduce(
             $scoredItems,
             static fn (float $carry, array $item): float => $carry + (float) ($item['awarded_points'] ?? 0.0),
@@ -254,7 +259,7 @@ class IqTestDriver implements DriverInterface
             if (
                 $itemId === ''
                 || $questionId === ''
-                || ! in_array($dimension, self::DIMENSIONS, true)
+                || ! in_array($dimension, $this->dimensions($bankId), true)
                 || preg_match('/^[A-F]$/', $correctAnswer) !== 1
                 || $itemFamily === ''
                 || $difficultyLevel === ''
@@ -262,7 +267,7 @@ class IqTestDriver implements DriverInterface
                 || $distractorLogic === ''
                 || ! is_array($assets) || $assets === []
                 || ! is_array($assetHashes)
-                || ($assetHashes === [] && ($bankId !== IqOwnerOriginal30BankService::MERGED_FORM_CODE
+                || ($assetHashes === [] && (! in_array($bankId, [IqOwnerOriginal30BankService::MERGED_FORM_CODE, IqOwnerOriginal30BankService::MIXED52_FORM_CODE], true)
                     || ($assets['stem'] ?? '') !== '' || ($assets['options'] ?? []) !== []))
                 || ! is_array($generatorMetadata) || $generatorMetadata === []
             ) {
@@ -308,6 +313,12 @@ class IqTestDriver implements DriverInterface
      * @param  array<string,mixed>  $qualityRules
      * @return array{level:string,flags:list<string>}
      */
+    private function dimensions(string $bankId): array
+    {
+        return $bankId === IqOwnerOriginal30BankService::MIXED52_FORM_CODE
+            ? IqOwnerOriginal30BankService::MIXED52_DIMENSIONS : self::DIMENSIONS;
+    }
+
     private function buildQuality(int $durationMs, array $items, array $qualityRules, int $expectedItemCount): array
     {
         $flags = [];
@@ -398,10 +409,10 @@ class IqTestDriver implements DriverInterface
      * }>  $scoredItems
      * @return array<string,array{dimension_name:string,item_count:int,answered_count:int,correct_count:int,raw_score:float,percent_correct:?float}>
      */
-    private function buildDimensionScores(array $answerKey, array $scoredItems): array
+    private function buildDimensionScores(array $answerKey, array $scoredItems, array $dimensions): array
     {
         $byDimension = [];
-        foreach (self::DIMENSIONS as $dimension) {
+        foreach ($dimensions as $dimension) {
             $byDimension[$dimension] = [
                 'dimension_name' => self::DIMENSION_NAMES[$dimension],
                 'item_count' => 0,

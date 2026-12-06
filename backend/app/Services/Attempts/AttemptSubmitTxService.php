@@ -4,6 +4,7 @@ namespace App\Services\Attempts;
 
 use App\Exceptions\Api\ApiProblemException;
 use App\Models\Result;
+use App\Services\Iq\IqOwnerOriginal30BankService;
 use App\Support\OrgContext;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
@@ -43,6 +44,7 @@ class AttemptSubmitTxService
             $actorAnonId = (string) $actorAnonId;
         }
         $validityItems = (array) ($canonicalized['validity_items'] ?? []);
+        $iqProfile = (array) ($canonicalized['iq_profile'] ?? []);
         $submittedAt = $canonicalized['submitted_at'] ?? now();
         $writeScaleIdentity = (bool) ($canonicalized['write_scale_identity'] ?? false);
         $scaleCodeV2 = (string) ($canonicalized['scale_code_v2'] ?? '');
@@ -94,6 +96,7 @@ class AttemptSubmitTxService
             $actorUserId,
             $actorAnonId,
             $validityItems,
+            $iqProfile,
             $submittedAt,
             $writeScaleIdentity,
             $scaleCodeV2,
@@ -357,6 +360,9 @@ class AttemptSubmitTxService
                 $answersSummaryMeta['utm'] = $utm;
             }
             $answersSummary['meta'] = $answersSummaryMeta;
+            if ($iqProfile !== [] && ($answersSummaryMeta['form_code'] ?? null) === IqOwnerOriginal30BankService::MIXED52_FORM_CODE) {
+                $answersSummary['iq_profile'] = $iqProfile;
+            }
             $locked->answers_summary_json = $answersSummary;
 
             $locked->save();

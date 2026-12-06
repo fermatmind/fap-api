@@ -29,6 +29,7 @@ final class SubmitAttemptDTO
         public readonly ?string $referrer,
         public readonly ?string $landingPath,
         public readonly ?array $utm,
+        public readonly array $iqProfile = [],
     ) {}
 
     /**
@@ -108,6 +109,7 @@ final class SubmitAttemptDTO
             referrer: self::nullableString($payload['referrer'] ?? null),
             landingPath: self::nullableString($payload['landing_path'] ?? null),
             utm: $normalizedUtm !== [] ? $normalizedUtm : null,
+            iqProfile: is_array($payload['iq_profile'] ?? null) ? $payload['iq_profile'] : [],
         );
     }
 

@@ -738,6 +738,7 @@ final class AttemptSubmissionService
         return [
             'answers' => $dto->answers,
             'validity_items' => $dto->validityItems,
+            ...($dto->iqProfile !== [] ? ['iq_profile' => $dto->iqProfile] : []),
             'duration_ms' => $dto->durationMs,
             'consent' => [
                 'accepted' => $dto->consentAccepted,

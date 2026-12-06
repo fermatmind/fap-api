@@ -22,6 +22,7 @@ final class IqReportPdfProjection
         $bank = match ($itemCount) {
             30 => self::BANK,
             40 => IqOwnerOriginal30BankService::MERGED_FORM_CODE,
+            52 => IqOwnerOriginal30BankService::MIXED52_FORM_CODE,
             default => '',
         };
         $report = (array) ($gate['report'] ?? []);
@@ -62,11 +63,15 @@ final class IqReportPdfProjection
         }
         $dimensions = [];
         $unmeasured = [];
-        foreach (['VSPR' => 'visual_spatial_pattern_reasoning', 'VSI' => 'visual_spatial_insight', 'NPR' => 'numerical_pattern_reasoning'] as $code => $key) {
+        $fields = ['VSPR' => 'visual_spatial_pattern_reasoning', 'VSI' => 'visual_spatial_insight', 'NPR' => 'numerical_pattern_reasoning'];
+        if ($itemCount === 52) {
+            $fields += ['LGR' => 'logical_reasoning', 'VRB' => 'verbal_reasoning', 'WMR' => 'working_memory', 'PLN' => 'planning', 'ATN' => 'attention'];
+        }
+        foreach ($fields as $code => $key) {
             $row = (array) ($report['dimensions'][$key] ?? []);
             $total = $this->count($row['item_count'] ?? null);
             $value = $this->count(array_key_exists('correct_count', $row) ? $row['correct_count'] : ($row['raw_score'] ?? null));
-            if ($total === null || ($total === 0 && $itemCount === 30) || $value === null || $value > $total
+            if ($total === null || ($total === 0 && $itemCount !== 40) || $value === null || $value > $total
                 || ! is_string($row['dimension_name'] ?? null) || trim($row['dimension_name']) === '') {
                 $this->unavailable();
             }
@@ -106,7 +111,7 @@ final class IqReportPdfProjection
             'stability' => in_array(data_get($report, 'stability.status'), ['stable', 'review_with_caution', 'unstable'], true)
                 ? data_get($report, 'stability.status') : null,
             'scoring_version' => $this->version($scoring['scoring_engine_version'] ?? null),
-            'reference' => $this->reference([$summary, $scoring, $report, $score], $locale, $itemCount),
+            'reference' => $itemCount === 52 ? null : $this->reference([$summary, $scoring, $report, $score], $locale, $itemCount),
         ];
     }
 

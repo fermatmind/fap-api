@@ -24,13 +24,17 @@ final class IqOwnerOriginal30BankService
 
     public const MERGED_FORM_CODE = 'IQ_MERGED_40';
 
+    public const MIXED52_FORM_CODE = 'IQ_MIXED_52';
+
+    public const MIXED52_DIMENSIONS = ['VSPR', 'VSI', 'NPR', 'LGR', 'VRB', 'WMR', 'PLN', 'ATN'];
+
     public function __construct(private readonly string $formCode = self::FORM_CODE) {}
 
     public function forRequest(?string $formCode, ?string $bankId = null): self
     {
         foreach ([$formCode, $bankId] as $candidate) {
             $normalized = strtoupper(trim((string) $candidate));
-            if (in_array($normalized, [self::FORM_CODE, self::MERGED_FORM_CODE], true)) {
+            if (in_array($normalized, [self::FORM_CODE, self::MERGED_FORM_CODE, self::MIXED52_FORM_CODE], true)) {
                 return new self($normalized);
             }
         }
@@ -178,7 +182,11 @@ final class IqOwnerOriginal30BankService
     {
         $scoringSpec = $this->readJson('scoring_spec.json');
         $answerKeyDoc = $this->readJson('answer_key.json');
-        $version = $this->formCode === self::MERGED_FORM_CODE ? 'iq_merged_40_runtime_scoring_v1' : 'iq_owner_original_30_runtime_scoring_v1';
+        $version = match ($this->formCode) {
+            self::MIXED52_FORM_CODE => 'iq_mixed_52_runtime_scoring_v1',
+            self::MERGED_FORM_CODE => 'iq_merged_40_runtime_scoring_v1',
+            default => 'iq_owner_original_30_runtime_scoring_v1',
+        };
         $answers = $answerKeyDoc['answers'] ?? null;
         if (! is_array($answers)) {
             throw new ApiProblemException(500, 'IQ_OWNER_ANSWER_KEY_INVALID', 'owner IQ answer key is invalid.');
@@ -199,7 +207,7 @@ final class IqOwnerOriginal30BankService
             'scoring_spec_version' => $version,
             'scale_code' => self::SCALE_CODE,
             'driver_type' => 'iq_test',
-            'engine_version' => $this->formCode === self::MERGED_FORM_CODE ? $version : 'owner_original_30_runtime_scoring_v1',
+            'engine_version' => $this->formCode === self::FORM_CODE ? 'owner_original_30_runtime_scoring_v1' : $version,
             'scoring_engine_version' => 'iq_scoring_v2',
             'scoring_mode' => 'scored',
             'answer_key_version' => (string) ($answerKeyDoc['answer_key_version'] ?? 'owner_original_30_answer_key_2026_06_23'),
@@ -353,7 +361,8 @@ final class IqOwnerOriginal30BankService
         if (
             $answerQuestionId !== $questionId
             || preg_match('/^[A-F]$/', $correctAnswer) !== 1
-            || ! in_array($dimension, ['VSPR', 'VSI', 'NPR'], true)
+            || ! in_array($dimension, $this->formCode === self::MIXED52_FORM_CODE
+                ? self::MIXED52_DIMENSIONS : ['VSPR', 'VSI', 'NPR'], true)
         ) {
             throw new ApiProblemException(500, 'IQ_OWNER_ANSWER_KEY_INVALID', 'owner IQ answer key has invalid item data.');
         }
@@ -364,7 +373,8 @@ final class IqOwnerOriginal30BankService
             'dimension' => $dimension,
             'correct_answer' => $correctAnswer,
             'raw_points' => 1.0,
-            'item_family' => $this->formCode === self::MERGED_FORM_CODE ? 'iq_merged_40' : 'owner_original_30_visual_reasoning',
+            'item_family' => $this->formCode === self::FORM_CODE
+                ? 'owner_original_30_visual_reasoning' : strtolower($this->formCode),
             'difficulty_level' => 'level_'.max(1, (int) ($answer['difficulty_level'] ?? 1)),
             'solution_rule' => 'backend_private_owner_answer_key',
             'distractor_logic' => 'owner_original_six_option_bank',
@@ -408,6 +418,10 @@ final class IqOwnerOriginal30BankService
         $requested = trim((string) ($request?->query('locale') ?? ''));
         $locale = strtolower(str_replace('_', '-', $requested !== '' ? $requested : (string) ($attempt->locale ?? 'zh-CN')));
 
+        if ($this->formCode === self::MIXED52_FORM_CODE && in_array($locale, ['zh-tw', 'zh-hant', 'zh-hk'], true)) {
+            return 'zh-TW';
+        }
+
         return str_starts_with($locale, 'en') ? 'en' : 'zh-CN';
     }
 
@@ -434,11 +448,13 @@ final class IqOwnerOriginal30BankService
             'sequence' => (int) ($item['sequence'] ?? 0),
             'order' => (int) ($item['sequence'] ?? 0),
             'safe_dimension_aliases' => $this->safeDimensionAliases($item),
-            'title' => $locale === 'en'
-                ? ($this->formCode === self::MERGED_FORM_CODE
-                    ? (string) $item['title']
-                    : 'Choose the appropriate shape to replace the missing shape.')
-                : (string) ($item['title_zh'] ?? $item['title'] ?? ''),
+            'title' => match ($locale) {
+                'en' => $this->formCode === self::FORM_CODE
+                    ? 'Choose the appropriate shape to replace the missing shape.' : (string) $item['title'],
+                'zh-TW' => (string) ($item['title_tw'] ?? $item['title_zh'] ?? ''),
+                default => (string) ($item['title_zh'] ?? $item['title'] ?? ''),
+            },
+            ...(isset($item['memory_stimulus']) ? ['memory_stimulus' => (string) $item['memory_stimulus']] : []),
             'stem' => $this->onlyPublicMediaFields(
                 is_array($item['stem'] ?? null) ? $item['stem'] : [],
                 $publicAssetOrigin,
@@ -478,7 +494,11 @@ final class IqOwnerOriginal30BankService
     {
         return [
             'code' => strtoupper(trim((string) ($option['code'] ?? ''))),
-            'label' => (string) ($option['label'] ?? $option['code'] ?? ''),
+            'label' => (string) ($option[match ($locale) {
+                'zh-TW' => 'label_tw',
+                'zh-CN' => 'label_zh',
+                default => 'label',
+            }] ?? $option['label'] ?? $option['code'] ?? ''),
             ...$this->onlyPublicMediaFields($option, $publicAssetOrigin, $attemptId,
                 $locale === 'en' ? 'Option '.strtoupper((string) ($option['code'] ?? '')).' for question '.$sequence.'.'
                     : (string) ($option['accessibility_label'] ?? '')),
@@ -536,7 +556,7 @@ final class IqOwnerOriginal30BankService
     private function publicRoutePathForAsset(string $assetPath): ?string
     {
         $normalized = $this->normalizeAssetPath($assetPath);
-        if ($normalized === null || ! str_starts_with($normalized, $this->formCode === self::MERGED_FORM_CODE ? 'assets/iq_merged_40/' : self::PUBLIC_ASSET_SOURCE_PREFIX)) {
+        if ($normalized === null || ! str_starts_with($normalized, $this->formCode === self::FORM_CODE ? self::PUBLIC_ASSET_SOURCE_PREFIX : 'assets/'.strtolower($this->formCode).'/')) {
             return null;
         }
 
@@ -546,7 +566,7 @@ final class IqOwnerOriginal30BankService
     private function publicAssetAbsolutePath(string $routePath): string
     {
         $normalized = $this->normalizeAssetPath($routePath);
-        if ($normalized === null || ! str_starts_with($normalized, $this->formCode === self::MERGED_FORM_CODE ? 'iq_merged_40/' : self::PUBLIC_ASSET_ROUTE_PREFIX)) {
+        if ($normalized === null || ! str_starts_with($normalized, $this->formCode === self::FORM_CODE ? self::PUBLIC_ASSET_ROUTE_PREFIX : strtolower($this->formCode).'/')) {
             throw new ApiProblemException(404, 'IQ_OWNER_ASSET_NOT_FOUND', 'owner IQ asset not found.');
         }
 
@@ -621,6 +641,10 @@ final class IqOwnerOriginal30BankService
 
     private function packageDir(): string
     {
+        if ($this->formCode === self::MIXED52_FORM_CODE) {
+            return resource_path('iq_mixed52');
+        }
+
         if ($this->formCode === self::MERGED_FORM_CODE) {
             return resource_path('iq_merged40');
         }

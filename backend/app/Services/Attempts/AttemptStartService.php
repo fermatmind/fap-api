@@ -215,7 +215,7 @@ class AttemptStartService
             throw new ApiProblemException(500, 'CONTENT_PACK_ERROR', 'scale pack not configured.');
         }
 
-        $questionCount = ($resolvedFormCode === IqOwnerOriginal30BankService::MERGED_FORM_CODE || JungBank::supports($scaleCode) ? $resolvedQuestionCount : null) ?? $this->resolveQuestionCount(
+        $questionCount = (in_array($resolvedFormCode, [IqOwnerOriginal30BankService::MERGED_FORM_CODE, IqOwnerOriginal30BankService::MIXED52_FORM_CODE], true) || JungBank::supports($scaleCode) ? $resolvedQuestionCount : null) ?? $this->resolveQuestionCount(
             $scaleCode,
             $packId,
             $dirVersion,
@@ -328,7 +328,7 @@ class AttemptStartService
         }
 
         $answersMeta = is_array($answersSummaryMeta) ? $answersSummaryMeta : [];
-        if (in_array($resolvedFormCode ?? null, [IqOwnerOriginal30BankService::FORM_CODE, IqOwnerOriginal30BankService::MERGED_FORM_CODE], true)) {
+        if (in_array($resolvedFormCode ?? null, [IqOwnerOriginal30BankService::FORM_CODE, IqOwnerOriginal30BankService::MERGED_FORM_CODE, IqOwnerOriginal30BankService::MIXED52_FORM_CODE], true)) {
             $answersMeta = array_merge(
                 $answersMeta,
                 $this->iqOwnerOriginal30Bank()->forRequest($resolvedFormCode)->startMetadata($packId, $dirVersion)
