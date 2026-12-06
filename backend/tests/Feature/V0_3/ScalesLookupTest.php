@@ -290,6 +290,8 @@ class ScalesLookupTest extends TestCase
         $iq = $items->firstWhere('slug', 'iq-test-intelligence-quotient-assessment');
         $this->assertIsArray($iq);
         $this->assertSame(52, $iq['questions_count']);
+        $this->assertStringContainsString('52 mixed reasoning questions', $iq['description_i18n']['en']);
+        $this->assertStringContainsString('52 题综合推理', $iq['description_i18n']['zh']);
         $this->assertSame(30, $iq['time_minutes']);
         $this->assertSame(0, $iq['highlight_rating']);
         $this->assertSame('IQ_MIXED_52', data_get($iq, 'forms.0.form_code'));

@@ -11,6 +11,8 @@ final class IqBetaReferenceScore
 
     public const MERGED_MODEL_VERSION = 'merged40_proportional_design_anchors_v1';
 
+    public const MIXED52_MODEL_VERSION = 'mixed52_design_anchors_v1';
+
     public const BANK_ID = 'IQ_OWNER_ORIGINAL_30';
 
     public function fromScore(array $score): ?array
@@ -20,6 +22,7 @@ final class IqBetaReferenceScore
         $itemCount = match ($bank) {
             self::BANK_ID => 30,
             IqOwnerOriginal30BankService::MERGED_FORM_CODE => 40,
+            IqOwnerOriginal30BankService::MIXED52_FORM_CODE => 52,
             default => null,
         };
         if (($score['status'] ?? null) !== 'scored'
@@ -36,7 +39,12 @@ final class IqBetaReferenceScore
 
         // Preserve the 30-item anchors at the same proportions of correct answers.
         $anchorRaw = (float) $raw * 30 / $itemCount;
-        $standardScore = match (true) {
+        $standardScore = $itemCount === 52 ? match (true) {
+            $raw <= 12 => 73.0 + $raw,
+            $raw <= 26 => 85.0 + ($raw - 12) * 15 / 14,
+            $raw <= 42 => 100.0 + ($raw - 26) * 30 / 16,
+            default => 130.0 + ($raw - 42) * 15 / 10,
+        } : match (true) {
             $anchorRaw <= 1 => 73.0 + 12.0 * $anchorRaw,
             $anchorRaw <= 5 => 85.0 + 3.75 * ($anchorRaw - 1),
             $anchorRaw <= 20 => 100.0 + 2.0 * ($anchorRaw - 5),
@@ -45,7 +53,11 @@ final class IqBetaReferenceScore
 
         return [
             'status' => 'available',
-            'model_version' => $itemCount === 30 ? self::MODEL_VERSION : self::MERGED_MODEL_VERSION,
+            'model_version' => match ($itemCount) {
+                52 => self::MIXED52_MODEL_VERSION,
+                40 => self::MERGED_MODEL_VERSION,
+                default => self::MODEL_VERSION,
+            },
             'source_kind' => 'designed_reference',
             'raw_score' => (int) $raw,
             'standard_score' => $standardScore,
@@ -67,9 +79,12 @@ final class IqBetaReferenceScore
     {
         $isReport = ($payload['schema_version'] ?? null) === 'iq.report.v1';
         $bank = $isReport ? ($payload['scoring']['bank_id'] ?? null) : ($payload['bank_id'] ?? null);
-        $isMerged = $bank === IqOwnerOriginal30BankService::MERGED_FORM_CODE;
+        $supportsAdditiveReference = in_array($bank, [
+            IqOwnerOriginal30BankService::MERGED_FORM_CODE,
+            IqOwnerOriginal30BankService::MIXED52_FORM_CODE,
+        ], true);
         if (array_key_exists('beta_reference', $payload)
-            && ($payload['beta_reference'] !== null || ! $isMerged)) {
+            && ($payload['beta_reference'] !== null || ! $supportsAdditiveReference)) {
             return $payload;
         }
 
@@ -87,7 +102,7 @@ final class IqBetaReferenceScore
         $reference = $this->fromScore($score);
         if ($reference !== null) {
             $payload['beta_reference'] = $reference;
-            if ($isReport && $isMerged) {
+            if ($isReport && $supportsAdditiveReference) {
                 $payload['summary']['beta_reference'] ??= $reference;
                 $payload['scoring']['beta_reference'] ??= $reference;
             }

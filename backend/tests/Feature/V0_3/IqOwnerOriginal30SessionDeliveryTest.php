@@ -163,7 +163,11 @@ final class IqOwnerOriginal30SessionDeliveryTest extends TestCase
                 $this->assertContains($answer['code'], array_column($item['options'], 'code'));
                 $this->assertPayloadHasNoPrivateIqFields($question->json());
                 if ($index === 0 && $locale === 'en') {
-                    $this->get($item['stem']['src'])->assertOk()->assertHeader('Content-Type', 'image/png');
+                    $this->assertCount(6, $item['options']);
+                    foreach ([$item['stem'], ...$item['options']] as $image) {
+                        $this->assertStringStartsWith('/api/v0.3/iq-owner-original-30/assets/iq_mixed_52/', $image['src']);
+                        $this->get($image['src'])->assertOk()->assertHeader('Content-Type', 'image/png');
+                    }
                 }
                 if ($index >= 42 && $index < 46) {
                     $this->assertNotEmpty($item['memory_stimulus']);
@@ -187,7 +191,8 @@ final class IqOwnerOriginal30SessionDeliveryTest extends TestCase
         $response = $this->postJson('/api/v0.3/attempts/submit?mode=sync_legacy', $body + ['iq_profile' => $profile])
             ->assertOk()
             ->assertJsonPath('result.raw_score', 52)
-            ->assertJsonPath('result.normed_json.beta_reference', null)
+            ->assertJsonPath('result.normed_json.beta_reference.display_score', 145)
+            ->assertJsonPath('result.normed_json.beta_reference.model_version', 'mixed52_design_anchors_v1')
             ->assertJsonPath('result.normed_json.norms.iq_estimate', null)
             ->assertJsonPath('result.normed_json.dimension_scores.WMR.correct_count', 4)
             ->assertJsonMissingPath('iq_profile')
@@ -197,6 +202,14 @@ final class IqOwnerOriginal30SessionDeliveryTest extends TestCase
         $this->assertSame(52, array_sum(array_column($dimensions, 'item_count')));
         $storedProfile = Attempt::findOrFail($attemptId)->answers_summary_json['iq_profile'];
         $this->assertCount(count($profile), $storedProfile);
+        foreach (['test_start', 'test_submit'] as $eventCode) {
+            $this->assertDatabaseHas('events', [
+                'event_code' => $eventCode,
+                'attempt_id' => $attemptId,
+                'dir_version' => IqOwnerOriginal30BankService::MIXED52_EVENT_VERSION,
+            ]);
+        }
+
         foreach ($profile as $field => $value) {
             $this->assertSame($value, $storedProfile[$field] ?? null);
         }
@@ -211,6 +224,14 @@ final class IqOwnerOriginal30SessionDeliveryTest extends TestCase
     public function new_iq_starts_use_52_and_retired_forms_can_still_submit_existing_attempts(): void
     {
         (new ScaleRegistrySeeder)->run();
+        foreach (['IQ_RAVEN', 'IQ_INTELLIGENCE_QUOTIENT'] as $scale) {
+            $path = "/api/v0.3/scales/{$scale}/questions";
+            $this->getJson($path)->assertConflict()->assertJsonPath('error_code', 'IQ_ATTEMPT_REQUIRED')->assertJsonMissingPath('questions');
+            foreach (['IQ_OWNER_ORIGINAL_30', 'IQ_MERGED_40'] as $oldForm) {
+                $this->getJson($path.'?form='.$oldForm)->assertStatus(410)->assertJsonPath('error_code', 'FORM_RETIRED')->assertJsonMissingPath('questions');
+            }
+        }
+
         $anonId = 'anon_iq_retired_start';
         $existing = $this->createOwnerAttempt($anonId);
         $this->withHeaders([

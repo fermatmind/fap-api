@@ -26,6 +26,8 @@ final class IqOwnerOriginal30BankService
 
     public const MIXED52_FORM_CODE = 'IQ_MIXED_52';
 
+    public const MIXED52_EVENT_VERSION = 'IQ_MIXED_52-v1';
+
     public const MIXED52_DIMENSIONS = ['VSPR', 'VSI', 'NPR', 'LGR', 'VRB', 'WMR', 'PLN', 'ATN'];
 
     public function __construct(private readonly string $formCode = self::FORM_CODE) {}
@@ -550,7 +552,7 @@ final class IqOwnerOriginal30BankService
 
     private function publicRequestOrigin(): string
     {
-        return rtrim((string) config('app.url'), '/');
+        return $this->formCode === self::MIXED52_FORM_CODE ? '' : rtrim((string) config('app.url'), '/');
     }
 
     private function publicRoutePathForAsset(string $assetPath): ?string

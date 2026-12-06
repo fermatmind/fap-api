@@ -4,6 +4,7 @@ namespace App\Services\Analytics;
 
 use App\Models\Event;
 use App\Services\Experiments\ExperimentAssigner;
+use App\Services\Iq\IqOwnerOriginal30BankService;
 use App\Services\Scale\ScaleIdentityRuntimePolicy;
 use App\Support\SensitiveDataRedactor;
 use Illuminate\Http\Request;
@@ -59,6 +60,12 @@ final class EventRecorder
             $context['scale_uid'] ?? null,
         ], false);
 
+        $dirVersion = $context['dir_version'] ?? null;
+        if ($dirVersion === IqOwnerOriginal30BankService::DIR_VERSION
+            && ($context['form_code'] ?? null) === IqOwnerOriginal30BankService::MIXED52_FORM_CODE) {
+            $dirVersion = IqOwnerOriginal30BankService::MIXED52_EVENT_VERSION;
+        }
+
         $occurredAt = $this->resolveOccurredAt($context['occurred_at'] ?? null);
         $now = now();
         $payload = [
@@ -74,7 +81,7 @@ final class EventRecorder
             'scale_code' => $scaleCode,
             'channel' => $context['channel'] ?? null,
             'pack_id' => $context['pack_id'] ?? null,
-            'dir_version' => $context['dir_version'] ?? null,
+            'dir_version' => $dirVersion,
             'pack_semver' => $context['pack_semver'] ?? null,
             'meta_json' => $meta,
             'occurred_at' => $occurredAt,

@@ -386,6 +386,17 @@ class ScalesLookupController extends Controller
             ?? $this->trimOrNull($englishContent['description'] ?? null)
             ?? '';
 
+        $descriptionI18n = [
+            'en' => $this->trimOrNull($englishContent['description'] ?? null) ?? $description,
+            'zh' => $this->trimOrNull($zhContent['description'] ?? null) ?? $description,
+        ];
+        $defaultForm = collect($forms)->firstWhere('is_default', true);
+        if (($defaultForm['form_code'] ?? null) === 'IQ_MIXED_52') {
+            $formDescription = $this->toArray(config('content_packs.iq_forms.forms.IQ_MIXED_52.public.catalog_description'));
+            $descriptionI18n = array_replace($descriptionI18n, $formDescription);
+            $description = $descriptionI18n[$lang === 'zh' ? 'zh' : 'en'];
+        }
+
         return [
             'slug' => trim((string) ($row['primary_slug'] ?? '')),
             'scale_code' => $scaleCodeMeta['scale_code_legacy'],
@@ -397,10 +408,7 @@ class ScalesLookupController extends Controller
                 'zh' => $this->trimOrNull($zhContent['title'] ?? null) ?? $title,
             ],
             'description' => $description,
-            'description_i18n' => [
-                'en' => $this->trimOrNull($englishContent['description'] ?? null) ?? $description,
-                'zh' => $this->trimOrNull($zhContent['description'] ?? null) ?? $description,
-            ],
+            'description_i18n' => $descriptionI18n,
             'cover_image' => $this->trimOrNull($catalog['cover_image'] ?? null)
                 ?? $this->trimOrNull($fallbackCatalog['cover_image'] ?? null)
                 ?? $seo['og_image_url']
