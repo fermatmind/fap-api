@@ -110,6 +110,7 @@ class AttemptsStartSubmitTest extends TestCase
     public function test_iq_raven_submit_blocked_unscored_status(): void
     {
         $this->seedScales();
+        config(['content_packs.iq_forms.default_form_code' => 'IQ_OWNER_ORIGINAL_30']);
         $anonId = 'v03_iq_owner';
         $anonToken = $this->issueAnonToken($anonId);
 

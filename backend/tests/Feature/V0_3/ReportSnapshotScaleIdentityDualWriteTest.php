@@ -55,7 +55,7 @@ class ReportSnapshotScaleIdentityDualWriteTest extends TestCase
             'scale_code' => 'IQ_INTELLIGENCE_QUOTIENT',
             'anon_id' => $anonId,
         ]);
-        $start->assertStatus(200);
+        $start->assertOk()->assertJsonPath('form_code', 'IQ_MIXED_52');
         $attemptId = (string) $start->json('attempt_id');
         $this->assertNotSame('', $attemptId);
 
@@ -64,11 +64,10 @@ class ReportSnapshotScaleIdentityDualWriteTest extends TestCase
             'Authorization' => 'Bearer '.$token,
         ])->postJson('/api/v0.3/attempts/submit', [
             'attempt_id' => $attemptId,
-            'answers' => [
-                ['question_id' => 'MATRIX_Q01', 'code' => 'A'],
-                ['question_id' => 'ODD_Q01', 'code' => 'B'],
-                ['question_id' => 'SERIES_Q01', 'code' => 'C'],
-            ],
+            'answers' => array_map(
+                static fn (int $index): array => ['question_id' => sprintf('IQ_MIXED_52_%02d', $index), 'code' => 'A'],
+                range(1, 52),
+            ),
             'duration_ms' => 23000,
         ]);
         $submit->assertStatus(200);
@@ -105,7 +104,7 @@ class ReportSnapshotScaleIdentityDualWriteTest extends TestCase
             'scale_code' => 'IQ_RAVEN',
             'anon_id' => $anonId,
         ]);
-        $start->assertStatus(200);
+        $start->assertOk()->assertJsonPath('form_code', 'IQ_MIXED_52');
         $attemptId = (string) $start->json('attempt_id');
         $this->assertNotSame('', $attemptId);
 
@@ -114,11 +113,10 @@ class ReportSnapshotScaleIdentityDualWriteTest extends TestCase
             'Authorization' => 'Bearer '.$token,
         ])->postJson('/api/v0.3/attempts/submit', [
             'attempt_id' => $attemptId,
-            'answers' => [
-                ['question_id' => 'MATRIX_Q01', 'code' => 'A'],
-                ['question_id' => 'ODD_Q01', 'code' => 'B'],
-                ['question_id' => 'SERIES_Q01', 'code' => 'C'],
-            ],
+            'answers' => array_map(
+                static fn (int $index): array => ['question_id' => sprintf('IQ_MIXED_52_%02d', $index), 'code' => 'A'],
+                range(1, 52),
+            ),
             'duration_ms' => 22000,
         ]);
         $submit->assertStatus(200);

@@ -28,6 +28,26 @@ final class IqBetaReferenceScoreTest extends TestCase
         $this->assertSame(92.5, (new IqBetaReferenceScore)->fromScore($this->score(3))['standard_score']);
     }
 
+    public function test_52_question_model_is_monotonic_and_reinterprets_existing_valid_attempts(): void
+    {
+        $service = new IqBetaReferenceScore;
+        $anchors = [0 => 73, 12 => 85, 13 => 86, 26 => 100, 34 => 115, 42 => 130, 52 => 145];
+        $previous = 0;
+        $base = ['status' => 'scored', 'bank_id' => 'IQ_MIXED_52', 'answer_count' => 52, 'expected_item_count' => 52, 'beta_reference' => null];
+        for ($raw = 0; $raw <= 52; $raw++) {
+            $reference = $service->withCurrentInterpretation($base + ['raw_score' => $raw])['beta_reference'];
+            $this->assertSame(IqBetaReferenceScore::MIXED52_MODEL_VERSION, $reference['model_version']);
+            $this->assertGreaterThan($previous, $reference['display_score']);
+            $this->assertFalse($reference['population_percentile_eligible']);
+            if (isset($anchors[$raw])) {
+                $this->assertSame($anchors[$raw], $reference['display_score']);
+            }
+            $previous = $reference['display_score'];
+        }
+
+        $this->assertNull($service->fromScore(array_replace($base, ['raw_score' => 34, 'answer_count' => 51])));
+    }
+
     public function test_blocked_partial_invalid_and_other_banks_are_not_real_zero(): void
     {
         $service = new IqBetaReferenceScore;

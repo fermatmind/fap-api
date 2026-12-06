@@ -15,6 +15,7 @@ use App\Services\Content\RiasecPackLoader;
 use App\Services\Content\Sds20PackLoader;
 use App\Services\Enneagram\EnneagramFormCatalog;
 use App\Services\Enneagram\EnneagramTechnicalNoteService;
+use App\Services\Iq\IqOwnerOriginal30BankService;
 use App\Services\Mbti\MbtiFormCatalog;
 use App\Services\Riasec\RiasecFormCatalog;
 use App\Services\Riasec\RiasecTechnicalNoteService;
@@ -188,6 +189,16 @@ class ScalesController extends Controller
             }
             $resolvedScaleCode = strtoupper(trim((string) ($row['code'] ?? $code)));
             $scaleCodeMeta = $this->buildScaleCodeMeta($code, $row);
+
+            if (config('content_packs.iq_forms.default_form_code') === IqOwnerOriginal30BankService::MIXED52_FORM_CODE
+                && in_array($resolvedScaleCode, [IqOwnerOriginal30BankService::SCALE_CODE, IqOwnerOriginal30BankService::LEGACY_SCALE_CODE], true)) {
+                $requestedForm = strtoupper((string) $this->requestedFormCode($request));
+                if (in_array($requestedForm, [IqOwnerOriginal30BankService::FORM_CODE, IqOwnerOriginal30BankService::MERGED_FORM_CODE], true)) {
+                    throw new ApiProblemException(410, 'FORM_RETIRED', 'This assessment form no longer accepts new attempts.');
+                }
+
+                throw new ApiProblemException(409, 'IQ_ATTEMPT_REQUIRED', 'Start an IQ attempt to load its current question.');
+            }
 
             $packId = (string) ($row['default_pack_id'] ?? '');
             $dirVersion = (string) ($row['default_dir_version'] ?? '');

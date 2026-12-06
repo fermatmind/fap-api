@@ -111,7 +111,7 @@ final class IqReportPdfProjection
             'stability' => in_array(data_get($report, 'stability.status'), ['stable', 'review_with_caution', 'unstable'], true)
                 ? data_get($report, 'stability.status') : null,
             'scoring_version' => $this->version($scoring['scoring_engine_version'] ?? null),
-            'reference' => $itemCount === 52 ? null : $this->reference([$summary, $scoring, $report, $score], $locale, $itemCount),
+            'reference' => $this->reference([$summary, $scoring, $report, $score], $locale, $itemCount),
         ];
     }
 
@@ -130,7 +130,11 @@ final class IqReportPdfProjection
         $value = $this->number($beta['standard_score'] ?? null);
         $display = $this->count($beta['display_score'] ?? null);
         $percentile = $this->number($beta['percentile'] ?? null);
-        $model = $itemCount === 40 ? IqBetaReferenceScore::MERGED_MODEL_VERSION : IqBetaReferenceScore::MODEL_VERSION;
+        $model = match ($itemCount) {
+            52 => IqBetaReferenceScore::MIXED52_MODEL_VERSION,
+            40 => IqBetaReferenceScore::MERGED_MODEL_VERSION,
+            default => IqBetaReferenceScore::MODEL_VERSION,
+        };
         if (($beta['status'] ?? '') === 'available' && ($beta['source_kind'] ?? '') === 'designed_reference'
             && ($beta['model_version'] ?? '') === $model
             && ($beta['production_normed'] ?? null) === false && ($beta['population_percentile_eligible'] ?? null) === false
@@ -140,6 +144,10 @@ final class IqReportPdfProjection
                 'minimum' => 73, 'maximum' => 145, 'source' => 'designed_reference',
                 'model_version' => $model, 'norm_version' => null, 'population' => null];
         }
+        if ($itemCount === 52) {
+            return null;
+        }
+
         $norm = $atomic('normative_reasoning');
         $value = $this->number($norm['standard_score'] ?? null);
         $percentile = $this->number($norm['percentile'] ?? null);

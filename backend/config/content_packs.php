@@ -295,6 +295,10 @@ return [
                         'zh' => '52题',
                         'en' => '52 questions',
                     ],
+                    'catalog_description' => [
+                        'zh' => '完成 52 题综合推理和认知任务，查看本次答对题数与正确率。',
+                        'en' => 'Try 52 mixed reasoning questions and related tasks. See how many you get right and your accuracy.',
+                    ],
                     'estimated_minutes' => 30,
                 ],
             ],

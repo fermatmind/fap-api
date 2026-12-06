@@ -13,6 +13,7 @@ class AssetsBaseUrlFromCdnMapTest extends TestCase
 
     public function test_iq_raven_questions_return_30_inline_svg_items(): void
     {
+        config(['content_packs.iq_forms.default_form_code' => 'IQ_OWNER_ORIGINAL_30']);
         $this->artisan('migrate', ['--force' => true]);
         $this->artisan('fap:scales:seed-default');
         $this->artisan('db:seed', ['--class' => 'Database\\Seeders\\Pr16IqRavenDemoSeeder']);
