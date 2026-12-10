@@ -155,7 +155,8 @@ Route::prefix('v0.2')->middleware([
     'throttle:api_public',
     NormalizeApiErrorContract::class,
 ])->group(function () {
-    Route::any('/{any?}', static function () {
+    // Keep the retired version's existing methods when the framework adds new verbs.
+    Route::match(['GET', 'HEAD', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'], '/{any?}', static function () {
         return response()->json([
             'ok' => false,
             'error_code' => 'API_VERSION_DEPRECATED',

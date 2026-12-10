@@ -53,6 +53,7 @@ Route::get('/revision', [DeployedRevisionController::class, '__invoke'])
         \Illuminate\Session\Middleware\StartSession::class,
         \Illuminate\View\Middleware\ShareErrorsFromSession::class,
         \Illuminate\Foundation\Http\Middleware\VerifyCsrfToken::class,
+        \Illuminate\Foundation\Http\Middleware\PreventRequestForgery::class,
         \App\Http\Middleware\VerifyCsrfToken::class,
     ]);
 
@@ -64,6 +65,7 @@ Route::get('/sitemap.xml', [SitemapController::class, 'index'])
         \Illuminate\Session\Middleware\StartSession::class,
         \Illuminate\View\Middleware\ShareErrorsFromSession::class,
         \Illuminate\Foundation\Http\Middleware\VerifyCsrfToken::class,
+        \Illuminate\Foundation\Http\Middleware\PreventRequestForgery::class,
         \App\Http\Middleware\VerifyCsrfToken::class,
     ]);
 
@@ -75,6 +77,7 @@ Route::get('/llms.txt', [LlmsController::class, 'llmsTxt'])
         \Illuminate\Session\Middleware\StartSession::class,
         \Illuminate\View\Middleware\ShareErrorsFromSession::class,
         \Illuminate\Foundation\Http\Middleware\VerifyCsrfToken::class,
+        \Illuminate\Foundation\Http\Middleware\PreventRequestForgery::class,
         \App\Http\Middleware\VerifyCsrfToken::class,
     ]);
 
@@ -86,6 +89,7 @@ Route::get('/llms-full.txt', [LlmsController::class, 'llmsFullTxt'])
         \Illuminate\Session\Middleware\StartSession::class,
         \Illuminate\View\Middleware\ShareErrorsFromSession::class,
         \Illuminate\Foundation\Http\Middleware\VerifyCsrfToken::class,
+        \Illuminate\Foundation\Http\Middleware\PreventRequestForgery::class,
         \App\Http\Middleware\VerifyCsrfToken::class,
     ]);
 
