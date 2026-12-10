@@ -14,6 +14,7 @@ use App\Services\Career\PublicCareerAuthorityResponseCache;
 use App\Services\SEO\SitemapGenerator;
 use App\Support\PublicProjectionCache as Cache;
 use Illuminate\Http\JsonResponse;
+use Illuminate\Http\Request;
 
 class SitemapSourceController extends Controller
 {
@@ -59,9 +60,12 @@ class SitemapSourceController extends Controller
 
     private const PRIVATE_PATH_PATTERN = '#^/(?:en|zh)?/?(?:result|results|orders?|share|pay|payment|history)(?:/|$)|^/(?:en|zh)/tests/[^/]+/take(?:/|$)#i';
 
-    public function index(): JsonResponse
+    public function index(Request $request): JsonResponse
     {
         $fresh = Cache::get(self::CACHE_KEY_FRESH);
+        if ($request->query('projection_contract') === 'career.navigation.links.v1') {
+            return $this->careerNavigationLinks($fresh);
+        }
         if (is_array($fresh)) {
             return $this->cachedResponse($fresh, 'hit');
         }
@@ -70,6 +74,41 @@ class SitemapSourceController extends Controller
         Cache::forget(self::CACHE_KEY_STALE);
 
         return $this->cachedResponse($this->fallbackPayload(), 'fallback');
+    }
+
+    private function careerNavigationLinks(mixed $fresh): JsonResponse
+    {
+        $paths = [];
+        if (is_array($fresh) && ($fresh['ok'] ?? null) === true
+            && ($fresh['source'] ?? null) === 'backend_sitemap_generator'
+            && is_array($fresh['items'] ?? null) && ($fresh['count'] ?? null) === count($fresh['items'])) {
+            $reader = app(CareerContentV3CanonicalReader::class);
+            $slugs = $reader->forPageRequest(fn (): array => array_fill_keys($reader->authority()['slugs'], true));
+            foreach ($fresh['items'] as $item) {
+                $url = parse_url((string) ($item['loc'] ?? ''));
+                $path = is_array($url) ? ($url['path'] ?? '') : '';
+                if (preg_match('#^/(?:en|zh)/career/jobs/([a-z0-9-]+)$#D', $path, $matches) !== 1) {
+                    continue;
+                }
+                if (($url['scheme'] ?? null) !== 'https'
+                    || ! in_array($url['host'] ?? null, ['fermatmind.com', 'www.fermatmind.com'], true)
+                    || isset($url['query']) || isset($url['fragment'])
+                    || isset($url['user']) || isset($url['pass'])
+                    || ! isset($slugs[$matches[1]]) || isset($paths[$path])) {
+                    $paths = [];
+                    break;
+                }
+                $paths[$path] = true;
+            }
+        }
+
+        $targets = array_keys($paths);
+        sort($targets, SORT_STRING);
+
+        return response()->json([
+            'contract_version' => 'career.navigation.links.v1',
+            'paths' => $targets,
+        ], $paths === [] ? 503 : 200)->header('Cache-Control', 'private, no-store');
     }
 
     /**
