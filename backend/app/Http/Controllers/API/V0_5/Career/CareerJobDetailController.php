@@ -68,6 +68,7 @@ final class CareerJobDetailController extends Controller
                 $publicLocale,
                 ! app(\App\Support\Career\CareerVerifyOnlyRequestAuthorizer::class)->isAuthorized($request),
                 $request->query('projection_contract') === 'career.detail.presence.v1',
+                $request->query('include_alternate_index') === '1',
             );
         } catch (\App\Domain\Career\Display\CareerCurrentAuthorityPackageFailure $error) {
             if ($readAt !== null) {

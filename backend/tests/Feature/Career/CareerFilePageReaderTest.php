@@ -58,6 +58,23 @@ final class CareerFilePageReaderTest extends TestCase
         }
     }
 
+    public function test_opt_in_alternate_index_requires_the_paired_locale_to_be_published(): void
+    {
+        $this->publication(true);
+        $path = '/api/v0.5/career/jobs/actors?locale=en';
+        $this->getJson($path)->assertOk()->assertJsonMissingPath('alternate_index_v1');
+        $this->getJson($path.'&include_alternate_index=1')->assertOk()->assertJsonPath('alternate_index_v1', true);
+
+        $this->app->instance(
+            \App\Domain\Career\Publish\CareerRuntimePublishProjectionVisibility::class,
+            new \Tests\Fixtures\Career\CareerRuntimePublishProjectionVisibilityFixture(
+                defaultItemPublished: true,
+                items: ['actors|zh' => ['runtime_publish_state' => 'held']],
+            ),
+        );
+        $this->getJson($path.'&include_alternate_index=1')->assertOk()->assertJsonPath('alternate_index_v1', false);
+    }
+
     public function test_published_english_editorial_content_is_indexable(): void
     {
         $this->publication(true);

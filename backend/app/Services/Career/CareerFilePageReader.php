@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Career;
 
 use App\Domain\Career\Display\CareerContentV3CanonicalReader;
+use App\Domain\Career\Display\CareerCurrentAuthorityPackageFailure;
 use App\Domain\Career\Display\CareerJobDetailCanonicalCacheReader;
 use App\Domain\Career\Display\CareerPageOccupationCrosswalks;
 use App\Domain\Career\Display\CareerPageProjector;
@@ -22,7 +23,7 @@ final class CareerFilePageReader
         private readonly CareerJobDetailCanonicalCacheReader $codec,
     ) {}
 
-    public function read(string $slug, string $locale, bool $cacheWrite = true, bool $presenceOnly = false): ?array
+    public function read(string $slug, string $locale, bool $cacheWrite = true, bool $presenceOnly = false, bool $includeAlternate = false): ?array
     {
         $locale = match (strtolower($locale)) {
             'zh', 'zh-cn' => 'zh-CN',
@@ -41,12 +42,7 @@ final class CareerFilePageReader
         if ($traditional && ! $hasTraditionalFile) {
             return null;
         }
-        $entry = $this->pages->fileEntry($slug, $locale);
-        $path = $this->content->checkedFilePath($slug, $locale);
-        if (filesize($path) !== $entry['bytes']
-            || ! hash_equals($entry['sha256'], hash_file('sha256', $path))) {
-            throw new \App\Domain\Career\Display\CareerCurrentAuthorityPackageFailure('CURRENT_CONTENT_V3_FILE_HASH_MISMATCH');
-        }
+        $entry = $this->checkedEntry($slug, $locale);
         // Route status probes need published identity, not a second copy of the
         // full page, business projection, or occupation relations. Keep the
         // same publication and authoritative-file checks as the full reader.
@@ -134,7 +130,11 @@ final class CareerFilePageReader
         $indexable = $this->content->hasPublicBody($slug, $locale);
         $business = $traditional ? [] : $this->publication->filePageBusiness($slug, $locale);
 
-        return array_merge($business, [
+        $alternate = $includeAlternate && ! $traditional
+            ? ['alternate_index_v1' => $indexable && $this->hasIndexableAlternate($slug, $locale)]
+            : [];
+
+        return array_merge($business, $alternate, [
             'bundle_kind' => 'career_job_detail',
             'bundle_version' => CareerPageProjector::VERSION,
             'identity' => [
@@ -155,6 +155,40 @@ final class CareerFilePageReader
                 'metadata_fingerprint' => $page['source_content_sha256']],
             'career_page' => $page,
         ]);
+    }
+
+    private function checkedEntry(string $slug, string $locale): array
+    {
+        $entry = $this->pages->fileEntry($slug, $locale);
+        $path = $this->content->checkedFilePath($slug, $locale);
+        if (filesize($path) !== $entry['bytes']
+            || ! hash_equals($entry['sha256'], hash_file('sha256', $path))) {
+            throw new CareerCurrentAuthorityPackageFailure('CURRENT_CONTENT_V3_FILE_HASH_MISMATCH');
+        }
+
+        return $entry;
+    }
+
+    private function hasIndexableAlternate(string $slug, string $locale): bool
+    {
+        $alternateLocale = $locale === 'en' ? 'zh-CN' : 'en';
+        try {
+            $projection = $this->publication->filePagePublication($slug, $alternateLocale);
+            if (! $this->publication->jobDetailProjectionItemIsPublished($projection)) {
+                return false;
+            }
+            $this->checkedEntry($slug, $alternateLocale);
+
+            return $this->content->hasPublicBody($slug, $alternateLocale);
+        } catch (\Throwable $error) {
+            Log::notice('career_alternate_index_unavailable', [
+                'canonical_slug' => $slug,
+                'locale' => $alternateLocale,
+                'error_type' => $error::class,
+            ]);
+
+            return false;
+        }
     }
 
     public function traditionalTitle(string $slug): ?string
