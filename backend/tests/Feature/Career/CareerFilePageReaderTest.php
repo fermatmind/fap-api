@@ -138,6 +138,47 @@ final class CareerFilePageReaderTest extends TestCase
         self::assertSame($source, app(CareerJobDetailCanonicalCacheReader::class)->decode($cached));
     }
 
+    public function test_full_page_returns_compatibility_relations_in_one_query(): void
+    {
+        $this->publication(true);
+        $family = OccupationFamily::query()->create([
+            'canonical_slug' => 'test-detail-references', 'title_en' => 'Test references', 'title_zh' => '测试分类',
+        ]);
+        $occupation = Occupation::query()->create([
+            'family_id' => $family->id, 'canonical_slug' => 'actors', 'canonical_title_en' => 'Actors',
+            'canonical_title_zh' => '演员', 'search_h1_zh' => '演员', 'entity_level' => 'market_child',
+            'truth_market' => 'US', 'display_market' => 'US', 'crosswalk_mode' => 'global_standard',
+        ]);
+        foreach (['Actor', 'Performer'] as $alias) {
+            $occupation->aliases()->create([
+                'alias' => $alias, 'normalized' => strtolower($alias), 'lang' => 'en',
+                'register' => 'formal', 'intent_scope' => 'occupation', 'target_kind' => 'occupation',
+            ]);
+        }
+        foreach (['123', '456'] as $code) {
+            $occupation->crosswalks()->create([
+                'source_system' => 'test_taxonomy', 'source_code' => $code, 'source_title' => 'Example '.$code,
+                'mapping_type' => 'direct_match', 'confidence_score' => 0.125,
+            ]);
+        }
+
+        DB::enableQueryLog();
+        $bundle = app(CareerFilePageReader::class)->read('actors', 'en');
+        $queries = array_filter(DB::getQueryLog(), static fn (array $entry): bool => preg_match(
+            '/\b(?:occupations|occupation_aliases|occupation_crosswalks)\b/i', $entry['query'],
+        ) === 1);
+
+        self::assertCount(1, $queries);
+        self::assertSame($occupation->id, $bundle['identity']['occupation_uuid']);
+        self::assertSame($family->id, $bundle['identity']['family_uuid']);
+        self::assertEqualsCanonicalizing(['Actor', 'Performer'], array_column($bundle['alias_index'], 'alias'));
+        $crosswalks = array_values(array_filter(
+            $bundle['ontology']['crosswalks'], static fn (array $row): bool => $row['source_system'] === 'test_taxonomy',
+        ));
+        self::assertEqualsCanonicalizing(['123', '456'], array_column($crosswalks, 'source_code'));
+        self::assertSame([0.125, 0.125], array_column($crosswalks, 'confidence_score'));
+    }
+
     public function test_current_bilingual_occupation_classification_overrides_stale_crosswalks_and_labels_combinations(): void
     {
         $this->publication(true);

@@ -10,6 +10,8 @@ use App\Domain\Career\Display\CareerJobDetailCanonicalCacheReader;
 use App\Domain\Career\Display\CareerPageOccupationCrosswalks;
 use App\Domain\Career\Display\CareerPageProjector;
 use App\Models\Occupation;
+use App\Models\OccupationAlias;
+use App\Models\OccupationCrosswalk;
 use App\Support\PublicProjectionCache;
 use Illuminate\Support\Facades\Log;
 
@@ -110,13 +112,8 @@ final class CareerFilePageReader
                 ));
             }
         }
-        $occupation = Occupation::query()->with(['aliases', 'crosswalks'])->where('canonical_slug', $slug)->first();
+        [$occupation, $aliases, $compatibilityCrosswalks] = $this->occupationReferences($slug);
         $currentCrosswalks = CareerPageOccupationCrosswalks::resolve($page['content']);
-        $compatibilityCrosswalks = $occupation?->crosswalks?->map(fn ($crosswalk) => [
-            'source_system' => $crosswalk->source_system, 'source_code' => $crosswalk->source_code,
-            'source_title' => $crosswalk->source_title, 'mapping_type' => $crosswalk->mapping_type,
-            'confidence_score' => $crosswalk->confidence_score,
-        ])->all() ?? [];
         $crosswalks = $currentCrosswalks === null ? $compatibilityCrosswalks : [
             ...array_filter($compatibilityCrosswalks, static fn (array $row): bool => ! in_array($row['source_system'], ['us_soc', 'onet_soc_2019'], true)),
             ...$currentCrosswalks,
@@ -145,7 +142,7 @@ final class CareerFilePageReader
                 'parent_uuid' => $occupation?->parent_id,
             ],
             'titles' => [$titleKey => $page['subject']['name']],
-            'alias_index' => $occupation?->aliases?->map(fn ($alias) => ['alias' => $alias->alias, 'normalized' => $alias->normalized, 'lang' => $alias->lang])->all() ?? [],
+            'alias_index' => $aliases,
             'ontology' => ['crosswalks' => $crosswalks],
             'locale_policy' => ['requested_locale' => $locale, 'available_locales' => $hasTraditionalFile ? ['en', 'zh-CN', 'zh-TW'] : ['en', 'zh-CN']],
             'seo_contract' => ['canonical_path' => $path, 'canonical_target' => $path,
@@ -155,6 +152,54 @@ final class CareerFilePageReader
                 'metadata_fingerprint' => $page['source_content_sha256']],
             'career_page' => $page,
         ]);
+    }
+
+    /** Fetch the compatibility data in one round trip without joining the two one-to-many relations. */
+    private function occupationReferences(string $slug): array
+    {
+        $query = Occupation::query()->where('canonical_slug', $slug);
+        $aggregate = match ($query->getModel()->getConnection()->getDriverName()) {
+            'mysql', 'mariadb' => 'JSON_ARRAYAGG',
+            'sqlite' => 'JSON_GROUP_ARRAY',
+            default => null,
+        };
+        if ($aggregate === null) {
+            $occupation = $query->with(['aliases', 'crosswalks'])->first();
+
+            return [
+                $occupation,
+                $occupation?->aliases?->map(static fn ($alias): array => [
+                    'alias' => $alias->alias, 'normalized' => $alias->normalized, 'lang' => $alias->lang,
+                ])->all() ?? [],
+                $occupation?->crosswalks?->map(static fn ($crosswalk): array => [
+                    'source_system' => $crosswalk->source_system, 'source_code' => $crosswalk->source_code,
+                    'source_title' => $crosswalk->source_title, 'mapping_type' => $crosswalk->mapping_type,
+                    'confidence_score' => $crosswalk->confidence_score,
+                ])->all() ?? [],
+            ];
+        }
+
+        $occupation = $query->select(['id', 'family_id', 'entity_level', 'parent_id'])
+            ->addSelect([
+                'detail_aliases' => OccupationAlias::query()
+                    ->whereColumn('occupation_id', 'occupations.id')
+                    ->selectRaw("$aggregate(JSON_OBJECT('alias', alias, 'normalized', normalized, 'lang', lang))"),
+                'detail_crosswalks' => OccupationCrosswalk::query()
+                    ->whereColumn('occupation_id', 'occupations.id')
+                    ->selectRaw("$aggregate(JSON_OBJECT('source_system', source_system, 'source_code', source_code, 'source_title', source_title, 'mapping_type', mapping_type, 'confidence_score', confidence_score))"),
+            ])
+            ->withCasts(['detail_aliases' => 'array', 'detail_crosswalks' => 'array'])
+            ->first();
+        $crosswalks = $occupation?->detail_crosswalks ?? [];
+        // Match the existing model cast regardless of how the driver encodes decimal columns.
+        foreach ($crosswalks as &$crosswalk) {
+            if ($crosswalk['confidence_score'] !== null) {
+                $crosswalk['confidence_score'] = (float) $crosswalk['confidence_score'];
+            }
+        }
+        unset($crosswalk);
+
+        return [$occupation, $occupation?->detail_aliases ?? [], $crosswalks];
     }
 
     private function checkedEntry(string $slug, string $locale): array
