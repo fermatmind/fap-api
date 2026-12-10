@@ -13,6 +13,7 @@ use App\Models\ArticleTag;
 use App\Models\ArticleTranslationRevision as Revision;
 use App\Models\AuditLog;
 use App\Services\BigFive\AuthorityV2\VisibleProvenance\BigFiveVisibleProvenanceProjector;
+use App\Services\Cms\ArticlePublishedProvenanceBinder;
 use App\Services\Cms\ArticleSeoService;
 use App\Services\Cms\ArticleTranslationWorkflowService;
 use App\Services\Cms\CmsEditorialReviewAttestationService;
@@ -246,6 +247,17 @@ final class DelegatedExistingBlogReviewTest extends TestCase
         $tampered = clone $revision;
         $tampered->reviewed_by = $this->owner;
         $this->assertFalse($projector->forArticle($article, $tampered)['eligibility']['promotion_eligible']);
+
+        $binder = app(ArticlePublishedProvenanceBinder::class);
+        $boundRevision = clone $revision;
+        $sourceGuard = $revision->authority_metadata_json;
+        $sourceGuard['published_translation_source_v1']['revision_id'] = ['invalid legacy value'];
+        $boundRevision->authority_metadata_json = $sourceGuard;
+        $this->assertNull($binder->delegatedReboundProvenance($article, $boundRevision));
+
+        $boundRevision = clone $revision;
+        $boundRevision->translated_from_version_hash = str_repeat('0', 64);
+        $this->assertNull($binder->delegatedReboundProvenance($article, $boundRevision));
 
         $audit = AuditLog::query()->where('reason', 'delegated_blog_review')->where('target_id', '72')->firstOrFail();
         $audit->update(['result' => 'failed']);
