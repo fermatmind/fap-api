@@ -213,6 +213,9 @@ try {
     $_SERVER['argv'] = $argv;
     $_SERVER['argc'] = count($argv);
     $mark(10);
+    // Laravel 13's atomic writer derives the new cache file mode from the umask.
+    // Keep the private staging file at 0640 before the parent validates it.
+    umask(0137);
     $status = $app->handleCommand(new Symfony\Component\Console\Input\ArgvInput);
     $mark(29);
     exit($status === 0 ? 0 : $kind);

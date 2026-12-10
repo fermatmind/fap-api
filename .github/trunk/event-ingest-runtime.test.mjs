@@ -121,7 +121,8 @@ if ($kind === 'child_database') { throw new PDOException(getenv('EVENT_INGEST_TO
 if ($kind === 'child_value') { throw new UnexpectedValueException(getenv('EVENT_INGEST_TOKEN')); }
 if ($kind === 'child_runtime') { throw new RuntimeException(getenv('EVENT_INGEST_TOKEN')); }
 file_put_contents(getenv('APP_CONFIG_CACHE'), '<?php return '.var_export($config, true).';');
-chmod(getenv('APP_CONFIG_CACHE'), 0664);
+// Laravel 13 Filesystem::replace() chmods its temporary file using 0777 minus umask.
+chmod(getenv('APP_CONFIG_CACHE'), $kind === 'atomic_cache' ? 0777 - umask() : 0664);
 return 0;
 ARTISAN);
 }
@@ -197,7 +198,7 @@ if ($scenario === 'unsafe_parent') {
         symlink($candidate.'/.event-ingest/source.json',$candidate.'/.event-ingest/input.json');
         reject(fn()=>EventIngestRuntime::compile($candidate,$new,'production',$root),'symlink accepted');
     } else {
-        if ($scenario === 'progress_invalid_success') { file_put_contents($candidate.'/case.txt',$scenario); }
+        if (in_array($scenario, ['atomic_cache', 'progress_invalid_success'], true)) { file_put_contents($candidate.'/case.txt',$scenario); }
         check(EventIngestRuntime::compile($candidate,$new,'production',$root),'not compiled');
         $input = EventIngestRuntime::verify($candidate,$new,'production',$root);
         check((fileperms($candidate.'/bootstrap/cache/config.php')&0777)===0640,'cache permissions');
@@ -295,7 +296,7 @@ echo 'PASS';
   } finally { rmSync(root, { recursive: true, force: true }); }
 }
 
-for (const scenario of ['enabled', 'disabled', 'unmanaged', 'missing_token', 'unsafe_current_cache', 'unsafe_parent', 'unsafe_input', 'symlink_input', 'unknown_legacy_token', 'wrong_environment', 'wrong_token', 'child_failure', 'cli_child_failure', 'cli_unknown_failure', 'cli_child_logic', 'cli_child_type', 'cli_child_database', 'cli_child_value', 'cli_child_runtime', 'cli_child_exit_other', 'cli_child_signal', 'cli_child_unreported', 'cli_driver_autoload_exit', 'cli_driver_app_exit', 'cli_driver_handler_exit', 'cli_driver_hooks_exit', 'cli_boot_env_exit', 'cli_boot_config_exit', 'cli_boot_exceptions_exit', 'cli_boot_facades_exit', 'cli_boot_request_exit', 'cli_boot_register_exit', 'cli_boot_providers_exit', 'cli_boot_after_env_exit', 'cli_boot_after_config_exit', 'cli_command_enter_exit', 'cli_command_clear_exit', 'cli_progress_invalid', 'cli_progress_overflow', 'cli_progress_overflow_delayed', 'cli_parent_env_type', 'cli_parent_open_value', 'progress_invalid_success', 'wrong_revision', 'rollback', 'inherit', 'lost_inherit', 'lost_prepared', 'lost_postactivation', 'lost_rebuild', 'lost_rollback', 'marker_missing', 'directory_missing', 'marker_corrupt', 'marker_unsafe']) {
+for (const scenario of ['enabled', 'atomic_cache', 'disabled', 'unmanaged', 'missing_token', 'unsafe_current_cache', 'unsafe_parent', 'unsafe_input', 'symlink_input', 'unknown_legacy_token', 'wrong_environment', 'wrong_token', 'child_failure', 'cli_child_failure', 'cli_unknown_failure', 'cli_child_logic', 'cli_child_type', 'cli_child_database', 'cli_child_value', 'cli_child_runtime', 'cli_child_exit_other', 'cli_child_signal', 'cli_child_unreported', 'cli_driver_autoload_exit', 'cli_driver_app_exit', 'cli_driver_handler_exit', 'cli_driver_hooks_exit', 'cli_boot_env_exit', 'cli_boot_config_exit', 'cli_boot_exceptions_exit', 'cli_boot_facades_exit', 'cli_boot_request_exit', 'cli_boot_register_exit', 'cli_boot_providers_exit', 'cli_boot_after_env_exit', 'cli_boot_after_config_exit', 'cli_command_enter_exit', 'cli_command_clear_exit', 'cli_progress_invalid', 'cli_progress_overflow', 'cli_progress_overflow_delayed', 'cli_parent_env_type', 'cli_parent_open_value', 'progress_invalid_success', 'wrong_revision', 'rollback', 'inherit', 'lost_inherit', 'lost_prepared', 'lost_postactivation', 'lost_rebuild', 'lost_rollback', 'marker_missing', 'directory_missing', 'marker_corrupt', 'marker_unsafe']) {
   test(`EVENT candidate/LKG ${scenario}`, {skip: process.platform !== 'linux' ? 'Requires Linux directory setgid inheritance' : false}, () => {
     const result = execute(scenario);
     assert.equal(result.status, 0, result.stderr);
