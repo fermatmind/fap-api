@@ -13,6 +13,8 @@ class CareerContentV3CanonicalReader
     /** @var array<string,array<string,mixed>> */
     private array $indexes = [];
 
+    private bool $pageRequest = false;
+
     /** @var array<string,array<string,mixed>> */
     private array $pages = [];
 
@@ -37,7 +39,28 @@ class CareerContentV3CanonicalReader
             throw new CareerCurrentAuthorityPackageFailure('CURRENT_CONTENT_V3_BACKEND_ROOT_INVALID');
         }
 
-        return $this->indexes[$resolved] ??= $this->package->manifestIndex($resolved);
+        $key = $this->pageRequest ? $resolved.'|page-request' : $resolved;
+
+        return $this->indexes[$key] ??= $this->pageRequest
+            ? $this->package->pageRequestIndex($resolved)
+            : $this->package->manifestIndex($resolved);
+    }
+
+    /** Scope the targeted manifest lookup to the HTTP detail/presence read. */
+    public function forPageRequest(callable $read): mixed
+    {
+        $previous = $this->pageRequest;
+        $this->pageRequest = true;
+        try {
+            return $read();
+        } finally {
+            $this->pageRequest = $previous;
+        }
+    }
+
+    public function checkedFilePath(string $slug, string $locale): string
+    {
+        return $this->package->checkedPagePath($this->authority()['root'], $this->fileEntry($slug, $locale)['path']);
     }
 
     /** @return array<string,mixed> */

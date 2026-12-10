@@ -344,6 +344,62 @@ final class CareerContentV3AuthorityPackageTest extends TestCase
         }
     }
 
+    public function test_page_request_index_checks_the_requested_file_and_full_index_checks_the_inventory(): void
+    {
+        $fixture = $this->fixture();
+        $backendRoot = $fixture.'-backend';
+        $root = $backendRoot.'/'.CareerCurrentAuthorityPackage::RELATIVE_PATH;
+        self::assertTrue(mkdir(dirname($root), 0700, true));
+        self::assertTrue(rename($fixture, $root));
+        try {
+            unlink($root.'/careers/actors/zh-CN.json');
+            $package = $this->package();
+            $index = $package->pageRequestIndex($backendRoot);
+            self::assertSame('actors', $package->pageFromIndexForRuntime($index, 'actors', 'en')['subject']['canonical_slug']);
+            try {
+                $package->pageFromIndexForRuntime($index, 'actors', 'zh-CN');
+                self::fail('The requested file must be checked.');
+            } catch (CareerCurrentAuthorityPackageFailure $error) {
+                self::assertSame('CURRENT_CONTENT_V3_FILE_MISSING', $error->getMessage());
+            }
+
+            $this->expectException(CareerCurrentAuthorityPackageFailure::class);
+            $this->expectExceptionMessage('CURRENT_CONTENT_V3_FILE_MISSING');
+            $package->manifestIndex($backendRoot);
+        } finally {
+            $this->deleteDirectory($backendRoot);
+        }
+    }
+
+    public function test_runtime_checks_bound_bytes_and_publication_still_checks_formatting(): void
+    {
+        $fixture = $this->fixture();
+        $backendRoot = $fixture.'-runtime';
+        $root = $backendRoot.'/'.CareerCurrentAuthorityPackage::RELATIVE_PATH;
+        self::assertTrue(mkdir(dirname($root), 0700, true));
+        self::assertTrue(rename($fixture, $root));
+        try {
+            $package = $this->package();
+            $index = $package->pageRequestIndex($backendRoot);
+            $file = $root.'/careers/actors/en.json';
+            file_put_contents($file, "\n", FILE_APPEND);
+            try {
+                $package->pageFromIndexForRuntime($index, 'actors', 'en');
+                self::fail('The on-disk bytes must match the manifest.');
+            } catch (CareerCurrentAuthorityPackageFailure $error) {
+                self::assertSame('CURRENT_CONTENT_V3_FILE_HASH_MISMATCH', $error->getMessage());
+            }
+            $this->refreshManifest($root);
+            $index = $package->manifestIndex($backendRoot);
+            self::assertSame('actors', $package->pageFromIndexForRuntime($index, 'actors', 'en')['subject']['canonical_slug']);
+            $this->expectException(CareerCurrentAuthorityPackageFailure::class);
+            $this->expectExceptionMessage('CURRENT_CONTENT_V3_JSON_INVALID');
+            $package->pageFromIndex($index, 'actors', 'en');
+        } finally {
+            $this->deleteDirectory($backendRoot);
+        }
+    }
+
     private function fixture(): string
     {
         $root = tempnam(sys_get_temp_dir(), 'career-v3-package-');

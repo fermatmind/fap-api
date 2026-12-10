@@ -47,6 +47,17 @@ final class CareerContentV3AuthorityPackage
      */
     public function manifestIndex(string $backendRoot): array
     {
+        return $this->buildManifestIndex($backendRoot, true);
+    }
+
+    /** Keep the manifest binding and validate only the file read by the request. */
+    public function pageRequestIndex(string $backendRoot): array
+    {
+        return $this->buildManifestIndex($backendRoot, false);
+    }
+
+    private function buildManifestIndex(string $backendRoot, bool $inspectInventory): array
+    {
         $root = rtrim($backendRoot, '/').'/'.CareerCurrentAuthorityPackage::RELATIVE_PATH;
         $resolvedRoot = realpath($root);
         if (! is_string($resolvedRoot) || ! is_dir($resolvedRoot) || is_link($root)) {
@@ -67,20 +78,17 @@ final class CareerContentV3AuthorityPackage
             if (isset($declaredPaths[$path]) || isset($localePages[$identity])) {
                 throw new CareerCurrentAuthorityPackageFailure('CURRENT_CONTENT_V3_DUPLICATE_BINDING');
             }
-            $absolute = $resolvedRoot.'/'.$path;
-            $real = realpath($absolute);
-            if (! is_file($absolute) || is_link($absolute)) {
-                throw new CareerCurrentAuthorityPackageFailure('CURRENT_CONTENT_V3_FILE_MISSING');
-            }
-            if (! is_string($real) || ! str_starts_with($real, $resolvedRoot.'/')) {
-                throw new CareerCurrentAuthorityPackageFailure('CURRENT_CONTENT_V3_PATH_TRAVERSAL');
+            if ($inspectInventory) {
+                $this->checkedPagePath($resolvedRoot, $path);
             }
             $declaredPaths[$path] = true;
             $localePages[$identity] = true;
             $entries[$slug][$locale] = $entry;
             $semanticHashes[] = $entry['source_content_sha256'];
         }
-        $this->assertInventory($resolvedRoot, $declaredPaths);
+        if ($inspectInventory) {
+            $this->assertInventory($resolvedRoot, $declaredPaths);
+        }
         ksort($entries, SORT_STRING);
         $slugs = array_keys($entries);
         foreach ($entries as $localized) {
@@ -112,10 +120,24 @@ final class CareerContentV3AuthorityPackage
         return ['root' => $resolvedRoot, 'manifest' => $manifest, 'entries' => $entries, 'slugs' => $slugs];
     }
 
+    public function checkedPagePath(string $root, string $relativePath): string
+    {
+        $absolute = $root.'/'.$relativePath;
+        $real = realpath($absolute);
+        if (! is_file($absolute) || is_link($absolute)) {
+            throw new CareerCurrentAuthorityPackageFailure('CURRENT_CONTENT_V3_FILE_MISSING');
+        }
+        if (! is_string($real) || $real !== $absolute || ! str_starts_with($real, $root.'/')) {
+            throw new CareerCurrentAuthorityPackageFailure('CURRENT_CONTENT_V3_PATH_TRAVERSAL');
+        }
+
+        return $absolute;
+    }
+
     /** @param array{root:string,entries:array<string,array<string,array<string,mixed>>>} $index @return array<string,mixed> */
     public function pageFromIndex(array $index, string $slug, string $locale): array
     {
-        $page = $this->pageFromIndexForRuntime($index, $slug, $locale);
+        $page = $this->readBoundPage($index, $slug, $locale, true);
         CareerContentV3Contract::assert($page);
         $this->assertBodyQualification($index['entries'][$slug][$locale], $page);
         (new CareerContentV3FactResolver)->resolve($page);
@@ -131,21 +153,27 @@ final class CareerContentV3AuthorityPackage
      */
     public function pageFromIndexForRuntime(array $index, string $slug, string $locale): array
     {
+        return $this->readBoundPage($index, $slug, $locale, false);
+    }
+
+    private function readBoundPage(array $index, string $slug, string $locale, bool $requireCanonicalFormatting): array
+    {
         $entry = $index['entries'][$slug][$locale] ?? null;
         if (! is_array($entry)) {
             throw new CareerCurrentAuthorityPackageFailure('CURRENT_CONTENT_V3_PAGE_MISSING');
         }
-        $absolute = $index['root'].'/'.$entry['path'];
-        if (! is_file($absolute) || is_link($absolute)) {
-            throw new CareerCurrentAuthorityPackageFailure('CURRENT_CONTENT_V3_FILE_MISSING');
-        }
+        $absolute = $this->checkedPagePath($index['root'], $entry['path']);
         $bytes = file_get_contents($absolute);
         if (! is_string($bytes)
             || strlen($bytes) !== $entry['bytes']
             || ! hash_equals($entry['sha256'], hash('sha256', $bytes))) {
             throw new CareerCurrentAuthorityPackageFailure('CURRENT_CONTENT_V3_FILE_HASH_MISMATCH');
         }
-        $page = $this->decodeCanonicalPretty($bytes);
+        // Runtime already matched the exact bytes to the validated manifest.
+        // Publication still verifies the deterministic source formatting.
+        $page = $requireCanonicalFormatting
+            ? $this->decodeCanonicalPretty($bytes)
+            : $this->decodePageObject($bytes);
         if (($page['locale'] ?? null) !== $locale
             || data_get($page, 'subject.canonical_slug') !== $slug
             || ! hash_equals((string) $entry['source_content_sha256'], (string) $page['source_content_sha256'])) {
@@ -502,13 +530,23 @@ final class CareerContentV3AuthorityPackage
     /** @return array<string,mixed> */
     private function decodeCanonicalPretty(string $bytes): array
     {
+        $value = $this->decodePageObject($bytes);
+        if (CareerCurrentAuthorityPackage::encodePrettyCanonical($value) !== $bytes) {
+            throw new CareerCurrentAuthorityPackageFailure('CURRENT_CONTENT_V3_JSON_INVALID');
+        }
+
+        return $value;
+    }
+
+    /** @return array<string,mixed> */
+    private function decodePageObject(string $bytes): array
+    {
         try {
             $value = json_decode($bytes, true, 512, JSON_THROW_ON_ERROR);
         } catch (JsonException) {
             throw new CareerCurrentAuthorityPackageFailure('CURRENT_CONTENT_V3_JSON_INVALID');
         }
-        if (! is_array($value) || array_is_list($value)
-            || CareerCurrentAuthorityPackage::encodePrettyCanonical($value) !== $bytes) {
+        if (! is_array($value) || array_is_list($value)) {
             throw new CareerCurrentAuthorityPackageFailure('CURRENT_CONTENT_V3_JSON_INVALID');
         }
 

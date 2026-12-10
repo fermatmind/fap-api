@@ -42,8 +42,8 @@ final class CareerFilePageReader
             return null;
         }
         $entry = $this->pages->fileEntry($slug, $locale);
-        $path = $authority['root'].'/'.$entry['path'];
-        if (! is_file($path) || is_link($path) || filesize($path) !== $entry['bytes']
+        $path = $this->content->checkedFilePath($slug, $locale);
+        if (filesize($path) !== $entry['bytes']
             || ! hash_equals($entry['sha256'], hash_file('sha256', $path))) {
             throw new \App\Domain\Career\Display\CareerCurrentAuthorityPackageFailure('CURRENT_CONTENT_V3_FILE_HASH_MISMATCH');
         }

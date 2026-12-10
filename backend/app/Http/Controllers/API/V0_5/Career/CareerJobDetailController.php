@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Http\Controllers\API\V0_5\Career;
 
+use App\Domain\Career\Display\CareerContentV3CanonicalReader;
 use App\Domain\Career\Display\CareerCurrentIdentity;
 use App\Http\Controllers\Concerns\RespondsWithNotFound;
 use App\Http\Controllers\Controller;
@@ -17,6 +18,11 @@ final class CareerJobDetailController extends Controller
     private const PUBLIC_READ_CACHE_HEADER = 'X-Fermat-Public-Read-Cache';
 
     public function show(Request $request, string $slug): JsonResponse
+    {
+        return app(CareerContentV3CanonicalReader::class)->forPageRequest(fn (): JsonResponse => $this->read($request, $slug));
+    }
+
+    private function read(Request $request, string $slug): JsonResponse
     {
         $slug = app(CareerCurrentIdentity::class)->canonicalSlug($slug);
         $publicLocale = is_string($request->query('locale')) ? (string) $request->query('locale') : 'zh-CN';
