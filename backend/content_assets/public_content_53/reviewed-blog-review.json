@@ -1,31 +1,56 @@
 {
   "schema": "fermatmind.reviewed_blog_publication.v1.review",
-  "candidate_sha256": "ac0e591d903b296fbe9a49a47164de9829f659a694832caf87a5421924609719",
+  "candidate_sha256": "c5d61bd8a032b7f4c208e92b4a9d024a2d1bb9cc4979cd0419b8658ff1ce6a3b",
   "verdict": "PASS",
   "reviewer": "FermatMind Independent Review",
-  "production_native_preflight_sha256": "33412f8983a13dccc44209c8d8d1ee60b7fd787d69ee67317e7380139d77d52b",
-  "staging_native_preflight_sha256": "33412f8983a13dccc44209c8d8d1ee60b7fd787d69ee67317e7380139d77d52b",
   "pages": {
-    "BLOG-how-to-choose-an-enneagram-test-en": {
+    "BLOG-charles-darwin-mbti-evidence-en": {
       "verdict": "PASS",
       "preview": "PASS",
-      "body_sha256": "cf0cee347bf28728640968ac786def078955fa944d9d1bf3ee14c70064e98af7",
-      "frozen_source_sha256": "e4390bed0d5a0441ac7eff154526532b5b8ccf1ecc3206aa71087b557e8231d1",
-      "preview_receipt_sha256": "0e79084a300f6f760df743c23f47cd15daadfbe72066fd485a3429bbc9eafba9"
+      "body_sha256": "a7951bb447140b91f891b1852221b61512aa5ab9f3a5ea9b007b058bd62db6fb",
+      "frozen_source_sha256": "f8c3ac5360d16f6d56f542393a63a71dedcfd9acaec803cf4ffd3dd890de9f9a",
+      "frozen_meta_sha256": "7c888b8a234d5d780cbedaf121dee6473c0e04c3697bc2ba9c5e913b5a6d26a5",
+      "preview_receipt_sha256": "2ee3a9acb07791c93948b6f0c287075cf97aa3a8af157fbc7d73f2e97945227b"
     },
-    "BLOG-how-to-choose-an-enneagram-test-zh-CN": {
+    "BLOG-charles-darwin-mbti-evidence-zh-CN": {
       "verdict": "PASS",
       "preview": "PASS",
-      "body_sha256": "1c40518ee64c382e142f3994aefa0781a3a705e6085f29fd577c37e880ee86ef",
-      "frozen_source_sha256": "4dffc4f85a84b430a92c5d083a5945c5eb02a5584b4894bf0b0bf7c04640cd00",
-      "preview_receipt_sha256": "1dcf86a0ff1eea253a31045690d6093fbd8f7f29f93b8030cf83315a3802237f"
+      "body_sha256": "a9cdb3a852db5b3364b758fd10b4a656da5e2963260a14c043b31b5d19a0a46f",
+      "frozen_source_sha256": "2f5534d74234809cf48eb9168753ba56fbe015c9eedb96b1f1998ead34e23c50",
+      "frozen_meta_sha256": "30cb122460b4ac3d2140d2b835f353ee28a7700c54711760894bf4379c497572",
+      "preview_receipt_sha256": "a94afa5579a50d6dd80efec571cd567bd90ba52b43384410678e0ed57575c64e"
     },
-    "BLOG-how-to-choose-an-enneagram-test-zh-TW": {
+    "BLOG-charles-darwin-mbti-evidence-zh-TW": {
       "verdict": "PASS",
       "preview": "PASS",
-      "body_sha256": "f374c0783a15ff97ba404973bff61d10972b599324419c1e73c904ced3e56f23",
-      "frozen_source_sha256": "1fb97f2a81e241187ea72955aaeb466e50c6a60a28fce4bbeb17dc652e3d242c",
-      "preview_receipt_sha256": "1a6611b41d7851b86da57a7d0ed878ec1b0a9bddd1c483224e456f11f1d3a711"
+      "body_sha256": "9c050af7baa6091c99165f2deaf45cd60526bb7883a569663216c93381e7741f",
+      "frozen_source_sha256": "2446185a73611da912e0f7a837486e9717789eb4e1c1857d890efb2e934be3d3",
+      "frozen_meta_sha256": "18cb05b2df1018bbfc498478961ad70b8fcc5d2ec3c4b8f5c5f3dee8caa2463c",
+      "preview_receipt_sha256": "6eca66bb98eb6ffe35a2dd64039d91b9a88e0fdab9634eb322265541f44feb30"
+    },
+    "BLOG-matrix-reasoning-2x2-to-3x3-practice-en": {
+      "verdict": "PASS",
+      "preview": "PASS",
+      "body_sha256": "c4c30ed081706d18e735231562c680d85b04527a56b79d341d4600530ff8b5d5",
+      "frozen_source_sha256": "cab2d8bda08d7bce31c8f5e7b90eb2fb08d8d0e42eded2b4cebe66caf3c98710",
+      "frozen_meta_sha256": "524224459bb224eec06a9630d87c237aed909972bef16a46d5f9f5a0e95df1b4",
+      "preview_receipt_sha256": "b2fd81b1e5930eeacdce991476f599c70ede58c80f5f27deff5692c1c234e85b"
+    },
+    "BLOG-matrix-reasoning-2x2-to-3x3-practice-zh-CN": {
+      "verdict": "PASS",
+      "preview": "PASS",
+      "body_sha256": "2d40540fc6a4a9b65c6806c71ba0e4b61b971e760b3c93df942e293dcc23cdef",
+      "frozen_source_sha256": "b3f38c98893b2fe0cbb9f0b225a42646944ba5fe4d824e87209820e0c980fe98",
+      "frozen_meta_sha256": "f2f4cb8a61a396f228cc771b97524999c2d198587d4ec3abb1c42dd384bc1bc9",
+      "preview_receipt_sha256": "2f887f4fb8778a54f5d861d0f8cfa7a7166c4c2ae7a96ea90c55b0752b63a81d"
+    },
+    "BLOG-matrix-reasoning-2x2-to-3x3-practice-zh-TW": {
+      "verdict": "PASS",
+      "preview": "PASS",
+      "body_sha256": "2526810b79a2b6110486874050144d2fcd6046e23acb7fc80c13f51aa811ee63",
+      "frozen_source_sha256": "d93c2afe71e59b17870bf4a2f7a102fddd14fd8124a6fcf64cf09ab966a57a1c",
+      "frozen_meta_sha256": "ba5896831dfd214f721d088ada85f2cbd8e55e2b6e8bf1e9f3a1ce16c1f1e4a0",
+      "preview_receipt_sha256": "1f74eada3d6dc61a81650bdf55afe4b774181814894867b610b92e54f3ad753b"
     }
   }
 }
