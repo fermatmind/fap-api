@@ -360,6 +360,17 @@ final class ArticlePublishService
                 }
             }
 
+            $retainedSchemaTypes = [];
+            if ($counterpartProjection === null && $delegated && ! $article->isSourceArticle()
+                && str_starts_with((string) $article->slug, 'big-five-')
+                && is_array(data_get($workingRevision->authority_metadata_json, 'published_translation_source_v1'))) {
+                $priorSchema = app(ArticleSeoService::class)->generateJsonLd($article, $previousPublishedRevision);
+                $retainedSchemaTypes = array_intersect(
+                    ['Article', 'BreadcrumbList'],
+                    array_column($priorSchema['@graph'] ?? ($priorSchema ? [$priorSchema] : []), '@type'),
+                );
+            }
+
             $publishedAt = now();
 
             $article->forceFill([
@@ -416,6 +427,14 @@ final class ArticlePublishService
                 app(ArticlePublishedProvenanceBinder::class)->inheritForPromotion($article, $previousPublishedRevision);
                 // Bind only after the last revision write. Provenance is part of the fingerprint.
                 $resolver->rebindAfterRevisionPublication($bindingAnchor, $counterpartProjection);
+            }
+
+            if ($retainedSchemaTypes !== []) {
+                $current = $article->fresh(['publishedRevision', 'seoMeta']);
+                $schema = app(ArticleSeoService::class)->generateJsonLd($current, $current->publishedRevision);
+                if (array_diff($retainedSchemaTypes, array_column($schema['@graph'] ?? ($schema ? [$schema] : []), '@type')) !== []) {
+                    throw new RuntimeException('published_provenance_schema_readback_failed');
+                }
             }
 
             return $article->fresh(['publishedRevision', 'workingRevision', 'seoMeta']) ?? $article;

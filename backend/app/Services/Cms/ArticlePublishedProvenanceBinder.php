@@ -9,9 +9,12 @@ use App\Models\Article;
 use App\Models\ArticleTranslationRevision;
 use App\Models\AuditLog;
 use App\Models\ReviewAttestationTargetEvidence;
+use App\Services\ReviewGovernance\ReviewAttestationSchema;
 use App\Support\ArticleBrandByline;
 use App\Support\CanonicalTranslationPayloadHash as Hash;
+use DOMDocument;
 use Illuminate\Support\Arr;
+use Illuminate\Support\Str;
 use RuntimeException;
 
 /**
@@ -22,6 +25,104 @@ use RuntimeException;
  */
 final class ArticlePublishedProvenanceBinder
 {
+    /**
+     * Resolve a body-only translation rebound from its exact approval and prior
+     * published provenance. The editorial author is inherited, not recorded as
+     * the actor who created the new working revision.
+     */
+    public function delegatedReboundProvenance(Article $article, ArticleTranslationRevision $revision): ?array
+    {
+        $source = data_get($revision->authority_metadata_json, 'published_translation_source_v1');
+        $actor = (int) $revision->reviewed_by;
+        if ($article->isSourceArticle() || (int) $article->org_id !== 0 || ! is_array($source)
+            || $actor <= 0
+            || ! $revision->reviewed_at || ! $revision->approved_at || ! $revision->published_at
+            || $revision->reviewed_at->gt($revision->published_at) || $revision->approved_at->gt($revision->published_at)) {
+            return null;
+        }
+
+        $target = app(CmsEditorialReviewAttestationService::class)->targets([
+            ['surface_id' => 'article_translation_revision', 'record' => $revision],
+        ])[0];
+        $audit = AuditLog::withoutGlobalScopes()->where('org_id', 0)->where('target_type', 'article')
+            ->where('target_id', (string) $article->id)->where('actor_admin_id', $actor)
+            ->where('action', 'editorial_review_approved')->where('reason', 'delegated_blog_review')->where('result', 'success')
+            ->where('meta_json->revision_id', $revision->id)->where('meta_json->published_revision_id', $revision->supersedes_revision_id)
+            ->where('meta_json->source_revision_id', $source['revision_id'] ?? 0)
+            ->where('created_at', '>=', $revision->reviewed_at)->where('created_at', '<=', $revision->published_at)
+            ->latest('id')->first();
+        $owner = (int) data_get($audit?->meta_json, 'granting_admin_id');
+        if (! $audit || $owner <= 0 || $owner === $actor || ! hash_equals((string) data_get($audit->meta_json, 'frozen_sha256'), hash('sha256', (string) $revision->content_md))
+            || ! preg_match('/\A[a-f0-9]{64}\z/', (string) data_get($audit->meta_json, 'independent_artifact_sha256'))) {
+            return null;
+        }
+
+        $approved = ReviewAttestationTargetEvidence::query()
+            ->where('review_attestation_id', data_get($audit->meta_json, 'review_attestation_id'))
+            ->where('target_identity', $target['target_identity'])->where('target_sha256', $target['target_sha256'])
+            ->where('target_decision', 'approved')
+            ->whereHas('attestation', fn ($q) => $q
+                ->where('scope_type', ReviewAttestationSchema::DELEGATED_BLOG_SCOPE)
+                ->where('scope_identity', 'article:'.$article->id.':revision:'.$revision->id.':grantor:'.$owner)
+                ->where('review_mode', ReviewAttestationSchema::DELEGATED_BLOG_MODE)
+                ->where('review_source', ReviewAttestationSchema::DELEGATED_BLOG_SOURCE)->where('decision', 'approved_all')
+                ->where('attested_by_admin_user_id', $actor)->where('target_count', 2)
+                ->where('package_sha256', data_get($audit->meta_json, 'review_packet_sha256')))
+            ->first();
+        if (! $approved) {
+            return null;
+        }
+
+        $previous = $this->publishedPredecessor($revision, false);
+        try {
+            $ancestor = $previous ? $this->provenanceAncestor($previous, false) : null;
+            $citations = $ancestor ? $this->inheritedCitations($ancestor, false) : [];
+        } catch (RuntimeException) {
+            return null;
+        }
+        $author = data_get($ancestor?->authority_metadata_json, 'visible_provenance.author');
+        $sources = data_get($ancestor?->authority_metadata_json, 'visible_provenance.sources', []);
+        if (! is_array($author) || ! $ancestor->created_by || ($author['identity'] ?? null) !== 'admin_user:'.$ancestor->created_by
+            || ($author['label'] ?? null) !== $article->author_name || ! AdminUser::query()->whereKey($ancestor->created_by)->exists()
+            || ! AdminUser::query()->whereKey($actor)->exists() || $citations === []) {
+            return null;
+        }
+
+        $dom = new DOMDocument;
+        $html = Str::markdown((string) $revision->content_md, ['html_input' => 'strip', 'allow_unsafe_links' => false]);
+        if (! $dom->loadHTML('<?xml encoding="UTF-8">'.$html, LIBXML_NONET | LIBXML_NOERROR | LIBXML_NOWARNING)) {
+            return null;
+        }
+        $links = [];
+        foreach ($dom->getElementsByTagName('a') as $link) {
+            $links[$link->getAttribute('href')] = true;
+        }
+        foreach ($sources as $index => &$item) {
+            $citation = $citations[$index];
+            $prefix = $this->citationAuthorityPrefix($citation['category']);
+            $suffix = ':'.$item['source_id'];
+            if ($prefix === null || ($item['label'] ?? null) !== $citation['label']
+                || ($item['category'] ?? null) !== $citation['category']
+                || ($item['authority_ref'] ?? null) !== $prefix.'article-revision:'.$ancestor->id.$suffix
+                || ! isset($links[$citation['url']])
+                || ! str_contains((string) $revision->content_md, $citation['body_quote'])) {
+                return null;
+            }
+            $item['authority_ref'] = $prefix.'article-revision:'.$revision->id.$suffix;
+        }
+        unset($item);
+
+        return [
+            'author' => [...$author, 'authority_ref' => 'author-ledger:article-revision:'.$revision->id.':inherited-from:'.$ancestor->id],
+            'reviewer' => ['identity' => 'admin_user:'.$actor,
+                'label' => filled($article->reviewer_name) ? trim((string) $article->reviewer_name) : ArticleBrandByline::editorialName((string) $article->locale),
+                'role' => 'editorial_reviewer',
+                'authority_ref' => 'review-ledger:attestation:'.$approved->review_attestation_id.':target:'.$approved->id,
+                'review_state' => $revision->revision_status, 'reviewed_at' => $revision->reviewed_at->toIso8601String()],
+            'sources' => $sources,
+        ];
+    }
+
     /** Revalidate inherited citations against the published candidate and its own Ops approval. */
     public function inheritForPromotion(Article $article, ArticleTranslationRevision $previous): void
     {
@@ -63,24 +164,19 @@ final class ArticlePublishedProvenanceBinder
         }
     }
 
-    private function inheritedCitations(ArticleTranslationRevision $revision): array
+    private function inheritedCitations(ArticleTranslationRevision $revision, bool $lock = true): array
     {
-        // An imported predecessor can lack metadata. Only follow its recorded, previously
-        // published ancestry for this article, never the newest arbitrary historical draft.
-        while (! is_array($binding = data_get($revision->authority_metadata_json, 'published_provenance_binding_v1'))) {
-            $revision = ArticleTranslationRevision::withoutGlobalScopes()->whereKey($revision->supersedes_revision_id)
-                ->where('id', '<', $revision->id)->where('article_id', $revision->article_id)
-                ->where('org_id', $revision->org_id)->where('locale', $revision->locale)
-                ->where('translation_group_id', $revision->translation_group_id)->whereNotNull('published_at')
-                ->whereIn('revision_status', [ArticleTranslationRevision::STATUS_PUBLISHED, ArticleTranslationRevision::STATUS_STALE])
-                ->lockForUpdate()->first();
-            if ($revision === null) {
-                throw new RuntimeException('published_provenance_ancestor_required');
-            }
-        }
-
+        $revision = $this->provenanceAncestor($revision, $lock);
+        $binding = data_get($revision->authority_metadata_json, 'published_provenance_binding_v1');
         $ledger = $binding['citations'] ?? [];
-        $order = array_column(data_get($revision->authority_metadata_json, 'visible_provenance.sources', []), 'source_id');
+        $sources = data_get($revision->authority_metadata_json, 'visible_provenance.sources');
+        if (! is_array($sources) || ! array_is_list($sources) || collect($sources)->contains(
+            static fn ($item) => ! is_array($item) || ! is_string($item['source_id'] ?? null)
+                || ! preg_match('/\A[a-f0-9]{64}\z/', $item['source_id']),
+        )) {
+            throw new RuntimeException('published_provenance_ancestor_drift');
+        }
+        $order = array_column($sources, 'source_id');
         if (($binding['revision_id'] ?? null) !== $revision->id
             || ($binding['body_sha256'] ?? null) !== hash('sha256', (string) $revision->content_md)
             || ! is_array($ledger) || count($order) !== count($ledger) || count(array_unique($order)) !== count($order)
@@ -90,7 +186,9 @@ final class ArticlePublishedProvenanceBinder
 
         return array_map(function (string $sourceId) use ($ledger, $revision): array {
             $citation = $ledger[$sourceId];
-            if (($citation['quote_sha256'] ?? null) !== hash('sha256', (string) ($citation['body_quote'] ?? ''))
+            if (! is_array($citation) || ! is_string($citation['url'] ?? null) || ! is_string($citation['label'] ?? null)
+                || ! is_string($citation['category'] ?? null) || ! is_string($citation['body_quote'] ?? null)
+                || ($citation['quote_sha256'] ?? null) !== hash('sha256', (string) ($citation['body_quote'] ?? ''))
                 || ! str_contains((string) $revision->content_md, (string) ($citation['body_quote'] ?? ''))
                 || $sourceId !== hash('sha256', (string) ($citation['url'] ?? ''))) {
                 throw new RuntimeException('published_provenance_ancestor_drift');
@@ -98,6 +196,26 @@ final class ArticlePublishedProvenanceBinder
 
             return Arr::only($citation, ['url', 'label', 'category', 'body_quote']);
         }, $order);
+    }
+
+    private function provenanceAncestor(ArticleTranslationRevision $revision, bool $lock): ArticleTranslationRevision
+    {
+        while (! is_array(data_get($revision->authority_metadata_json, 'published_provenance_binding_v1'))) {
+            $revision = $this->publishedPredecessor($revision, $lock)
+                ?? throw new RuntimeException('published_provenance_ancestor_required');
+        }
+
+        return $revision;
+    }
+
+    private function publishedPredecessor(ArticleTranslationRevision $revision, bool $lock): ?ArticleTranslationRevision
+    {
+        return ArticleTranslationRevision::withoutGlobalScopes()->whereKey($revision->supersedes_revision_id)
+            ->where('id', '<', $revision->id)->where('article_id', $revision->article_id)
+            ->where('org_id', $revision->org_id)->where('locale', $revision->locale)
+            ->where('translation_group_id', $revision->translation_group_id)->whereNotNull('published_at')
+            ->whereIn('revision_status', [ArticleTranslationRevision::STATUS_PUBLISHED, ArticleTranslationRevision::STATUS_STALE])
+            ->when($lock, fn ($query) => $query->lockForUpdate())->first();
     }
 
     public function plan(Article $article, array $input, bool $lock): array
@@ -142,12 +260,7 @@ final class ArticlePublishedProvenanceBinder
             $label = $citation['label'] ?? '';
             $quote = $citation['body_quote'] ?? '';
             $category = $citation['category'] ?? '';
-            $prefix = match ($category) {
-                'academic_evidence' => 'source-ledger:academic:',
-                'official_guidance' => 'source-ledger:official-guidance:',
-                'product_authority' => 'product-contract:',
-                default => null,
-            };
+            $prefix = is_string($category) ? $this->citationAuthorityPrefix($category) : null;
             if (! is_string($url) || ! is_string($label) || ! is_string($quote) || $prefix === null
                 || trim($label) === '' || mb_strlen($label) > 1000 || strlen($quote) > 15000
                 || ! $this->publicCitationUrl($url) || ! str_contains($quote, ']('.$url.')')
@@ -285,6 +398,16 @@ final class ArticlePublishedProvenanceBinder
         $evidence = $evidence->first();
 
         return [$audit, $target, $evidence];
+    }
+
+    private function citationAuthorityPrefix(string $category): ?string
+    {
+        return match ($category) {
+            'academic_evidence' => 'source-ledger:academic:',
+            'official_guidance' => 'source-ledger:official-guidance:',
+            'product_authority' => 'product-contract:',
+            default => null,
+        };
     }
 
     private function publicCitationUrl(string $url): bool
