@@ -893,7 +893,7 @@ export function assertDom(row,html,before,environment, {articleSsr=false}={}) {
     if (row.reviewed_blog && environment === 'production') {
       expected.push(['zh-TW',`https://fermatmind.com/zh-TW/articles/${row.identity.slug}`]);
     }
-    const projected = protectedStage ? [] : expected.filter(([language]) => !traditional || language !== 'x-default').sort();
+    const projected = protectedStage ? [] : expected.sort();
     const robots=dom.robots.join(',').toLowerCase().split(',').map(x=>x.trim());
     const nodes=[];
     const walk=value=>{if(!value || typeof value !== 'object')return;if(!Array.isArray(value) && Object.hasOwn(value,'@type'))nodes.push(value);for(const child of Object.values(value))walk(child);};

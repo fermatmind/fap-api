@@ -756,6 +756,17 @@ test('trilingual reviewed blog verifies rendered rich text and rejects a missing
  assert.throws(()=>assertDom(row,html.replace('Try the next step.',''),{missing:true},'production'),/VISIBLE_BODY/);
  assert.throws(()=>assertDom(row,html.replace('hreflang="zh-TW"','hreflang="fr"'),{missing:true},'production'),/NEW_ARTICLE_SEO/);
  assert.throws(()=>assertDom(row,html.replace('alt="Two paths"','alt=""'),{missing:true},'production'),/REVIEWED_BLOG_COVER_ALT/);
+ const canonicalTw=canonical.replace('/en/','/zh-TW/');
+ const rowTw={...row,page_id:'BLOG-signed-test-blog-zh-TW',identity:{locale:'zh-TW',slug}};
+ const htmlTw=html.replace('<html lang="en">','<html lang="zh-TW">')
+  .replace('<head>','<head><meta charset="utf-8">')
+  .replace('Test blog | FermatMind','Test blog | 費馬測試')
+  .replaceAll(canonical,canonicalTw).replace(alternates.replaceAll(canonical,canonicalTw),alternates);
+ assert.doesNotThrow(()=>assertDom(rowTw,htmlTw,{missing:true},'production',{articleSsr:true}));
+ const withoutDefault=htmlTw.replace(/<link rel="alternate" hreflang="x-default"[^>]*>/,'');
+ assert.throws(()=>assertDom(rowTw,withoutDefault,{missing:true},'production',{articleSsr:true}),/NEW_ARTICLE_SEO/);
+ const wrongDefault=htmlTw.replace(/(hreflang="x-default" href=")[^"]+/, (_, prefix)=>prefix+canonicalTw);
+ assert.throws(()=>assertDom(rowTw,wrongDefault,{missing:true},'production',{articleSsr:true}),/NEW_ARTICLE_SEO/);
 });
 
 test('six new Article acceptance keeps API, complete raw HTML and strict browser modes separate',async()=>{
