@@ -566,8 +566,10 @@ function runProductionPublicDnsBusinessEvidence(string $runtimeRoot, bool $expec
     $host = deploySafeHost((string) get('healthcheck_host'), 'healthcheck_host');
     $environment = [
         'PUBLIC_DNS_PROBE_BASE_URL' => "https://{$host}",
-        'PUBLIC_DNS_PROBE_ATTEMPTS' => '3',
-        'PUBLIC_DNS_PROBE_RETRY_DELAYS_SECONDS' => '2 5',
+        // Let a saturated active pool drain before switching releases.
+        // Keep the post-activation smoke and rollback decision on the short budget.
+        'PUBLIC_DNS_PROBE_ATTEMPTS' => $expectActiveRevision ? '3' : '5',
+        'PUBLIC_DNS_PROBE_RETRY_DELAYS_SECONDS' => $expectActiveRevision ? '2 5' : '30 30 30 30',
         'PUBLIC_DNS_PROBE_CONNECT_TIMEOUT_SECONDS' => '3',
         'PUBLIC_DNS_PROBE_MAX_TIME_SECONDS' => '10',
     ];
