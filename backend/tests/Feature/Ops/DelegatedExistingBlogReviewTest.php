@@ -11,6 +11,9 @@ use App\Models\ArticleEditorialPackageImport;
 use App\Models\ArticleSeoMeta;
 use App\Models\ArticleTag;
 use App\Models\ArticleTranslationRevision as Revision;
+use App\Models\AuditLog;
+use App\Services\BigFive\AuthorityV2\VisibleProvenance\BigFiveVisibleProvenanceProjector;
+use App\Services\Cms\ArticleSeoService;
 use App\Services\Cms\ArticleTranslationWorkflowService;
 use App\Services\Cms\CmsEditorialReviewAttestationService;
 use App\Services\Cms\DelegatedBlogReview;
@@ -19,6 +22,7 @@ use DomainException;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Http;
+use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\TestCase;
 
 final class DelegatedExistingBlogReviewTest extends TestCase
@@ -158,6 +162,99 @@ final class DelegatedExistingBlogReviewTest extends TestCase
                 $this->assertSame($before->content_md, $target->fresh()->publishedRevision->content_md);
             }
         }
+    }
+
+    #[DataProvider('citationVisibility')]
+    public function test_rebound_translation_projects_current_delegated_review_and_verified_inherited_sources(bool $hidden): void
+    {
+        $slug = 'big-five-vs-riasec-fixture';
+        $quote = 'Career source [Read the full work](https://example.test/career)';
+        $candidateQuote = $hidden ? '<!-- '.$quote.' -->' : $quote;
+        $this->frozen[72] = ['old' => $quote, 'new' => str_repeat('One activity worth testing in a career.', 80)."\n\n".$candidateQuote];
+        $source = $this->article($slug, 'zh-CN', [70, 701, 702]);
+        app(ArticleTranslationWorkflowService::class)->approveEditorialWorkingRevision($source, $this->owner);
+        $this->promote($source->fresh());
+        $source->refresh();
+        $article = $this->article($slug, 'en', [72, 721, 722], $source);
+        $article->updateQuietly(['author_name' => 'FermatMind Editorial']);
+        $article->seoMeta->updateQuietly(['schema_json' => ['editorial_package_v1' => [
+            'article_schema_enabled' => true, 'breadcrumb_schema_enabled' => true,
+        ]]]);
+        $previous = $article->publishedRevision;
+        $url = 'https://example.test/career';
+        $key = hash('sha256', $url);
+        $reviewedAt = now()->subDays(2);
+        $previous->updateQuietly(['created_by' => $this->owner, 'published_at' => now()->subDay(),
+            'reviewed_by' => $this->owner, 'reviewed_at' => $reviewedAt,
+            'authority_metadata_json' => [
+                'visible_provenance' => [
+                    'author' => ['identity' => 'admin_user:'.$this->owner, 'label' => 'FermatMind Editorial',
+                        'role' => 'editorial_author', 'authority_ref' => 'revision-author:721'],
+                    'reviewer' => ['identity' => 'admin_user:'.$this->owner, 'label' => 'FermatMind Editorial',
+                        'role' => 'editorial_reviewer', 'authority_ref' => 'review-ledger:fixture',
+                        'review_state' => 'published', 'reviewed_at' => $reviewedAt->toIso8601String()],
+                    'sources' => [['source_id' => $key, 'label' => 'Career source', 'category' => 'academic_evidence',
+                        'authority_ref' => 'source-ledger:academic:article-revision:721:'.$key]],
+                ],
+                'published_provenance_binding_v1' => [
+                    'revision_id' => 721, 'body_sha256' => hash('sha256', $quote),
+                    'citations' => [$key => ['url' => $url, 'label' => 'Career source', 'category' => 'academic_evidence',
+                        'body_quote' => $quote, 'quote_sha256' => hash('sha256', $quote)]],
+                ],
+            ],
+        ]);
+        $this->bindSource($article, $source);
+        $this->approve([$this->row($article->fresh(), 702)]);
+        $this->promote($article->fresh(), expectSuccess: ! $hidden);
+        if ($hidden) {
+            $this->assertSame(721, $article->fresh()->published_revision_id);
+            $this->assertSame('published', $previous->fresh()->revision_status);
+
+            return;
+        }
+
+        $article->refresh();
+        $revision = $article->publishedRevision;
+        $projector = app(BigFiveVisibleProvenanceProjector::class);
+        $result = $projector->forArticle($article, $revision);
+        $this->assertTrue($result['eligibility']['promotion_eligible']);
+        $this->assertNull($revision->created_by);
+        $this->assertArrayNotHasKey('visible_provenance', $revision->authority_metadata_json);
+        $this->assertSame('admin_user:'.$this->owner, $result['visible_provenance']['author']['identity']);
+        $this->assertSame('admin_user:'.$this->delegate, $result['visible_provenance']['reviewer']['identity']);
+        $this->assertStringContainsString('article-revision:722:', $result['visible_provenance']['sources'][0]['authority_ref']);
+        $graph = app(ArticleSeoService::class)->generateJsonLd($article, $revision);
+        $this->assertSame(['Article', 'BreadcrumbList'], array_column($graph['@graph'], '@type'));
+
+        config(['review_governance.delegated_blog.admin_user_id' => 999999, 'review_governance.solo_owner_admin_user_id' => 999998]);
+        $this->assertTrue($projector->forArticle($article, $revision)['eligibility']['promotion_eligible']);
+
+        $goodMetadata = $previous->fresh()->authority_metadata_json;
+        $malformed = $goodMetadata;
+        $malformed['visible_provenance']['sources'] = 'invalid legacy list';
+        $previous->updateQuietly(['authority_metadata_json' => $malformed]);
+        $this->assertFalse($projector->forArticle($article, $revision)['eligibility']['promotion_eligible']);
+        $malformed = $goodMetadata;
+        $malformed['visible_provenance']['sources'][0]['authority_ref'] = 'source-ledger:academic:article-revision:999:'.$key;
+        $previous->updateQuietly(['authority_metadata_json' => $malformed]);
+        $this->assertFalse($projector->forArticle($article, $revision)['eligibility']['promotion_eligible']);
+        $previous->updateQuietly(['authority_metadata_json' => $goodMetadata]);
+
+        $tampered = clone $revision;
+        $tampered->content_md .= ' Post-approval content drift.';
+        $this->assertFalse($projector->forArticle($article, $tampered)['eligibility']['promotion_eligible']);
+        $tampered = clone $revision;
+        $tampered->reviewed_by = $this->owner;
+        $this->assertFalse($projector->forArticle($article, $tampered)['eligibility']['promotion_eligible']);
+
+        $audit = AuditLog::query()->where('reason', 'delegated_blog_review')->where('target_id', '72')->firstOrFail();
+        $audit->update(['result' => 'failed']);
+        $this->assertFalse($projector->forArticle($article, $revision)['eligibility']['promotion_eligible']);
+    }
+
+    public static function citationVisibility(): array
+    {
+        return ['visible anchor with adjacent source label' => [false], 'signed but hidden citation' => [true]];
     }
 
     private function admin(string $name): int
