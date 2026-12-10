@@ -16,7 +16,7 @@ final class ArticleSourceTargetSnapshot
     public const TRANSLATION_TARGET_LOCALES = ['en', 'zh-CN', 'zh-TW'];
 
     /** Selected article state, shared by the editor and native transaction guards. */
-    public static function publicationHash(Article $selected, bool $lock = false): string
+    public static function publicationHash(Article $selected, bool $lock = false, bool $delegatedBodyReview = false): string
     {
         $article = Article::withoutGlobalScopes()->whereKey($selected->getKey())
             ->when($lock, fn ($query) => $query->lockForUpdate())->firstOrFail();
@@ -27,9 +27,25 @@ final class ArticleSourceTargetSnapshot
         $import = ArticleEditorialPackageImport::withoutGlobalScopes()->where('article_id', $article->id)->latest('id')
             ->when($lock, fn ($query) => $query->lockForUpdate())->first();
 
+        $articleState = $article->getAttributes();
+        $revisionState = $revision?->getAttributes();
+        $publishedState = [];
+        if ($delegatedBodyReview) {
+            // Normalize only fields changed by the approval action itself.
+            $articleState = array_diff_key($articleState, array_flip(['updated_at', 'translation_status']));
+            $revisionState = array_diff_key($revisionState ?? [], array_flip([
+                'updated_at', 'revision_status', 'reviewed_by', 'reviewed_at', 'approved_at',
+            ]));
+            $published = ArticleTranslationRevision::withoutGlobalScopes()
+                ->where('org_id', $article->org_id)->where('article_id', $article->id)->whereKey($article->published_revision_id)
+                ->when($lock, fn ($query) => $query->lockForUpdate())->firstOrFail();
+            $publishedState = ['published_baseline' => $published->getAttributes()];
+        }
+
         return CanonicalTranslationPayloadHash::hash([
-            'article' => $article->getAttributes(),
-            'revision' => $revision?->getAttributes(),
+            'article' => $articleState,
+            'revision' => $revisionState,
+            ...$publishedState,
             'seo' => $seo->map(fn ($row) => $row->getAttributes())->all(),
             'import' => $import?->getAttributes(),
             'tags' => self::tagsHash($article, $lock),

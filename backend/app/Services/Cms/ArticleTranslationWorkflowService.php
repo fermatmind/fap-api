@@ -15,6 +15,7 @@ use App\Models\ArticleTranslationRevision;
 use App\Models\EditorialReview;
 use App\Services\Audit\AuditLogger;
 use App\Services\SEO\SeoDiscoverabilityCacheInvalidator;
+use App\Support\ArticleSourceTargetSnapshot;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 
@@ -438,6 +439,21 @@ final class ArticleTranslationWorkflowService
                 // The source's separate private draft is neither approved nor published by that review.
                 $scopeBlockers = array_values(array_diff($scopeBlockers, ['source article editorial approval missing']));
             }
+            if ($target->is_public && $target->published_revision_id
+                && $workingRevision instanceof ArticleTranslationRevision
+                && is_array(data_get($workingRevision->authority_metadata_json, 'published_translation_source_v1'))) {
+                if (! ArticleSourceTargetSnapshot::boundPublishedSourceIsCurrent($target, $workingRevision)) {
+                    $scopeBlockers[] = 'bound published source revision or hash changed';
+                } elseif ($source->publishedRevision instanceof ArticleTranslationRevision
+                    && ! EditorialReview::withoutGlobalScopes()->where('org_id', $source->org_id)
+                        ->where('content_type', 'article')->where('content_id', $source->id)
+                        ->whereIn('workflow_state', [EditorialReviewAudit::STATE_REJECTED, EditorialReviewAudit::STATE_CHANGES_REQUESTED])->exists()
+                    && $this->reviewAttestations->hasReviewedPublishedSourceRevision($source, $source->publishedRevision)) {
+                    $scopeBlockers = array_values(array_diff($scopeBlockers, ['source article editorial approval missing']));
+                } else {
+                    $scopeBlockers[] = 'source article editorial approval missing';
+                }
+            }
             $blockers = array_merge($blockers, $scopeBlockers);
             if ($workingRevision instanceof ArticleTranslationRevision
                 && (! filled($source->source_version_hash) || ! filled($workingRevision->translated_from_version_hash))) {
@@ -474,6 +490,12 @@ final class ArticleTranslationWorkflowService
         $revision = DB::transaction(function () use ($target, $source): ArticleTranslationRevision {
             $locked = $this->lockTarget($target);
             $revision = $this->workingRevisionOrFail($locked);
+            if ($locked->published_revision_id !== null && (int) $locked->published_revision_id !== (int) $revision->id
+                && $this->reviewAttestations->requiresDelegatedArticleApproval($revision)) {
+                throw new ArticleTranslationWorkflowException('Translation publish preflight failed.', [
+                    'delegated_existing_review_requires_controlled_promotion',
+                ]);
+            }
             $preflight = $this->preflight($locked);
 
             if (! $preflight['ok']) {

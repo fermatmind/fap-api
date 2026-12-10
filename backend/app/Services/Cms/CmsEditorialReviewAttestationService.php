@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Services\Cms;
 
+use App\Models\AdminUser;
 use App\Models\Article;
 use App\Models\ArticleTranslationRevision;
 use App\Models\CmsTranslationRevision;
@@ -201,6 +202,57 @@ final readonly class CmsEditorialReviewAttestationService
         return ($this->hasApprovedTarget($targets[0], self::ARTICLE_APPROVAL_SCOPES)
             && $this->hasApprovedTarget($targets[1], self::ARTICLE_APPROVAL_SCOPES))
             || $this->hasDelegatedArticleApproval($article, $revision);
+    }
+
+    /**
+     * A guarded translation follows the exact published revision. The public
+     * article projection changes at promotion, while its reviewed revision does not.
+     */
+    public function hasReviewedPublishedSourceRevision(Article $source, ArticleTranslationRevision $revision): bool
+    {
+        if (! $this->usesSoloOwnerMode() || ! $source->isSourceArticle()
+            || (int) $source->published_revision_id !== (int) $revision->id
+            || $revision->revision_status !== ArticleTranslationRevision::STATUS_PUBLISHED
+            || (int) $revision->reviewed_by <= 0 || $revision->reviewed_at === null || $revision->approved_at === null) {
+            return false;
+        }
+
+        $targets = $this->targets([
+            ['surface_id' => 'article', 'record' => $source],
+            ['surface_id' => 'article_translation_revision', 'record' => $revision],
+        ]);
+        $reviewer = (int) $revision->reviewed_by;
+        $owner = (int) config('review_governance.solo_owner_admin_user_id');
+        $delegate = (int) config('review_governance.delegated_blog.admin_user_id');
+        if (! in_array($reviewer, [$owner, $delegate], true)
+            || ! AdminUser::query()->whereKey($reviewer)->where('is_active', 1)->exists()) {
+            return false;
+        }
+
+        $evidence = $reviewer === $owner
+            ? ReviewAttestation::query()->where('review_mode', 'solo_owner')
+                ->where('review_source', (string) config('review_governance.attestation.review_source'))
+                ->whereIn('scope_type', self::ARTICLE_APPROVAL_SCOPES)
+            : $this->delegatedArticleAttestations();
+
+        return $evidence->where('decision', 'approved_all')
+            ->where('attested_by_admin_user_id', $reviewer)
+            ->whereHas('targetEvidences', fn ($query) => $query
+                ->where('target_identity', $targets[0]['target_identity'])->where('target_decision', 'approved'))
+            ->whereHas('targetEvidences', fn ($query) => $query
+                ->where('target_identity', $targets[1]['target_identity'])
+                ->where('target_sha256', $targets[1]['target_sha256'])->where('target_decision', 'approved'))
+            ->exists();
+    }
+
+    public function hasCurrentDelegatedApproval(Article $article, ArticleTranslationRevision $revision): bool
+    {
+        $actor = (int) config('review_governance.delegated_blog.admin_user_id');
+
+        return $this->usesSoloOwnerMode() && $actor > 0
+            && (int) $revision->reviewed_by === $actor
+            && AdminUser::query()->whereKey($actor)->where('is_active', 1)->exists()
+            && $this->hasDelegatedArticleApproval($article, $revision);
     }
 
     private function hasDelegatedArticleApproval(Article $article, ArticleTranslationRevision $revision): bool
