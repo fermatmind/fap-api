@@ -35,6 +35,10 @@ final class ArticlePublishedProvenanceBinder
         $source = data_get($revision->authority_metadata_json, 'published_translation_source_v1');
         $actor = (int) $revision->reviewed_by;
         if ($article->isSourceArticle() || (int) $article->org_id !== 0 || ! is_array($source)
+            || ! is_int($source['revision_id'] ?? null) || $source['revision_id'] <= 0
+            || ! is_string($source['hash'] ?? null) || ! preg_match('/\A[a-f0-9]{64}\z/', $source['hash'])
+            || $revision->source_version_hash !== $source['hash']
+            || $revision->translated_from_version_hash !== $source['hash']
             || $actor <= 0
             || ! $revision->reviewed_at || ! $revision->approved_at || ! $revision->published_at
             || $revision->reviewed_at->gt($revision->published_at) || $revision->approved_at->gt($revision->published_at)) {
@@ -48,7 +52,7 @@ final class ArticlePublishedProvenanceBinder
             ->where('target_id', (string) $article->id)->where('actor_admin_id', $actor)
             ->where('action', 'editorial_review_approved')->where('reason', 'delegated_blog_review')->where('result', 'success')
             ->where('meta_json->revision_id', $revision->id)->where('meta_json->published_revision_id', $revision->supersedes_revision_id)
-            ->where('meta_json->source_revision_id', $source['revision_id'] ?? 0)
+            ->where('meta_json->source_revision_id', $source['revision_id'])
             ->where('created_at', '>=', $revision->reviewed_at)->where('created_at', '<=', $revision->published_at)
             ->latest('id')->first();
         $owner = (int) data_get($audit?->meta_json, 'granting_admin_id');
