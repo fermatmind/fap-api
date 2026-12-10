@@ -8,9 +8,11 @@ use App\Filament\Ops\Support\EditorialReviewAudit;
 use App\Filament\Ops\Support\EditorialReviewChecklist;
 use App\Models\AdminUser;
 use App\Models\Article;
+use App\Models\ArticleEditorialPackageImport;
 use App\Models\ArticleTranslationRevision;
 use App\Models\AuditLog;
 use App\Models\EditorialReview;
+use App\Services\ReviewGovernance\ReviewAttestationCanonicalizer;
 use App\Services\ReviewGovernance\ReviewAttestationFactory;
 use App\Services\ReviewGovernance\ReviewAttestationSchema;
 use App\Services\ReviewGovernance\ReviewAttestationService;
@@ -28,14 +30,15 @@ final readonly class DelegatedBlogReview
         private ArticleTranslationWorkflowService $workflow,
         private CmsEditorialReviewAttestationService $cmsAttestations,
         private ReviewAttestationFactory $factory,
+        private ReviewAttestationCanonicalizer $canonicalizer,
         private ReviewAttestationService $attestations,
     ) {}
 
     /**
      * The registered key authenticates the delegate, whose signature covers the exact
-     * reviewed inputs. This endpoint approves first-publication drafts only.
+     * reviewed inputs. The packet schema selects first publication or a locked body update.
      */
-    public function run(string $bytes, string $signature, bool $apply): array
+    public function run(string $bytes, string $signature, bool $apply, ?string $operatorEvidence = null): array
     {
         $delegate = (int) config('review_governance.delegated_blog.admin_user_id');
         $owner = (int) config('review_governance.solo_owner_admin_user_id');
@@ -49,7 +52,8 @@ final readonly class DelegatedBlogReview
         }
 
         $packet = json_decode($bytes, true, 32, JSON_THROW_ON_ERROR);
-        if (! is_array($packet) || ($packet['schema'] ?? null) !== 'fermatmind.cms_delegated_blog_review.v1'
+        $existing = ($packet['schema'] ?? null) === 'fermatmind.cms_delegated_existing_blog_review.v1';
+        if (! is_array($packet) || (! $existing && ($packet['schema'] ?? null) !== 'fermatmind.cms_delegated_blog_review.v1')
             || ($packet['environment'] ?? null) !== app()->environment()
             || ($packet['delegated_admin_id'] ?? null) !== $delegate
             || ($packet['granting_admin_id'] ?? null) !== $owner
@@ -58,6 +62,9 @@ final readonly class DelegatedBlogReview
             throw new DomainException('delegated_blog_review_packet_invalid');
         }
 
+        if ($existing && ($operatorEvidence === null || $operatorEvidence === '')) {
+            throw new DomainException('delegated_existing_blog_review_operator_evidence_required');
+        }
         $rows = [];
         foreach ($packet['pages'] as $page) {
             $id = $page['article_id'] ?? null;
@@ -74,11 +81,21 @@ final readonly class DelegatedBlogReview
                     throw new DomainException('delegated_blog_review_digest_invalid');
                 }
             }
+            if ($existing && (! is_int($page['published_revision_id'] ?? null) || $page['published_revision_id'] <= 0
+                || ! is_string($page['review_state_sha256'] ?? null)
+                || preg_match('/\A[a-f0-9]{64}\z/', $page['review_state_sha256']) !== 1
+                || ($page['protection_verdict'] ?? null) !== 'CLEARED'
+                || ! hash_equals($page['body_sha256'], $page['frozen_sha256']))) {
+                throw new DomainException('delegated_existing_blog_review_scope_invalid');
+            }
+            if ($existing) {
+                $this->assertIndependentReview($page, $operatorEvidence);
+            }
             $rows[$id] = $page;
         }
         ksort($rows);
 
-        return DB::transaction(function () use ($rows, $owner, $delegate, $bytes, $key, $apply): array {
+        return DB::transaction(function () use ($rows, $owner, $delegate, $bytes, $key, $apply, $existing): array {
             $active = AdminUser::query()->whereIn('id', [$owner, $delegate])->where('is_active', 1)
                 ->orderBy('id')->when($apply, fn ($query) => $query->lockForUpdate())->get(['id'])->count();
             if ($active !== 2) {
@@ -87,13 +104,13 @@ final readonly class DelegatedBlogReview
 
             $targets = [];
             foreach ($rows as $id => $row) {
-                $targets[$id] = $this->target($row, $owner, $delegate, $apply);
+                $targets[$id] = $this->target($row, $owner, $delegate, $apply, $existing);
             }
 
             $result = [];
             foreach ($targets as $id => [$article, $revision, $review]) {
                 if ($apply) {
-                    $this->record($rows[$id], $article, $revision, $review, $owner, $delegate, hash('sha256', $bytes), hash('sha256', $key));
+                    $this->record($rows[$id], $article, $revision, $review, $owner, $delegate, hash('sha256', $bytes), hash('sha256', $key), $existing);
                 }
                 $result[] = ['article_id' => $id, 'revision_id' => (int) $revision->id, 'approved' => $apply];
             }
@@ -102,15 +119,19 @@ final readonly class DelegatedBlogReview
         }, 3);
     }
 
-    private function target(array $row, int $owner, int $delegate, bool $lock): array
+    private function target(array $row, int $owner, int $delegate, bool $lock, bool $existing): array
     {
         $article = Article::withoutGlobalScopes()->where('org_id', 0)->whereKey($row['article_id'])
             ->when($lock, fn ($query) => $query->lockForUpdate())->first();
-        if (! $article || $article->trashed() || $article->is_public || $article->published_revision_id
-            || ! in_array($article->status, ['draft', 'review_pending'], true)
+        if (! $article || $article->trashed()
+            || ($existing
+                ? (! $article->is_public || $article->status !== 'published'
+                    || (int) $article->published_revision_id !== $row['published_revision_id'])
+                : ($article->is_public || $article->published_revision_id
+                    || ! in_array($article->status, ['draft', 'review_pending'], true)))
             || $article->locale !== $row['locale'] || $article->slug !== $row['slug']
             || (int) $article->working_revision_id !== $row['revision_id']) {
-            throw new DomainException('delegated_blog_review_draft_drift');
+            throw new DomainException($existing ? 'delegated_existing_blog_review_revision_drift' : 'delegated_blog_review_draft_drift');
         }
         ArticleSourceTargetSnapshot::assertPublicationHash($article, $row['publication_state_sha256'], $lock);
         $article->load(['workingRevision', 'seoMeta', 'sourceCanonical.publishedRevision']);
@@ -119,17 +140,40 @@ final readonly class DelegatedBlogReview
         if (! $revision instanceof ArticleTranslationRevision || $revision->revision_status !== ArticleTranslationRevision::STATUS_HUMAN_REVIEW
             || (int) $revision->org_id !== 0 || (int) $revision->article_id !== (int) $article->id
             || ($revision->reviewed_by && (int) $revision->reviewed_by !== $delegate)
-            || ($meta['content_track'] ?? null) !== 'editorial_journal'
-            || ($meta['sensitivity_level'] ?? null) !== 'normal'
+            || (! $existing && (($meta['content_track'] ?? null) !== 'editorial_journal'
+                || ($meta['sensitivity_level'] ?? null) !== 'normal'))
             || ! hash_equals($row['body_sha256'], hash('sha256', (string) $revision->content_md))
             || EditorialReviewChecklist::missing('article', $article) !== []) {
             throw new DomainException('delegated_blog_review_ineligible');
         }
+        if ($existing) {
+            if (! hash_equals($row['review_state_sha256'], ArticleSourceTargetSnapshot::publicationHash($article, $lock, delegatedBodyReview: true))) {
+                throw new DomainException('delegated_existing_blog_review_state_drift');
+            }
+            $this->assertExistingBodyUpdate($article, $revision, $meta, $lock);
+        }
+        if ($existing && ! $article->isSourceArticle()) {
+            $guard = data_get($revision->authority_metadata_json, 'published_translation_source_v1');
+            if (! is_array($guard)) {
+                throw new DomainException('delegated_existing_blog_review_source_binding_missing');
+            }
+            if (($row['independent_review']['source_version_hash'] ?? null) !== ($guard['hash'] ?? null)) {
+                throw new DomainException('delegated_existing_blog_review_independent_source_mismatch');
+            }
+        }
         if ($article->isSourceArticle() ? $row['source_revision_id'] !== 0
             : ((int) $article->sourceCanonical?->published_revision_id !== $row['source_revision_id']
-                || ! ArticleSourceTargetSnapshot::boundPublishedSourceIsCurrent($article, $revision, $lock)
-                || ! $this->workflow->preflight($article)['ok'])) {
+                || ! ArticleSourceTargetSnapshot::boundPublishedSourceIsCurrent($article, $revision, $lock))) {
             throw new DomainException('delegated_blog_review_source_drift');
+        }
+
+        if (! $article->isSourceArticle()) {
+            $workflow = $this->workflow->preflight($article);
+            if (! $workflow['ok']) {
+                throw new DomainException($existing
+                    ? 'delegated_existing_blog_review_source_ineligible: '.implode(', ', $workflow['blockers'])
+                    : 'delegated_blog_review_source_drift');
+            }
         }
 
         $review = EditorialReview::withoutGlobalScopes()->where('org_id', 0)->where('content_type', 'article')
@@ -147,7 +191,86 @@ final readonly class DelegatedBlogReview
         return [$article, $revision, $review];
     }
 
-    private function record(array $row, Article $article, ArticleTranslationRevision $revision, ?EditorialReview $review, int $owner, int $delegate, string $packetHash, string $keyHash): void
+    private function assertIndependentReview(array $row, string $operatorEvidence): void
+    {
+        $review = $row['independent_review'] ?? null;
+        $artifact = is_string($row['independent_artifact_base64'] ?? null)
+            ? base64_decode($row['independent_artifact_base64'], true) : false;
+        $record = json_decode($operatorEvidence, true, 16);
+        $exactTarget = collect(is_array($record['targets'] ?? null) ? $record['targets'] : [])
+            ->contains(static fn ($target) => is_array($target)
+                && ($target['article_id'] ?? null) === $row['article_id']
+                && ($target['revision_id'] ?? null) === $row['revision_id']
+                && ($target['published_revision_id'] ?? null) === $row['published_revision_id']
+                && ($target['source_revision_id'] ?? null) === $row['source_revision_id']
+                && ($target['source_version_hash'] ?? null) === ($review['source_version_hash'] ?? null)
+                && ($target['body_sha256'] ?? null) === $row['body_sha256']
+                && ($target['verdict'] ?? null) === 'GO');
+        if (! is_array($review) || ! $exactTarget || ($record['reviewer'] ?? null) !== ($review['reviewer'] ?? null)
+            || ($review['article_id'] ?? null) !== $row['article_id']
+            || ($review['revision_id'] ?? null) !== $row['revision_id']
+            || ($review['published_revision_id'] ?? null) !== $row['published_revision_id']
+            || ($review['body_sha256'] ?? null) !== $row['body_sha256']
+            || ($review['source_revision_id'] ?? null) !== $row['source_revision_id']
+            || ($review['verdict'] ?? null) !== 'GO'
+            || ! is_string($review['reviewer'] ?? null) || trim($review['reviewer']) === ''
+            || ! is_string($review['artifact_sha256'] ?? null)
+            || $artifact === false || ! hash_equals($operatorEvidence, $artifact)
+            || ! hash_equals($review['artifact_sha256'], hash('sha256', $operatorEvidence))
+            || ! hash_equals($row['independent_evidence_sha256'], hash('sha256', $this->canonicalizer->encode($review)))) {
+            throw new DomainException('delegated_existing_blog_review_independent_evidence_mismatch');
+        }
+    }
+
+    public function assertCurrentExistingApproval(Article $article, ArticleTranslationRevision $revision, bool $lock = false): void
+    {
+        $review = AuditLog::withoutGlobalScopes()
+            ->where('org_id', $article->org_id)->where('actor_admin_id', $revision->reviewed_by)
+            ->where('reason', 'delegated_blog_review')->where('result', 'success')
+            ->where('target_type', 'article')->where('target_id', (string) $article->id)
+            ->where('meta_json->revision_id', (int) $revision->id)
+            ->where('meta_json->published_revision_id', (int) $article->published_revision_id)
+            ->latest('id')->first();
+        if (! $review
+            || ! hash_equals((string) data_get($review->meta_json, 'frozen_sha256'), hash('sha256', (string) $revision->content_md))
+            || ! hash_equals((string) data_get($review->meta_json, 'review_state_sha256'), ArticleSourceTargetSnapshot::publicationHash($article, $lock, delegatedBodyReview: true))) {
+            throw new DomainException('delegated_existing_blog_review_approval_baseline_drift');
+        }
+
+        $workflow = EditorialReview::withoutGlobalScopes()->where('org_id', $article->org_id)
+            ->where('content_type', 'article')->where('content_id', $article->id)
+            ->when($lock, fn ($query) => $query->lockForUpdate())->first();
+        if ($workflow?->workflow_state !== EditorialReviewAudit::STATE_APPROVED
+            || (int) $workflow->reviewed_by_admin_user_id !== (int) $revision->reviewed_by) {
+            throw new DomainException('delegated_existing_blog_review_workflow_not_approved');
+        }
+
+        $this->assertExistingBodyUpdate($article, $revision, (array) data_get($article->seoMeta?->schema_json, 'editorial_package_v1', []), $lock);
+    }
+
+    private function assertExistingBodyUpdate(Article $article, ArticleTranslationRevision $revision, array $meta, bool $lock): void
+    {
+        $seo = $article->seoMeta;
+        if (! $article->is_indexable || ! $seo?->is_indexable
+            || preg_match('/(?:^|[\s,;])(?:noindex|none)(?:$|[\s,;])/i', (string) $seo->robots) === 1
+            || in_array($article->lifecycle_state, [Article::LIFECYCLE_ARCHIVED, Article::LIFECYCLE_SOFT_DELETED], true)
+            || ($meta['sensitivity_level'] ?? 'normal') !== 'normal'
+            || ($meta['content_track'] ?? 'editorial_journal') !== 'editorial_journal'
+            || ($meta['legal_review_required'] ?? false) || ($meta['science_review_required'] ?? false)
+            || app(ArticleReviewedCounterpartService::class)->publicationAnchor($article) !== null) {
+            throw new DomainException('delegated_existing_blog_review_protected');
+        }
+
+        $import = ArticleEditorialPackageImport::withoutGlobalScopes()->where('article_id', $article->id)
+            ->latest('id')->when($lock, fn ($query) => $query->lockForUpdate())->first();
+        if (! app(ArticlePublishService::class)->isBodyOnlyUpdate(
+            $article, $revision, $import, (int) $article->published_revision_id, allowBoundSourceRefresh: true,
+        ) || data_get($import?->claim_result_json, 'status') !== 'passed') {
+            throw new DomainException('delegated_existing_blog_review_body_only_import_required');
+        }
+    }
+
+    private function record(array $row, Article $article, ArticleTranslationRevision $revision, ?EditorialReview $review, int $owner, int $delegate, string $packetHash, string $keyHash, bool $existing): void
     {
         $targets = $this->cmsAttestations->targets([
             ['surface_id' => 'article', 'record' => $article],
@@ -192,8 +315,13 @@ final readonly class DelegatedBlogReview
                 'delegate_key_sha256' => $keyHash,
                 'review_packet_sha256' => $packetHash,
                 'revision_id' => (int) $revision->id,
+                ...($existing ? [
+                    'published_revision_id' => $row['published_revision_id'],
+                    'review_state_sha256' => $row['review_state_sha256'],
+                ] : []),
                 'frozen_sha256' => $row['frozen_sha256'],
                 'independent_evidence_sha256' => $row['independent_evidence_sha256'],
+                ...($existing ? ['independent_artifact_sha256' => $row['independent_review']['artifact_sha256']] : []),
                 'source_revision_id' => $row['source_revision_id'],
             ],
             'created_at' => $now,

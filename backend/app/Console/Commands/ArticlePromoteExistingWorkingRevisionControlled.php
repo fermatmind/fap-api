@@ -15,7 +15,10 @@ use App\Services\Cms\ArticleEditorialCompletenessGate;
 use App\Services\Cms\ArticlePublishService;
 use App\Services\Cms\ArticleReviewedCounterpartService;
 use App\Services\Cms\ArticleSeoService;
+use App\Services\Cms\ArticleTranslationWorkflowService;
+use App\Services\Cms\CmsEditorialReviewAttestationService;
 use App\Services\Cms\ContentReleasePathPlanner;
+use App\Services\Cms\DelegatedBlogReview;
 use App\Support\ArticleSourceTargetSnapshot;
 use Illuminate\Console\Command;
 use Illuminate\Database\QueryException;
@@ -248,6 +251,9 @@ final class ArticlePromoteExistingWorkingRevisionControlled extends Command
                         }
                         if (! ArticleSourceTargetSnapshot::boundPublishedSourceIsCurrent($lockedArticle, $lockedRevision, lock: true)) {
                             throw new RuntimeException('published_translation_source_drift');
+                        }
+                        if (($blocker = $this->delegatedExistingReviewBlocker($lockedArticle, $lockedRevision, lock: true)) !== null) {
+                            throw new RuntimeException($blocker);
                         }
                         $this->assertEditorialCompleteness(
                             $lockedArticle,
@@ -1260,6 +1266,33 @@ final class ArticlePromoteExistingWorkingRevisionControlled extends Command
         return is_numeric($value) ? max(0, (int) $value) : 0;
     }
 
+    private function delegatedExistingReviewBlocker(Article $article, ArticleTranslationRevision $revision, bool $lock = false): ?string
+    {
+        $attestations = app(CmsEditorialReviewAttestationService::class);
+        if (! $attestations->requiresDelegatedArticleApproval($revision)) {
+            return null;
+        }
+        if ($this->option('remove-related-test-cta') !== null) {
+            return 'delegated_existing_review_body_only_option_conflict';
+        }
+        if ($this->option('expected-article-state-sha256') === null || ! $attestations->hasCurrentDelegatedApproval($article, $revision)) {
+            return 'delegated_existing_review_snapshot_or_evidence_missing';
+        }
+        try {
+            app(DelegatedBlogReview::class)->assertCurrentExistingApproval($article, $revision, $lock);
+        } catch (\DomainException $exception) {
+            return $exception->getMessage();
+        }
+        if (! $article->isSourceArticle()) {
+            $preflight = app(ArticleTranslationWorkflowService::class)->preflight($article);
+            if (! $preflight['ok']) {
+                return 'delegated_existing_review_source_ineligible: '.implode(', ', $preflight['blockers']);
+            }
+        }
+
+        return null;
+    }
+
     private function expectedConfirmation(int $articleId, int $workingRevisionId): string
     {
         return "I explicitly approve Codex to promote article id {$articleId} working revision {$workingRevisionId} after preflight passes.";
@@ -1342,6 +1375,10 @@ final class ArticlePromoteExistingWorkingRevisionControlled extends Command
         if (! $afterPromotion && $workingRevision instanceof ArticleTranslationRevision
             && ! ArticleSourceTargetSnapshot::boundPublishedSourceIsCurrent($article, $workingRevision)) {
             $errors[] = $this->issue('source_guard', 'published_translation_source_drift', 'The bound published source changed before promotion.');
+        }
+        if (! $afterPromotion && $workingRevision instanceof ArticleTranslationRevision
+            && ($blocker = $this->delegatedExistingReviewBlocker($article, $workingRevision)) !== null) {
+            $errors[] = $this->issue('working_revision.review', 'delegated_existing_review_blocked', $blocker);
         }
         if (! $afterPromotion && $this->option('expected-article-state-sha256') !== null) {
             try {

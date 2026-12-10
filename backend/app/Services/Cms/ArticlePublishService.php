@@ -38,6 +38,7 @@ final class ArticlePublishService
         ?ArticleTranslationRevision $working,
         ?ArticleEditorialPackageImport $import,
         int $publishedRevisionId,
+        bool $allowBoundSourceRefresh = false,
     ): bool {
         if ((string) $article->status !== 'published' || ! (bool) $article->is_public
             || ! $working instanceof ArticleTranslationRevision
@@ -62,7 +63,11 @@ final class ArticlePublishService
             || $bodyHash((string) $working->content_md) === $bodyHash((string) $published->content_md)) {
             return false;
         }
-        foreach (['title', 'excerpt', 'seo_title', 'seo_description', 'source_article_id', 'source_locale', 'translation_group_id', 'source_version_hash', 'translated_from_version_hash'] as $field) {
+        $fields = ['title', 'excerpt', 'seo_title', 'seo_description', 'source_article_id', 'source_locale', 'translation_group_id'];
+        if (! $allowBoundSourceRefresh || ! $this->hasVerifiedSourceRefresh($article, $working)) {
+            $fields = [...$fields, 'source_version_hash', 'translated_from_version_hash'];
+        }
+        foreach ($fields as $field) {
             if ($working->getRawOriginal($field) !== $published->getRawOriginal($field)) {
                 return false;
             }
@@ -88,6 +93,23 @@ final class ArticlePublishService
             && hash_equals((string) $import->body_hash, $bodyHash((string) $working->content_md));
     }
 
+    private function hasVerifiedSourceRefresh(Article $article, ArticleTranslationRevision $working): bool
+    {
+        if (! $article->isSourceArticle()) {
+            return is_array(data_get($working->authority_metadata_json, 'published_translation_source_v1'))
+                && ArticleSourceTargetSnapshot::boundPublishedSourceIsCurrent($article, $working);
+        }
+
+        $projected = (clone $article)->forceFill([
+            'title' => $working->title, 'excerpt' => $working->excerpt,
+            'content_md' => $working->content_md, 'content_html' => null,
+        ]);
+        $hash = $projected->computeSourceVersionHash();
+
+        return hash_equals($hash, (string) $working->source_version_hash)
+            && hash_equals($hash, (string) $working->translated_from_version_hash);
+    }
+
     public function publishArticle(
         int $articleId,
         string $source = 'article_publish_service',
@@ -111,6 +133,10 @@ final class ArticlePublishService
 
             $this->assertPublishable($article);
             $publishedRevision = $this->resolvePublishableRevision($article);
+            if ($article->published_revision_id !== null && $article->published_revision_id !== $publishedRevision->id
+                && app(CmsEditorialReviewAttestationService::class)->requiresDelegatedArticleApproval($publishedRevision)) {
+                throw new RuntimeException('delegated_existing_review_requires_controlled_promotion');
+            }
             if ($article->published_revision_id !== null && $article->published_revision_id !== $publishedRevision->id
                 && app(ArticleReviewedCounterpartService::class)->publicationAnchor($article) !== null) {
                 throw new RuntimeException('reviewed_counterpart_requires_controlled_promotion');
@@ -219,7 +245,7 @@ final class ArticlePublishService
             throw new InvalidArgumentException('follow-up dispatch cannot run when release audit is held.');
         }
 
-        $article = DB::transaction(function () use ($articleId, $workingRevisionId, $currentPublishedRevisionId, $transactionGuard, $preserveOgTitle): Article {
+        $article = DB::transaction(function () use ($articleId, $workingRevisionId, $currentPublishedRevisionId, $transactionGuard, $preserveOgTitle, $source): Article {
             $article = Article::query()
                 ->withoutGlobalScopes()
                 ->where('id', $articleId)
@@ -267,6 +293,23 @@ final class ArticlePublishService
 
             if (! $workingRevision instanceof ArticleTranslationRevision) {
                 throw new RuntimeException('working revision not found.');
+            }
+
+            $attestations = app(CmsEditorialReviewAttestationService::class);
+            $delegated = $attestations->requiresDelegatedArticleApproval($workingRevision);
+            if ($delegated) {
+                if ($source !== 'controlled_existing_article_working_revision_promotion' || $transactionGuard === null) {
+                    throw new RuntimeException('delegated_existing_review_requires_controlled_promotion');
+                }
+                if (! $attestations->hasCurrentDelegatedApproval($article, $workingRevision)) {
+                    throw new RuntimeException('delegated_existing_review_evidence_missing');
+                }
+                app(DelegatedBlogReview::class)->assertCurrentExistingApproval($article, $workingRevision, lock: true);
+                if (! $article->isSourceArticle()
+                    && (! ArticleSourceTargetSnapshot::boundPublishedSourceIsCurrent($article, $workingRevision, lock: true)
+                        || ! app(ArticleTranslationWorkflowService::class)->preflight($article)['ok'])) {
+                    throw new RuntimeException('delegated_existing_review_source_ineligible');
+                }
             }
 
             if ((string) $workingRevision->revision_status !== ArticleTranslationRevision::STATUS_APPROVED) {
