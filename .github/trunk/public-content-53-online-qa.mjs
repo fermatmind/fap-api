@@ -5,7 +5,7 @@ import { canonical } from './iq-public-scale-package.mjs';
 import { readCandidateRows } from './public-content-53-package.mjs';
 import { renderPage } from './iq-public-article-online-qa.mjs';
 
-const transientIndexTransport = error =>
+const transientReadTransport = error =>
   /^PUBLIC_CONTENT_53_API_(?:TRANSPORT_[A-Z_]+|BODY_TRANSPORT_FAILED)$/.test(error?.message ?? '');
 
 const equal = (a,b) => JSON.stringify(canonical(a)) === JSON.stringify(canonical(b));
@@ -140,6 +140,15 @@ export function projection(row,data) {
   return result;
 }
 const apiPath = row => `/api/v0.5/${{article:'articles',page:'content-pages',surface:'landing-surfaces',profile:'topics',guide:'career-guides'}[row.kind]}/${row.identity.slug}?locale=${row.identity.locale}&org_id=0`;
+async function readCandidateApi(row, api, fetcher, allowMissing = false) {
+  const url = api + apiPath(row);
+  try {
+    return await read(url, fetcher, allowMissing);
+  } catch (error) {
+    if (!row.reviewed_blog || !transientReadTransport(error)) throw error;
+    return read(url, fetcher, allowMissing);
+  }
+}
 function assertOriginalArticleApi(row,data,environment,parent) {
   const source=row.staging_article_original;
   const article=data.article;
@@ -312,7 +321,7 @@ async function traditionalIndexOnline(rows, environment, fetcher, renderer, befo
       for (const [i,value] of settled.entries()) {
         if (value.status === 'fulfilled') result[pending[i].page_id]=value.value;
         else if (before && (value.reason?.message === 'PUBLIC_CONTENT_53_TRADITIONAL_INDEX_HTML'
-          || transientIndexTransport(value.reason)) && Date.now()<deadline) retry.push(pending[i]);
+          || transientReadTransport(value.reason)) && Date.now()<deadline) retry.push(pending[i]);
         else throw value.reason;
       }
       pending=retry;
@@ -326,7 +335,7 @@ async function traditionalIndexOnline(rows, environment, fetcher, renderer, befo
       break;
     } catch (error) {
       if (!before || Date.now()>=deadline
-        || (error?.message !== 'PUBLIC_CONTENT_53_TRADITIONAL_INDEX_SITEMAP' && !transientIndexTransport(error))) throw error;
+        || (error?.message !== 'PUBLIC_CONTENT_53_TRADITIONAL_INDEX_SITEMAP' && !transientReadTransport(error))) throw error;
       await new Promise(resolve=>setTimeout(resolve,5000));
     }
   }
@@ -463,7 +472,7 @@ async function verifyTraditionalCmsIndexAfterCache(rows, environment, fetcher, p
     try {
       return await verifyTraditionalCmsIndex(rows, environment, fetcher, true, prestate);
     } catch (error) {
-      if (Date.now() >= deadline || (!transientIndexTransport(error) &&
+      if (Date.now() >= deadline || (!transientReadTransport(error) &&
         !/^PUBLIC_CONTENT_53_TRADITIONAL_CMS_(?:SITEMAP|HTML|PUBLIC_READBACK)$/.test(error.message))) throw error;
       await new Promise(resolve => setTimeout(resolve, 10000));
     }
@@ -517,7 +526,7 @@ export async function readOnlinePrestate(environment,backendRoot,fetcher=fetch,r
     try {
       return await verifyTraditionalCmsIndex(rows,environment,fetcher,false);
     } catch (error) {
-      if (!transientIndexTransport(error)) throw error;
+      if (!transientReadTransport(error)) throw error;
       return verifyTraditionalCmsIndex(rows,environment,fetcher,false);
     }
   }
@@ -544,7 +553,7 @@ export async function readOnlinePrestate(environment,backendRoot,fetcher=fetch,r
       result[row.page_id] = await readMbtiResultCopySample(environment,row,fetcher,renderer);
       continue;
     }
-    const bytes=await read(api+apiPath(row),fetcher,row.new_article === true || row.new_traditional_article === true || row.new_traditional_page === true || row.new_traditional_landing === true || row.new_traditional_guide === true || row.new_traditional_topic === true || (environment === 'staging' && row.page_id === 'PAGE-60' && !!row.staging_bootstrap));
+    const bytes=await readCandidateApi(row,api,fetcher,row.new_article === true || row.new_traditional_article === true || row.new_traditional_page === true || row.new_traditional_landing === true || row.new_traditional_guide === true || row.new_traditional_topic === true || (environment === 'staging' && row.page_id === 'PAGE-60' && !!row.staging_bootstrap));
     if (bytes === null) { result[row.page_id]={missing:true};continue; }
     const data=parseApi(bytes);const value=projection(row,data);
     if (!equal(value,environment === 'staging' ? row.staging_before : row.before) && !equal(value,row.snapshot)) throw new Error(`PUBLIC_CONTENT_53_PRESTATE_DRIFT_${row.page_id}`);
@@ -552,10 +561,20 @@ export async function readOnlinePrestate(environment,backendRoot,fetcher=fetch,r
     // Metadata-only Article updates compare the unchanged reader body before and
     // after publication. Raw Next.js streams can contain only its initial chunk;
     // capture the same hydrated, visibility-aware DOM used by post-publication QA.
-    const html=row.kind === 'article' && row.snapshot.seo_text
-      ? await renderPrestate(row,web+pathFor(row),renderer) : await read(web+pathFor(row),fetcher);
+    const existingReviewedStage = environment === 'staging' && row.reviewed_blog === true;
+    const url = web + pathFor(row);
+    let html;
+    if (existingReviewedStage) {
+      // The frozen candidate already matches the API above. Bind the existing
+      // preview to its complete server HTML; final QA still checks both readers.
+      html = await read(url, fetcher, false, { 'User-Agent': 'facebookexternalhit/1.1' });
+      assertDom(row, html, { missing: true }, environment, { articleSsr: true });
+    } else {
+      html = row.kind === 'article' && row.snapshot.seo_text
+        ? await renderPrestate(row, url, renderer) : await read(url, fetcher);
+    }
     let dom;
-    try { dom=domOf(html); }
+    try { dom=domOf(html,{articleSsr:existingReviewedStage}); }
     catch { throw new Error(`PUBLIC_CONTENT_53_PRESTATE_DOM_FAILED_${row.page_id}`); }
     result[row.page_id]={id:native.id,flags:Object.fromEntries(['is_indexable','sitemap_eligible','llms_eligible','translation_group_id','source_locale'].filter(k=>Object.hasOwn(native,k)).map(k=>[k,native[k]])),dom};
   }
@@ -1010,7 +1029,7 @@ export async function verifyOnlineCandidates(environment,backendRoot,fetcher=fet
         throw new Error('MBTI_RESULT_COPY_QA_NATIVE_READBACK_FAILED');
       continue;
     }
-    const data=parseApi(await read(api+apiPath(row),fetcher));const before=prestate[row.page_id];const native=data[row.kind];
+    const data=parseApi(await readCandidateApi(row,api,fetcher));const before=prestate[row.page_id];const native=data[row.kind];
     const createdStaging = environment === 'staging' && row.page_id === 'PAGE-60' && row.staging_bootstrap && before?.missing === true;
     const createdArticle = row.new_article === true && before?.missing === true;
     const createdTraditional = (row.new_traditional_article === true || row.new_traditional_page === true || row.new_traditional_landing === true || row.new_traditional_guide === true || row.new_traditional_topic === true) && before?.missing === true;
