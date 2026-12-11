@@ -165,6 +165,46 @@ final class ArticleUpdateTranslationGroupIdCommandTest extends TestCase
         $this->assertErrorCode($payload, 'new_translation_group_id_invalid');
     }
 
+    public function test_exact_private_draft_move_preserves_revision_and_body(): void
+    {
+        $article = $this->createPublishedArticle(slug: 'iq-test-legacy-draft');
+        $revision = $article->workingRevision;
+        $article->forceFill([
+            'status' => 'draft', 'lifecycle_state' => Article::LIFECYCLE_ACTIVE,
+            'is_public' => false, 'is_indexable' => false, 'sitemap_eligible' => false, 'llms_eligible' => false,
+            'published_revision_id' => null, 'published_at' => null,
+        ])->saveQuietly();
+        $revision->forceFill([
+            'revision_status' => ArticleTranslationRevision::STATUS_MACHINE_DRAFT, 'published_at' => null,
+        ])->saveQuietly();
+        $options = [
+            '--article-id' => (int) $article->id,
+            '--expected-slug' => 'iq-test-legacy-draft',
+            '--current-translation-group-id' => self::CURRENT_GROUP_ID,
+            '--new-translation-group-id' => self::NEW_GROUP_ID,
+            '--json' => true, '--no-publish' => true, '--no-schema' => true, '--no-hreflang' => true,
+            '--no-search' => true, '--no-sitemap-llms-change' => true,
+        ];
+        $snapshot = \App\Support\ArticleSourceTargetSnapshot::publicationHash($article->fresh());
+        $this->assertSame(1, Artisan::call('articles:update-translation-group-id', $options + [
+            '--private-draft-snapshot' => str_repeat('0', 64), '--execute' => true,
+        ]));
+        $this->assertSame(self::CURRENT_GROUP_ID, $article->fresh()->translation_group_id);
+
+        $this->assertSame(0, Artisan::call('articles:update-translation-group-id', $options + [
+            '--private-draft-snapshot' => $snapshot, '--dry-run' => true,
+        ]), Artisan::output());
+        $this->assertSame(self::CURRENT_GROUP_ID, $article->fresh()->translation_group_id);
+        $this->assertSame(0, Artisan::call('articles:update-translation-group-id', $options + [
+            '--private-draft-snapshot' => $snapshot, '--execute' => true,
+        ]), Artisan::output());
+        $this->assertSame(self::NEW_GROUP_ID, $article->fresh()->translation_group_id);
+        $this->assertSame($revision->id, $article->fresh()->working_revision_id);
+        $this->assertSame(self::NEW_GROUP_ID, $revision->fresh()->translation_group_id);
+        $this->assertSame($revision->content_md, $revision->fresh()->content_md);
+        $this->assertNull($article->fresh()->published_revision_id);
+    }
+
     private function createPublishedArticle(int $id = 50, string $slug = 'iq-test-score-and-limits-explained', string $translationGroupId = self::CURRENT_GROUP_ID): Article
     {
         /** @var Article $article */

@@ -19,6 +19,7 @@ final class ArticleUpdateTranslationGroupId extends Command
         {--expected-slug= : Expected existing article slug}
         {--current-translation-group-id= : Expected current translation_group_id lock}
         {--new-translation-group-id= : New stable translation_group_id to write}
+        {--private-draft-snapshot= : Exact publication snapshot of an isolated, never-published source draft}
         {--dry-run : Validate and plan without writing DB rows}
         {--execute : Apply the identity cleanup; omitted by default for dry-run safety}
         {--json : Emit a JSON summary}
@@ -28,7 +29,7 @@ final class ArticleUpdateTranslationGroupId extends Command
         {--no-search : Required execute-mode hold: do not submit search channels}
         {--no-sitemap-llms-change : Required execute-mode hold: do not modify sitemap/llms eligibility}';
 
-    protected $description = 'Safely update one published article translation_group_id and its current revision pointers without publishing or search side effects.';
+    protected $description = 'Safely update one article translation_group_id and its current revision pointers without publishing or search side effects.';
 
     private const SAFETY_FLAGS = [
         'no-publish',
@@ -86,9 +87,10 @@ final class ArticleUpdateTranslationGroupId extends Command
             return $this->summary(false, $dryRun, 'will_skip', $articleId, $currentTranslationGroupId, $newTranslationGroupId, null, null, $errors, []);
         }
 
+        $draftSnapshot = $this->option('private-draft-snapshot');
         $before = $this->snapshot($article);
         $after = $this->plannedSnapshot($article, $newTranslationGroupId);
-        $this->validateArticleLock($article, $expectedSlug, $currentTranslationGroupId, $newTranslationGroupId, $errors);
+        $this->validateArticleLock($article, $expectedSlug, $currentTranslationGroupId, $newTranslationGroupId, $errors, $draftSnapshot);
 
         if ($errors !== []) {
             return $this->summary(false, $dryRun, 'will_skip', $articleId, $currentTranslationGroupId, $newTranslationGroupId, $before, $after, $errors, []);
@@ -98,7 +100,16 @@ final class ArticleUpdateTranslationGroupId extends Command
             return $this->summary(true, true, 'would_update_translation_group_id', $articleId, $currentTranslationGroupId, $newTranslationGroupId, $before, $after, [], []);
         }
 
-        DB::transaction(function () use ($article, $newTranslationGroupId): void {
+        DB::transaction(function () use ($article, $newTranslationGroupId, $currentTranslationGroupId, $expectedSlug, $draftSnapshot): void {
+            if ($draftSnapshot !== null) {
+                $article = Article::withoutGlobalScopes()->lockForUpdate()->findOrFail($article->id);
+                $errors = [];
+                $this->validateArticleLock($article, $expectedSlug, $currentTranslationGroupId, $newTranslationGroupId, $errors, $draftSnapshot, true);
+                if ($errors !== []) {
+                    throw new RuntimeException('private_draft_group_move_prestate_changed');
+                }
+            }
+
             $article->forceFill([
                 'translation_group_id' => $newTranslationGroupId,
             ])->saveQuietly();
@@ -161,13 +172,18 @@ final class ArticleUpdateTranslationGroupId extends Command
     /**
      * @param  list<array<string,mixed>>  $errors
      */
-    private function validateArticleLock(Article $article, string $expectedSlug, string $currentTranslationGroupId, string $newTranslationGroupId, array &$errors): void
+    private function validateArticleLock(Article $article, string $expectedSlug, string $currentTranslationGroupId, string $newTranslationGroupId, array &$errors, ?string $draftSnapshot = null, bool $lock = false): void
     {
         if ((string) $article->slug !== $expectedSlug) {
             $errors[] = $this->issue('article.slug', 'slug_mismatch', 'Article slug does not match expected lock.');
         }
         if ((string) $article->translation_group_id !== $currentTranslationGroupId) {
             $errors[] = $this->issue('article.translation_group_id', 'translation_group_id_mismatch', 'Article translation_group_id does not match expected current lock.');
+        }
+        if ($draftSnapshot !== null) {
+            $this->validatePrivateDraft($article, $newTranslationGroupId, $draftSnapshot, $errors, $lock);
+
+            return;
         }
         if ((string) $article->status !== 'published' || ! (bool) $article->is_public || ! (int) $article->published_revision_id) {
             $errors[] = $this->issue('article.status', 'article_not_published_public', 'Identity cleanup is limited to published public articles with a published revision.');
@@ -184,6 +200,40 @@ final class ArticleUpdateTranslationGroupId extends Command
             ->where('translation_group_id', $newTranslationGroupId)
             ->exists()) {
             $errors[] = $this->issue('new_translation_group_id', 'translation_group_id_collision', 'Another article already uses the requested translation_group_id.');
+        }
+    }
+
+    private function validatePrivateDraft(Article $article, string $destination, string $snapshot, array &$errors, bool $lock): void
+    {
+        if ((int) $article->org_id !== 0 || ! $article->isSourceArticle() || $article->status !== 'draft'
+            || $article->lifecycle_state !== Article::LIFECYCLE_ACTIVE
+            || $article->is_public || $article->is_indexable || $article->sitemap_eligible || $article->llms_eligible
+            || $article->published_revision_id !== null || $article->published_at !== null || $article->scheduled_at !== null
+            || ! str_ends_with((string) $article->slug, '-legacy-draft')) {
+            $errors[] = $this->issue('article', 'isolated_private_source_draft_required', 'A private source draft at a legacy-draft slug is required.');
+
+            return;
+        }
+
+        \App\Support\ArticleSourceTargetSnapshot::assertPublicationHash($article, $snapshot, $lock);
+        $revisions = ArticleTranslationRevision::withoutGlobalScopes()->where('article_id', $article->id)
+            ->when($lock, fn ($query) => $query->lockForUpdate())->limit(2)->get();
+        $working = $revisions->first();
+        if ($revisions->count() !== 1 || (int) $working?->id !== (int) $article->working_revision_id
+            || (int) $working?->org_id !== 0 || (int) $working?->source_article_id !== (int) $article->id
+            || $working?->locale !== $article->locale || $working?->translation_group_id !== $article->translation_group_id
+            || $working?->revision_status !== ArticleTranslationRevision::STATUS_MACHINE_DRAFT
+            || $working?->published_at !== null || $working?->approved_at !== null || $working?->reviewed_at !== null
+            || filled($working?->authority_source_package) || filled($working?->authority_asset_key)) {
+            $errors[] = $this->issue('article.revision', 'isolated_machine_revision_required', 'A single unreviewed working revision with matching identity is required.');
+        }
+        $otherMembers = Article::withoutGlobalScopes()->withTrashed()->whereKeyNot($article->id)
+            ->where(function ($query) use ($article, $destination) {
+                $query->whereIn('translation_group_id', [$article->translation_group_id, $destination])
+                    ->orWhere('source_article_id', $article->id)->orWhere('translated_from_article_id', $article->id);
+            })->when($lock, fn ($query) => $query->lockForUpdate())->first(['id']);
+        if ($otherMembers !== null) {
+            $errors[] = $this->issue('translation_group_id', 'translation_group_id_collision', 'The original group has another member or the destination group is occupied.');
         }
     }
 
@@ -248,7 +298,9 @@ final class ArticleUpdateTranslationGroupId extends Command
         $snapshot = $this->snapshot($article);
         $snapshot['translation_group_id'] = $newTranslationGroupId;
         $snapshot['working_revision_translation_group_id'] = $newTranslationGroupId;
-        $snapshot['published_revision_translation_group_id'] = $newTranslationGroupId;
+        if ($article->published_revision_id !== null) {
+            $snapshot['published_revision_translation_group_id'] = $newTranslationGroupId;
+        }
 
         return $snapshot;
     }
