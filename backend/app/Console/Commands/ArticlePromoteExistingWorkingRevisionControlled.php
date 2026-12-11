@@ -11,6 +11,7 @@ use App\Models\ArticleSeoMeta;
 use App\Models\ArticleTestEdge;
 use App\Models\ArticleTranslationRevision;
 use App\Services\Audit\AuditLogger;
+use App\Services\Cms\ArticleBodyHeadingGuard;
 use App\Services\Cms\ArticleEditorialCompletenessGate;
 use App\Services\Cms\ArticlePublishService;
 use App\Services\Cms\ArticleReviewedCounterpartService;
@@ -49,10 +50,6 @@ final class ArticlePromoteExistingWorkingRevisionControlled extends Command
     private const SEO13_PREVIEW_EVIDENCE_SHA256 = 'd8ec2e4ba7bbc3c920cadcddfb7dabf5c632a006bb168c7ce51fee8b888f1fa9';
 
     private const SEO13_PREVIEW_REVISION_SET_SHA256 = 'ffbfd7f0396a7adce52e050642bb05050e25693e092b078cd67d75efe2d7ca95';
-
-    private const PRIVATE_ROUTE_PATTERN = '~(?<![A-Za-z0-9_-])/(?:result|results|orders|order|share|pay|payment|history|take)(?:/|[?#\s)"\']|$)~i';
-
-    private const SENSITIVE_QUERY_PATTERN = '/(?:[?&]|^)(?:result_id|order_id|payment_id|token|score|user_id|report_id)=/i';
 
     protected $signature = 'articles:promote-existing-working-revision
         {--blog-v1-file= : Exact frozen B4 blog cohort package; separate fixed-cohort lane}
@@ -557,7 +554,7 @@ final class ArticlePromoteExistingWorkingRevisionControlled extends Command
         if ($execute && $errors === []) {
             try {
                 $summary = $publisher->promoteExistingWorkingRevisionsAtomically(
-                    $this->seo13Targets(),
+                    self::seo13Targets(),
                     validateLockedBatch: function () use ($expectedState, $expectedRevisionSet): array {
                         $lockedSnapshot = $this->batchSnapshot();
                         if ($lockedSnapshot['errors'] !== []) {
@@ -651,7 +648,7 @@ final class ArticlePromoteExistingWorkingRevisionControlled extends Command
             return $snapshot;
         }
 
-        foreach ($this->seo13Targets() as $target) {
+        foreach (self::seo13Targets() as $target) {
             $row = $this->preflight(
                 $target['article_id'],
                 $target['working_revision_id'],
@@ -901,6 +898,17 @@ final class ArticlePromoteExistingWorkingRevisionControlled extends Command
             .' after preflight passes.';
     }
 
+    public static function ownsSeo13WorkingRevision(int $articleId, int $revisionId): bool
+    {
+        foreach (self::seo13Targets() as $target) {
+            if ($target['article_id'] === $articleId && $target['working_revision_id'] === $revisionId) {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
     /**
      * @return list<array{
      *   article_id:int,
@@ -912,7 +920,7 @@ final class ArticlePromoteExistingWorkingRevisionControlled extends Command
      *   canonical:string
      * }>
      */
-    private function seo13Targets(): array
+    private static function seo13Targets(): array
     {
         $targets = [
             [1, 446, 341, 'big-five-growth-guide', 'big5-v2-f29331ce54d2f28a7051702932c39aaf69d2bf61'],
@@ -1636,14 +1644,14 @@ final class ArticlePromoteExistingWorkingRevisionControlled extends Command
             (string) ($workingRevision?->seo_title ?? ''),
             (string) ($workingRevision?->seo_description ?? ''),
         ]);
-        if (preg_match(self::PRIVATE_ROUTE_PATTERN, $readerFacingText) === 1) {
+        if (preg_match(ArticleBodyHeadingGuard::PRIVATE_ROUTE_PATTERN, $readerFacingText) === 1) {
             $errors[] = $this->issue(
                 'working_revision.private_url_guard',
                 'private_route_found_in_working_revision',
                 'Private routes are forbidden in the promoted working revision.',
             );
         }
-        if (preg_match(self::SENSITIVE_QUERY_PATTERN, $readerFacingText) === 1) {
+        if (preg_match(ArticleBodyHeadingGuard::SENSITIVE_QUERY_PATTERN, $readerFacingText) === 1) {
             $errors[] = $this->issue(
                 'working_revision.private_url_guard',
                 'sensitive_query_key_found_in_working_revision',

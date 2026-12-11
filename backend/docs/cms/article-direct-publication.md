@@ -1,0 +1,16 @@
+# Routine Article publication
+
+Use this mode when the owner has authorized release of the selected Article(s). Draft and preview work do not send a publication request. Check current operating protection records before selecting a target. A backend hold or specialized reviewed counterpart remains in its own workflow.
+
+Use the existing Article draft import/update and translation preparation tools. Bind translations to the actual published source before selecting them for release. Select a verified cover for a new article. Use Media Library intake for new covers, including upload, variant generation and CDN verification. Reuse the expected category and tags in the draft. Existing articles retain their URL and indexability.
+
+The migration assigns only `admin.article.automation.publish` to the existing active configured service identity. Its registered key authenticates the request. Removing the dedicated role or the registered key revokes future requests. The request has no editor attestation or approval artifact. Build it in the target environment with:
+
+- `schema` = `fermatmind.cms_article_publication.v1`, `environment`, configured service `actor_id`, Unix `expires_at` (maximum 30 minutes), and `articles` (1–30 unique targets).
+- Each target has `id`, `working_revision_id`, `published_revision_id` (null on first publication), `published_body_sha256` (on updates), `state_sha256` from `ArticleSourceTargetSnapshot::publicationHash`, `protection_cleared`, and selected `fields`.
+- Allowed update fields are `content_md`, `title`, `excerpt`, `seo_title`, `seo_description`, and `cover`. To change the cover, include its verified `asset_id`, `expected_path` and localized `alt` in `cover`. For translations include `source: {revision_id, hash}` from the actual public source. Include `index_new_article: true` only when first-publication indexability is in scope.
+- Authenticate the exact request bytes with the registered local key. Call `articles:publish-controlled --publication-request=<file> --publication-signature=<base64-file> --dry-run`. Omit `--dry-run` to publish the selected articles. Keep credentials in their existing store.
+
+For each target, distinguish a rejected transaction, a successful publication, and a committed publication with pending cache closeout. If the original request expires, send a fresh authenticated request with `cache_request_sha256` set to the prior audited publication request hash, both revision ids set to the current published revision, and an empty fields list. This mode only revalidates the committed article. If a request is retried within its validity window, exact committed revisions are reused. Under a new request, re-read public state and omit already successful targets. Resume the existing media or cache path when appropriate. Confirm the public API and HTML, canonical, alternate locales, applicable schema and sitemap. Search submission is a separate action.
+
+To recover older content, fork retained revision fields as a new working revision and use a fresh publication request against the current public revision. Use the prior cover fields recorded in the publication audit to identify the previous Media Library asset. Preserve revision history.

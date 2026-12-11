@@ -8,6 +8,10 @@ use InvalidArgumentException;
 
 final class ArticleBodyHeadingGuard
 {
+    public const PRIVATE_ROUTE_PATTERN = '~(?<![A-Za-z0-9_-])/(?:result|results|orders|order|share|pay|payment|history|take)(?:/|[?#\s)"\']|$)~i';
+
+    public const SENSITIVE_QUERY_PATTERN = '/(?:[?&]|^)(?:result_id|order_id|payment_id|token|score|user_id|report_id)=/i';
+
     public function assertNoBodyH1(?string $contentMd = null, ?string $contentHtml = null): void
     {
         $violations = $this->violations($contentMd, $contentHtml);

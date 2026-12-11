@@ -210,7 +210,12 @@ final class ArticleReviewedCounterpartService
                 }
             } elseif ((int) $revision->org_id !== 0 || (int) $revision->article_id !== (int) $member->id
                 || $revision->locale !== $member->locale || $member->content_md !== $revision->content_md
-                || ! $reviews->hasFormalArticleApproval($member, $revision)) {
+                || (! $reviews->hasFormalArticleApproval($member, $revision)
+                    && ! \App\Models\AuditLog::withoutGlobalScopes()->where('org_id', 0)
+                        ->where('action', ArticlePublicationRequest::AUDIT_ACTION)->where('result', 'success')
+                        ->where('target_type', 'article')->where('target_id', (string) $member->id)
+                        ->where('meta_json->published_revision_id', (int) $revision->id)
+                        ->where('meta_json->body_sha256', hash('sha256', (string) $revision->content_md))->exists())) {
                 return [];
             }
         }

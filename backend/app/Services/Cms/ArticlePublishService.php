@@ -115,12 +115,13 @@ final class ArticlePublishService
         string $source = 'article_publish_service',
         bool $dispatchFollowUp = true,
         bool $invalidateDiscoverability = true,
+        ?ArticlePublicationRequest $direct = null,
     ): Article {
         if ($articleId <= 0) {
             throw new InvalidArgumentException('article_id must be positive.');
         }
 
-        $article = DB::transaction(function () use ($articleId): Article {
+        $article = DB::transaction(function () use ($articleId, $direct): Article {
             $article = Article::query()
                 ->withoutGlobalScopes()
                 ->where('id', $articleId)
@@ -131,8 +132,30 @@ final class ArticlePublishService
                 throw new RuntimeException('article not found.');
             }
 
-            $this->assertPublishable($article);
-            $publishedRevision = $this->resolvePublishableRevision($article);
+            if ($direct === null) {
+                $this->assertPublishable($article);
+                $publishedRevision = $this->resolvePublishableRevision($article);
+            } else {
+                if ($article->is_public || $article->published_revision_id !== null
+                    || ! in_array($article->status, ['draft', 'review_pending'], true)) {
+                    throw new InvalidArgumentException('article_first_publication_state_invalid');
+                }
+                $publishedRevision = ArticleTranslationRevision::withoutGlobalScopes()
+                    ->whereKey($article->working_revision_id)->lockForUpdate()->firstOrFail();
+                $direct->assertTarget($article, $publishedRevision, true);
+                $this->assertPublishableArticleProjection($article);
+                $this->articleBodyHeadingGuard->assertNoBodyH1((string) $publishedRevision->content_md);
+                $article->forceFill([
+                    'title' => $publishedRevision->title,
+                    'excerpt' => $publishedRevision->excerpt,
+                    'content_md' => $publishedRevision->content_md,
+                    'content_html' => null,
+                ]);
+                if (! $article->isSourceArticle()) {
+                    $article->translation_status = Article::TRANSLATION_STATUS_PUBLISHED;
+                    $article->translated_from_version_hash = $publishedRevision->translated_from_version_hash;
+                }
+            }
             if ($article->published_revision_id !== null && $article->published_revision_id !== $publishedRevision->id
                 && app(CmsEditorialReviewAttestationService::class)->requiresDelegatedArticleApproval($publishedRevision)) {
                 throw new RuntimeException('delegated_existing_review_requires_controlled_promotion');
@@ -148,6 +171,9 @@ final class ArticlePublishService
             $article->published_at = $publishedAt;
             $article->published_revision_id = $publishedRevision->id;
             $article->save();
+            if ($direct !== null && $article->isSourceArticle()) {
+                $publishedRevision->source_version_hash = $article->source_version_hash;
+            }
 
             $publishedRevision->forceFill([
                 'revision_status' => ArticleTranslationRevision::STATUS_PUBLISHED,
@@ -223,6 +249,7 @@ final class ArticlePublishService
         bool $invalidateDiscoverabilityCaches = true,
         ?Closure $onCommitted = null,
         bool $preserveOgTitle = false,
+        ?ArticlePublicationRequest $direct = null,
     ): Article {
         if ($articleId <= 0) {
             throw new InvalidArgumentException('article_id must be positive.');
@@ -245,7 +272,7 @@ final class ArticlePublishService
             throw new InvalidArgumentException('follow-up dispatch cannot run when release audit is held.');
         }
 
-        $article = DB::transaction(function () use ($articleId, $workingRevisionId, $currentPublishedRevisionId, $transactionGuard, $preserveOgTitle, $source): Article {
+        $article = DB::transaction(function () use ($articleId, $workingRevisionId, $currentPublishedRevisionId, $transactionGuard, $preserveOgTitle, $source, $direct): Article {
             $article = Article::query()
                 ->withoutGlobalScopes()
                 ->where('id', $articleId)
@@ -295,8 +322,9 @@ final class ArticlePublishService
                 throw new RuntimeException('working revision not found.');
             }
 
+            $direct?->assertTarget($article, $workingRevision, true);
             $attestations = app(CmsEditorialReviewAttestationService::class);
-            $delegated = $attestations->requiresDelegatedArticleApproval($workingRevision);
+            $delegated = $direct === null && $attestations->requiresDelegatedArticleApproval($workingRevision);
             if ($delegated) {
                 if ($source !== 'controlled_existing_article_working_revision_promotion' || $transactionGuard === null) {
                     throw new RuntimeException('delegated_existing_review_requires_controlled_promotion');
@@ -312,11 +340,11 @@ final class ArticlePublishService
                 }
             }
 
-            if ((string) $workingRevision->revision_status !== ArticleTranslationRevision::STATUS_APPROVED) {
+            if ($direct === null && (string) $workingRevision->revision_status !== ArticleTranslationRevision::STATUS_APPROVED) {
                 throw new InvalidArgumentException('working revision must be approved before promotion.');
             }
 
-            if (! $workingRevision->isPublishableForArticle($article)) {
+            if ($direct === null && ! $workingRevision->isPublishableForArticle($article)) {
                 throw new InvalidArgumentException('working revision is not publishable for this article.');
             }
 
@@ -384,6 +412,16 @@ final class ArticlePublishService
                 'published_revision_id' => $workingRevisionId,
             ])->save();
 
+            if ($direct !== null && $article->isSourceArticle()) {
+                $workingRevision->source_version_hash = $article->source_version_hash;
+            }
+            if ($direct !== null && ! $article->isSourceArticle()) {
+                $article->forceFill([
+                    'translation_status' => Article::TRANSLATION_STATUS_PUBLISHED,
+                    'translated_from_version_hash' => $workingRevision->translated_from_version_hash,
+                ])->saveQuietly();
+            }
+
             $workingRevision->forceFill([
                 'revision_status' => ArticleTranslationRevision::STATUS_PUBLISHED,
                 'published_at' => $publishedAt,
@@ -411,6 +449,8 @@ final class ArticlePublishService
                 ArticleSeoMeta::query()
                     ->withoutGlobalScopes()
                     ->where('article_id', $articleId)
+                    ->where('org_id', $article->org_id)
+                    ->where('locale', $article->locale)
                     ->update($seoUpdates);
             }
 

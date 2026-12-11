@@ -11,8 +11,10 @@ use App\Models\ArticleSeoMeta;
 use App\Models\ArticleTranslationRevision;
 use App\Services\Audit\AuditLogger;
 use App\Services\Cms\ArticleEditorialCompletenessGate;
+use App\Services\Cms\ArticlePublicationRequest;
 use App\Services\Cms\ArticlePublishService;
 use App\Services\Cms\CmsEditorialReviewAttestationService;
+use App\Services\Cms\DirectArticlePublication;
 use App\Support\ArticleSourceTargetSnapshot;
 use Illuminate\Console\Command;
 use Illuminate\Http\Request;
@@ -25,6 +27,8 @@ use RuntimeException;
 final class ArticlePublishControlled extends Command
 {
     protected $signature = 'articles:publish-controlled
+        {--publication-request= : Exact service-authenticated Article publication request file}
+        {--publication-signature= : Detached request authentication signature file}
         {--article=* : Article id to publish}
         {--expected-article-state-sha256= : Optional single-article editor snapshot, rechecked under the native transaction lock}
         {--revalidate-after-commit : Require strict cache closeout for one native article publication}
@@ -47,6 +51,10 @@ final class ArticlePublishControlled extends Command
 
     public function handle(ArticlePublishService $publisher, AuditLogger $auditLogger): int
     {
+        if ($this->option('publication-request') !== null || $this->option('publication-signature') !== null) {
+            return $this->publishDirect();
+        }
+
         if ($this->option('translation-locks') !== null && ($this->option('revalidate-after-commit') || $this->option('expected-article-state-sha256') !== null)) {
             $this->line(json_encode(['ok' => false, 'errors' => ['single_article_mode_required']], JSON_THROW_ON_ERROR));
 
@@ -184,6 +192,34 @@ final class ArticlePublishControlled extends Command
     /**
      * @return list<int>
      */
+    private function publishDirect(): int
+    {
+        try {
+            foreach (['article', 'confirm', 'preview-approved', 'ack-claim-warning', 'make-indexable',
+                'translation-locks', 'translation-sha256', 'expected-article-state-sha256', 'revalidate-after-commit'] as $option) {
+                if ($this->option($option)) {
+                    throw new \DomainException('article_publication_options_conflict');
+                }
+            }
+            $requestFile = (string) $this->option('publication-request');
+            $signatureFile = (string) $this->option('publication-signature');
+            if (! is_file($requestFile) || ! is_file($signatureFile) || filesize($requestFile) > 65536
+                || filesize($signatureFile) > 256) {
+                throw new \DomainException('article_publication_request_unavailable');
+            }
+            $request = ArticlePublicationRequest::authenticate(file_get_contents($requestFile), file_get_contents($signatureFile));
+            $result = app(DirectArticlePublication::class)->run($request, ! (bool) $this->option('dry-run'));
+        } catch (\DomainException $exception) {
+            $result = ['ok' => false, 'reason' => $exception->getMessage()];
+        } catch (\Throwable $exception) {
+            report($exception);
+            $result = ['ok' => false, 'reason' => 'article_publication_request_failed'];
+        }
+        $this->line(json_encode($result, JSON_THROW_ON_ERROR));
+
+        return $result['ok'] ? self::SUCCESS : self::FAILURE;
+    }
+
     private function articleIds(): array
     {
         $ids = [];
