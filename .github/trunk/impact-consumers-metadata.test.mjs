@@ -1,4 +1,4 @@
-import {mkdtempSync,mkdirSync,writeFileSync,rmSync} from 'node:fs';
+import {mkdtempSync,mkdirSync,readFileSync,writeFileSync,rmSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import assert from 'node:assert/strict';
 import test from 'node:test';
@@ -53,4 +53,21 @@ test('deleted proof definitions are resolved from the baseline without selecting
   const operations=selectOperations([path],root,{base,head});
   for(const key of ['big5_private_publish','riasec_private_publish','enneagram_private_publish','eq60_private_publish','url_truth','career_cache'])assert.equal(operations[key],false,key);
  } finally {rmSync(root,{recursive:true,force:true});}
+});
+
+
+test('exact Article RBAC grant does not republish unrelated authorities, and any migration drift is shared',()=>{
+  const migration='backend/database/migrations/2026_12_11_210000_grant_scoped_article_publication.php';
+  const scope=['career_cache','url_truth','scales_seed','big5_private_publish','riasec_private_publish','enneagram_private_publish','eq60_private_publish'];
+  const operations=selectOperations([migration]);
+  for(const key of scope) assert.equal(operations[key],false,key);
+  const root=mkdtempSync(tmpdir()+'/article-grant-consumers-');
+  try {
+    execFileSync('git',['init','-q',root]);
+    const directory=root+'/backend/database/migrations';
+    mkdirSync(directory,{recursive:true});
+    writeFileSync(root+'/'+migration,readFileSync(migration,'utf8')+'\n// changed migration bytes\n');
+    const changed=selectOperations([migration],root);
+    for(const key of scope) assert.equal(changed[key],true,key);
+  } finally {rmSync(root,{recursive:true,force:true});}
 });

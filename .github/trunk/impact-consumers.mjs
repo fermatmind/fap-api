@@ -1,4 +1,5 @@
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { readFileSync, existsSync } from 'node:fs';
 import { isEqOnlyPromotionRegistration } from './eq-new-source-package.mjs';
 import { isEqExistingOnlyPromotionRegistration, isEqExistingOnlyContextFactoryChange } from './eq-existing-public-package.mjs';
@@ -94,6 +95,19 @@ export function phpConsumers(root = process.cwd(), range = {}) {
   const consumer = expressions => closure(files.filter(path=>expressions.some(re=>re.test(path))));
   return {files: files.filter(path=>existsSync(`${root}/${path}`)), sources, edges, closure, consumer};
 }
+// The reviewed data migration writes only the Article service grant and RBAC
+// pivots. Keep migration validation and deployment, without republishing
+// unrelated authorities. Any change to the reviewed bytes is shared again.
+const articleGrantMigration = 'backend/database/migrations/2026_12_11_210000_grant_scoped_article_publication.php';
+const articleGrantSha = '69faec52fd24e20d291ce4a5d52047f456f40a7c157e769e86054a50a8c0ff3f';
+function isArticleGrantMigration(path, root) {
+  if (path !== articleGrantMigration) return false;
+  try {
+    return createHash('sha256').update(readFileSync(`${root}/${path}`)).digest('hex') === articleGrantSha;
+  } catch {
+    return false;
+  }
+}
 export function selectOperations(paths, root=process.cwd(), range={}) {
   let publicOnlyRegistration=false;
   let iqArticleSignatureOnly=false;
@@ -112,7 +126,7 @@ export function selectOperations(paths, root=process.cwd(), range={}) {
   const privatePaths=paths.filter(path=>!(publicOnlyRegistration&&path==='backend/config/content_promotion.php') && !(iqArticleSignatureOnly&&path==='backend/app/Services/ContentPromotion/PromotionContextFactory.php'));
   const graph=phpConsumers(root,range);
   const unknown=paths.some(p=>/^backend\/app\/.*\.php$/.test(p)&&!graph.sources.has(p));
-  const shared=unknown||paths.some(p=>/^backend\/(?:routes\/|bootstrap\/|database\/migrations\/|app\/(?:Http\/Middleware\/|Providers\/)|composer\.(?:json|lock)$|config\/(?:app|database|auth|cache|fap|content_packs)\.php$)/.test(p));
+  const shared=unknown||paths.some(p=>!isArticleGrantMigration(p,root)&&/^backend\/(?:routes\/|bootstrap\/|database\/migrations\/|app\/(?:Http\/Middleware\/|Providers\/)|composer\.(?:json|lock)$|config\/(?:app|database|auth|cache|fap|content_packs)\.php$)/.test(p));
   const affected=(roots,inputs=[])=>shared || paths.some(p=>roots.has(p)||inputs.some(prefix=>p.startsWith(prefix)));
   const family={
     big5:graph.consumer([/\/(?:BigFivePrivateResult(?:CompileService|PackLoader)|BigFiveContentCompileService)\.php$/, /\/Services\/(?:Report|Content)\/[^/]*(?:BigFive|Big5)[^/]*\.php$/]),
