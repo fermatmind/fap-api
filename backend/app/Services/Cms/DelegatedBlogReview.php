@@ -19,6 +19,7 @@ use App\Services\ReviewGovernance\ReviewAttestationService;
 use App\Support\ArticleSourceTargetSnapshot;
 use DomainException;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Str;
 
 /**
  * @review-surface article
@@ -254,11 +255,25 @@ final readonly class DelegatedBlogReview
         if (! $article->is_indexable || ! $seo?->is_indexable
             || preg_match('/(?:^|[\s,;])(?:noindex|none)(?:$|[\s,;])/i', (string) $seo->robots) === 1
             || in_array($article->lifecycle_state, [Article::LIFECYCLE_ARCHIVED, Article::LIFECYCLE_SOFT_DELETED], true)
-            || ($meta['sensitivity_level'] ?? 'normal') !== 'normal'
-            || ($meta['content_track'] ?? 'editorial_journal') !== 'editorial_journal'
             || ($meta['legal_review_required'] ?? false) || ($meta['science_review_required'] ?? false)
             || app(ArticleReviewedCounterpartService::class)->publicationAnchor($article) !== null) {
             throw new DomainException('delegated_existing_blog_review_protected');
+        }
+
+        if (($meta['sensitivity_level'] ?? 'normal') !== 'normal'
+            || ($meta['content_track'] ?? 'editorial_journal') !== 'editorial_journal') {
+            $published = ArticleTranslationRevision::withoutGlobalScopes()
+                ->where('org_id', $article->org_id)->where('article_id', $article->id)
+                ->when($lock, fn ($query) => $query->lockForUpdate())->find($article->published_revision_id);
+            $limitedGovernance = [
+                ['evergreen_knowledge', 'career_sensitive'],
+                ['editorial_journal', 'career_guidance_non_diagnostic'],
+            ];
+            if (! in_array([$meta['content_track'] ?? 'editorial_journal', $meta['sensitivity_level'] ?? 'normal'], $limitedGovernance, true)
+                || ! $published
+                || ! $this->isWorksheetReferralOnly($article->locale, (string) $published->content_md, (string) $revision->content_md)) {
+                throw new DomainException('delegated_existing_blog_review_protected');
+            }
         }
 
         $import = ArticleEditorialPackageImport::withoutGlobalScopes()->where('article_id', $article->id)
@@ -268,6 +283,51 @@ final readonly class DelegatedBlogReview
         ) || data_get($import?->claim_result_json, 'status') !== 'passed') {
             throw new DomainException('delegated_existing_blog_review_body_only_import_required');
         }
+    }
+
+    private function isWorksheetReferralOnly(string $locale, string $published, string $working): bool
+    {
+        // These localized navigation sentences add no claims. The gate also runs at promotion.
+        $referrals = match ($locale) {
+            'en' => [
+                'After trying one course activity, use the [career exploration worksheet](https://fermatmind.com/en/career/interest-worksheet#my-worksheet) to record what you did and whether you would do it again.',
+                'Use the [career exploration worksheet](https://fermatmind.com/en/career/interest-worksheet#my-worksheet) to record the small task you chose for this week and whether you would do it again.',
+            ],
+            'zh-TW' => [
+                '試做一項課程活動後，用[職涯探索工作表](https://fermatmind.com/zh-TW/career/interest-worksheet#my-worksheet)記下做了什麼、願不願意再做一次。',
+                '把本週選的小任務填進[職涯探索工作表](https://fermatmind.com/zh-TW/career/interest-worksheet#my-worksheet)，做完再記下自己願不願意重做。',
+            ],
+            'zh-CN' => [
+                '试过一项课程活动后，用[职业探索工作表](https://fermatmind.com/zh/career/interest-worksheet#my-worksheet)记下做了什么、愿不愿意再做一次。',
+                '把本周选的小任务填进[职业探索工作表](https://fermatmind.com/zh/career/interest-worksheet#my-worksheet)，做完再记下自己愿不愿意重做。',
+            ],
+            default => [],
+        };
+
+        $options = ['html_input' => 'strip', 'allow_unsafe_links' => false];
+        $workingParts = explode("\n\n", $working);
+        foreach ($referrals as $referral) {
+            if (substr_count($working, $referral) !== 1 || str_contains($published, $referral)) {
+                continue;
+            }
+            $index = array_search($referral, $workingParts, true);
+            if ($index === false) {
+                continue;
+            }
+            $restored = $workingParts;
+            array_splice($restored, $index, 1);
+            if (implode("\n\n", $restored) !== $published) {
+                continue;
+            }
+            // An exact text insertion must also render as a standalone linked paragraph.
+            $renderedReferral = Str::markdown($referral, $options);
+            $renderedWorking = Str::markdown($working, $options);
+
+            return substr_count($renderedWorking, $renderedReferral) === 1
+                && str_replace($renderedReferral, '', $renderedWorking) === Str::markdown($published, $options);
+        }
+
+        return false;
     }
 
     private function record(array $row, Article $article, ArticleTranslationRevision $revision, ?EditorialReview $review, int $owner, int $delegate, string $packetHash, string $keyHash, bool $existing): void

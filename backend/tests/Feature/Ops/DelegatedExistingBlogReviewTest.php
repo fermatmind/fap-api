@@ -12,6 +12,7 @@ use App\Models\ArticleSeoMeta;
 use App\Models\ArticleTag;
 use App\Models\ArticleTranslationRevision as Revision;
 use App\Models\AuditLog;
+use App\Models\EditorialReview;
 use App\Services\BigFive\AuthorityV2\VisibleProvenance\BigFiveVisibleProvenanceProjector;
 use App\Services\Cms\ArticlePublishedProvenanceBinder;
 use App\Services\Cms\ArticleSeoService;
@@ -163,6 +164,128 @@ final class DelegatedExistingBlogReviewTest extends TestCase
                 $this->assertSame($before->content_md, $target->fresh()->publishedRevision->content_md);
             }
         }
+    }
+
+    #[DataProvider('worksheetReferralGroups')]
+    public function test_governed_worksheet_referral_preserves_metadata_and_uses_current_source(
+        string $slug, array $zh, array $en, array $tw, array $governance, string $referral,
+    ): void {
+        $this->useWorksheetFixture($zh[0], $referral);
+        $this->useWorksheetFixture($en[0], $zh[0] === 53
+            ? 'After trying one course activity, use the [career exploration worksheet](https://fermatmind.com/en/career/interest-worksheet#my-worksheet) to record what you did and whether you would do it again.'
+            : 'Use the [career exploration worksheet](https://fermatmind.com/en/career/interest-worksheet#my-worksheet) to record the small task you chose for this week and whether you would do it again.');
+        $this->useWorksheetFixture($tw[0], $zh[0] === 53
+            ? '試做一項課程活動後，用[職涯探索工作表](https://fermatmind.com/zh-TW/career/interest-worksheet#my-worksheet)記下做了什麼、願不願意再做一次。'
+            : '把本週選的小任務填進[職涯探索工作表](https://fermatmind.com/zh-TW/career/interest-worksheet#my-worksheet)，做完再記下自己願不願意重做。');
+        $source = $this->article($slug, 'zh-CN', $zh);
+        $targets = [$this->article($slug, 'en', $en, $source), $this->article($slug, 'zh-TW', $tw, $source)];
+        $schema = ['editorial_package_v1' => $governance];
+        $source->seoMeta->updateQuietly(['schema_json' => $schema]);
+        $review = EditorialReview::withoutGlobalScopes()->create([
+            'org_id' => 0, 'content_type' => 'article', 'content_id' => $source->id,
+            'workflow_state' => EditorialReview::STATE_IN_REVIEW, 'owner_admin_user_id' => $this->owner,
+            'reviewer_admin_user_id' => $this->owner, 'submitted_by_admin_user_id' => $this->owner,
+            'submitted_at' => now(), 'last_transition_at' => now(),
+        ]);
+
+        $this->approve([$this->row($source->fresh(), 0)]);
+        $this->assertSame($this->owner, $review->fresh()->owner_admin_user_id);
+        $this->assertSame($this->delegate, $review->fresh()->reviewed_by_admin_user_id);
+        $this->assertSame($zh[1], $source->fresh()->published_revision_id);
+        $this->promote($source->fresh());
+        $source->refresh();
+        $this->assertSame($zh[2], $source->published_revision_id);
+        $this->assertSame($schema, $source->seoMeta->schema_json);
+        $this->assertSame($this->frozen[$zh[0]]['new'], $source->publishedRevision->content_md);
+        $this->assertSame($this->delegate, $source->publishedRevision->reviewed_by);
+
+        foreach ($targets as $target) {
+            $this->bindSource($target, $source);
+            $this->failReview([$this->row($target->fresh(), $zh[1])], 'delegated_blog_review_source_drift');
+        }
+
+        // Reproduce the sensitive English translation in the second group.
+        if ($zh[0] === 72) {
+            $targets[0]->fresh()->seoMeta->updateQuietly(['schema_json' => $schema]);
+        }
+
+        $this->approve(array_map(fn (Article $a) => $this->row($a->fresh(), $zh[2]), $targets));
+        foreach ($targets as $target) {
+            $target->refresh();
+            $governanceBefore = $target->seoMeta->schema_json;
+            $this->promote($target);
+            $readback = $target->fresh();
+            $this->assertSame($target->working_revision_id, $readback->published_revision_id);
+            $this->assertSame($governanceBefore, $readback->seoMeta->schema_json);
+        }
+    }
+
+    public static function worksheetReferralGroups(): array
+    {
+        return [
+            '53@2552' => [
+                'gaokao-score-major-shortlist-riasec-checklist', [53, 1812, 2552], [194, 1815, 1901], [385, 1818, 1902],
+                ['content_track' => 'evergreen_knowledge', 'sensitivity_level' => 'career_sensitive'],
+                '试过一项课程活动后，用[职业探索工作表](https://fermatmind.com/zh/career/interest-worksheet#my-worksheet)记下做了什么、愿不愿意再做一次。',
+            ],
+            '72@2586' => [
+                'major-career-mismatch-job-search-skills-plan', [72, 1711, 2586], [73, 1713, 1903], [414, 1715, 1904],
+                ['sensitivity_level' => 'career_guidance_non_diagnostic'],
+                '把本周选的小任务填进[职业探索工作表](https://fermatmind.com/zh/career/interest-worksheet#my-worksheet)，做完再记下自己愿不愿意重做。',
+            ],
+        ];
+    }
+
+    #[DataProvider('worksheetReferralGroups')]
+    public function test_governed_referral_rejects_any_other_edit_even_with_fresh_review_packet(
+        string $slug, array $zh, array $en, array $tw, array $governance, string $referral,
+    ): void {
+        $this->useWorksheetFixture($zh[0], $referral);
+        $article = $this->article($slug, 'zh-CN', $zh);
+        $article->seoMeta->updateQuietly(['schema_json' => ['editorial_package_v1' => $governance]]);
+        $new = $this->frozen[$zh[0]]['new'];
+        foreach ([
+            $new."\n\n补充一段新的职业建议。",
+            str_replace('#my-worksheet', '#different-section', $new),
+            str_replace('/zh/career/', '/en/career/', $new),
+            str_replace('#my-worksheet', '?entry_surface=example#my-worksheet', $new),
+            str_replace($referral, $referral."\n\n".$referral, $new),
+        ] as $candidate) {
+            $this->assertNotSame($new, $candidate);
+            $this->replaceWorkingBody($article, $candidate);
+            $this->failReview([$this->row($article->fresh(), 0)], 'delegated_existing_blog_review_protected');
+            $this->assertSame($zh[1], $article->fresh()->published_revision_id);
+            $this->assertSame('human_review', $article->fresh()->workingRevision->revision_status);
+        }
+        $this->replaceWorkingBody($article, $new);
+        $article->seoMeta->updateQuietly(['schema_json' => ['editorial_package_v1' => $governance + ['science_review_required' => true]]]);
+        $this->failReview([$this->row($article->fresh(), 0)], 'delegated_existing_blog_review_protected');
+    }
+
+    private function useWorksheetFixture(int $articleId, string $referral): void
+    {
+        if (isset($this->frozen[$articleId])) {
+            return;
+        }
+
+        $old = str_contains($referral, '/en/')
+            ? str_repeat('Existing guidance already published with no new claim. ', 90)
+            : str_repeat('这段文字模拟既有正文用于核对存量文章版本差量。', 135);
+        $this->frozen[$articleId] = ['old' => $old, 'new' => $old."\n\n".$referral];
+    }
+
+    private function replaceWorkingBody(Article $article, string $body): void
+    {
+        $working = $article->fresh()->workingRevision;
+        $projected = (clone $article)->forceFill(['content_md' => $body, 'content_html' => null]);
+        $fields = ['content_md' => $body];
+        if ($article->isSourceArticle()) {
+            $fields['source_version_hash'] = $fields['translated_from_version_hash'] = $projected->computeSourceVersionHash();
+        }
+        $working->updateQuietly($fields);
+        $import = ArticleEditorialPackageImport::withoutGlobalScopes()->where('article_id', $article->id)->latest('id')->firstOrFail();
+        $hash = hash('sha256', preg_replace("/\r\n?/", "\n", trim($body)));
+        $import->updateQuietly(['body_hash' => $hash, 'exactness_json' => array_replace($import->exactness_json, ['body_hash' => $hash])]);
     }
 
     #[DataProvider('citationVisibility')]
