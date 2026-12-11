@@ -10,6 +10,8 @@ use App\Models\Article;
 use App\Models\ArticleSeoMeta;
 use App\Models\ArticleTranslationRevision;
 use App\Models\AuditLog;
+use App\Models\CareerGuide;
+use App\Models\CareerJob;
 use App\Services\Cms\ArticlePublishService;
 use App\Services\Cms\ContentReleasePathPlanner;
 use Illuminate\Foundation\Testing\RefreshDatabase;
@@ -57,6 +59,36 @@ final class ContentReleasePathPlannerTest extends TestCase
         $this->assertContains('/zh/career/guides/career-decision-guide', $paths);
         $this->assertContains('/llms.txt', $paths);
         $this->assertContains('/llms-full.txt', $paths);
+    }
+
+    #[DataProvider('cacheLocales')]
+    public function test_native_paths_match_the_web_receipt_fixture(string $locale, string $segment, array $additional): void
+    {
+        $article = $this->articleWithSeoMeta($locale, []);
+        $article->slug = 'cache-demo';
+        $planner = app(ContentReleasePathPlanner::class);
+        $paths = ["/{$segment}", "/{$segment}/articles", "/{$segment}/articles/cache-demo", '/llms.txt', '/llms-full.txt'];
+        $this->assertSame($paths, $planner->paths('article', $article));
+
+        $paths[] = '/sitemap.xml';
+        $this->assertSame([...$paths, ...$additional], $planner->expectedArticleReceiptPaths($article, $paths));
+        $this->assertSame(
+            ["/{$segment}", "/{$segment}/career/guides/cache-demo", '/llms.txt', '/llms-full.txt'],
+            $planner->paths('guide', (new CareerGuide)->forceFill(['locale' => $locale, 'slug' => 'cache-demo'])),
+        );
+        $this->assertSame(
+            ["/{$segment}", "/{$segment}/career/jobs/cache-demo", '/llms.txt', '/llms-full.txt'],
+            $planner->paths('job', (new CareerJob)->forceFill(['locale' => $locale, 'slug' => 'cache-demo'])),
+        );
+    }
+
+    public static function cacheLocales(): array
+    {
+        return [
+            ['en', 'en', ['/zh/articles', '/zh/articles/cache-demo']],
+            ['zh-CN', 'zh', ['/en/articles', '/en/articles/cache-demo']],
+            ['zh-TW', 'zh-TW', []],
+        ];
     }
 
     public function test_bilingual_cms_follow_up_reads_final_metadata_only_after_commit(): void

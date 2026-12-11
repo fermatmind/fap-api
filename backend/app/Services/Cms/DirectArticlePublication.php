@@ -12,6 +12,7 @@ use App\Models\ArticleTranslationRevision;
 use App\Models\AuditLog;
 use App\Models\MediaAsset;
 use App\Support\ArticleSourceTargetSnapshot;
+use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Throwable;
 
@@ -38,11 +39,12 @@ final class DirectArticlePublication
 
             if (in_array($result['status'], ['published', 'already_published'], true)) {
                 try {
-                    ContentReleaseFollowUp::dispatchArticlePathsStrict(
-                        Article::withoutGlobalScopes()->findOrFail($id),
-                        self::SOURCE,
-                        includeDiscoverability: true,
-                    );
+                    $article = Article::withoutGlobalScopes()->findOrFail($id);
+                    if (isset($row['cache_request_sha256']) && $article->locale === 'zh-TW') {
+                        $this->closeTraditionalArticleCache($article, $row);
+                    } else {
+                        ContentReleaseFollowUp::dispatchArticlePathsStrict($article, self::SOURCE, includeDiscoverability: true);
+                    }
                     $result['cache'] = 'success';
                 } catch (Throwable $exception) {
                     report($exception);
@@ -54,6 +56,27 @@ final class DirectArticlePublication
 
         return ['ok' => collect($results)->every(fn ($row) => $row['status'] !== 'blocked' && ($row['cache'] ?? null) !== 'pending'),
             'dry_run' => ! $apply, 'articles' => $results];
+    }
+
+    private function closeTraditionalArticleCache(Article $article, array $row): void
+    {
+        $article->load(['publishedRevision', 'seoMeta']);
+        $revision = $article->publishedRevision;
+        $path = '/zh-TW/articles/'.$article->slug;
+        $canonical = $article->seoMeta?->canonical_url;
+
+        if (! $revision || (int) $revision->id !== $row['published_revision_id']
+            || ! $revision->isPubliclyReadableForArticle($article)
+            || ! preg_match('/\A[a-z0-9][a-z0-9-]*\z/', $article->slug)
+            || ! in_array($canonical, [$path, 'https://fermatmind.com'.$path], true)
+            || ! hash_equals($row['published_body_sha256'], hash('sha256', (string) $article->content_md))) {
+            throw new \DomainException('article_cache_retry_publication_changed');
+        }
+
+        ContentReleaseFollowUp::dispatchArticleDetailStrict(
+            $article, $path, $row['published_body_sha256'], self::SOURCE,
+            Request::create('/ops/articles/controlled-publication', 'POST'),
+        );
     }
 
     private function publish(ArticlePublicationRequest $request, int $id, array $row, bool $apply): array

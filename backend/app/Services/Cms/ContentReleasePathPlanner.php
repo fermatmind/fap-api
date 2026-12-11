@@ -194,14 +194,35 @@ final class ContentReleasePathPlanner
         return is_array($metadata) ? $metadata : [];
     }
 
-    private function localeSegment(string $locale): string
+    public function localeSegment(string $locale): string
     {
-        return str_starts_with(strtolower(trim($locale)), 'zh') ? 'zh' : 'en';
+        $normalized = strtolower(trim($locale));
+
+        return match (true) {
+            $normalized === 'zh-tw' => 'zh-TW',
+            str_starts_with($normalized, 'zh') => 'zh',
+            default => 'en',
+        };
+    }
+
+    /** @param list<string> $paths
+     * @return list<string>
+     */
+    public function expectedArticleReceiptPaths(Article $article, array $paths): array
+    {
+        $segments = $this->localeSegment($article->locale) === 'zh-TW' ? ['zh-TW'] : ['zh', 'en'];
+
+        return $this->dedupe([
+            ...$paths,
+            ...array_map(static fn (string $segment) => "/{$segment}/articles", $segments),
+            ...array_map(static fn (string $segment) => "/{$segment}/articles/{$article->slug}", $segments),
+            '/llms.txt', '/llms-full.txt',
+        ]);
     }
 
     private function homePath(string $locale): string
     {
-        return $locale === 'zh' ? '/zh' : '/en';
+        return '/'.$locale;
     }
 
     private function personalityPath(string $value, string $locale): string

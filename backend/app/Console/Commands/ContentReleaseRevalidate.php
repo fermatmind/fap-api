@@ -64,7 +64,7 @@ final class ContentReleaseRevalidate extends Command
         }
 
         if ($type === 'article-taxonomy') {
-            return $this->articleTaxonomySummary($execute, $dryRun, $issues);
+            return $this->articleTaxonomySummary($pathPlanner, $execute, $dryRun, $issues);
         }
 
         $issues[] = 'unsupported_type';
@@ -80,7 +80,7 @@ final class ContentReleaseRevalidate extends Command
     {
         $scope = trim((string) $this->option('scope'));
         if ($scope === 'article-detail-only') {
-            return $this->articleDetailOnlySummary($execute, $dryRun, $issues);
+            return $this->articleDetailOnlySummary($pathPlanner, $execute, $dryRun, $issues);
         }
         if ($scope !== '') {
             $issues[] = 'unsupported_scope';
@@ -130,7 +130,7 @@ final class ContentReleaseRevalidate extends Command
      * @param  list<string>  $issues
      * @return array<string,mixed>
      */
-    private function articleDetailOnlySummary(bool $execute, bool $dryRun, array $issues): array
+    private function articleDetailOnlySummary(ContentReleasePathPlanner $pathPlanner, bool $execute, bool $dryRun, array $issues): array
     {
         $articleId = (int) $this->option('article-id');
         $expectedSlug = trim((string) $this->option('expected-slug'));
@@ -149,7 +149,7 @@ final class ContentReleaseRevalidate extends Command
         if ($expectedSlug === '' || ! $this->isCanonicalSlug($expectedSlug)) {
             $issues[] = 'expected_slug_required';
         }
-        if (! in_array($expectedLocale, ['en', 'zh-CN'], true)) {
+        if (! in_array($expectedLocale, ['en', 'zh-CN', 'zh-TW'], true)) {
             $issues[] = 'expected_locale_required';
         }
         if ($expectedPublishedRevisionId <= 0) {
@@ -190,7 +190,7 @@ final class ContentReleaseRevalidate extends Command
             ? $this->absoluteCanonicalUrl((string) $seoMeta->canonical_url)
             : '';
         $canonicalPath = $slug !== '' && $this->isCanonicalSlug($slug)
-            ? '/'.$this->localeSegment($locale).'/articles/'.$slug
+            ? '/'.$pathPlanner->localeSegment($locale).'/articles/'.$slug
             : null;
 
         if ($article instanceof Article) {
@@ -243,24 +243,12 @@ final class ContentReleaseRevalidate extends Command
 
         if ($ok && $execute && $article instanceof Article) {
             try {
-                $cacheReceipts = ContentReleaseFollowUp::dispatchExplicitPaths(
-                    'article',
+                $cacheReceipts = ContentReleaseFollowUp::dispatchArticleDetailStrict(
                     $article,
-                    $paths,
+                    $canonicalPath,
+                    $contentSha256,
                     $this->safeSource(),
                     Request::create('/ops/content-release/revalidate-command', 'POST'),
-                    [
-                        'path_scope' => 'article_detail_only',
-                        'published_revision_id' => $publishedRevisionId,
-                        'content_sha256' => $contentSha256,
-                    ],
-                    broadcast: false,
-                    throwOnFailure: true,
-                    expectedCacheReceipt: [
-                        'revalidated_paths' => $paths,
-                        'invalidated_tags' => $expectedTags,
-                        'rejected_paths' => [],
-                    ],
                 );
             } catch (\Throwable) {
                 $issues[] = 'revalidation_dispatch_failed';
@@ -301,7 +289,7 @@ final class ContentReleaseRevalidate extends Command
      * @param  list<string>  $issues
      * @return array<string,mixed>
      */
-    private function articleTaxonomySummary(bool $execute, bool $dryRun, array $issues): array
+    private function articleTaxonomySummary(ContentReleasePathPlanner $pathPlanner, bool $execute, bool $dryRun, array $issues): array
     {
         $articleIds = $this->integerList((string) $this->option('article-ids'), 'article_ids', $issues);
         $expectedSlugs = $this->stringList((string) $this->option('expected-slugs'));
@@ -333,9 +321,15 @@ final class ContentReleaseRevalidate extends Command
         if ($requireStateLock && $execute && ! $this->isSha256($expectedContentSetSha256)) {
             $issues[] = 'expected_content_set_sha256_required';
         }
+        $indexLocale = match ($includeIndex) {
+            '/zh/articles' => 'zh',
+            '/en/articles' => 'en',
+            '/zh-TW/articles' => 'zh-TW',
+            default => null,
+        };
         if ($includeIndex === '') {
             $issues[] = 'include_index_required';
-        } elseif (! in_array($includeIndex, ['/zh/articles', '/en/articles'], true)) {
+        } elseif ($indexLocale === null) {
             $issues[] = 'include_index_not_allowed';
         }
 
@@ -347,17 +341,14 @@ final class ContentReleaseRevalidate extends Command
             }
         }
 
-        $paths = $includeIndex !== '' && in_array($includeIndex, ['/zh/articles', '/en/articles'], true)
-            ? [$includeIndex]
-            : [];
-        $indexLocale = str_starts_with($includeIndex, '/zh/') ? 'zh' : (str_starts_with($includeIndex, '/en/') ? 'en' : null);
+        $paths = $indexLocale === null ? [] : [$includeIndex];
         $articleSummaries = [];
         $contentRows = [];
         $stateRows = [];
 
         foreach ($articles as $index => $article) {
             $slug = trim((string) $article->slug);
-            $locale = $this->localeSegment((string) $article->locale);
+            $locale = $pathPlanner->localeSegment((string) $article->locale);
             $expectedSlug = $expectedSlugs[$index] ?? null;
             $expectedPublishedRevisionId = $expectedPublishedRevisionIds[$index] ?? null;
             $publishedRevision = $article->publishedRevision;
@@ -608,11 +599,6 @@ final class ContentReleaseRevalidate extends Command
         ), static fn (string $item): bool => $item !== ''));
     }
 
-    private function localeSegment(string $locale): string
-    {
-        return str_starts_with(strtolower(trim($locale)), 'zh') ? 'zh' : 'en';
-    }
-
     private function isCanonicalSlug(string $slug): bool
     {
         return preg_match('/^[a-z0-9][a-z0-9-]*$/', $slug) === 1;
@@ -659,7 +645,7 @@ final class ContentReleaseRevalidate extends Command
             'org_id' => 0,
             'title' => 'Article taxonomy revalidation '.implode(',', $articleIds),
             'slug' => 'article-taxonomy',
-            'locale' => $locale === 'zh' ? 'zh-CN' : 'en',
+            'locale' => $locale === 'zh' ? 'zh-CN' : $locale,
             'status' => 'published',
             'is_public' => true,
             'published_at' => now(),
