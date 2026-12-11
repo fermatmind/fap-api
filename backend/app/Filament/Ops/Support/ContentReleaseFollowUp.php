@@ -25,7 +25,8 @@ final class ContentReleaseFollowUp
         if (! self::articleCacheConfigured()) {
             throw new \RuntimeException('Article cache transport is not configured.');
         }
-        $paths = app(ContentReleasePathPlanner::class)->paths('article', $article);
+        $planner = app(ContentReleasePathPlanner::class);
+        $paths = $planner->paths('article', $article);
         if ($paths === []) {
             throw new \RuntimeException('No committed article paths were resolved.');
         }
@@ -36,11 +37,7 @@ final class ContentReleaseFollowUp
             Request::create('/ops/articles/controlled-publication', 'POST'),
             broadcast: false, throwOnFailure: true,
             expectedCacheReceipt: [
-                'revalidated_paths' => array_values(array_unique([
-                    ...$paths, '/zh/articles', '/en/articles',
-                    '/zh/articles/'.$article->slug, '/en/articles/'.$article->slug,
-                    '/llms.txt', '/llms-full.txt',
-                ])),
+                'revalidated_paths' => $planner->expectedArticleReceiptPaths($article, $paths),
                 'rejected_paths' => [],
                 'invalidated_tags' => [
                     'article-detail:'.$article->locale.':'.$article->slug,
@@ -50,6 +47,39 @@ final class ContentReleaseFollowUp
         if (count($receipts) !== count(self::cacheInvalidationUrls())) {
             throw new \RuntimeException('Article cache acknowledgement is missing.');
         }
+    }
+
+    /** Strict acknowledgement for one revision-bound detail, without follow-ups. */
+    public static function dispatchArticleDetailStrict(\App\Models\Article $article, string $canonicalPath, string $bodySha256, string $source, Request $request): array
+    {
+        if (! self::articleCacheConfigured()) {
+            throw new \RuntimeException('Article cache transport is not configured.');
+        }
+
+        $receipts = self::dispatchExplicitPaths(
+            'article', $article, [$canonicalPath], $source, $request,
+            [
+                'path_scope' => 'article_detail_only',
+                'published_revision_id' => (int) $article->published_revision_id,
+                'content_sha256' => $bodySha256,
+            ],
+            broadcast: false,
+            throwOnFailure: true,
+            expectedCacheReceipt: [
+                'revalidated_paths' => [$canonicalPath],
+                'invalidated_tags' => [
+                    'article-detail:'.$article->locale.':'.$article->slug,
+                    'article-seo:'.$article->locale.':'.$article->slug,
+                ],
+                'rejected_paths' => [],
+            ],
+            includeReviewedCounterparts: false,
+        );
+        if (count($receipts) !== count(self::cacheInvalidationUrls())) {
+            throw new \RuntimeException('Article cache acknowledgement is missing.');
+        }
+
+        return $receipts;
     }
 
     public static function dispatch(string $type, object $record, string $source, ?Request $request = null): void

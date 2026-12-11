@@ -288,24 +288,17 @@ final class ArticlePromoteExistingWorkingRevisionControlled extends Command
                     DB::afterCommit(function () use ($article, $endpoints, &$summary): void {
                         try {
                             $record = $article->fresh(['publishedRevision', 'seoMeta']);
-                            $paths = app(ContentReleasePathPlanner::class)->paths('article', $record);
+                            $planner = app(ContentReleasePathPlanner::class);
+                            $paths = $planner->paths('article', $record);
                             if ($paths === []) {
                                 throw new RuntimeException('No committed article paths were resolved.');
                             }
-                            // The existing frontend article consumer appends both
-                            // locale list/detail defaults. Match that exact native
-                            // response, rather than accepting an arbitrary superset.
-                            $receiptPaths = array_values(array_unique([
-                                ...$paths, '/zh/articles', '/en/articles',
-                                '/zh/articles/'.$record->slug, '/en/articles/'.$record->slug,
-                                '/llms.txt', '/llms-full.txt',
-                            ]));
                             $receipts = ContentReleaseFollowUp::dispatchExplicitPaths(
                                 'article', $record, $paths, 'controlled_existing_article_working_revision_promotion',
                                 Request::create('/ops/articles/controlled-promotion', 'POST'),
                                 broadcast: false, throwOnFailure: true,
                                 expectedCacheReceipt: [
-                                    'revalidated_paths' => $receiptPaths,
+                                    'revalidated_paths' => $planner->expectedArticleReceiptPaths($record, $paths),
                                     'rejected_paths' => [],
                                     'invalidated_tags' => [
                                         'article-detail:'.$record->locale.':'.$record->slug,

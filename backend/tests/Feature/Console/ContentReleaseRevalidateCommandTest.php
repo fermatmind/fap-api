@@ -10,6 +10,7 @@ use App\Models\ArticleTranslationRevision;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Http;
+use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\TestCase;
 
 final class ContentReleaseRevalidateCommandTest extends TestCase
@@ -442,8 +443,10 @@ final class ContentReleaseRevalidateCommandTest extends TestCase
         Http::assertNothingSent();
     }
 
-    public function test_article_detail_only_execute_sends_exact_payload_and_requires_exact_receipt(): void
+    #[DataProvider('exactLocales')]
+    public function test_article_detail_only_execute_sends_exact_payload_and_requires_exact_receipt(string $locale, string $segment): void
     {
+        $path = "/{$segment}/articles/exact-execute";
         config()->set('ops.content_release_observability.cache_invalidation_urls', [
             'https://cache.example.test/api/content-release/revalidate',
         ]);
@@ -452,44 +455,77 @@ final class ContentReleaseRevalidateCommandTest extends TestCase
         Http::fake([
             'https://cache.example.test/*' => Http::response([
                 'ok' => true,
-                'revalidated_paths' => ['/en/articles/exact-execute'],
+                'revalidated_paths' => [$path],
                 'invalidated_tags' => [
-                    'article-detail:en:exact-execute',
-                    'article-seo:en:exact-execute',
+                    "article-detail:{$locale}:exact-execute",
+                    "article-seo:{$locale}:exact-execute",
                 ],
                 'rejected_paths' => [],
             ], 200),
             'https://broadcast.example.test/*' => Http::response(['ok' => true], 200),
         ]);
 
-        $article = $this->articleWithSeoMeta('en', [], 'exact-execute');
+        $article = $this->articleWithSeoMeta($locale, [], 'exact-execute');
         $revision = $this->attachPublishedRevision($article);
+        $peer = $this->articleWithSeoMeta('en', [], 'cache-peer');
+        $article->seoMeta()->update(['schema_json' => ['editorial_package_v1' => ['hreflang_gate_v1' => [
+            'counterpart_binding_v1' => ['endpoints' => [
+                ['article_id' => $article->id, 'locale' => $locale, 'slug' => $article->slug],
+                ['article_id' => $peer->id, 'locale' => 'en', 'slug' => $peer->slug],
+            ]],
+        ]]]]);
         $contentSha256 = hash('sha256', 'Release body');
 
         $exitCode = Artisan::call('content-release:revalidate', $this->exactArticleOptions(
             $article,
             $revision,
             $contentSha256,
-            'https://fermatmind.com/en/articles/exact-execute',
+            'https://fermatmind.com'.$path,
         ) + ['--execute' => true]);
         $payload = $this->jsonOutput(Artisan::output());
 
         $this->assertSame(0, $exitCode, Artisan::output());
         $this->assertSame('article_detail_only_revalidation_dispatched', $payload['action'] ?? null);
         $this->assertCount(1, $payload['cache_receipts'] ?? []);
-        $this->assertSame(['/en/articles/exact-execute'], data_get($payload, 'cache_receipts.0.revalidated_paths'));
+        $this->assertSame([$path], data_get($payload, 'cache_receipts.0.revalidated_paths'));
         Http::assertSentCount(1);
-        Http::assertSent(function ($request) use ($article, $revision, $contentSha256): bool {
+        Http::assertSent(function ($request) use ($article, $revision, $contentSha256, $path): bool {
             return $request->url() === 'https://cache.example.test/api/content-release/revalidate'
                 && $this->hasValidRevalidationSignature($request, 'release-secret')
                 && data_get($request->data(), 'content.id') === (int) $article->id
                 && data_get($request->data(), 'content.path_scope') === 'article_detail_only'
                 && data_get($request->data(), 'content.published_revision_id') === (int) $revision->id
                 && data_get($request->data(), 'content.content_sha256') === $contentSha256
-                && data_get($request->data(), 'cache_signal.paths') === ['/en/articles/exact-execute']
+                && data_get($request->data(), 'cache_signal.paths') === [$path]
                 && ! array_key_exists('urls', (array) data_get($request->data(), 'cache_signal', []));
         });
         Http::assertNotSent(static fn ($request): bool => str_contains($request->url(), 'broadcast.example.test'));
+    }
+
+    public static function exactLocales(): array
+    {
+        return [['en', 'en'], ['zh-CN', 'zh'], ['zh-TW', 'zh-TW']];
+    }
+
+    public function test_traditional_taxonomy_index_locks_the_article_language(): void
+    {
+        Http::fake();
+        $article = $this->articleWithSeoMeta('zh-TW', [], 'taxonomy-traditional');
+        $revision = $this->attachPublishedRevision($article);
+        $options = [
+            '--type' => 'article-taxonomy',
+            '--article-ids' => (string) $article->id,
+            '--expected-slugs' => $article->slug,
+            '--expected-published-revision-ids' => (string) $revision->id,
+            '--require-state-lock' => true,
+            '--dry-run' => true,
+            '--json' => true,
+        ];
+        $this->assertSame(0, Artisan::call('content-release:revalidate', $options + ['--include-index' => '/zh-TW/articles']));
+        $this->assertSame(['/zh-TW/articles', '/zh-TW/articles/taxonomy-traditional'], $this->jsonOutput(Artisan::output())['paths']);
+        $this->assertSame(1, Artisan::call('content-release:revalidate', $options + ['--include-index' => '/zh/articles']));
+        $this->assertContains('include_index_locale_mismatch', $this->jsonOutput(Artisan::output())['issues']);
+        Http::assertNothingSent();
     }
 
     public function test_article_detail_only_fails_closed_on_state_or_projection_drift(): void
@@ -601,7 +637,7 @@ final class ContentReleaseRevalidateCommandTest extends TestCase
             'locale' => $locale,
             'seo_title' => 'Release SEO title',
             'seo_description' => 'Release SEO description',
-            'canonical_url' => 'https://fermatmind.com/'.(str_starts_with($locale, 'zh') ? 'zh' : 'en').'/articles/'.$slug,
+            'canonical_url' => 'https://fermatmind.com/'.($locale === 'zh-CN' ? 'zh' : $locale).'/articles/'.$slug,
             'robots' => 'index,follow',
             'schema_json' => [
                 'editorial_package_v1' => $editorialMetadata,

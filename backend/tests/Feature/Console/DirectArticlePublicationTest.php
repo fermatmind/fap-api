@@ -48,8 +48,12 @@ final class DirectArticlePublicationTest extends TestCase
             $paths = data_get($data, 'cache_signal.paths', []);
             $article = Article::withoutGlobalScopes()->findOrFail(data_get($data, 'content.id'));
 
-            return Http::response(['ok' => true, 'revalidated_paths' => array_values(array_unique([...$paths, '/zh/articles', '/en/articles',
-                '/zh/articles/'.$article->slug, '/en/articles/'.$article->slug, '/llms.txt', '/llms-full.txt'])),
+            if (data_get($data, 'content.path_scope') !== 'article_detail_only' && $article->locale !== 'zh-TW') {
+                $paths = [...$paths, '/zh/articles', '/en/articles',
+                    '/zh/articles/'.$article->slug, '/en/articles/'.$article->slug, '/llms.txt', '/llms-full.txt'];
+            }
+
+            return Http::response(['ok' => true, 'revalidated_paths' => array_values(array_unique($paths)),
                 'rejected_paths' => [], 'invalidated_tags' => [
                     'article-detail:'.$article->locale.':'.$article->slug, 'article-seo:'.$article->locale.':'.$article->slug,
                 ]]);
@@ -91,6 +95,30 @@ final class DirectArticlePublicationTest extends TestCase
         $this->assertSame('article_cache_retry_publication_changed', $conflict['articles'][0]['reason']);
         $this->assertSame(2, AuditLog::where('action', 'codex_article_direct_publication')->count());
         $this->assertDatabaseMissing('editorial_reviews', ['content_type' => 'article', 'content_id' => $article->id]);
+    }
+
+    public function test_traditional_cache_retry_refreshes_only_the_committed_detail_without_publishing(): void
+    {
+        $article = $this->draft('zh-TW');
+        [$status, $result, $publicationRequest] = $this->invoke([$this->row($article)]);
+        $this->assertSame(0, $status, json_encode($result));
+        $article->refresh();
+        $path = '/zh-TW/articles/'.$article->slug;
+        $cacheOnly = $this->row($article);
+        $cacheOnly['cache_request_sha256'] = hash('sha256', $publicationRequest);
+        [$status, $result] = $this->invoke([$cacheOnly]);
+        $this->assertSame(0, $status, json_encode($result));
+        $this->assertSame('already_published', $result['articles'][0]['status']);
+        $this->assertSame('success', $result['articles'][0]['cache']);
+        $this->assertSame($cacheOnly['published_revision_id'], $article->fresh()->published_revision_id);
+        $this->assertSame(1, AuditLog::where('action', ArticlePublicationRequest::AUDIT_ACTION)->count());
+        Http::assertSentCount(2);
+        Http::assertSent(fn ($request) => data_get($request->data(), 'content.path_scope') === 'article_detail_only'
+            && $request['content']['locale'] === 'zh-TW'
+            && $request['content']['published_revision_id'] === $cacheOnly['published_revision_id']
+            && $request['content']['content_sha256'] === $cacheOnly['published_body_sha256']
+            && $request['cache_signal']['paths'] === [$path]
+            && ! isset($request['cache_signal']['urls']));
     }
 
     #[DataProvider('sourceLocales')]
