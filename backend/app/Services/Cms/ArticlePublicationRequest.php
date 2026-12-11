@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace App\Services\Cms;
 
-use App\Console\Commands\ArticlePromoteExistingWorkingRevisionControlled;
 use App\Models\AdminUser;
 use App\Models\Article;
 use App\Models\ArticleTranslationRevision;
@@ -99,7 +98,7 @@ final readonly class ArticlePublicationRequest
 
         ArticleSourceTargetSnapshot::assertPublicationHash($article, $row['state_sha256'], $lock);
         if (app(ArticleReviewedCounterpartService::class)->publicationAnchor($article) !== null
-            || ArticlePromoteExistingWorkingRevisionControlled::ownsSeo13WorkingRevision((int) $article->id, (int) $revision->id)
+            || Seo13WorkingRevisions::owns((int) $article->id, (int) $revision->id)
             || filled($revision->authority_source_package)
             || filled($revision->authority_asset_key)
             || filled($revision->authority_package_sha256)
