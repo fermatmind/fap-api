@@ -274,7 +274,9 @@ final class CompleteAssessmentPdf
             '與最高分相差不超過 6.25 分的方向一起解讀。分數代表這次自評的頻率，並非人群百分等級。',
             'Read scores within 6.25 points of the highest together. Scores reflect self-reported frequency, not population percentiles.'
         );
-        if (count($report['interpretation_leaders']) === 4) {
+        if (count($report['exact_leaders']) === 4) {
+            $scores[] = $copy('四项同分，建议结合具体情境观察。', '四項同分，建議搭配實際情境觀察。', 'All four scores are equal. Compare your behavior in specific situations.');
+        } elseif (count($report['interpretation_leaders']) === 4) {
             $scores[] = $copy('四项分数接近，建议结合具体情境观察。', '四項分數接近，建議搭配實際情境觀察。', 'All four scores are close. Compare your behavior in specific situations.');
         }
         if (($report['quality']['level'] ?? '') !== 'standard') {

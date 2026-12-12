@@ -63,6 +63,11 @@ final class DiscLikertScorerTest extends TestCase
         foreach (['zh-CN' => 'zh', 'en' => 'en', 'zh-TW' => 'zh-TW'] as $locale => $key) {
             $attempt = new \App\Models\Attempt(['scale_code' => 'DISC_BEHAVIOR', 'scale_version' => '2.0.0',
                 'question_count' => 60, 'locale' => $locale]);
+            $equal = DiscLikertScorer::classify(array_fill_keys(DiscLikertScorer::AXES, 60))
+                + ['quality' => ['level' => 'standard', 'flags' => []]];
+            $equalHtml = $pdf->html($attempt, ['ok' => true, 'locked' => false, 'variant' => 'full',
+                'report' => ['schema_version' => 'disc.report.v2', 'disc' => $equal]], null);
+            $this->assertStringContainsString(['zh' => '四项同分', 'zh-TW' => '四項同分', 'en' => 'All four scores are equal'][$key], $equalHtml);
             foreach ($profiles as $profile) {
                 $sums = array_fill_keys(DiscLikertScorer::AXES, 43);
                 foreach (array_slice(explode('-', $profile['id']), 1) as $index => $letter) {
@@ -75,6 +80,9 @@ final class DiscLikertScorerTest extends TestCase
                 $this->assertStringContainsString('83.3 / 100', $html);
                 $this->assertStringNotContainsString(' / 12<', $html);
                 $this->assertStringContainsString('<html lang="'.$locale.'">', $html);
+                if ($profile['id'] === 'tied-d-i-s-c') {
+                    $this->assertStringContainsString(['zh' => '四项分数接近', 'zh-TW' => '四項分數接近', 'en' => 'All four scores are close'][$key], $html);
+                }
                 $sections = $readings[$key][$profile['id']];
                 $this->assertNotEmpty($sections);
                 foreach ($sections as $section) {
