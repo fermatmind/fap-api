@@ -10,6 +10,8 @@ use App\Models\Attempt;
 use App\Models\Order;
 use App\Models\Result;
 use App\Services\Analytics\ResultVisibilityObservation;
+use App\Services\Assessment\DiscLikertScorer;
+use App\Services\Assessment\DiscReport;
 use App\Services\Iq\Iq52ShadowScore;
 use App\Services\Iq\IqBetaReferenceScore;
 use App\Services\Report\Pdf\CompleteAssessmentPdf;
@@ -22,7 +24,7 @@ final class MainstreamReportPurchase
     public const COUNTS = [
         'MBTI' => [93, 144], 'BIG5_OCEAN' => [90, 120], 'ENNEAGRAM' => [105, 144],
         'IQ_RAVEN' => [30, 40, 52], 'IQ_INTELLIGENCE_QUOTIENT' => [30, 40, 52], 'EQ_60' => [60],
-        'JUNG_ARCHETYPES' => [48], 'JUNG_COGNITIVE_FUNCTIONS' => [64], 'DISC_BEHAVIOR' => [24],
+        'JUNG_ARCHETYPES' => [48], 'JUNG_COGNITIVE_FUNCTIONS' => [64], 'DISC_BEHAVIOR' => [24, 60],
     ];
 
     public static function supports(string $scale): bool
@@ -32,6 +34,11 @@ final class MainstreamReportPurchase
 
     public static function supportsForm(string $scale, ?string $form, int $count): bool
     {
+        if ($scale === 'DISC_BEHAVIOR') {
+            return ($count === 24 && ($form === null || $form === DiscReport::LEGACY_FORM))
+                || ($count === 60 && $form === DiscLikertScorer::FORM);
+        }
+
         return in_array($count, self::COUNTS[$scale] ?? [], true);
     }
 
@@ -52,6 +59,18 @@ final class MainstreamReportPurchase
 
     public function managed(?Attempt $attempt): bool
     {
+        if ($attempt?->scale_code === 'DISC_BEHAVIOR' && (int) $attempt->org_id === 0
+            && data_get($attempt->answers_summary_json, 'meta.web_report_commerce') === 'v1') {
+            $form = data_get($attempt->answers_summary_json, 'meta.form_code');
+            $count = (int) $attempt->question_count;
+            // Corrupt purchases must never fall through to an unmanaged reader.
+            abort_unless(($form === null || is_string($form)) && self::supportsForm('DISC_BEHAVIOR', $form, $count)
+                && ($count === 60 ? $attempt->scale_version === DiscLikertScorer::VERSION
+                    : in_array($attempt->scale_version, ['1.0.0', 'v0.3'], true)), 503, 'Invalid DISC purchase identity.');
+
+            return true;
+        }
+
         // MBTI follows its native free-full policy, including attempts enrolled
         // before this exception. Ownership remains enforced by native readers.
         return $attempt !== null
@@ -223,6 +242,10 @@ final class MainstreamReportPurchase
             ...($receipt === null ? [] : ['result_visibility_receipt' => $receipt]),
             'locked' => true, 'access_level' => 'free', 'variant' => 'free',
             'free_full_report_mode' => false, 'paywall_suppressed' => false];
+        if ($attempt->scale_code === 'DISC_BEHAVIOR' && (int) $attempt->question_count === 60) {
+            abort_unless($result instanceof Result, 503, 'Report is unavailable.');
+            $overview['result']['disc'] = app(DiscReport::class)->likertPayload($attempt, $result);
+        }
         if ($attempt->scale_code === 'EQ_60') {
             $eqScore = is_array($source['normed_json'] ?? null) ? $source['normed_json'] : $score;
             $teaser = app(\App\Services\Eq\Eq60ResultPageProjection::class)->unlock($eqScore);
