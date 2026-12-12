@@ -38,6 +38,10 @@ final class CompleteAssessmentPdf
 
         $scale = (string) $attempt->scale_code;
         $locale = $displayLocale ?? (str_starts_with(strtolower((string) $attempt->locale), 'zh') ? 'zh-CN' : 'en');
+        $disc60 = $scale === 'DISC_BEHAVIOR' && (int) $attempt->question_count === 60;
+        if ($disc60 && $attempt->locale === 'zh-TW' && $displayLocale === null) {
+            $locale = 'zh-TW';
+        }
         $zh = $locale !== 'en';
         $report = (array) ($gate['report'] ?? []);
         $chapters = match ($scale) {
@@ -45,7 +49,9 @@ final class CompleteAssessmentPdf
             'EQ_60' => $this->eq($report, $locale),
             'RIASEC' => $this->riasec((array) data_get($report, '_meta.riasec_public_projection_v2', []), $zh),
             'JUNG_ARCHETYPES', 'JUNG_COGNITIVE_FUNCTIONS' => $this->jung((array) ($report['jung'] ?? []), $zh),
-            'DISC_BEHAVIOR' => $this->disc((array) ($report['disc'] ?? []), $zh),
+            'DISC_BEHAVIOR' => $disc60
+                ? $this->disc60((array) ($report['disc'] ?? []), $locale)
+                : $this->disc((array) ($report['disc'] ?? []), $zh),
         };
 
         if ($chapters === []) {
@@ -61,6 +67,10 @@ final class CompleteAssessmentPdf
             .'<p class="kicker">FermatMind</p><h1>'.$text(self::TITLES[$scale][$zh ? 0 : 1]).'</h1>';
         if ((int) $attempt->question_count > 0) {
             $html .= '<p class="kicker">'.$text((int) $attempt->question_count.($zh ? ' 题' : ' questions')).'</p>';
+        }
+        if ($disc60 && $locale === 'zh-TW') {
+            // These chapters already use the reviewed Taiwan content projection.
+            $text = static fn (string $line): string => htmlspecialchars($line, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
         }
         foreach ($chapters as [$heading, $paragraphs]) {
             $html .= '<h2>'.$text($heading).'</h2>';
@@ -236,6 +246,48 @@ final class CompleteAssessmentPdf
         }
 
         return count($chapters) > 1 ? $chapters : [];
+    }
+
+    private function disc60(array $report, string $locale): array
+    {
+        $readings = json_decode(file_get_contents(base_path('content_assets/web_report/disc60-readings.json')), true, 512, JSON_THROW_ON_ERROR);
+        $sections = $readings[$locale === 'zh-CN' ? 'zh' : $locale][$report['profile_id'] ?? ''] ?? null;
+        if (! $sections || ! isset($report['scores_100'], $report['interpretation_leaders'], $report['exact_leaders'])) {
+            throw $this->unavailable();
+        }
+        $copy = static fn (string $cn, string $tw, string $en) => match ($locale) {
+            'zh-TW' => $tw, 'en' => $en, default => $cn,
+        };
+        $chapters = $scores = [];
+        $labels = [
+            'D' => $copy('推进处理', '推進處理', 'Moving things forward'),
+            'I' => $copy('表达带动', '表達帶動', 'Engaging through expression'),
+            'S' => $copy('稳定支持', '穩定支持', 'Steady support'),
+            'C' => $copy('规范核对', '規範核對', 'Standards and checks'),
+        ];
+        foreach ($labels as $axis => $name) {
+            $scores[] = $axis.' · '.$name.' · '.number_format($report['scores_100'][$axis], 1).' / 100';
+        }
+        $scores[] = $copy('本次最高分方向', '本次最高分方向', 'Highest score').' · '.implode(' / ', $report['exact_leaders']);
+        $scores[] = $copy(
+            '与最高分相差不超过 6.25 分的方向一起解读。分数表示本次自评频率，不代表人群百分位。',
+            '與最高分相差不超過 6.25 分的方向一起解讀。分數代表這次自評的頻率，並非人群百分等級。',
+            'Read scores within 6.25 points of the highest together. Scores reflect self-reported frequency, not population percentiles.'
+        );
+        if (count($report['exact_leaders']) === 4) {
+            $scores[] = $copy('四项同分，建议结合具体情境观察。', '四項同分，建議搭配實際情境觀察。', 'All four scores are equal. Compare your behavior in specific situations.');
+        } elseif (count($report['interpretation_leaders']) === 4) {
+            $scores[] = $copy('四项分数接近，建议结合具体情境观察。', '四項分數接近，建議搭配實際情境觀察。', 'All four scores are close. Compare your behavior in specific situations.');
+        }
+        if (($report['quality']['level'] ?? '') !== 'standard') {
+            $scores[] = $copy('请先复核作答，必要时重新测试。', '請先檢視作答情形，必要時重新測驗。', 'Review these responses and consider taking the assessment again.');
+        }
+        $this->chapter($chapters, $copy('一起观察的方向', '建議一起觀察的方向', 'Directions to explore').' · '.implode(' / ', $report['interpretation_leaders']), $scores);
+        foreach ($sections as $section) {
+            $this->chapter($chapters, $section['title'], $this->lines($section['paragraphs']));
+        }
+
+        return $chapters;
     }
 
     private function disc(array $report, bool $zh): array

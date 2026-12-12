@@ -211,6 +211,66 @@ final class MainstreamReportCheckoutTest extends TestCase
         $this->withToken($this->token(true))->getJson($pdfUrl)->assertNotFound();
     }
 
+    public function test_disc60_submit_retries_form_identity_and_private_purchase(): void
+    {
+        config(['payments.career94.enabled' => true, 'payments.providers.alipay.enabled' => true,
+            'pay.alipay.default.app_id' => 'fixture', 'pay.alipay.default.seller_id' => 'fixture']);
+        Http::preventStrayRequests();
+        Storage::fake('local');
+        $scorer = new \App\Services\Assessment\DiscLikertScorer;
+        $answers = [];
+        foreach ($scorer->questions() as $item) {
+            $value = ['D' => 4, 'I' => 3, 'S' => 2, 'C' => 3][$item['direction']];
+            $answers[$item['id']] = (string) ($item['reverse'] ? 6 - $value : $value);
+        }
+        $path = '/api/v0.3/disc-assessment/results';
+        foreach (['zh-CN', 'zh-TW', 'en'] as $locale) {
+            $guest = $locale !== 'en';
+            $owner = $this->token($guest);
+            $other = $this->token($guest);
+            $input = ['answers' => $answers, 'locale' => $locale, 'client_ref' => (string) Str::uuid(),
+                'form_code' => 'disc_likert_60', 'form_version' => '2.0.0', 'active_ms' => 123456];
+            $saved = $this->withToken($owner)->postJson($path, $input)->assertOk()
+                ->assertJsonPath('result.disc.raw_sums.D', 60)->assertJsonPath('result.disc.scores_100.S', 25)
+                ->assertJsonPath('result.disc.profile_id', 'single-d')->assertJsonPath('result.disc.quality.level', 'standard')
+                ->assertJsonPath('report_purchase.unlocked', false)->assertJsonMissingPath('report')
+                ->assertJsonMissingPath('result.disc.answers')->assertJsonMissingPath('result.disc.disc_submission');
+            $id = $saved->json('attempt_id');
+            $this->withToken($owner)->postJson($path, array_replace($input, ['answers' => array_reverse($answers, true),
+                'active_ms' => 999999]))->assertOk()->assertJsonPath('attempt_id', $id);
+            $change = $input;
+            $change['answers']['DISC_L60_001'] = '2';
+            $this->withToken($owner)->postJson($path, $change)->assertStatus(409);
+            $read = '/api/v0.3/attempts/'.$id.'/report';
+            $this->withToken($owner)->getJson($read)->assertOk()->assertJsonMissingPath('report')
+                ->assertJsonPath('meta.form_code', 'disc_likert_60')->assertJsonPath('result.disc', $saved->json('result.disc'));
+            $this->withToken($other)->getJson($read)->assertNotFound();
+            $this->withToken($owner)->get($read.'.pdf')->assertForbidden();
+            $number = $this->withToken($owner)->postJson('/api/v0.3/orders', [
+                'target_attempt_id' => $id, 'provider' => 'alipay',
+                'sku' => \App\Services\Commerce\MainstreamReportPurchase::skuMap()['DISC_BEHAVIOR']['CNY'],
+            ])->assertOk()->json('order_no');
+            $outcome = app(\App\Services\Commerce\PaymentWebhookProcessor::class)->process('alipay', [
+                'out_trade_no' => $number, 'trade_no' => 'ali_'.$number,
+                'trade_status' => 'TRADE_SUCCESS', 'total_amount' => '2.99', 'notify_id' => 'paid_'.$number,
+            ]);
+            $this->assertTrue($outcome['ok']);
+            $this->withToken($owner)->getJson($read)->assertOk()
+                ->assertJsonPath('report_purchase.unlocked', true)->assertJsonPath('report.schema_version', 'disc.report.v2')
+                ->assertJsonPath('report.disc', $saved->json('result.disc'))->assertJsonMissingPath('report.disc.counts');
+            $this->withToken($owner)->getJson($read.'-access')->assertOk()->assertJsonPath('complete_pdf', true);
+            $this->withToken($other)->getJson($read)->assertNotFound();
+            $this->withToken($other)->get($read.'.pdf')->assertNotFound();
+            $pdf = $this->withToken($owner)->get($read.'.pdf')->assertOk()->assertHeader('Content-Type', 'application/pdf');
+            $this->assertStringStartsWith('%PDF-', $pdf->getContent());
+        }
+        foreach ([['form_code' => 'unknown'], ['form_version' => '1.0.0'], ['form_version' => null],
+            ['answers' => array_slice($answers, 1)], ['answers' => array_replace($answers, ['DISC_L60_001' => '0'])],
+            ['answers' => array_slice($answers, 1) + ['UNKNOWN' => '3']]] as $invalid) {
+            $this->withToken($owner)->postJson($path, array_replace($input, $invalid))->assertUnprocessable();
+        }
+    }
+
     public function test_disc_preserves_all_fifteen_existing_scores_and_gates_the_current_report(): void
     {
         config(['payments.career94.enabled' => true, 'payments.providers.alipay.enabled' => true,

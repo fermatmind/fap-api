@@ -1,0 +1,726 @@
+{
+  "version": "2.0.0",
+  "form_code": "disc_likert_60",
+  "questions": [
+    {
+      "direction": "D",
+      "context": 1,
+      "reverse": false,
+      "intent": "发起行动",
+      "text": {
+        "zh": "新任务还没人接手时，我会提出先做哪一步。",
+        "en": "When no one has picked up a new task, I suggest a first step.",
+        "zh-TW": "新任務還沒有人接手時，我會提議先從哪一步做起。"
+      },
+      "id": "DISC_L60_001"
+    },
+    {
+      "direction": "C",
+      "context": 5,
+      "reverse": false,
+      "intent": "复测修正",
+      "text": {
+        "zh": "改完一个问题后，我会再试一次原来出错的步骤。",
+        "en": "After fixing a problem, I repeat the step where it first occurred.",
+        "zh-TW": "修正問題後，我會再試一次原本出錯的步驟。"
+      },
+      "id": "DISC_L60_002"
+    },
+    {
+      "direction": "D",
+      "context": 2,
+      "reverse": false,
+      "intent": "收束讨论",
+      "text": {
+        "zh": "讨论开始绕圈时，我会提议当场做个决定。",
+        "en": "When a discussion goes in circles, I suggest making a decision then and there.",
+        "zh-TW": "討論一直打轉時，我會提議當場做決定。"
+      },
+      "id": "DISC_L60_003"
+    },
+    {
+      "direction": "I",
+      "context": 2,
+      "reverse": false,
+      "intent": "邀请回应",
+      "text": {
+        "zh": "分享看法后，我会主动问在场的人怎么想。",
+        "en": "After sharing my view, I ask the people there what they think.",
+        "zh-TW": "分享看法後，我會主動問在場的人怎麼想。"
+      },
+      "id": "DISC_L60_004"
+    },
+    {
+      "direction": "S",
+      "context": 4,
+      "reverse": true,
+      "intent": "频繁改动",
+      "text": {
+        "zh": "情况还没明朗时，我会反复调整已经约好的合作时间。",
+        "en": "While things are uncertain, I repeatedly change the times we agreed to work together.",
+        "zh-TW": "情況還不明朗時，我會一再調整已經約好的合作時間。"
+      },
+      "id": "DISC_L60_005"
+    },
+    {
+      "direction": "I",
+      "context": 4,
+      "reverse": false,
+      "intent": "对话探索",
+      "text": {
+        "zh": "遇到陌生的问题时，我会找人聊聊可能的做法。",
+        "en": "When I face an unfamiliar problem, I talk through possible approaches with someone.",
+        "zh-TW": "碰到陌生的問題時，我會找人聊聊有哪些做法。"
+      },
+      "id": "DISC_L60_006"
+    },
+    {
+      "direction": "C",
+      "context": 2,
+      "reverse": true,
+      "intent": "略过核查",
+      "text": {
+        "zh": "讨论中有人转述一条消息时，我会直接把它当作已确认的信息。",
+        "en": "When someone passes on news in a discussion, I treat it as confirmed.",
+        "zh-TW": "討論時有人轉述消息，我會直接當成已經確認的資訊。"
+      },
+      "id": "DISC_L60_007"
+    },
+    {
+      "direction": "S",
+      "context": 4,
+      "reverse": false,
+      "intent": "维持联络",
+      "text": {
+        "zh": "计划有变时，我会照常和原来的伙伴保持联系。",
+        "en": "When plans change, I keep in touch with the same people as before.",
+        "zh-TW": "計畫有變時，我會照常和原來的夥伴保持聯繫。"
+      },
+      "id": "DISC_L60_008"
+    },
+    {
+      "direction": "D",
+      "context": 5,
+      "reverse": true,
+      "intent": "推迟定稿",
+      "text": {
+        "zh": "轮到我决定是否定稿时，我会把决定留到下次碰面。",
+        "en": "When it is up to me to sign off on a draft, I leave the decision until we next meet.",
+        "zh-TW": "輪到我決定是否定稿時，我會留到下次碰面再決定。"
+      },
+      "id": "DISC_L60_009"
+    },
+    {
+      "direction": "C",
+      "context": 4,
+      "reverse": false,
+      "intent": "核实变化",
+      "text": {
+        "zh": "听说规则变了，我会找到最新的说明来核实。",
+        "en": "When I hear a rule has changed, I look up the latest guidance to verify it.",
+        "zh-TW": "聽說規定有變動，我會找最新的說明來核實。"
+      },
+      "id": "DISC_L60_010"
+    },
+    {
+      "direction": "I",
+      "context": 2,
+      "reverse": true,
+      "intent": "保留意见",
+      "text": {
+        "zh": "在多人讨论中，我会把想到的例子留在心里。",
+        "en": "In group discussions, I keep examples that come to mind to myself.",
+        "zh-TW": "多人討論時，我會把想到的例子留在心裡。"
+      },
+      "id": "DISC_L60_011"
+    },
+    {
+      "direction": "D",
+      "context": 1,
+      "reverse": false,
+      "intent": "确定期限",
+      "text": {
+        "zh": "面对没有期限的任务，我会主动定下完成日期。",
+        "en": "When a task has no deadline, I set a date to finish it.",
+        "zh-TW": "任務沒有期限時，我會主動訂出完成日期。"
+      },
+      "id": "DISC_L60_012"
+    },
+    {
+      "direction": "S",
+      "context": 2,
+      "reverse": false,
+      "intent": "留出表达时间",
+      "text": {
+        "zh": "对方说到一半停下来时，我会等对方接着说。",
+        "en": "When someone pauses mid-sentence, I give them time to continue.",
+        "zh-TW": "對方話說到一半停下來時，我會等對方接著說。"
+      },
+      "id": "DISC_L60_013"
+    },
+    {
+      "direction": "I",
+      "context": 3,
+      "reverse": false,
+      "intent": "传递热情",
+      "text": {
+        "zh": "合作有进展时，我会把自己的兴奋劲表达出来。",
+        "en": "When we make progress together, I show how excited I am.",
+        "zh-TW": "合作有進展時，我會表達自己的興奮心情。"
+      },
+      "id": "DISC_L60_014"
+    },
+    {
+      "direction": "C",
+      "context": 1,
+      "reverse": true,
+      "intent": "凭印象着手",
+      "text": {
+        "zh": "接手熟悉的任务时，我会凭印象直接开始。",
+        "en": "When I take on a familiar task, I get started from memory.",
+        "zh-TW": "接手熟悉的任務時，我會憑印象直接開始。"
+      },
+      "id": "DISC_L60_015"
+    },
+    {
+      "direction": "I",
+      "context": 4,
+      "reverse": false,
+      "intent": "表达愿景",
+      "text": {
+        "zh": "介绍新安排时，我会描绘它可能带来的变化。",
+        "en": "When introducing a new plan, I describe how things could change.",
+        "zh-TW": "介紹新安排時，我會描繪它可能帶來的改變。"
+      },
+      "id": "DISC_L60_016"
+    },
+    {
+      "direction": "D",
+      "context": 4,
+      "reverse": true,
+      "intent": "等待指示",
+      "text": {
+        "zh": "计划突然改变时，我会等别人指明下一步。",
+        "en": "When plans change suddenly, I wait for someone to tell me what to do next.",
+        "zh-TW": "計畫突然改變時，我會等別人指示下一步。"
+      },
+      "id": "DISC_L60_017"
+    },
+    {
+      "direction": "C",
+      "context": 5,
+      "reverse": false,
+      "intent": "逐项复核",
+      "text": {
+        "zh": "交付前，我会拿清单逐项检查成品。",
+        "en": "Before handing in my work, I go through it with a checklist.",
+        "zh-TW": "交件前，我會拿清單逐項檢查成品。"
+      },
+      "id": "DISC_L60_018"
+    },
+    {
+      "direction": "S",
+      "context": 3,
+      "reverse": true,
+      "intent": "间歇支持",
+      "text": {
+        "zh": "同伴需要连续几次协助时，我会只参与头一次。",
+        "en": "When someone needs help on several occasions, I join in only the first time.",
+        "zh-TW": "夥伴需要接連幾次協助時，我會只參與第一次。"
+      },
+      "id": "DISC_L60_019"
+    },
+    {
+      "direction": "D",
+      "context": 4,
+      "reverse": false,
+      "intent": "改换路径",
+      "text": {
+        "zh": "原来的路走不通时，我会主动决定改走哪条路。",
+        "en": "When our initial approach falls through, I take the initiative in choosing an alternative.",
+        "zh-TW": "原來的做法行不通時，我會主動決定改用哪個方法。"
+      },
+      "id": "DISC_L60_020"
+    },
+    {
+      "direction": "S",
+      "context": 5,
+      "reverse": false,
+      "intent": "安排后续支持",
+      "text": {
+        "zh": "给同伴提过修改建议后，我会约个时间一起看下一版。",
+        "en": "After suggesting changes, I arrange a time to go over the next draft together.",
+        "zh-TW": "給夥伴修改建議後，我會約個時間一起看下一版。"
+      },
+      "id": "DISC_L60_021"
+    },
+    {
+      "direction": "D",
+      "context": 4,
+      "reverse": false,
+      "intent": "试行决策",
+      "text": {
+        "zh": "结果还不确定时，我会选一种做法先小范围试行。",
+        "en": "When the outcome is uncertain, I pick an approach to try on a small scale.",
+        "zh-TW": "結果還不確定時，我會選一種做法先小規模試行。"
+      },
+      "id": "DISC_L60_022"
+    },
+    {
+      "direction": "I",
+      "context": 1,
+      "reverse": false,
+      "intent": "发起接触",
+      "text": {
+        "zh": "刚加入一个小组时，我会主动找人聊聊。",
+        "en": "When I join a group, I start conversations with other members.",
+        "zh-TW": "剛加入團體時，我會主動找人聊聊。"
+      },
+      "id": "DISC_L60_023"
+    },
+    {
+      "direction": "C",
+      "context": 5,
+      "reverse": true,
+      "intent": "省略终检",
+      "text": {
+        "zh": "做完最后一次修改，我会直接发出成品。",
+        "en": "After the last edit, I send the finished work straight out.",
+        "zh-TW": "做完最後一次修改，我會直接把成品送出去。"
+      },
+      "id": "DISC_L60_024"
+    },
+    {
+      "direction": "S",
+      "context": 1,
+      "reverse": false,
+      "intent": "对齐节奏",
+      "text": {
+        "zh": "开始共同任务前，我会问同伴什么节奏比较合适。",
+        "en": "Before we start a task together, I ask what pace would work for others.",
+        "zh-TW": "開始共同任務前，我會問夥伴怎樣的步調比較合適。"
+      },
+      "id": "DISC_L60_025"
+    },
+    {
+      "direction": "I",
+      "context": 1,
+      "reverse": false,
+      "intent": "分享构想",
+      "text": {
+        "zh": "一个点子还只有雏形时，我就会说给别人听。",
+        "en": "I share ideas while they are still taking shape.",
+        "zh-TW": "點子才剛有個雛形，我就會說給別人聽。"
+      },
+      "id": "DISC_L60_026"
+    },
+    {
+      "direction": "S",
+      "context": 5,
+      "reverse": true,
+      "intent": "退出跟进",
+      "text": {
+        "zh": "交出自己的部分后，我会退出后续的协作。",
+        "en": "Once I hand in my part, I step away from the rest of the collaboration.",
+        "zh-TW": "交出自己負責的部分後，我會退出後續的合作。"
+      },
+      "id": "DISC_L60_027"
+    },
+    {
+      "direction": "C",
+      "context": 4,
+      "reverse": false,
+      "intent": "查找例外",
+      "text": {
+        "zh": "尝试新方法之前，我会列出它可能失效的情况。",
+        "en": "Before trying a new method, I list situations where it might fail.",
+        "zh-TW": "嘗試新方法前，我會列出它可能行不通的情況。"
+      },
+      "id": "DISC_L60_028"
+    },
+    {
+      "direction": "I",
+      "context": 5,
+      "reverse": false,
+      "intent": "公开赞赏",
+      "text": {
+        "zh": "看到同伴的一个亮点时，我会在大家面前说出来。",
+        "en": "When a teammate does something well, I point it out in front of the group.",
+        "zh-TW": "看到夥伴表現亮眼的地方時，我會當著大家的面說出來。"
+      },
+      "id": "DISC_L60_029"
+    },
+    {
+      "direction": "C",
+      "context": 3,
+      "reverse": true,
+      "intent": "略过衔接检查",
+      "text": {
+        "zh": "轮到我接手时，我会默认上一步已经符合要求。",
+        "en": "When it is my turn to take over, I assume the previous step meets the requirements.",
+        "zh-TW": "輪到我接手時，我會假定上一步已經符合要求。"
+      },
+      "id": "DISC_L60_030"
+    },
+    {
+      "direction": "D",
+      "context": 3,
+      "reverse": false,
+      "intent": "主动负责",
+      "text": {
+        "zh": "共同任务需要一个人牵头时，我会主动接下这个角色。",
+        "en": "When a group task needs someone to take the lead, I volunteer.",
+        "zh-TW": "團體任務需要有人帶頭時，我會主動接下這個角色。"
+      },
+      "id": "DISC_L60_031"
+    },
+    {
+      "direction": "S",
+      "context": 3,
+      "reverse": false,
+      "intent": "固定配合",
+      "text": {
+        "zh": "合作持续好几周时，我会固定在同一时段配合大家。",
+        "en": "When we work together for weeks, I set aside the same time slot for the group.",
+        "zh-TW": "合作持續好幾週時，我會固定留出同一個時段配合大家。"
+      },
+      "id": "DISC_L60_032"
+    },
+    {
+      "direction": "C",
+      "context": 2,
+      "reverse": false,
+      "intent": "澄清用词",
+      "text": {
+        "zh": "同一个词有几种意思时，我会确认对方指的是哪一种。",
+        "en": "When a term has several meanings, I check which one the speaker has in mind.",
+        "zh-TW": "同一個詞有好幾種意思時，我會確認對方指的是哪一種。"
+      },
+      "id": "DISC_L60_033"
+    },
+    {
+      "direction": "S",
+      "context": 1,
+      "reverse": false,
+      "intent": "延续惯例",
+      "text": {
+        "zh": "和熟悉的伙伴开始新任务时，我会沿用之前的合作习惯。",
+        "en": "When I start something new with familiar teammates, I stick to our usual routine.",
+        "zh-TW": "和熟悉的夥伴開始新任務時，我會沿用以往的合作習慣。"
+      },
+      "id": "DISC_L60_034"
+    },
+    {
+      "direction": "I",
+      "context": 1,
+      "reverse": true,
+      "intent": "等待邀请",
+      "text": {
+        "zh": "第一次和别人合作时，我会等对方先开口。",
+        "en": "The first time I work with someone, I wait for them to start the conversation.",
+        "zh-TW": "第一次和人合作時，我會等對方先開口。"
+      },
+      "id": "DISC_L60_035"
+    },
+    {
+      "direction": "D",
+      "context": 2,
+      "reverse": false,
+      "intent": "表明立场",
+      "text": {
+        "zh": "讨论中出现分歧时，我会直接说出我支持的方案。",
+        "en": "When opinions differ, I say directly which option I back.",
+        "zh-TW": "討論中意見分歧時，我會直接說明自己支持哪個方案。"
+      },
+      "id": "DISC_L60_036"
+    },
+    {
+      "direction": "C",
+      "context": 3,
+      "reverse": false,
+      "intent": "记录分工",
+      "text": {
+        "zh": "大家分好工后，我会把各自负责的内容记下来。",
+        "en": "Once we divide the work, I write down who is responsible for what.",
+        "zh-TW": "大家分好工後，我會把各自負責的內容記下來。"
+      },
+      "id": "DISC_L60_037"
+    },
+    {
+      "direction": "I",
+      "context": 3,
+      "reverse": false,
+      "intent": "带动参与",
+      "text": {
+        "zh": "小组气氛冷下来时，我会抛出一个大家都能聊的话题。",
+        "en": "When the group goes quiet, I bring up a topic everyone can talk about.",
+        "zh-TW": "團體氣氛冷下來時，我會帶起一個大家都能聊的話題。"
+      },
+      "id": "DISC_L60_038"
+    },
+    {
+      "direction": "S",
+      "context": 2,
+      "reverse": false,
+      "intent": "缓和节奏",
+      "text": {
+        "zh": "谈话变得紧张时，我会放慢说话的速度。",
+        "en": "When a conversation gets tense, I slow down my speech.",
+        "zh-TW": "談話氣氛變得緊張時，我會放慢說話的速度。"
+      },
+      "id": "DISC_L60_039"
+    },
+    {
+      "direction": "D",
+      "context": 3,
+      "reverse": false,
+      "intent": "推动恢复",
+      "text": {
+        "zh": "大家卡在同一步时，我会提出可以马上试的做法。",
+        "en": "When we get stuck on a step, I suggest something we can try right away.",
+        "zh-TW": "大家卡在同一個步驟時，我會提出可以立刻試試看的做法。"
+      },
+      "id": "DISC_L60_040"
+    },
+    {
+      "direction": "S",
+      "context": 4,
+      "reverse": false,
+      "intent": "留过渡期",
+      "text": {
+        "zh": "大家要改用新方法时，我会提议留一段适应时间。",
+        "en": "When we switch to a new method, I suggest allowing time to adjust.",
+        "zh-TW": "大家要改用新方法時，我會提議留一段適應期。"
+      },
+      "id": "DISC_L60_041"
+    },
+    {
+      "direction": "C",
+      "context": 1,
+      "reverse": false,
+      "intent": "核对要求",
+      "text": {
+        "zh": "动手前，我会对照原始要求确认要交付什么。",
+        "en": "Before starting, I check the original request to see what I need to deliver.",
+        "zh-TW": "動手前，我會對照原始需求，確認要交付什麼。"
+      },
+      "id": "DISC_L60_042"
+    },
+    {
+      "direction": "D",
+      "context": 3,
+      "reverse": false,
+      "intent": "推动分工",
+      "text": {
+        "zh": "分工迟迟定不下来时，我会提出具体的分配办法。",
+        "en": "When roles remain undecided, I propose a way to divide the work.",
+        "zh-TW": "分工遲遲沒定案時，我會提出具體的分配方式。"
+      },
+      "id": "DISC_L60_043"
+    },
+    {
+      "direction": "I",
+      "context": 2,
+      "reverse": false,
+      "intent": "生动表达",
+      "text": {
+        "zh": "说明一个想法时，我会讲一段亲身经历来举例。",
+        "en": "When explaining an idea, I illustrate it with a personal story.",
+        "zh-TW": "說明想法時，我會用自己的經歷來舉例。"
+      },
+      "id": "DISC_L60_044"
+    },
+    {
+      "direction": "D",
+      "context": 5,
+      "reverse": false,
+      "intent": "推进修正",
+      "text": {
+        "zh": "收到多条修改意见后，我会当场选出最先处理的一条。",
+        "en": "When I get several requests for changes, I decide on the spot which to tackle first.",
+        "zh-TW": "收到好幾項修改建議時，我會當場決定先處理哪一項。"
+      },
+      "id": "DISC_L60_045"
+    },
+    {
+      "direction": "C",
+      "context": 4,
+      "reverse": false,
+      "intent": "对照差异",
+      "text": {
+        "zh": "两份资料说法不同时，我会逐项比较它们的差别。",
+        "en": "When two sources disagree, I compare them point by point.",
+        "zh-TW": "兩份資料說法不一樣時，我會逐項比對差異。"
+      },
+      "id": "DISC_L60_046"
+    },
+    {
+      "direction": "S",
+      "context": 1,
+      "reverse": true,
+      "intent": "偏离共同步调",
+      "text": {
+        "zh": "刚开始一起做事时，我会按自己的节奏走，哪怕和大家的进度不同。",
+        "en": "When we start working together, I go at my own pace even if it differs from the group's.",
+        "zh-TW": "剛開始合作時，即使進度和大家不同，我也會照自己的步調走。"
+      },
+      "id": "DISC_L60_047"
+    },
+    {
+      "direction": "C",
+      "context": 2,
+      "reverse": false,
+      "intent": "追溯依据",
+      "text": {
+        "zh": "听到一个具体数字时，我会问它的来源。",
+        "en": "When someone quotes a figure, I ask where it came from.",
+        "zh-TW": "聽到一個具體數字時，我會問它的出處。"
+      },
+      "id": "DISC_L60_048"
+    },
+    {
+      "direction": "I",
+      "context": 5,
+      "reverse": false,
+      "intent": "展示成果",
+      "text": {
+        "zh": "完成一项共同任务后，我会主动向别人展示成果。",
+        "en": "After we finish a shared task, I take the initiative to show others what we made.",
+        "zh-TW": "完成共同任務後，我會主動向別人展示成果。"
+      },
+      "id": "DISC_L60_049"
+    },
+    {
+      "direction": "S",
+      "context": 2,
+      "reverse": false,
+      "intent": "承接顾虑",
+      "text": {
+        "zh": "同伴说出顾虑时，我会留出时间让对方细说。",
+        "en": "When a teammate raises a concern, I make time to hear more about it.",
+        "zh-TW": "夥伴提出顧慮時，我會留時間讓對方仔細說明。"
+      },
+      "id": "DISC_L60_050"
+    },
+    {
+      "direction": "D",
+      "context": 1,
+      "reverse": true,
+      "intent": "等待决断",
+      "text": {
+        "zh": "几个方案都可行时，我会等别人来拍板。",
+        "en": "When several options would work, I wait for someone else to decide.",
+        "zh-TW": "有幾個可行方案時，我會等別人做決定。"
+      },
+      "id": "DISC_L60_051"
+    },
+    {
+      "direction": "S",
+      "context": 3,
+      "reverse": false,
+      "intent": "持续陪伴",
+      "text": {
+        "zh": "帮过同伴之后，我会过一阵再问问进展。",
+        "en": "After helping a teammate, I check back later to see how things are going.",
+        "zh-TW": "幫過夥伴之後，我會隔一陣子再問問進度。"
+      },
+      "id": "DISC_L60_052"
+    },
+    {
+      "direction": "C",
+      "context": 3,
+      "reverse": false,
+      "intent": "对照版本",
+      "text": {
+        "zh": "合并大家的成果前，我会逐一确认用的是哪个版本。",
+        "en": "Before combining our work, I check the version of each contribution.",
+        "zh-TW": "整合大家的成果前，我會逐一確認採用的版本。"
+      },
+      "id": "DISC_L60_053"
+    },
+    {
+      "direction": "I",
+      "context": 4,
+      "reverse": false,
+      "intent": "交流新意",
+      "text": {
+        "zh": "听到意外的消息时，我会主动和身边的人交流感想。",
+        "en": "When I hear unexpected news, I start a conversation about our reactions.",
+        "zh-TW": "聽到意外的消息時，我會主動和身邊的人聊聊感想。"
+      },
+      "id": "DISC_L60_054"
+    },
+    {
+      "direction": "D",
+      "context": 2,
+      "reverse": true,
+      "intent": "暂缓主张",
+      "text": {
+        "zh": "有人反对我的提议时，我会先把自己的主张搁在一边。",
+        "en": "When someone objects to my proposal, I put it aside for the time being.",
+        "zh-TW": "有人反對我的提議時，我會暫時擱下自己的主張。"
+      },
+      "id": "DISC_L60_055"
+    },
+    {
+      "direction": "S",
+      "context": 5,
+      "reverse": false,
+      "intent": "陪同交接",
+      "text": {
+        "zh": "交接任务后，我会留一段时间陪接手的人熟悉流程。",
+        "en": "After handing over a task, I spend time helping the next person settle into the routine.",
+        "zh-TW": "交接任務後，我會留一段時間陪接手的人熟悉流程。"
+      },
+      "id": "DISC_L60_056"
+    },
+    {
+      "direction": "I",
+      "context": 3,
+      "reverse": true,
+      "intent": "收窄交流",
+      "text": {
+        "zh": "大家在群里交流近况时，我会只看消息。",
+        "en": "When people share updates in a group chat, I just read along.",
+        "zh-TW": "大家在群組裡聊近況時，我會只看訊息。"
+      },
+      "id": "DISC_L60_057"
+    },
+    {
+      "direction": "D",
+      "context": 5,
+      "reverse": false,
+      "intent": "催动决定",
+      "text": {
+        "zh": "交付前还有一项选择没定时，我会请相关的人给出明确决定。",
+        "en": "If a choice is still open before handover, I ask those involved for a clear decision.",
+        "zh-TW": "交件前還有一項選擇沒定案時，我會請相關的人明確做決定。"
+      },
+      "id": "DISC_L60_058"
+    },
+    {
+      "direction": "C",
+      "context": 1,
+      "reverse": false,
+      "intent": "明确标准",
+      "text": {
+        "zh": "接到含糊的任务时，我会问清做到什么程度算完成。",
+        "en": "When a task is vague, I ask what would count as finished.",
+        "zh-TW": "接到內容模糊的任務時，我會問清楚做到什麼程度才算完成。"
+      },
+      "id": "DISC_L60_059"
+    },
+    {
+      "direction": "I",
+      "context": 5,
+      "reverse": true,
+      "intent": "简短回应",
+      "text": {
+        "zh": "有人问我对成品的感受时，我会用一两个词带过。",
+        "en": "When asked how I feel about the finished work, I answer in a word or two.",
+        "zh-TW": "有人問我對成品的感受時，我會用一兩個詞帶過。"
+      },
+      "id": "DISC_L60_060"
+    }
+  ]
+}
