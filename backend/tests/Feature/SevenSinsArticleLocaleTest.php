@@ -101,6 +101,17 @@ final class SevenSinsArticleLocaleTest extends TestCase
         }
     }
 
+    public function test_group_snapshot_is_exact_and_excludes_unpublished_rows(): void
+    {
+        $path = '/api/v0.5/articles/'.Scope::SLUG;
+        $query = '?seven_sins=translations-v1&locale=zh-CN&org_id=0';
+        $this->getJson($path.$query)->assertOk()->assertExactJson(['seven_sins_v1' => []]);
+        foreach (['org_id=9', 'locale=ar', 'seven_sins=invalid'] as $mismatch) {
+            $this->getJson($path.$query.'&'.$mismatch)->assertNotFound();
+        }
+        $this->getJson('/api/v0.5/articles/other'.$query)->assertNotFound();
+    }
+
     public function test_unbound_public_records_cannot_enter_detail_seo_or_sitemap(): void
     {
         $previous = app()->environment();

@@ -135,8 +135,41 @@ class ArticleController extends Controller
             'locale' => $locale, 'items' => $items])->header('Cache-Control', 'no-store');
     }
 
+    /** One request-local snapshot for this test's public language links. */
+    private function sevenSinsTranslations(): JsonResponse
+    {
+        $group = SevenSinsArticleScope::discoverable();
+        $items = [];
+        foreach ($group as $locale => $article) {
+            if (! SevenSinsArticleScope::target($article)) {
+                continue;
+            }
+            try {
+                $article->loadMissing($this->articleRelations());
+                $revision = $this->publicRevision($article);
+                if (! $revision || ! $revision->isPubliclyReadableForArticle($article)) {
+                    continue;
+                }
+                $meta = PublicMediaUrlGuard::sanitizeSeoMeta(
+                    $this->articleSeoService->buildSeoPayload($article, $revision, $group)
+                );
+                $meta['sins_publication'] = ['revision_id' => (int) $revision->id, 'body_sha256' => hash('sha256', (string) $revision->content_md)];
+                $items[$locale] = ['article' => $this->publicArticlePayload($article, $revision), 'meta' => $meta];
+            } catch (\Throwable $failure) {
+                report($failure);
+            }
+        }
+
+        return response()->json(['seven_sins_v1' => (object) $items])->header('Cache-Control', 'no-store');
+    }
+
     public function show(Request $request, string $slug): JsonResponse
     {
+        if ($slug === SevenSinsArticleScope::SLUG && $request->query('seven_sins') === 'translations-v1'
+            && $request->query('org_id') === '0' && $request->query('locale') === 'zh-CN') {
+            return $this->sevenSinsTranslations();
+        }
+
         $locale = trim((string) $request->query('locale', 'en'));
         if ($locale === '') {
             $locale = 'en';

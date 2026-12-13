@@ -88,7 +88,7 @@ final class ArticleSeoService
     /**
      * @return array<string,mixed>
      */
-    public function buildSeoPayload(Article $article, ?ArticleTranslationRevision $revision = null): array
+    public function buildSeoPayload(Article $article, ?ArticleTranslationRevision $revision = null, ?array $sevenSinsGroup = null): array
     {
         $locale = SevenSinsArticleScope::target($article) ? $article->locale : $this->normalizeLocale((string) $article->locale);
         $seo = $this->resolveSeoMeta($article, $locale);
@@ -102,7 +102,9 @@ final class ArticleSeoService
         $description = $revision?->seo_description ?? $seo?->seo_description
             ?? Str::limit($this->normalizeWhitespace(strip_tags($descriptionSource)), 160);
         $canonical = $this->buildCanonicalUrl((string) $article->slug, $locale);
-        $alternates = $this->buildAlternates($article);
+        $alternates = $sevenSinsGroup !== null && SevenSinsArticleScope::target($article) && ($sevenSinsGroup[$locale] ?? null) === $article
+            ? $this->sevenSinsLinks($sevenSinsGroup)
+            : $this->buildAlternates($article);
         $image = PublicMediaUrlGuard::sanitizeNullableUrl(
             $seo?->og_image_url ?? $this->resolveArticleImageUrl($article)
         );
@@ -723,6 +725,17 @@ final class ArticleSeoService
         return in_array($visibility, ['hidden', 'disabled', 'private'], true);
     }
 
+    private function sevenSinsLinks(array $group): array
+    {
+        $links = [];
+        foreach ($group as $key => $member) {
+            $links[$key] = $this->buildCanonicalUrl($member->slug, $key);
+        }
+        $links['zh'] = $links['zh-CN'];
+
+        return $links;
+    }
+
     /**
      * @return array<string, string>
      */
@@ -731,13 +744,7 @@ final class ArticleSeoService
         if (SevenSinsArticleScope::member($article)) {
             $group = SevenSinsArticleScope::discoverable();
             if (count($group) > 3 && isset($group[$article->locale])) {
-                $links = [];
-                foreach ($group as $key => $member) {
-                    $links[$key] = $this->buildCanonicalUrl($member->slug, $key);
-                }
-                $links['zh'] = $links['zh-CN'];
-
-                return $links;
+                return $this->sevenSinsLinks($group);
             }
         }
         if (SevenSinsArticleScope::target($article)) {
