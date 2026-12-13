@@ -29,7 +29,7 @@ final class SevenSinsArticleLocaleTest extends TestCase
                 $this->assertTrue(Scope::accepts($source, 'es'));
                 $this->assertFalse(Scope::accepts(array_replace($source, ['article_id' => $id === 293 ? 298 : 293]), 'es'));
                 $this->assertFalse(Scope::accepts(array_replace($source, ['published_revision_id' => $revision - 1]), 'es'));
-                $this->assertFalse(Scope::accepts($source, 'ja'));
+                $this->assertFalse(Scope::accepts($source, 'ja-JP'));
             }
         } finally {
             app()->instance('env', $previous);
@@ -42,7 +42,7 @@ final class SevenSinsArticleLocaleTest extends TestCase
         try {
             foreach (['staging', 'production', 'testing'] as $env) {
                 app()->instance('env', $env);
-                foreach (Scope::LOCALES as $index => $locale) {
+                foreach (array_slice(Scope::LOCALES, 0, 8) as $index => $locale) {
                     $row = (new Article)->forceFill([
                         'org_id' => 0, 'slug' => Scope::SLUG, 'translation_group_id' => Scope::SLUG,
                         'source_article_id' => Scope::sourceId(), 'source_locale' => 'zh-CN',
@@ -59,6 +59,28 @@ final class SevenSinsArticleLocaleTest extends TestCase
                     $row->published_revision_id = 2674 + $index;
                     $this->assertSame($env === 'production', Scope::pinned($row));
                     $row->published_revision_id = 2675 + $index;
+                    $this->assertFalse(Scope::pinned($row));
+                }
+            }
+        } finally {
+            app()->instance('env', $previous);
+        }
+    }
+
+    public function test_new_languages_require_exact_environment_receipts(): void
+    {
+        $previous = app()->environment();
+        try {
+            foreach (['staging', 'production', 'testing'] as $env) {
+                app()->instance('env', $env);
+                foreach (['ja', 'ko', 'th', 'vi', 'ru', 'ar'] as $locale) {
+                    $this->assertContains($locale, Scope::LOCALES);
+                    $row = (new Article)->forceFill([
+                        'org_id' => 0, 'slug' => Scope::SLUG, 'translation_group_id' => Scope::SLUG,
+                        'source_article_id' => Scope::sourceId(), 'source_locale' => 'zh-CN',
+                        'locale' => $locale, 'id' => 1, 'published_revision_id' => 1,
+                    ]);
+                    $this->assertTrue(Scope::target($row));
                     $this->assertFalse(Scope::pinned($row));
                 }
             }
@@ -107,7 +129,7 @@ final class SevenSinsArticleLocaleTest extends TestCase
             $row->org_id = 1;
             $this->assertFalse(Scope::target($row));
         }
-        foreach (['zh', 'xx', 'ar', 'ES', null] as $bad) {
+        foreach (['zh', 'xx', 'ar-SA', 'ES', null] as $bad) {
             $this->assertFalse(Scope::accepts($source, $bad));
         }
     }
