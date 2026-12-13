@@ -1173,7 +1173,7 @@ class ArticleController extends Controller
             ->first();
         if ($record && $orgId === 0 && $record->slug === SevenSinsArticleScope::SLUG
             && in_array($record->locale, SevenSinsArticleScope::LOCALES, true)
-            && ($record->locale !== $locale || $record->slug !== $slug || ! SevenSinsArticleScope::target($record))) {
+            && ($record->locale !== $locale || $record->slug !== $slug || ! SevenSinsArticleScope::readable($record))) {
             return null;
         }
 

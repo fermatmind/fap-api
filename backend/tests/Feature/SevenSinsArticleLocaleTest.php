@@ -7,6 +7,7 @@ namespace Tests\Feature;
 use App\Models\Article;
 use App\Models\ArticleTranslationRevision;
 use App\Services\Cms\ArticlePublicListQuery;
+use App\Services\Cms\ArticleReviewedCounterpartService;
 use App\Services\Cms\ArticleSeoService;
 use App\Services\Cms\ContentReleasePathPlanner;
 use App\Support\ArticleSourceTargetSnapshot;
@@ -29,6 +30,57 @@ final class SevenSinsArticleLocaleTest extends TestCase
                 $this->assertFalse(Scope::accepts(array_replace($source, ['article_id' => $id === 293 ? 298 : 293]), 'es'));
                 $this->assertFalse(Scope::accepts(array_replace($source, ['published_revision_id' => $revision - 1]), 'es'));
                 $this->assertFalse(Scope::accepts($source, 'ja'));
+            }
+        } finally {
+            app()->instance('env', $previous);
+        }
+    }
+
+    public function test_local_publication_receipts_are_environment_specific(): void
+    {
+        $previous = app()->environment();
+        try {
+            foreach (['staging', 'production', 'testing'] as $env) {
+                app()->instance('env', $env);
+                foreach (Scope::LOCALES as $index => $locale) {
+                    $row = (new Article)->forceFill([
+                        'org_id' => 0, 'slug' => Scope::SLUG, 'translation_group_id' => Scope::SLUG,
+                        'source_article_id' => Scope::sourceId(), 'source_locale' => 'zh-CN',
+                        'locale' => $locale, 'id' => 417 + $index, 'published_revision_id' => 974 + $index,
+                    ]);
+                    $this->assertSame($env === 'staging', Scope::pinned($row));
+                    $origin = $env === 'staging' ? 'https://staging.fermatmind.com' : 'https://fermatmind.com';
+                    $this->assertSame($origin.'/'.$locale.'/articles/'.Scope::SLUG, app(ArticleReviewedCounterpartService::class)->canonical($row));
+                    $row->published_revision_id = 975 + $index;
+                    $this->assertFalse(Scope::pinned($row));
+                    $row->published_revision_id = 974 + $index;
+                    $row->id = 890 + $index;
+                    $this->assertFalse(Scope::pinned($row));
+                    $row->published_revision_id = 2674 + $index;
+                    $this->assertSame($env === 'production', Scope::pinned($row));
+                    $row->published_revision_id = 2675 + $index;
+                    $this->assertFalse(Scope::pinned($row));
+                }
+            }
+        } finally {
+            app()->instance('env', $previous);
+        }
+    }
+
+    public function test_unbound_public_records_cannot_enter_detail_seo_or_sitemap(): void
+    {
+        $previous = app()->environment();
+        try {
+            foreach (['staging', 'production'] as $env) {
+                app()->instance('env', $env);
+                $row = $this->createArticle(['slug' => Scope::SLUG, 'translation_group_id' => Scope::SLUG, 'source_locale' => 'zh-CN',
+                    'locale' => 'es', 'source_article_id' => Scope::sourceId(), 'translation_status' => Article::TRANSLATION_STATUS_PUBLISHED]);
+                $this->assertTrue(Scope::target($row));
+                foreach (['', '/seo'] as $suffix) {
+                    $this->getJson('/api/v0.5/articles/'.Scope::SLUG.$suffix.'?locale=es&org_id=0')->assertNotFound();
+                }
+                $this->assertSame([], Scope::discoverable());
+                $row->forceDelete();
             }
         } finally {
             app()->instance('env', $previous);
