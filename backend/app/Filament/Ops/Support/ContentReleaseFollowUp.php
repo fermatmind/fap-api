@@ -4,7 +4,9 @@ declare(strict_types=1);
 
 namespace App\Filament\Ops\Support;
 
+use App\Models\Article;
 use App\Services\Audit\AuditLogger;
+use App\Services\Cms\ArticleReviewedCounterpartService;
 use App\Services\Cms\ContentReleasePathPlanner;
 use App\Services\Ops\OpsAlertService;
 use App\Support\Logging\SensitiveDiagnosticRedactor;
@@ -21,7 +23,7 @@ final class ContentReleaseFollowUp
     }
 
     /** Strict closeout for an already committed native article publication. */
-    public static function dispatchArticlePathsStrict(\App\Models\Article $article, string $source, bool $includeDiscoverability = false, bool $includeReviewedCounterparts = true): void
+    public static function dispatchArticlePathsStrict(Article $article, string $source, bool $includeDiscoverability = false, bool $includeReviewedCounterparts = true): void
     {
         if (! self::articleCacheConfigured()) {
             throw new \RuntimeException('Article cache transport is not configured.');
@@ -56,7 +58,7 @@ final class ContentReleaseFollowUp
     }
 
     /** Strict acknowledgement for one revision-bound detail, without follow-ups. */
-    public static function dispatchArticleDetailStrict(\App\Models\Article $article, string $canonicalPath, string $bodySha256, string $source, Request $request): array
+    public static function dispatchArticleDetailStrict(Article $article, string $canonicalPath, string $bodySha256, string $source, Request $request): array
     {
         if (! self::articleCacheConfigured()) {
             throw new \RuntimeException('Article cache transport is not configured.');
@@ -94,15 +96,15 @@ final class ContentReleaseFollowUp
             ? request() : Request::create('/ops/content-release', 'POST');
         $payload = self::payload($type, $record, $source);
         self::dispatchPayload($request, $payload);
-        if ($type === 'article' && $record instanceof \App\Models\Article) {
+        if ($type === 'article' && $record instanceof Article) {
             self::dispatchReviewedPeers($record, $source, false);
         }
     }
 
     /** Raw bindings remain usable for cache removal after a revision invalidates correspondence. */
-    private static function dispatchReviewedPeers(\App\Models\Article $article, string $source, bool $throwOnFailure): void
+    private static function dispatchReviewedPeers(Article $article, string $source, bool $throwOnFailure): void
     {
-        foreach (app(\App\Services\Cms\ArticleReviewedCounterpartService::class)->cachePeers($article) as $peer) {
+        foreach (app(ArticleReviewedCounterpartService::class)->cachePeers($article) as $peer) {
             try {
                 self::dispatchArticlePathsStrict($peer, $source, includeReviewedCounterparts: false);
             } catch (\Throwable $exception) {
@@ -139,7 +141,7 @@ final class ContentReleaseFollowUp
         );
 
         $receipts = self::dispatchPayload($request, $payload, $broadcast, $throwOnFailure, $expectedCacheReceipt);
-        if ($includeReviewedCounterparts && $type === 'article' && $record instanceof \App\Models\Article) {
+        if ($includeReviewedCounterparts && $type === 'article' && $record instanceof Article) {
             self::dispatchReviewedPeers($record, $source, $throwOnFailure);
         }
 
