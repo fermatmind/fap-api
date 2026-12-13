@@ -440,8 +440,14 @@ class ArticleController extends Controller
         $faqBlocks = $cmsFaqBlocks;
         if (SevenSinsArticleScope::target($article) && $faqBlocks === []) {
             $body = (string) ($payload['content_md'] ?? '');
+            // Thai questions need no terminal mark. Only the four reviewed final H3s are FAQs.
+            $pattern = match ($locale) {
+                'th' => '/^### ([^\n]+)\n\n([^\n]+)/mu',
+                'ja', 'ar' => '/^### ([^\n]+[？؟])\n\n([^\n]+)/mu',
+                default => '/^### ([^\n]+\?)\n\n([^\n]+)/mu',
+            };
             if (hash_equals(SevenSinsArticleScope::BODIES[$locale], hash('sha256', $body))
-                && preg_match_all('/^### ([^\n]+\?)\n\n([^\n]+)/mu', $body, $pairs, PREG_SET_ORDER) >= 4) {
+                && preg_match_all($pattern, $body, $pairs, PREG_SET_ORDER) >= 4) {
                 // The reviewed body ends its H3 sections with four reader questions.
                 foreach (array_slice($pairs, -4) as $index => [, $question, $answer]) {
                     $faqBlocks[] = ['key' => 'article_faq_'.$index, 'question' => $question, 'answer' => $answer];

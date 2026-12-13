@@ -54,10 +54,16 @@ final class SevenSinsArticleScope
         return self::target($article) && ($pins[$article->locale] ?? null) === [(int) $article->id, (int) $article->published_revision_id];
     }
 
-    public const LOCALES = ['es', 'pt', 'de', 'fr', 'it', 'id', 'tr', 'pl'];
+    public const LOCALES = ['es', 'pt', 'de', 'fr', 'it', 'id', 'tr', 'pl', 'ja', 'ko', 'th', 'vi', 'ru', 'ar'];
 
     // Bound to the reviewed first publication. A changed body must be reviewed again.
     public const BODIES = [
+        'ar' => 'acabe1ace7a7e9e23eed78b20949b5b42e5d409df74ef478cec8ecd6d618f481',
+        'ru' => '51ee572ffb5735ab1b81c3ad75f832312240df81444faf139ab92cfac07b2c9d',
+        'vi' => 'ba0b10ace2212010f2311498715170c58c443736f641fabf0df328448b8859cf',
+        'th' => '0241b19cb327155e3018c71488f4bebaf214ee41d1d4410151aa98547a707d17',
+        'ko' => 'e3e05f89003755edd16e25ffadad802578da7c400dfba3ab9857b8d83ca6a623',
+        'ja' => '852c7f4f94c72f22204fb4b39a7a5245228cb3a76b159c0d5148b960e382678d',
         'es' => '20e4f134cff8d188911dfa65697e66e87772f1b52024057d7e92c9eeb918945e',
         'pt' => '1432a59dfbd3a19a3761b1f53cd5973e70489e7042318308cb7c15ce463174ae',
         'de' => 'e90c2463084a1f7a4938bec117c97fa7fae2ba0f8d0c820fed7d5aae9906335e',
