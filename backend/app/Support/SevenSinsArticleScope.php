@@ -11,7 +11,15 @@ final class SevenSinsArticleScope
 {
     public const SLUG = 'seven-deadly-sins-and-seven-virtues';
 
-    public const SOURCE = 298;
+    public static function sourceId(): int
+    {
+        return app()->environment('staging') ? 293 : 298;
+    }
+
+    public static function sourceRevision(): int
+    {
+        return app()->environment('staging') ? 973 : 2620;
+    }
 
     // Activate only after the Web consumer has the same reviewed receipt.
     private const RELEASED_REVISIONS = [];
@@ -33,7 +41,8 @@ final class SevenSinsArticleScope
     public static function accepts(array $source, mixed $target): bool
     {
         return in_array($target, self::LOCALES, true)
-            && ($source['article_id'] ?? null) === self::SOURCE
+            && ($source['article_id'] ?? null) === self::sourceId()
+            && ($source['published_revision_id'] ?? null) === self::sourceRevision()
             && ($source['slug'] ?? null) === self::SLUG
             && ($source['translation_group_id'] ?? null) === self::SLUG
             && ($source['locale'] ?? null) === 'zh-CN';
@@ -46,8 +55,8 @@ final class SevenSinsArticleScope
         }
 
         return $article->locale === 'zh-CN'
-            ? (int) $article->id === self::SOURCE && $article->isSourceArticle()
-            : (int) $article->source_article_id === self::SOURCE && $article->source_locale === 'zh-CN'
+            ? (int) $article->id === self::sourceId() && $article->isSourceArticle()
+            : (int) $article->source_article_id === self::sourceId() && $article->source_locale === 'zh-CN'
                 && in_array($article->locale, ['en', 'zh-TW', ...self::LOCALES], true);
     }
 
@@ -70,8 +79,9 @@ final class SevenSinsArticleScope
         }
         $rows = Article::withoutGlobalScopes()->where('org_id', 0)->where('translation_group_id', self::SLUG)
             ->where('slug', self::SLUG)->publiclySitemapEligible()->with(['publishedRevision', 'seoMeta'])->get();
-        $source = $rows->firstWhere('id', self::SOURCE);
-        if (! $source || ! self::member($source)) {
+        $source = $rows->firstWhere('id', self::sourceId());
+        if (! $source || ! self::member($source)
+            || (int) $source->published_revision_id !== self::sourceRevision()) {
             return [];
         }
         $review = app(ArticleReviewedCounterpartService::class);

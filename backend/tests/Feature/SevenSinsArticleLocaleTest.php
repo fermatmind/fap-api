@@ -17,10 +17,28 @@ use Tests\TestCase;
 
 final class SevenSinsArticleLocaleTest extends TestCase
 {
+    public function test_staging_and_production_have_distinct_source_bindings(): void
+    {
+        $base = ['slug' => Scope::SLUG, 'translation_group_id' => Scope::SLUG, 'locale' => 'zh-CN'];
+        $previous = app()->environment();
+        try {
+            foreach (['staging' => [293, 973], 'production' => [298, 2620]] as $env => [$id, $revision]) {
+                app()->instance('env', $env);
+                $source = $base + ['article_id' => $id, 'published_revision_id' => $revision];
+                $this->assertTrue(Scope::accepts($source, 'es'));
+                $this->assertFalse(Scope::accepts(array_replace($source, ['article_id' => $id === 293 ? 298 : 293]), 'es'));
+                $this->assertFalse(Scope::accepts(array_replace($source, ['published_revision_id' => $revision - 1]), 'es'));
+                $this->assertFalse(Scope::accepts($source, 'ja'));
+            }
+        } finally {
+            app()->instance('env', $previous);
+        }
+    }
+
     public function test_strict_membership_canonical_and_receipt(): void
     {
         $this->assertSame(['en', 'zh-CN', 'zh-TW'], ArticleSourceTargetSnapshot::TRANSLATION_TARGET_LOCALES);
-        $source = ['article_id' => 298, 'slug' => Scope::SLUG, 'translation_group_id' => Scope::SLUG, 'locale' => 'zh-CN'];
+        $source = ['article_id' => 298, 'published_revision_id' => 2620, 'slug' => Scope::SLUG, 'translation_group_id' => Scope::SLUG, 'locale' => 'zh-CN'];
         $planner = app(ContentReleasePathPlanner::class);
         foreach (Scope::LOCALES as $locale) {
             $this->assertTrue(Scope::accepts($source, $locale));
@@ -46,6 +64,22 @@ final class SevenSinsArticleLocaleTest extends TestCase
 
     public function test_scope_is_applied_before_counting_and_paging(): void
     {
+        $this->checkListScope(298);
+    }
+
+    public function test_staging_list_stays_stable_across_pages(): void
+    {
+        $previous = app()->environment();
+        try {
+            app()->instance('env', 'staging');
+            $this->checkListScope(293);
+        } finally {
+            app()->instance('env', $previous);
+        }
+    }
+
+    private function checkListScope(int $sourceId): void
+    {
         $read = static function (?string $locale = null, int $org = 0, int $page = 1): array {
             $rows = app(ArticlePublicListQuery::class)->paginate([
                 'locale' => $locale, 'org_id' => $org, 'page' => $page, 'per_page' => 2,
@@ -55,8 +89,8 @@ final class SevenSinsArticleLocaleTest extends TestCase
             return [$rows->total(), $rows->getCollection()->modelKeys()];
         };
         $base = ['slug' => Scope::SLUG, 'translation_group_id' => Scope::SLUG, 'source_locale' => 'zh-CN'];
-        Article::unguarded(fn () => $this->createArticle($base + ['locale' => 'zh-CN', 'id' => 298]));
-        $target = $base + ['source_article_id' => 298, 'translation_status' => Article::TRANSLATION_STATUS_PUBLISHED];
+        Article::unguarded(fn () => $this->createArticle($base + ['locale' => 'zh-CN', 'id' => $sourceId]));
+        $target = $base + ['source_article_id' => $sourceId, 'translation_status' => Article::TRANSLATION_STATUS_PUBLISHED];
         foreach (['en', 'zh-TW'] as $locale) {
             $this->createArticle($target + ['locale' => $locale]);
         }
