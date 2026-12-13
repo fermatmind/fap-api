@@ -21,8 +21,38 @@ final class SevenSinsArticleScope
         return app()->environment('staging') ? 973 : 2620;
     }
 
-    // Activate only after the Web consumer has the same reviewed receipt.
-    private const RELEASED_REVISIONS = [];
+    private const STAGING = [
+        'es' => [417, 974],
+        'pt' => [418, 975],
+        'de' => [419, 976],
+        'fr' => [420, 977],
+        'it' => [421, 978],
+        'id' => [422, 979],
+        'tr' => [423, 980],
+        'pl' => [424, 981],
+    ];
+
+    private const PRODUCTION = [
+        'es' => [890, 2674],
+        'pt' => [891, 2675],
+        'de' => [892, 2676],
+        'fr' => [893, 2677],
+        'it' => [894, 2678],
+        'id' => [895, 2679],
+        'tr' => [896, 2680],
+        'pl' => [897, 2681],
+    ];
+
+    public static function pinned(Article $article): bool
+    {
+        $pins = match (app()->environment()) {
+            'staging' => self::STAGING,
+            'production' => self::PRODUCTION,
+            default => [],
+        };
+
+        return self::target($article) && ($pins[$article->locale] ?? null) === [(int) $article->id, (int) $article->published_revision_id];
+    }
 
     public const LOCALES = ['es', 'pt', 'de', 'fr', 'it', 'id', 'tr', 'pl'];
 
@@ -70,11 +100,26 @@ final class SevenSinsArticleScope
         return '/'.$locale.'/tests/explore/seven-sins-virtues-test';
     }
 
+    // Existing CMS detail URLs predate Web activation. Validate them independently of discovery.
+    public static function readable(Article $article, ?Article $source = null): bool
+    {
+        if (! self::pinned($article) || ! $article->publishedRevision) {
+            return false;
+        }
+        $source ??= Article::withoutGlobalScopes()->where('org_id', 0)->publiclySitemapEligible()->find(self::sourceId());
+        $bound = data_get($article->publishedRevision->authority_metadata_json, 'published_translation_source_v1');
+
+        return $source && self::member($source) && (int) $source->id === self::sourceId()
+            && (int) $source->published_revision_id === self::sourceRevision()
+            && data_get($bound, 'revision_id') === self::sourceRevision()
+            && filled($source->source_version_hash) && data_get($bound, 'hash') === $source->source_version_hash
+            && hash_equals(self::BODIES[$article->locale], hash('sha256', (string) $article->publishedRevision->content_md));
+    }
+
     /** Only native publications bound to the current source can enter discovery. */
     public static function discoverable(): array
     {
-        $receipts = config('cms.seven_sins_revisions', self::RELEASED_REVISIONS);
-        if (! is_array($receipts) || $receipts === []) {
+        if (! app()->environment('staging')) {
             return [];
         }
         $rows = Article::withoutGlobalScopes()->where('org_id', 0)->where('translation_group_id', self::SLUG)
@@ -94,16 +139,8 @@ final class SevenSinsArticleScope
             if (data_get($editorial, 'hreflang_hold') || data_get($editorial, 'hreflang_gate_v1.enabled') !== true) {
                 continue;
             }
-            if (self::target($row)) {
-                if (($receipts[$row->locale] ?? null) !== (int) $row->published_revision_id) {
-                    continue;
-                }
-                $bound = data_get($row->publishedRevision->authority_metadata_json, 'published_translation_source_v1');
-                if (! hash_equals(self::BODIES[$row->locale], hash('sha256', (string) $row->publishedRevision->content_md))
-                    || data_get($bound, 'revision_id') !== (int) $source->published_revision_id
-                    || data_get($bound, 'hash') !== $source->source_version_hash) {
-                    continue;
-                }
+            if (self::target($row) && ! self::readable($row, $source)) {
+                continue;
             }
             $eligible[$row->locale] = $row;
         }

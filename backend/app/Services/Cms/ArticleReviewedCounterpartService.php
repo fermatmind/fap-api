@@ -453,7 +453,11 @@ final class ArticleReviewedCounterpartService
             default => 'en',
         };
 
-        return CanonicalFrontendUrl::APEX_URL.'/'.$segment.'/articles/'.$article->slug;
+        $origin = app()->environment('staging') && SevenSinsArticleScope::target($article)
+            ? 'https://staging.fermatmind.com'
+            : CanonicalFrontendUrl::APEX_URL;
+
+        return $origin.'/'.$segment.'/articles/'.$article->slug;
     }
 
     /** Keep raw, even expired endpoints for bounded removal of both sides' cached tags. */
