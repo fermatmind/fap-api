@@ -1,0 +1,136 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Tests\Feature;
+
+use App\Models\Article;
+use App\Models\ArticleTranslationRevision;
+use App\Services\Cms\ArticlePublicListQuery;
+use App\Services\Cms\ArticleSeoService;
+use App\Services\Cms\ContentReleasePathPlanner;
+use App\Support\ArticleSourceTargetSnapshot;
+use App\Support\SevenSinsArticleScope as Scope;
+use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Carbon;
+use Tests\TestCase;
+
+final class SevenSinsArticleLocaleTest extends TestCase
+{
+    public function test_strict_membership_canonical_and_receipt(): void
+    {
+        $this->assertSame(['en', 'zh-CN', 'zh-TW'], ArticleSourceTargetSnapshot::TRANSLATION_TARGET_LOCALES);
+        $source = ['article_id' => 298, 'slug' => Scope::SLUG, 'translation_group_id' => Scope::SLUG, 'locale' => 'zh-CN'];
+        $planner = app(ContentReleasePathPlanner::class);
+        foreach (Scope::LOCALES as $locale) {
+            $this->assertTrue(Scope::accepts($source, $locale));
+            foreach (array_keys($source) as $key) {
+                $this->assertFalse(Scope::accepts(array_replace($source, [$key => 'other']), $locale));
+            }
+            $row = (new Article)->forceFill(['org_id' => 0, 'locale' => $locale, 'slug' => Scope::SLUG,
+                'source_article_id' => 298, 'source_locale' => 'zh-CN', 'translation_group_id' => Scope::SLUG]);
+            $this->assertTrue(Scope::target($row));
+            $path = '/'.$locale.'/articles/'.Scope::SLUG;
+            $this->assertSame([$path], $planner->paths('article', $row));
+            $this->assertSame([$path, '/sitemap.xml'], $planner->expectedArticleReceiptPaths($row, [$path, '/sitemap.xml']));
+            $this->assertStringEndsWith($path, app(ArticleSeoService::class)->buildCanonicalUrl(Scope::SLUG, $locale));
+            $row->org_id = 1;
+            $this->assertFalse(Scope::target($row));
+        }
+        foreach (['zh', 'xx', 'ar', 'ES', null] as $bad) {
+            $this->assertFalse(Scope::accepts($source, $bad));
+        }
+    }
+
+    use RefreshDatabase;
+
+    public function test_scope_is_applied_before_counting_and_paging(): void
+    {
+        $read = static function (?string $locale = null, int $org = 0, int $page = 1): array {
+            $rows = app(ArticlePublicListQuery::class)->paginate([
+                'locale' => $locale, 'org_id' => $org, 'page' => $page, 'per_page' => 2,
+                'related_test_slug' => null, 'voice' => null,
+            ]);
+
+            return [$rows->total(), $rows->getCollection()->modelKeys()];
+        };
+        $base = ['slug' => Scope::SLUG, 'translation_group_id' => Scope::SLUG, 'source_locale' => 'zh-CN'];
+        Article::unguarded(fn () => $this->createArticle($base + ['locale' => 'zh-CN', 'id' => 298]));
+        $target = $base + ['source_article_id' => 298, 'translation_status' => Article::TRANSLATION_STATUS_PUBLISHED];
+        foreach (['en', 'zh-TW'] as $locale) {
+            $this->createArticle($target + ['locale' => $locale]);
+        }
+        $this->createArticle(['slug' => 'unrelated', 'locale' => 'es']);
+        $snapshot = static fn () => [$read(), $read(null, 0, 2), $read('en'), $read('zh-CN'), $read('zh-TW')];
+        $before = $snapshot();
+        $this->assertSame(4, $before[0][0]);
+        foreach (Scope::LOCALES as $locale) {
+            $this->createArticle($target + ['locale' => $locale]);
+        }
+        $this->assertSame($before, $snapshot());
+        $this->assertSame(2, $read('es')[0]);
+        $this->createArticle($target + ['locale' => 'es', 'org_id' => 9]);
+        $this->assertSame(1, $read(null, 9)[0]);
+    }
+
+    private function createArticle(
+        array $overrides = [],
+        array $revisionOverrides = [],
+        bool $withPublishedRevision = true
+    ): Article {
+        /** @var Article */
+        $article = Article::query()->create(array_merge([
+            'org_id' => 0,
+            'category_id' => null,
+            'author_admin_user_id' => null,
+            'slug' => 'article-slug',
+            'locale' => 'en',
+            'title' => 'Article Title',
+            'excerpt' => 'Article excerpt.',
+            'content_md' => '# Article body',
+            'content_html' => null,
+            'cover_image_url' => null,
+            'status' => 'published',
+            'is_public' => true,
+            'is_indexable' => true,
+            'published_at' => Carbon::create(2026, 3, 9, 8, 0, 0, 'UTC'),
+            'scheduled_at' => null,
+            'created_at' => Carbon::create(2026, 3, 9, 8, 0, 0, 'UTC'),
+            'updated_at' => Carbon::create(2026, 3, 9, 9, 0, 0, 'UTC'),
+        ], $overrides));
+
+        if ($withPublishedRevision) {
+            $revision = $this->createRevision($article, $revisionOverrides);
+            $article->forceFill(['published_revision_id' => $revision->id])->save();
+        }
+
+        return $article->fresh(['publishedRevision']) ?? $article;
+    }
+
+    /**
+     * @param  array<string, mixed>  $overrides
+     */
+    private function createRevision(Article $article, array $overrides = []): ArticleTranslationRevision
+    {
+        /** @var ArticleTranslationRevision */
+        return ArticleTranslationRevision::query()->create(array_merge([
+            'org_id' => (int) $article->org_id,
+            'article_id' => (int) $article->id,
+            'source_article_id' => (int) ($article->source_article_id ?: $article->translated_from_article_id ?: $article->id),
+            'translation_group_id' => (string) $article->translation_group_id,
+            'locale' => (string) $article->locale,
+            'source_locale' => (string) ($article->source_locale ?: $article->locale),
+            'revision_number' => 1,
+            'revision_status' => ArticleTranslationRevision::STATUS_PUBLISHED,
+            'source_version_hash' => $article->source_version_hash,
+            'translated_from_version_hash' => $article->translated_from_version_hash ?: $article->source_version_hash,
+            'supersedes_revision_id' => null,
+            'title' => (string) $article->title,
+            'excerpt' => $article->excerpt,
+            'content_md' => (string) $article->content_md,
+            'seo_title' => null,
+            'seo_description' => null,
+            'published_at' => $article->published_at,
+        ], $overrides));
+    }
+}

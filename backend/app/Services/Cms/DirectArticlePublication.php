@@ -12,6 +12,7 @@ use App\Models\ArticleTranslationRevision;
 use App\Models\AuditLog;
 use App\Models\MediaAsset;
 use App\Support\ArticleSourceTargetSnapshot;
+use App\Support\SevenSinsArticleScope;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Throwable;
@@ -141,7 +142,7 @@ final class DirectArticlePublication
                 $schema = $meta->schema_json ?? [];
                 $editorial = data_get($schema, 'editorial_package_v1', []);
                 $schema['editorial_package_v1'] = $editorial + ['article_schema_enabled' => true, 'breadcrumb_schema_enabled' => true];
-                if ($article->locale === 'zh-TW' && ! ($editorial['hreflang_hold'] ?? false)
+                if (($article->locale === 'zh-TW' || SevenSinsArticleScope::target($article)) && ! ($editorial['hreflang_hold'] ?? false)
                     && ! isset($editorial['hreflang_gate_v1'])) {
                     $schema['editorial_package_v1']['hreflang_gate_v1'] = ['enabled' => true];
                 }

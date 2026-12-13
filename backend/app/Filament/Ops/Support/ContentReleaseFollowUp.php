@@ -8,6 +8,7 @@ use App\Services\Audit\AuditLogger;
 use App\Services\Cms\ContentReleasePathPlanner;
 use App\Services\Ops\OpsAlertService;
 use App\Support\Logging\SensitiveDiagnosticRedactor;
+use App\Support\SevenSinsArticleScope;
 use Illuminate\Http\Client\RequestException;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Http;
@@ -35,6 +36,11 @@ final class ContentReleaseFollowUp
         }
         $receipts = self::dispatchExplicitPaths('article', $article, $paths, $source,
             Request::create('/ops/articles/controlled-publication', 'POST'),
+            contentExtras: SevenSinsArticleScope::target($article) ? [
+                'translation_group_id' => $article->translation_group_id,
+                'source_article_id' => (int) $article->source_article_id,
+                'published_revision_id' => (int) $article->published_revision_id,
+            ] : [],
             broadcast: false, throwOnFailure: true,
             expectedCacheReceipt: [
                 'revalidated_paths' => $planner->expectedArticleReceiptPaths($article, $paths),
@@ -43,7 +49,7 @@ final class ContentReleaseFollowUp
                     'article-detail:'.$article->locale.':'.$article->slug,
                     'article-seo:'.$article->locale.':'.$article->slug,
                 ],
-            ], includeReviewedCounterparts: $includeReviewedCounterparts);
+            ], includeReviewedCounterparts: $includeReviewedCounterparts && ! SevenSinsArticleScope::target($article));
         if (count($receipts) !== count(self::cacheInvalidationUrls())) {
             throw new \RuntimeException('Article cache acknowledgement is missing.');
         }

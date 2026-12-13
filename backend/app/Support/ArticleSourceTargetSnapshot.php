@@ -154,7 +154,10 @@ final class ArticleSourceTargetSnapshot
             throw new RuntimeException('source_locale_unsupported');
         }
         $targetLocale ??= $source->locale === 'en' ? 'zh-CN' : 'en';
-        if ($targetLocale === $source->locale || ! in_array($targetLocale, self::TRANSLATION_TARGET_LOCALES, true)) {
+        if ($targetLocale === $source->locale || (! in_array($targetLocale, self::TRANSLATION_TARGET_LOCALES, true)
+            && ! (SevenSinsArticleScope::member($source) && $source->isSourceArticle()
+                && in_array($targetLocale, SevenSinsArticleScope::LOCALES, true)
+                && ($targetSlug === null || $targetSlug === SevenSinsArticleScope::SLUG)))) {
             throw new RuntimeException('target_locale_unsupported');
         }
         $collision = $targetLocale === 'en' ? 'english_identity_collision' : 'target_identity_collision';

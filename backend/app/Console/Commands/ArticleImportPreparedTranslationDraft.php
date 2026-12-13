@@ -12,6 +12,7 @@ use App\Services\Audit\AuditLogger;
 use App\Support\ArticleSourceTargetSnapshot;
 use App\Support\CanonicalTranslationPayloadHash;
 use App\Support\SchemaBaseline;
+use App\Support\SevenSinsArticleScope;
 use Illuminate\Console\Command;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
@@ -114,6 +115,9 @@ final class ArticleImportPreparedTranslationDraft extends Command
                         'seo_title' => $copy['seo_title'],
                         'seo_description' => $copy['seo_description'],
                         'authority_metadata_json' => [
+                            ...(SevenSinsArticleScope::target($target) ? ['published_translation_source_v1' => [
+                                'revision_id' => (int) $source->published_revision_id, 'hash' => $sourceHash,
+                            ]] : []),
                             'draft_origin' => 'operator_supplied_ai_draft',
                             'package_sha256' => (string) $this->option('sha256'),
                             'source_content_sha256' => $package['source']['content_sha256'],
@@ -183,6 +187,9 @@ final class ArticleImportPreparedTranslationDraft extends Command
                             'source_version_hash' => $sourceHash,
                             'source_content_sha256' => $package['source']['content_sha256'],
                             'package_sha256' => (string) $this->option('sha256'),
+                            ...(SevenSinsArticleScope::target($target) ? ['published_translation_source_v1' => [
+                                'revision_id' => (int) $source->published_revision_id, 'hash' => $sourceHash,
+                            ]] : []),
                             'draft_origin' => 'operator_supplied_ai_draft',
                             'public_state_changed' => false,
                             'editorial_review_state' => 'pending',
@@ -265,7 +272,7 @@ final class ArticleImportPreparedTranslationDraft extends Command
         if (! is_int($source['article_id']) || $source['article_id'] <= 0
             || ! is_int($source['published_revision_id']) || $source['published_revision_id'] <= 0
             || ! in_array($source['locale'], ArticleSourceTargetSnapshot::TRANSLATION_TARGET_LOCALES, true)
-            || ! in_array($copy['locale'], ArticleSourceTargetSnapshot::TRANSLATION_TARGET_LOCALES, true)
+            || (! in_array($copy['locale'], ArticleSourceTargetSnapshot::TRANSLATION_TARGET_LOCALES, true) && ! SevenSinsArticleScope::accepts($source, $copy['locale']))
             || $source['locale'] === $copy['locale']
             || ! preg_match('/^[0-9a-f]{64}$/', (string) $source['source_version_hash'])
             || ! preg_match('/^[0-9a-f]{64}$/', (string) $source['content_sha256'])

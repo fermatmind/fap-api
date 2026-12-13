@@ -27,6 +27,7 @@ use App\Services\ReviewGovernance\PublicReviewContract;
 use App\Support\CanonicalFrontendUrl;
 use App\Support\CanonicalTranslationPayloadHash;
 use App\Support\PublicMediaUrlGuard;
+use App\Support\SevenSinsArticleScope;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Validator;
@@ -187,6 +188,9 @@ class ArticleController extends Controller
         $meta = PublicMediaUrlGuard::sanitizeSeoMeta(
             $this->articleSeoService->buildSeoPayload($article, $revision)
         );
+        if (SevenSinsArticleScope::target($article)) {
+            $meta['sins_publication'] = ['revision_id' => (int) $revision->id, 'body_sha256' => hash('sha256', (string) $revision->content_md)];
+        }
         $jsonLd = $this->articleSeoService->generateJsonLd($article, $revision);
         $payload = $this->publicArticlePayload($article, $revision);
 
@@ -255,6 +259,9 @@ class ArticleController extends Controller
         $meta = PublicMediaUrlGuard::sanitizeSeoMeta(
             $this->articleSeoService->buildSeoPayload($article, $revision)
         );
+        if (SevenSinsArticleScope::target($article)) {
+            $meta['sins_publication'] = ['revision_id' => (int) $revision->id, 'body_sha256' => hash('sha256', (string) $revision->content_md)];
+        }
         $jsonLd = $this->articleSeoService->generateJsonLd($article, $revision);
 
         return response()->json([
@@ -379,7 +386,7 @@ class ArticleController extends Controller
         $ctaBundle = $cmsCtas !== []
             ? $cmsCtas
             : $this->fallbackArticleCtaBundle($article, $locale);
-        $startTestTarget = $this->firstStartTestTarget($ctaBundle)
+        $startTestTarget = SevenSinsArticleScope::target($article) ? SevenSinsArticleScope::testPath($locale) : $this->firstStartTestTarget($ctaBundle)
             ?? $this->articleTestTarget($article, $locale);
 
         return $this->landingSurfaceContractService->build([
@@ -397,7 +404,7 @@ class ArticleController extends Controller
             'discoverability_keys' => ['article_index', 'topic_hub', 'personality_hub', 'career_recommendations'],
             'continue_reading_keys' => ['article_index', 'topic_hub'],
             'start_test_target' => $startTestTarget,
-            'content_continue_target' => '/'.$segment.'/articles',
+            'content_continue_target' => SevenSinsArticleScope::target($article) ? $startTestTarget : '/'.$segment.'/articles',
             'cta_bundle' => $ctaBundle,
             'indexability_state' => $article->is_indexable ? 'indexable' : 'noindex',
             'attribution_scope' => 'public_article_detail',
@@ -428,6 +435,16 @@ class ArticleController extends Controller
             : [];
         $cmsFaqBlocks = $this->publicArticleFaqBlocks($article);
         $faqBlocks = $cmsFaqBlocks;
+        if (SevenSinsArticleScope::target($article) && $faqBlocks === []) {
+            $body = (string) ($payload['content_md'] ?? '');
+            if (hash_equals(SevenSinsArticleScope::BODIES[$locale], hash('sha256', $body))
+                && preg_match_all('/^### ([^\n]+\?)\n\n([^\n]+)/mu', $body, $pairs, PREG_SET_ORDER) >= 4) {
+                // The reviewed body ends its H3 sections with four reader questions.
+                foreach (array_slice($pairs, -4) as $index => [, $question, $answer]) {
+                    $faqBlocks[] = ['key' => 'article_faq_'.$index, 'question' => $question, 'answer' => $answer];
+                }
+            }
+        }
 
         $compareBlocks = array_values(array_filter([
             $category !== null
@@ -488,7 +505,7 @@ class ArticleController extends Controller
             ],
             'faq_blocks' => $faqBlocks,
             'compare_blocks' => $compareBlocks,
-            'next_step_blocks' => $nextStepBlocks,
+            'next_step_blocks' => SevenSinsArticleScope::target($article) ? $cmsNextStepBlocks : $nextStepBlocks,
             'evidence_refs' => array_values(array_filter(array_merge(
                 ['article:'.trim((string) $article->slug)],
                 $category !== null ? ['category:'.$category] : [],
@@ -512,6 +529,12 @@ class ArticleController extends Controller
      */
     private function publicArticleCtaBundle(Article $article, string $locale): array
     {
+        if (SevenSinsArticleScope::target($article)) {
+            $labels = ['es' => 'Empezar el test', 'pt' => 'Começar o teste', 'de' => 'Test starten', 'fr' => 'Commencer le test',
+                'it' => 'Inizia il test', 'id' => 'Mulai tes', 'tr' => 'Teste başla', 'pl' => 'Rozpocznij test'];
+
+            return [['key' => 'start_test', 'kind' => 'start_test', 'label' => $labels[$article->locale], 'href' => SevenSinsArticleScope::testPath($article->locale)]];
+        }
         $metadata = $this->editorialPackageMetadata($article);
         $slots = is_array($metadata['cta_slots'] ?? null) ? $metadata['cta_slots'] : [];
         $targetLocale = $this->articleAssessmentLocale($article, $locale);
@@ -1135,8 +1158,8 @@ class ArticleController extends Controller
 
     private function findPublicArticle(string $slug, string $locale, int $orgId): ?Article
     {
-        /** @var Article|null */
-        return Article::query()
+        /** @var Article|null $record */
+        $record = Article::query()
             ->withoutGlobalScopes()
             ->where('org_id', $orgId)
             ->where('slug', $slug)
@@ -1145,6 +1168,13 @@ class ArticleController extends Controller
             ->publiclyReadable()
             ->with($this->articleRelations())
             ->first();
+        if ($record && $orgId === 0 && $record->slug === SevenSinsArticleScope::SLUG
+            && in_array($record->locale, SevenSinsArticleScope::LOCALES, true)
+            && ($record->locale !== $locale || $record->slug !== $slug || ! SevenSinsArticleScope::target($record))) {
+            return null;
+        }
+
+        return $record;
     }
 
     private function publicRevision(Article $article): ?ArticleTranslationRevision

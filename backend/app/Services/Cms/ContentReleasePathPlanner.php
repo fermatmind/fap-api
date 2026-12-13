@@ -11,6 +11,7 @@ use App\Models\CareerJob;
 use App\Models\ContentPage;
 use App\Models\InterpretationGuide;
 use App\Models\SupportArticle;
+use App\Support\SevenSinsArticleScope;
 
 final class ContentReleasePathPlanner
 {
@@ -35,6 +36,9 @@ final class ContentReleasePathPlanner
      */
     private function articlePaths(Article $article): array
     {
+        if (SevenSinsArticleScope::target($article)) {
+            return ['/'.$article->locale.'/articles/'.$article->slug];
+        }
         $slug = $this->slug((string) $article->slug);
         $locale = $this->localeSegment((string) $article->locale);
         $metadata = $this->editorialPackageMetadata($article);
@@ -210,6 +214,9 @@ final class ContentReleasePathPlanner
      */
     public function expectedArticleReceiptPaths(Article $article, array $paths): array
     {
+        if (SevenSinsArticleScope::target($article)) {
+            return $this->dedupe($paths);
+        }
         $segments = $this->localeSegment($article->locale) === 'zh-TW' ? ['zh-TW'] : ['zh', 'en'];
 
         return $this->dedupe([
