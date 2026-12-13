@@ -540,7 +540,9 @@ class ArticleController extends Controller
     {
         if (SevenSinsArticleScope::target($article)) {
             $labels = ['es' => 'Empezar el test', 'pt' => 'Começar o teste', 'de' => 'Test starten', 'fr' => 'Commencer le test',
-                'it' => 'Inizia il test', 'id' => 'Mulai tes', 'tr' => 'Teste başla', 'pl' => 'Rozpocznij test'];
+                'it' => 'Inizia il test', 'id' => 'Mulai tes', 'tr' => 'Teste başla', 'pl' => 'Rozpocznij test',
+                'ja' => 'テストを始める', 'ko' => '테스트 시작하기', 'th' => 'เริ่มทำแบบทดสอบ',
+                'vi' => 'Bắt đầu trắc nghiệm', 'ru' => 'Пройти тест', 'ar' => 'ابدأ الاختبار'];
 
             return [['key' => 'start_test', 'kind' => 'start_test', 'label' => $labels[$article->locale], 'href' => SevenSinsArticleScope::testPath($article->locale)]];
         }
