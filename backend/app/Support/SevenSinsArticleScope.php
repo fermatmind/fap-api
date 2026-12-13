@@ -119,7 +119,7 @@ final class SevenSinsArticleScope
     /** Only native publications bound to the current source can enter discovery. */
     public static function discoverable(): array
     {
-        if (! app()->environment('staging')) {
+        if (! app()->environment('staging', 'production')) {
             return [];
         }
         $rows = Article::withoutGlobalScopes()->where('org_id', 0)->where('translation_group_id', self::SLUG)
