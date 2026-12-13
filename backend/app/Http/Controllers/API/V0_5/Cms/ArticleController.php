@@ -20,16 +20,19 @@ use App\Services\Cms\ArticleReviewedCounterpartService;
 use App\Services\Cms\ArticleSeoService;
 use App\Services\Cms\ArticleService;
 use App\Services\Cms\IqPublicArticleFaqProjection;
+use App\Services\Cms\MbtiReportArticleRelease;
 use App\Services\PublicSurface\AnswerSurfaceContractService;
 use App\Services\PublicSurface\LandingSurfaceContractService;
 use App\Services\PublicSurface\SeoSurfaceContractService;
 use App\Services\ReviewGovernance\PublicReviewContract;
+use App\Services\Scale\ScaleRegistry;
 use App\Support\CanonicalFrontendUrl;
 use App\Support\CanonicalTranslationPayloadHash;
 use App\Support\PublicMediaUrlGuard;
 use App\Support\SevenSinsArticleScope;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
+use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\Validator;
 use Illuminate\Support\Str;
 use InvalidArgumentException;
@@ -106,7 +109,7 @@ class ArticleController extends Controller
             $revision = $article->publishedRevision;
             $publishedAt = $article->published_at;
             $changedAt = $article->getAttribute('feed_material_changed_at');
-            $updatedAt = $changedAt !== null ? \Illuminate\Support\Carbon::parse($changedAt)
+            $updatedAt = $changedAt !== null ? Carbon::parse($changedAt)
                 : ($revision->published_at ?? $publishedAt);
             if ($updatedAt->isFuture() || $updatedAt->lessThan($publishedAt)
                 || trim((string) $revision->title) === ''
@@ -597,7 +600,7 @@ class ArticleController extends Controller
             $faqLimit = count($faqItems);
         }
         $faqLimit = IqPublicArticleFaqProjection::limit($article, $metadata, $faqLimit);
-        $faqLimit = \App\Services\Cms\MbtiReportArticleRelease::faqLimit($article, $metadata, $faqLimit);
+        $faqLimit = MbtiReportArticleRelease::faqLimit($article, $metadata, $faqLimit);
         $blocks = [];
 
         foreach ($faqItems as $index => $item) {
@@ -755,7 +758,7 @@ class ArticleController extends Controller
             || ($locale !== null && $matches[1] !== $this->frontendLocaleSegment($locale))) {
             return null;
         }
-        $scale = app(\App\Services\Scale\ScaleRegistry::class)->lookupBySlug($matches[2], 0);
+        $scale = app(ScaleRegistry::class)->lookupBySlug($matches[2], 0);
         $canonicalSlug = $scale['primary_slug'] ?? null;
         if (! is_string($canonicalSlug) || preg_match('/\A[a-z0-9]+(?:-[a-z0-9]+)*\z/', $canonicalSlug) !== 1
             || ! ($scale['is_public'] ?? false) || ! ($scale['is_active'] ?? false)) {
@@ -1555,7 +1558,7 @@ class ArticleController extends Controller
         if (is_array($hreflangGate) && is_bool($hreflangGate['enabled'] ?? null)) {
             $publicHreflangGate = ['enabled' => (bool) $hreflangGate['enabled']];
             if (array_key_exists('counterpart_binding_v1', $hreflangGate)) {
-                $publicHreflangGate['enabled'] = count(app(\App\Services\Cms\ArticleReviewedCounterpartService::class)->resolve($article) ?? []) === 2;
+                $publicHreflangGate['enabled'] = count(app(ArticleReviewedCounterpartService::class)->resolve($article) ?? []) === 2;
             }
 
             foreach (['policy', 'reason'] as $key) {

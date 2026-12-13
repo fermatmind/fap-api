@@ -12,6 +12,7 @@ use App\Models\ContentMaterialDecision;
 use App\Support\SevenSinsArticleScope;
 use Illuminate\Contracts\Pagination\LengthAwarePaginator;
 use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Database\Query\JoinClause;
 
 final class ArticlePublicListQuery
@@ -83,7 +84,7 @@ final class ArticlePublicListQuery
     }
 
     /** Fresh, bounded feed reads never use the list's stale/LKG payload. */
-    public function feed(int $orgId, string $locale): \Illuminate\Database\Eloquent\Collection
+    public function feed(int $orgId, string $locale): Collection
     {
         $articles = $this->publicQuery(['org_id' => $orgId])
             ->where('articles.locale', $locale)
@@ -155,7 +156,7 @@ final class ArticlePublicListQuery
     }
 
     /** Selected records share the exact list eligibility and retain CMS order. */
-    public function selected(int $orgId, string $locale, array $ids): \Illuminate\Database\Eloquent\Collection
+    public function selected(int $orgId, string $locale, array $ids): Collection
     {
         $articles = $this->publicQuery(['org_id' => $orgId])->where('articles.locale', $locale)
             ->whereIn('articles.id', $ids)->get();
@@ -174,7 +175,7 @@ final class ArticlePublicListQuery
             ->groupBy('list_category.slug')->pluck('article_count', 'list_category.slug')->all();
     }
 
-    private function hydrate(\Illuminate\Database\Eloquent\Collection $articles): void
+    private function hydrate(Collection $articles): void
     {
         foreach ($articles as $article) {
             $this->hydrateJoinedRelations($article);
