@@ -8,6 +8,7 @@ use App\Models\Article;
 use App\Support\ArticleSourceTargetSnapshot;
 use App\Support\CanonicalFrontendUrl;
 use App\Support\CanonicalTranslationPayloadHash as Hash;
+use App\Support\SevenSinsArticleScope;
 use Illuminate\Support\Arr;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
@@ -150,7 +151,7 @@ final class ArticleReviewedCounterpartService
         $seo = $article->seoMeta;
         $robots = array_map('trim', explode(',', strtolower((string) $seo?->robots)));
 
-        return (int) $article->org_id === 0 && in_array($article->locale, $includeTraditional ? ArticleSourceTargetSnapshot::TRANSLATION_TARGET_LOCALES : ['en', 'zh-CN'], true)
+        return (int) $article->org_id === 0 && (in_array($article->locale, $includeTraditional ? ArticleSourceTargetSnapshot::TRANSLATION_TARGET_LOCALES : ['en', 'zh-CN'], true) || ($includeTraditional && SevenSinsArticleScope::target($article)))
             && $article->deleted_at === null && $article->status === 'published' && $article->is_public && $article->is_indexable
             && ! in_array($article->lifecycle_state, [Article::LIFECYCLE_ARCHIVED, Article::LIFECYCLE_SOFT_DELETED], true)
             && $article->published_at !== null && ! $article->published_at->isFuture()
@@ -445,7 +446,7 @@ final class ArticleReviewedCounterpartService
 
     public function canonical(Article $article): string
     {
-        $segment = match ($article->locale) {
+        $segment = SevenSinsArticleScope::target($article) ? $article->locale : match ($article->locale) {
             'zh-CN' => 'zh',
             'zh-TW' => 'zh-TW',
             default => 'en',

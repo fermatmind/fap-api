@@ -9,6 +9,7 @@ use App\Models\Article;
 use App\Models\ArticleTranslationRevision;
 use App\Services\Cms\EditorialPackage\EditorialPackageDraftImporter;
 use App\Support\ArticleSourceTargetSnapshot;
+use App\Support\SevenSinsArticleScope;
 use DomainException;
 
 final readonly class ArticlePublicationRequest
@@ -86,7 +87,8 @@ final readonly class ArticlePublicationRequest
             || $article->published_revision_id !== $row['published_revision_id']
             || (int) $revision->id !== $row['working_revision_id']
             || (int) $revision->article_id !== (int) $article->id || $revision->org_id !== 0
-            || ! in_array($article->locale, ArticleSourceTargetSnapshot::TRANSLATION_TARGET_LOCALES, true)
+            || (! in_array($article->locale, ArticleSourceTargetSnapshot::TRANSLATION_TARGET_LOCALES, true)
+                && ! (SevenSinsArticleScope::target($article) && is_array(data_get($revision->authority_metadata_json, 'published_translation_source_v1'))))
             || $revision->locale !== $article->locale || $revision->translation_group_id !== $article->translation_group_id
             || ! in_array($revision->revision_status, [
                 ArticleTranslationRevision::STATUS_SOURCE, ArticleTranslationRevision::STATUS_MACHINE_DRAFT,
@@ -141,7 +143,7 @@ final readonly class ArticlePublicationRequest
         }
         $source = Article::withoutGlobalScopes()->where('org_id', 0)->whereKey($target->source_article_id)
             ->when($lock, fn ($query) => $query->lockForUpdate())->first();
-        if ($source === null || ! $source->isSourceArticle() || $source->trashed()
+        if ($source === null || (SevenSinsArticleScope::target($target) && ! SevenSinsArticleScope::member($source)) || ! $source->isSourceArticle() || $source->trashed()
             || ! $source->is_public || $source->status !== 'published' || $source->locale === $target->locale
             || $source->locale !== $target->source_locale || $source->translation_group_id !== $target->translation_group_id
             || (int) $source->published_revision_id !== $expected['revision_id']) {

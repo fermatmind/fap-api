@@ -31,6 +31,7 @@ use App\Services\Scale\ScaleDiscoverabilityPolicy;
 use App\Services\Scale\ScaleRegistry;
 use App\Support\ArticleSourceTargetSnapshot;
 use App\Support\CanonicalFrontendUrl;
+use App\Support\SevenSinsArticleScope;
 use Illuminate\Support\Carbon;
 
 class SitemapGenerator
@@ -389,6 +390,21 @@ class SitemapGenerator
             }
             $listLlmsEligible[$locale] = ($listLlmsEligible[$locale] ?? false)
                 || (bool) $row->llms_eligible;
+        }
+
+        foreach (SevenSinsArticleScope::discoverable() as $locale => $member) {
+            if (! SevenSinsArticleScope::target($member)) {
+                continue;
+            }
+            $url = $this->articleSeoService->buildCanonicalUrl($member->slug, $locale);
+            if ($url !== null) {
+                $changed = $member->updated_at ?? $member->published_at;
+                $urls[] = [
+                    'loc' => $url, 'lastmod' => $changed->toAtomString(),
+                    'slug' => 'articles:'.$locale.':'.$member->slug,
+                    'updated_at' => $changed->toDateTimeString(), '__llms_eligible' => false,
+                ];
+            }
         }
 
         foreach ($listLastModified as $locale => $lastmod) {

@@ -9,6 +9,7 @@ use App\Models\ArticleCategory;
 use App\Models\ArticleTestEdge;
 use App\Models\ArticleTranslationRevision;
 use App\Models\ContentMaterialDecision;
+use App\Support\SevenSinsArticleScope;
 use Illuminate\Contracts\Pagination\LengthAwarePaginator;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Query\JoinClause;
@@ -202,6 +203,12 @@ final class ArticlePublicListQuery
 
         if ($filters['locale'] !== null) {
             $query->where('articles.locale', $filters['locale']);
+        } elseif ((int) $filters['org_id'] === 0) {
+            // Filter before counting and pagination. Preserve rows with NULL group/source.
+            $query->whereNotIn('articles.id', Article::withoutGlobalScopes()->select('id')
+                ->where('org_id', 0)->where('source_article_id', SevenSinsArticleScope::SOURCE)
+                ->where('translation_group_id', SevenSinsArticleScope::SLUG)->where('slug', SevenSinsArticleScope::SLUG)
+                ->whereIn('locale', SevenSinsArticleScope::LOCALES));
         }
 
         if ($filters['related_test_slug'] !== null) {

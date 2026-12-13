@@ -15,6 +15,7 @@ use App\Support\ArticleSourceTargetSnapshot;
 use App\Support\CanonicalFrontendUrl;
 use App\Support\PublicMediaUrlGuard;
 use App\Support\PublicSeoTitleNormalizer;
+use App\Support\SevenSinsArticleScope;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
 use InvalidArgumentException;
@@ -46,7 +47,7 @@ final class ArticleSeoService
                 throw new RuntimeException('article not found.');
             }
 
-            $locale = $this->normalizeLocale((string) $article->locale);
+            $locale = SevenSinsArticleScope::target($article) ? $article->locale : $this->normalizeLocale((string) $article->locale);
 
             $title = $this->publicTitle($article, (string) $article->title);
             $descSource = trim((string) ($article->excerpt ?? ''));
@@ -89,7 +90,7 @@ final class ArticleSeoService
      */
     public function buildSeoPayload(Article $article, ?ArticleTranslationRevision $revision = null): array
     {
-        $locale = $this->normalizeLocale((string) $article->locale);
+        $locale = SevenSinsArticleScope::target($article) ? $article->locale : $this->normalizeLocale((string) $article->locale);
         $seo = $this->resolveSeoMeta($article, $locale);
         $revision = $this->resolvePublishedRevision($article, $revision);
 
@@ -202,7 +203,7 @@ final class ArticleSeoService
         ?bool $faqSchemaEnabledOverride,
         array $bigFiveGateOverrides,
     ): array {
-        $locale = $this->normalizeLocale((string) $article->locale);
+        $locale = SevenSinsArticleScope::target($article) ? $article->locale : $this->normalizeLocale((string) $article->locale);
         $seo = $this->resolveSeoMeta($article, $locale);
         $revision = $this->resolvePublishedRevision($article, $revision);
         $canonical = $this->buildCanonicalUrl((string) $article->slug, $locale);
@@ -279,7 +280,8 @@ final class ArticleSeoService
         }
 
         return $baseUrl
-            .'/'.$this->mapBackendLocaleToFrontendSegment($locale)
+             .'/'.($resolvedSlug === SevenSinsArticleScope::SLUG && in_array($locale, SevenSinsArticleScope::LOCALES, true)
+                ? $locale : $this->mapBackendLocaleToFrontendSegment($locale))
             .'/articles/'
             .rawurlencode($resolvedSlug);
     }
@@ -345,7 +347,7 @@ final class ArticleSeoService
         if (
             $article->relationLoaded('seoMeta')
             && $article->seoMeta instanceof ArticleSeoMeta
-            && $this->normalizeLocale((string) $article->seoMeta->locale) === $locale
+            && (SevenSinsArticleScope::target($article) ? $article->seoMeta->locale : $this->normalizeLocale((string) $article->seoMeta->locale)) === $locale
         ) {
             return $article->seoMeta;
         }
@@ -399,7 +401,7 @@ final class ArticleSeoService
                 ?? Str::limit($this->normalizeWhitespace(strip_tags($descriptionSource)), 160),
             'url' => $canonical,
             'main_entity_of_page' => $canonical,
-            'breadcrumb_root_url' => $this->buildListUrl($locale),
+            'breadcrumb_root_url' => SevenSinsArticleScope::target($article) ? $this->frontendBaseUrl().'/en' : $this->buildListUrl($locale),
             'image' => PublicMediaUrlGuard::sanitizeNullableUrl(
                 $seo?->og_image_url ?? $this->resolveArticleImageUrl($article)
             ),
@@ -447,7 +449,10 @@ final class ArticleSeoService
 
         $eligibleAlternates = [];
         if ($publiclyIndexable) {
-            foreach (ArticleSourceTargetSnapshot::TRANSLATION_TARGET_LOCALES as $supportedLocale) {
+            foreach (SevenSinsArticleScope::member($article) ? array_keys($alternates) : ArticleSourceTargetSnapshot::TRANSLATION_TARGET_LOCALES as $supportedLocale) {
+                if ($supportedLocale === 'zh') {
+                    continue;
+                }
                 $url = $alternates[$supportedLocale] ?? null;
                 if (is_string($url) && trim($url) !== '') {
                     $eligibleAlternates[$supportedLocale] = trim($url);
@@ -524,7 +529,7 @@ final class ArticleSeoService
             ),
             'description' => $revision?->seo_description ?? $seo?->seo_description
                 ?? Str::limit($this->normalizeWhitespace(strip_tags($descriptionSource)), 160),
-            'breadcrumb_root_url' => $this->buildListUrl($locale),
+            'breadcrumb_root_url' => SevenSinsArticleScope::target($article) ? $this->frontendBaseUrl().'/en' : $this->buildListUrl($locale),
             'image' => PublicMediaUrlGuard::sanitizeNullableUrl(
                 $seo?->og_image_url ?? $this->resolveArticleImageUrl($article)
             ),
@@ -723,6 +728,21 @@ final class ArticleSeoService
      */
     public function buildAlternates(Article $article, ?int $plannedTraditionalGateId = null): array
     {
+        if (SevenSinsArticleScope::member($article)) {
+            $group = SevenSinsArticleScope::discoverable();
+            if (count($group) > 3 && isset($group[$article->locale])) {
+                $links = [];
+                foreach ($group as $key => $member) {
+                    $links[$key] = $this->buildCanonicalUrl($member->slug, $key);
+                }
+                $links['zh'] = $links['zh-CN'];
+
+                return $links;
+            }
+        }
+        if (SevenSinsArticleScope::target($article)) {
+            return [];
+        }
         $variants = [];
         $translationGroupId = trim((string) ($article->translation_group_id ?? ''));
 
