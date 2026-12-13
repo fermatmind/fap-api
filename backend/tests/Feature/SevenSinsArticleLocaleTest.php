@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Feature;
 
+use App\Http\Controllers\API\V0_5\Cms\ArticleController;
 use App\Models\Article;
 use App\Models\ArticleTranslationRevision;
 use App\Services\Cms\ArticlePublicListQuery;
@@ -133,6 +134,11 @@ final class SevenSinsArticleLocaleTest extends TestCase
             $row = (new Article)->forceFill(['org_id' => 0, 'locale' => $locale, 'slug' => Scope::SLUG,
                 'source_article_id' => 298, 'source_locale' => 'zh-CN', 'translation_group_id' => Scope::SLUG]);
             $this->assertTrue(Scope::target($row));
+            $bundle = (new \ReflectionMethod(ArticleController::class, 'publicArticleCtaBundle'))
+                ->invoke(app(ArticleController::class), $row, $locale);
+            $this->assertSame('start_test', $bundle[0]['key']);
+            $this->assertSame(Scope::testPath($locale), $bundle[0]['href']);
+            $this->assertNotEmpty($bundle[0]['label']);
             $path = '/'.$locale.'/articles/'.Scope::SLUG;
             $this->assertSame([$path], $planner->paths('article', $row));
             $this->assertSame([$path, '/sitemap.xml'], $planner->expectedArticleReceiptPaths($row, [$path, '/sitemap.xml']));
