@@ -207,7 +207,7 @@ final class ArticlePublicListQuery
         } elseif ((int) $filters['org_id'] === 0) {
             // Filter before counting and pagination. Preserve rows with NULL group/source.
             $query->whereNotIn('articles.id', Article::withoutGlobalScopes()->select('id')
-                ->where('org_id', 0)->where('source_article_id', SevenSinsArticleScope::SOURCE)
+                ->where('org_id', 0)->where('source_article_id', SevenSinsArticleScope::sourceId())
                 ->where('translation_group_id', SevenSinsArticleScope::SLUG)->where('slug', SevenSinsArticleScope::SLUG)
                 ->whereIn('locale', SevenSinsArticleScope::LOCALES));
         }
