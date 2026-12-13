@@ -22,6 +22,12 @@ final class SevenSinsArticleScope
     }
 
     private const STAGING = [
+        'ja' => [425, 982],
+        'ko' => [426, 983],
+        'th' => [427, 984],
+        'vi' => [428, 985],
+        'ru' => [429, 986],
+        'ar' => [430, 987],
         'es' => [417, 974],
         'pt' => [418, 975],
         'de' => [419, 976],
