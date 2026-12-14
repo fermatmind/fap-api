@@ -94,6 +94,17 @@ final class SevenSinsArticleLocaleTest extends TestCase
                     $this->assertSame($env === 'staging', Scope::pinned($row));
                     $row->published_revision_id = (int) $row->published_revision_id + 1;
                     $this->assertFalse(Scope::pinned($row));
+                    [$row->id, $row->published_revision_id] = [
+                        'ja' => [898, 2682],
+                        'ko' => [899, 2683],
+                        'th' => [900, 2684],
+                        'vi' => [901, 2685],
+                        'ru' => [902, 2686],
+                        'ar' => [903, 2687],
+                    ][$locale];
+                    $this->assertSame($env === 'production', Scope::pinned($row));
+                    $row->published_revision_id = (int) $row->published_revision_id + 1;
+                    $this->assertFalse(Scope::pinned($row));
                 }
             }
         } finally {
