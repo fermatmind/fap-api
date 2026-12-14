@@ -39,6 +39,12 @@ final class SevenSinsArticleScope
     ];
 
     private const PRODUCTION = [
+        'ja' => [898, 2682],
+        'ko' => [899, 2683],
+        'th' => [900, 2684],
+        'vi' => [901, 2685],
+        'ru' => [902, 2686],
+        'ar' => [903, 2687],
         'es' => [890, 2674],
         'pt' => [891, 2675],
         'de' => [892, 2676],
