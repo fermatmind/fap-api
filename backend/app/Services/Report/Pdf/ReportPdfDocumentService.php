@@ -427,6 +427,8 @@ final class ReportPdfDocumentService
         $locked = (bool) ($gate['locked'] ?? true);
         $manifestHash = $this->resolveManifestHash($attempt, $result);
         $report = is_array($gate['report'] ?? null) ? $gate['report'] : [];
+        $catalog = $displayLocale === 'zh-TW' && \App\Services\Report\TaiwanResultCopy::enabled($attempt)
+            ? new \App\Services\Report\TaiwanResultCopy((string) $attempt->scale_code) : null;
         $completeHtml = null;
         if (CompleteAssessmentPdf::supports((string) $attempt->scale_code) && ! $locked && $variant === 'full') {
             $completeHtml = app(CompleteAssessmentPdf::class)->html($attempt, $gate, $displayLocale);
@@ -437,13 +439,13 @@ final class ReportPdfDocumentService
             // its read revision are part of the cache identity, including partial/locked sections.
             [$manifestHash, $report] = $this->bigFiveReadingManifest($manifestHash, $report);
             if ($displayLocale === 'zh-TW') {
-                $manifestHash = hash('sha256', $manifestHash.'|zh-TW|v1|'.BigFiveTaiwanPdfCopy::revision());
+                $manifestHash = hash('sha256', $manifestHash.'|zh-TW|v1|'.($catalog?->revision() ?? BigFiveTaiwanPdfCopy::revision()));
             }
         }
         if ($iqView !== null) {
             $manifestHash = hash('sha256', json_encode([$manifestHash, $iqView], JSON_THROW_ON_ERROR | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
             if ($displayLocale === 'zh-TW') {
-                $manifestHash = hash('sha256', $manifestHash.'|zh-TW|'.IqReportPdfRenderer::TAIWAN_COPY_VERSION.'|'.BigFiveTaiwanPdfCopy::revision());
+                $manifestHash = hash('sha256', $manifestHash.'|zh-TW|'.IqReportPdfRenderer::TAIWAN_COPY_VERSION.'|'.($catalog?->revision() ?? BigFiveTaiwanPdfCopy::revision()));
             }
         }
         $path = $this->artifactStore->path(
@@ -503,8 +505,8 @@ final class ReportPdfDocumentService
 
         $pdfBinary = match (true) {
             $completeHtml !== null => app(CompleteAssessmentPdf::class)->render($completeHtml),
-            ReportAccess::isIqScale($scaleCode) => app(IqReportPdfRenderer::class)->render($iqView, $displayLocale),
-            $scaleCode === 'BIG5_OCEAN' => app(BigFiveReportPdfRenderer::class)->render($report, $displayLocale ?? (string) $attempt->locale, $locked),
+            ReportAccess::isIqScale($scaleCode) => app(IqReportPdfRenderer::class)->render($iqView, $displayLocale, $catalog),
+            $scaleCode === 'BIG5_OCEAN' => app(BigFiveReportPdfRenderer::class)->render($report, $displayLocale ?? (string) $attempt->locale, $locked, $catalog),
             default => $this->buildDocument(
                 (string) $attempt->id,
                 (string) ($attempt->scale_code ?? ''),

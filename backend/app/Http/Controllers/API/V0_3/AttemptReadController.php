@@ -186,7 +186,7 @@ class AttemptReadController extends Controller
         $scaleCode = $this->resolveNormalizedScaleCode($responseCodes);
         $attempt = $this->resolveAttemptForResultRead($request, $orgId, $id, $scaleCode);
         if (app(\App\Services\Commerce\RiasecReportPurchase::class)->managed($attempt)) {
-            return $this->privateNoStoreJson(app(\App\Services\Commerce\RiasecReportPurchase::class)->present($request, $attempt));
+            return $this->privateNoStoreJson(\App\Services\Report\TaiwanResultCopy::attach($attempt, app(\App\Services\Commerce\RiasecReportPurchase::class)->present($request, $attempt)));
         }
         $this->enforceEmailBindingForRead($request, $orgId, $attempt, $scaleCode);
         $attemptId = $this->resolveAttemptId($result, $attempt, $id);
@@ -489,6 +489,7 @@ class AttemptReadController extends Controller
         }
 
         $responsePayload['result_visibility_receipt'] = app(ResultVisibilityObservation::class)->issue($attempt, $result);
+        $responsePayload = \App\Services\Report\TaiwanResultCopy::attach($attempt, $responsePayload);
 
         return $this->privateNoStoreJson($this->withProcessingTiming($responsePayload, $orgId, $id));
     }
@@ -596,7 +597,7 @@ class AttemptReadController extends Controller
         $scaleCode = $this->resolveNormalizedScaleCode($responseCodes);
         $attempt = $this->resolveAttemptForReportRead($request, $id, $scaleCode);
         if (app(\App\Services\Commerce\RiasecReportPurchase::class)->managed($attempt)) {
-            return $this->privateNoStoreJson(app(\App\Services\Commerce\RiasecReportPurchase::class)->present($request, $attempt));
+            return $this->privateNoStoreJson(\App\Services\Report\TaiwanResultCopy::attach($attempt, app(\App\Services\Commerce\RiasecReportPurchase::class)->present($request, $attempt)));
         }
         $this->enforceEmailBindingForRead($request, $orgId, $attempt, $scaleCode);
         $emailTokenActor = $this->resultEmailReadAccess()->tokenActorForRequest($request, $orgId, $id);
@@ -906,6 +907,7 @@ class AttemptReadController extends Controller
         }
 
         $responsePayload['result_visibility_receipt'] = app(ResultVisibilityObservation::class)->issue($attempt, $result);
+        $responsePayload = \App\Services\Report\TaiwanResultCopy::attach($attempt, $responsePayload);
 
         return $this->privateNoStoreJson($this->withProcessingTiming($responsePayload, $orgId, $id));
     }

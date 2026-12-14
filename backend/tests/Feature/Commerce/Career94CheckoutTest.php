@@ -77,6 +77,19 @@ final class Career94CheckoutTest extends TestCase
             ->assertOk()->assertJsonPath('unlocked', false)->assertJsonMissingPath('premium');
         $this->assertDatabaseMissing('orders', ['target_attempt_id' => $id]);
 
+        $taiwan = [...$this->submission('INTERNATIONAL'), 'locale' => 'zh-TW'];
+        $taiwanId = $this->withToken($owner)->postJson(self::PATH.'/results', $taiwan)
+            ->assertOk()->assertJsonPath('unlocked', true)->assertJsonStructure(['premium'])->json('attempt_id');
+        $this->withToken($owner)->getJson(self::PATH.'/results/'.$id.'?locale=zh-TW')
+            ->assertOk()->assertJsonPath('result.riasec_public_projection_v2.content_locale', 'zh-TW')
+            ->assertJsonPath('premium.dimensions.0.label', '實作型')
+            ->assertJsonCount(11, 'premium.preferences')
+            ->assertJsonCount(3, 'premium.actions');
+        $this->withToken($owner)->getJson(self::PATH.'/results/'.$taiwanId.'?locale=en')
+            ->assertOk()->assertJsonPath('premium.dimensions.0.label', 'Realistic');
+        $this->assertDatabaseHas('attempts', ['id' => $taiwanId, 'locale' => 'zh-TW']);
+        $this->withToken($other)->getJson(self::PATH.'/results/'.$taiwanId)->assertNotFound();
+
         $bank = app(\App\Services\Assessment\DiscReport::class)->source();
         $answers = [];
         foreach ($bank['questions'] as $question) {

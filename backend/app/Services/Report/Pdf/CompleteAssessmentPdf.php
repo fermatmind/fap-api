@@ -58,7 +58,7 @@ final class CompleteAssessmentPdf
             throw $this->unavailable();
         }
 
-        $display = $locale === 'zh-TW' ? new BigFiveTaiwanPdfCopy : null;
+        $display = $locale === 'zh-TW' ? (\App\Services\Report\TaiwanResultCopy::enabled($attempt) ? new \App\Services\Report\TaiwanResultCopy($scale) : new BigFiveTaiwanPdfCopy) : null;
         $text = static fn (string $line): string => htmlspecialchars($display?->text($line) ?? $line, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
         $html = '<!doctype html><html lang="'.$locale.'"><head><meta charset="utf-8"><style>'
             .'body{font-family:'.($zh ? 'sun-exta' : 'dejavusans').';color:#182739;font-size:11pt;line-height:1.6}'
@@ -68,7 +68,7 @@ final class CompleteAssessmentPdf
         if ((int) $attempt->question_count > 0) {
             $html .= '<p class="kicker">'.$text((int) $attempt->question_count.($zh ? ' 题' : ' questions')).'</p>';
         }
-        if ($disc60 && $locale === 'zh-TW') {
+        if (($disc60 || ($scale === 'EQ_60' && \App\Services\Report\TaiwanResultCopy::enabled($attempt))) && $locale === 'zh-TW') {
             // These chapters already use the reviewed Taiwan content projection.
             $text = static fn (string $line): string => htmlspecialchars($line, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
         }

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Services\Riasec;
 
+use App\Services\Content\RiasecLocalizedSourceContract;
 use App\Services\Content\RiasecPrivateResultCompileService;
 use App\Services\Content\RiasecPrivateResultPackLoader;
 use RuntimeException;
@@ -15,7 +16,23 @@ final class RiasecPrivateResultSourceRepository
 
     private array $reportAuthorities = [];
 
+    private bool $taiwanCareer = false;
+
     public function __construct(private readonly ?RiasecPrivateResultPackLoader $loader = null) {}
+
+    /** The same compiled pack contains separate Taiwan assets. Never change the shared reader. */
+    public function forTaiwanCareer(): self
+    {
+        $reader = clone $this;
+        $reader->taiwanCareer = true;
+
+        return $reader;
+    }
+
+    public function isTaiwanCareer(): bool
+    {
+        return $this->taiwanCareer;
+    }
 
     /** @return array<string,mixed> */
     public function runtimeCopy(string $locale = 'zh-CN'): array
@@ -23,7 +40,7 @@ final class RiasecPrivateResultSourceRepository
         $decoded = $this->asset('runtime_surface_copy_v1.'.$locale.'.json', $locale);
         if (! is_array($decoded)
             || ($decoded['schema_version'] ?? null) !== 'riasec.runtime_surface_copy.v1'
-            || ($decoded['locale'] ?? null) !== $locale
+            || ($decoded['locale'] ?? null) !== ($this->taiwanCareer ? 'zh-TW' : $locale)
             || ($decoded['frontend_fallback_allowed'] ?? true) !== false) {
             throw new RuntimeException('RIASEC canonical runtime surface copy is missing or invalid.');
         }
@@ -39,7 +56,16 @@ final class RiasecPrivateResultSourceRepository
     /** @return array<string,mixed>|list<array<string,mixed>> */
     public function asset(string $filename, string $locale = 'zh-CN'): array
     {
-        $assets = $this->loaded($locale)['assets'];
+        $pack = $this->loaded($locale);
+        $assets = $pack['assets'];
+        if ($this->taiwanCareer && $locale !== 'en') {
+            $filename = RiasecLocalizedSourceContract::target($filename, 'zh-TW');
+            $assets = $pack['payload']['assets'];
+            $asset = $assets[$filename] ?? null;
+            if (! is_array($asset) || ($asset['locale'] ?? $asset[0]['locale'] ?? null) !== 'zh-TW') {
+                throw new RuntimeException("Missing Career94 Taiwan asset: {$filename}");
+            }
+        }
         $asset = $assets[$filename] ?? null;
         if (! is_array($asset)) {
             throw new RuntimeException("RIASEC canonical runtime asset is missing: {$filename}");

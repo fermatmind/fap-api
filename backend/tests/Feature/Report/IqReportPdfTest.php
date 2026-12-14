@@ -198,6 +198,9 @@ final class IqReportPdfTest extends TestCase
         [$attempt, $result, $gate] = $this->fixture('zh-CN', persist: true);
         $view = app(IqReportPdfProjection::class)->project($attempt, $result, $gate);
         $html = app(IqReportPdfRenderer::class)->html($view, 'zh-TW');
+        $copy = new \App\Services\Report\TaiwanResultCopy((string) $attempt->scale_code);
+        self::assertSame($html, app(IqReportPdfRenderer::class)->html($view, 'zh-TW', $copy));
+        self::assertStringStartsWith('%PDF-', app(IqReportPdfRenderer::class)->render($view, 'zh-TW', $copy));
         foreach (['lang="zh-TW"', '原創 30 題矩陣推理報告', '視覺空間模式推理', '解讀限制',
             '21 / 30', '70%', '02:10', 'owner30_design_anchors_2026_10_14_v1'] as $text) {
             $this->assertStringContainsString($text, $html);

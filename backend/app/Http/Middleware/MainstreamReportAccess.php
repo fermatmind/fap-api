@@ -41,10 +41,10 @@ final class MainstreamReportAccess
             $read = in_array($name, ['api.v0_3.attempts.result', 'api.v0_3.attempts.report'], true);
             if ($read && $commerce->result($attempt)) {
                 if (! $purchase['unlocked']) {
-                    return $this->json($commerce->overview($request, $attempt, $purchase));
+                    return $this->json(\App\Services\Report\TaiwanResultCopy::attach($attempt, $commerce->overview($request, $attempt, $purchase)));
                 }
                 if ($attempt->scale_code === 'DISC_BEHAVIOR') {
-                    return $this->json(app(\App\Services\Assessment\DiscReport::class)->present($request, $attempt, $purchase));
+                    return $this->json(\App\Services\Report\TaiwanResultCopy::attach($attempt, app(\App\Services\Assessment\DiscReport::class)->present($request, $attempt, $purchase)));
                 }
             }
             if (! $purchase['unlocked'] && (str_contains($request->path(), '.pdf')
