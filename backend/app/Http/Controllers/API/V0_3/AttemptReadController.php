@@ -8,6 +8,7 @@ use App\Http\Controllers\API\V0_3\Concerns\ResolvesAttemptOwnership;
 use App\Http\Controllers\Controller;
 use App\Http\Requests\PurchaseRequestActor;
 use App\Models\Attempt;
+use App\Models\AttemptEmailBinding;
 use App\Models\AttemptInviteUnlock;
 use App\Models\Result;
 use App\Models\UnifiedAccessProjection;
@@ -20,25 +21,37 @@ use App\Services\Attempts\AttemptSubmissionService;
 use App\Services\Attempts\InviteUnlock\InviteUnlockDiagnostics;
 use App\Services\Attempts\ResultProcessingTimingService;
 use App\Services\BigFive\BigFivePublicFormSummaryBuilder;
+use App\Services\BigFive\BigFiveReadingCopyProjection;
 use App\Services\BigFive\ReportEngine\Bridge\BigFiveLiveRuntimeBridge;
+use App\Services\Cms\PersonalityDesktopCloneContentService;
+use App\Services\Commerce\CareerAssessmentPurchase;
+use App\Services\Commerce\MainstreamReportPurchase;
 use App\Services\Commerce\MbtiAccessHubBuilder;
+use App\Services\Commerce\OrderManager;
 use App\Services\Commerce\ReportUnlockOptionResolver;
+use App\Services\Commerce\RiasecReportPurchase;
 use App\Services\Content\EnneagramPackLoader;
 use App\Services\Enneagram\EnneagramObservationStateService;
 use App\Services\Enneagram\EnneagramPublicFormSummaryBuilder;
 use App\Services\Enneagram\EnneagramPublicProjectionService;
+use App\Services\Enneagram\EnneagramReadingCopyProjection;
+use App\Services\Eq\Eq60ReadingCopyProjection;
+use App\Services\Eq\Eq60ResultPageProjection;
 use App\Services\Eq\EqAgentContextBuilder;
 use App\Services\Eq\EqAgentRuntimeResponder;
 use App\Services\Eq\EqJourneyStateService;
 use App\Services\Iq\IqResultPayloadRedactor;
 use App\Services\Mbti\MbtiActionJourneyContractService;
 use App\Services\Mbti\MbtiAdaptiveSelectionService;
+use App\Services\Mbti\MbtiBigFiveSynthesisService;
 use App\Services\Mbti\MbtiIntraTypeProfileService;
+use App\Services\Mbti\MbtiLongitudinalMemoryService;
 use App\Services\Mbti\MbtiPrivacyConsentContractService;
 use App\Services\Mbti\MbtiPublicFormSummaryBuilder;
 use App\Services\Mbti\MbtiPublicProjectionService;
 use App\Services\Mbti\MbtiPublicSummaryV1Builder;
 use App\Services\Mbti\MbtiReadModelContractService;
+use App\Services\Mbti\MbtiResultPersonalizationService;
 use App\Services\Mbti\MbtiUserStateOrchestrationService;
 use App\Services\Mbti\MbtiWorkingLifeConsolidationService;
 use App\Services\Observability\ClinicalComboTelemetry;
@@ -46,12 +59,15 @@ use App\Services\Observability\Sds20Telemetry;
 use App\Services\Report\BigFiveReportComposer;
 use App\Services\Report\InviteUnlockSummaryBuilder;
 use App\Services\Report\MbtiPreviewContractBuilder;
+use App\Services\Report\Pdf\CompleteAssessmentPdf;
+use App\Services\Report\Pdf\IqReportPdfProjection;
 use App\Services\Report\Pdf\ReportPdfDocumentService;
 use App\Services\Report\Pdf\ResultPagePdfExportException;
 use App\Services\Report\Pdf\ResultPagePdfTokenService;
 use App\Services\Report\ReportAccess;
 use App\Services\Report\ReportGatekeeper;
 use App\Services\Report\Resolvers\AccessResolver;
+use App\Services\Report\TaiwanResultCopy;
 use App\Services\Results\ResultEmailReadAccessService;
 use App\Services\Riasec\RiasecPublicFormSummaryBuilder;
 use App\Services\Riasec\RiasecPublicProjectionService;
@@ -65,6 +81,8 @@ use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Http\Response;
 use Illuminate\Support\Facades\Log;
+use Illuminate\Validation\ValidationException;
+use Ramsey\Uuid\Uuid;
 
 class AttemptReadController extends Controller
 {
@@ -185,8 +203,8 @@ class AttemptReadController extends Controller
         $responseCodes = $this->resolveResponseScaleCodes($result);
         $scaleCode = $this->resolveNormalizedScaleCode($responseCodes);
         $attempt = $this->resolveAttemptForResultRead($request, $orgId, $id, $scaleCode);
-        if (app(\App\Services\Commerce\RiasecReportPurchase::class)->managed($attempt)) {
-            return $this->privateNoStoreJson(\App\Services\Report\TaiwanResultCopy::attach($attempt, app(\App\Services\Commerce\RiasecReportPurchase::class)->present($request, $attempt)));
+        if (app(RiasecReportPurchase::class)->managed($attempt)) {
+            return $this->privateNoStoreJson(TaiwanResultCopy::attach($attempt, app(RiasecReportPurchase::class)->present($request, $attempt)));
         }
         $this->enforceEmailBindingForRead($request, $orgId, $attempt, $scaleCode);
         $attemptId = $this->resolveAttemptId($result, $attempt, $id);
@@ -489,7 +507,7 @@ class AttemptReadController extends Controller
         }
 
         $responsePayload['result_visibility_receipt'] = app(ResultVisibilityObservation::class)->issue($attempt, $result);
-        $responsePayload = \App\Services\Report\TaiwanResultCopy::attach($attempt, $responsePayload);
+        $responsePayload = TaiwanResultCopy::attach($attempt, $responsePayload);
 
         return $this->privateNoStoreJson($this->withProcessingTiming($responsePayload, $orgId, $id));
     }
@@ -498,7 +516,7 @@ class AttemptReadController extends Controller
     public function observeResult(Request $request, string $id): JsonResponse
     {
         if (array_diff(array_keys($request->all()), ['receipt', 'consent_state', 'interaction']) !== []) {
-            throw \Illuminate\Validation\ValidationException::withMessages(['payload' => 'Unexpected observation fields.']);
+            throw ValidationException::withMessages(['payload' => 'Unexpected observation fields.']);
         }
         $data = $request->validate([
             'receipt' => ['required', 'string', 'max:4096'],
@@ -506,7 +524,7 @@ class AttemptReadController extends Controller
             'interaction' => ['sometimes', 'required', 'string', 'in:entry_visible,entry_clicked,payment_visible,payment_clicked'],
         ]);
         $attempt = $this->ownedAttemptQuery($request, $id)->first();
-        $isMainstreamPurchase = $attempt?->scale_code !== 'MBTI' && app(\App\Services\Commerce\MainstreamReportPurchase::class)->managed($attempt);
+        $isMainstreamPurchase = $attempt?->scale_code !== 'MBTI' && app(MainstreamReportPurchase::class)->managed($attempt);
         if (! $attempt || ! ResultVisibilityObservation::supportsScale((string) $attempt->scale_code, $isMainstreamPurchase)) {
             throw new ApiProblemException(404, 'RESOURCE_NOT_FOUND', 'attempt not found.');
         }
@@ -523,7 +541,7 @@ class AttemptReadController extends Controller
         $purchaseEligible = ($proof['purchase_eligible'] ?? false) === true;
         $purchaseObservation = [];
         if ($purchaseEligible || $interaction !== null) {
-            $riasecPurchase = app(\App\Services\Commerce\RiasecReportPurchase::class);
+            $riasecPurchase = app(RiasecReportPurchase::class);
             $isRiasec = $riasecPurchase->managed($attempt) && data_get($result->result_json, 'form_code') === 'riasec_60';
             abort_unless($purchaseEligible && ($isRiasec || $isMainstreamPurchase), 404);
             if ($isRiasec) {
@@ -550,7 +568,7 @@ class AttemptReadController extends Controller
                 ...$purchaseObservation,
             ],
         ], [
-            '_event_id' => (string) \Ramsey\Uuid\Uuid::uuid5(\Ramsey\Uuid\Uuid::NAMESPACE_URL, $deduplicationKey),
+            '_event_id' => (string) Uuid::uuid5(Uuid::NAMESPACE_URL, $deduplicationKey),
             'org_id' => $orgId, 'attempt_id' => $id, 'anon_id' => $attempt->anon_id,
             'scale_code' => $attempt->scale_code, 'locale' => $attempt->locale, 'occurred_at' => $received,
         ]);
@@ -596,8 +614,8 @@ class AttemptReadController extends Controller
         $responseCodes = $this->resolveResponseScaleCodes($result);
         $scaleCode = $this->resolveNormalizedScaleCode($responseCodes);
         $attempt = $this->resolveAttemptForReportRead($request, $id, $scaleCode);
-        if (app(\App\Services\Commerce\RiasecReportPurchase::class)->managed($attempt)) {
-            return $this->privateNoStoreJson(\App\Services\Report\TaiwanResultCopy::attach($attempt, app(\App\Services\Commerce\RiasecReportPurchase::class)->present($request, $attempt)));
+        if (app(RiasecReportPurchase::class)->managed($attempt)) {
+            return $this->privateNoStoreJson(TaiwanResultCopy::attach($attempt, app(RiasecReportPurchase::class)->present($request, $attempt)));
         }
         $this->enforceEmailBindingForRead($request, $orgId, $attempt, $scaleCode);
         $emailTokenActor = $this->resultEmailReadAccess()->tokenActorForRequest($request, $orgId, $id);
@@ -647,11 +665,11 @@ class AttemptReadController extends Controller
         }
         // Bind the original composer payload before adding response-only scale aliases.
         $eqReadingCopy = $scaleCode === 'EQ_60' && is_array($gate['report'] ?? null)
-            ? app(\App\Services\Eq\Eq60ReadingCopyProjection::class)->project($gate['report'])
+            ? app(Eq60ReadingCopyProjection::class)->project($gate['report'])
             : null;
         $eqResultPage = $eqReadingCopy !== null && ! ($gate['locked'] ?? true)
             && ($gate['access_level'] ?? '') === 'full'
-            ? app(\App\Services\Eq\Eq60ResultPageProjection::class)->project($gate['report'])
+            ? app(Eq60ResultPageProjection::class)->project($gate['report'])
             : null;
         if (isset($gate['report']) && is_array($gate['report'])) {
             $gate['report'] = $this->projectScaleCodePayload($gate['report'], $responseCodes);
@@ -693,7 +711,7 @@ class AttemptReadController extends Controller
 
         if ($scaleCode === 'MBTI') {
             if (($attempt->locale ?? '') === 'en') {
-                $printContent = app(\App\Services\Cms\PersonalityDesktopCloneContentService::class)
+                $printContent = app(PersonalityDesktopCloneContentService::class)
                     ->getPublishedForAuthorizedReport(
                         (string) $result->type_code,
                         (int) $attempt->org_id,
@@ -732,7 +750,7 @@ class AttemptReadController extends Controller
                 $responsePayload['big5_form_v1'] = $big5FormSummary;
             }
             // Keep the original snapshot and its identity; the reader consumes this separate view.
-            $readingCopy = app(\App\Services\BigFive\BigFiveReadingCopyProjection::class)->project(
+            $readingCopy = app(BigFiveReadingCopyProjection::class)->project(
                 is_array($responsePayload['report'] ?? null) ? $responsePayload['report'] : [],
             );
             if ($readingCopy !== null) {
@@ -801,7 +819,7 @@ class AttemptReadController extends Controller
             if (is_array($reportV2)) {
                 $responsePayload['enneagram_report_v2'] = $reportV2;
             }
-            $readingCopy = app(\App\Services\Enneagram\EnneagramReadingCopyProjection::class)->project(
+            $readingCopy = app(EnneagramReadingCopyProjection::class)->project(
                 is_array($responsePayload['report'] ?? null) ? $responsePayload['report'] : [],
             );
             if ($readingCopy !== null) {
@@ -907,7 +925,7 @@ class AttemptReadController extends Controller
         }
 
         $responsePayload['result_visibility_receipt'] = app(ResultVisibilityObservation::class)->issue($attempt, $result);
-        $responsePayload = \App\Services\Report\TaiwanResultCopy::attach($attempt, $responsePayload);
+        $responsePayload = TaiwanResultCopy::attach($attempt, $responsePayload);
 
         return $this->privateNoStoreJson($this->withProcessingTiming($responsePayload, $orgId, $id));
     }
@@ -1073,10 +1091,10 @@ class AttemptReadController extends Controller
         $startedAt = hrtime(true);
         $orgId = $this->currentOrgContext()->orgId();
         $attempt = $this->resolveAttemptForAccessRead($request, $orgId, $id);
-        $riasecPurchase = app(\App\Services\Commerce\RiasecReportPurchase::class);
+        $riasecPurchase = app(RiasecReportPurchase::class);
         if ($riasecPurchase->managed($attempt) && $riasecPurchase->eligible($attempt)) {
             $owner = $riasecPurchase->owner($request, $attempt);
-            $commerce = app(\App\Services\Commerce\CareerAssessmentPurchase::class);
+            $commerce = app(CareerAssessmentPurchase::class);
             $complimentary = $commerce->hasComplimentaryReportAccess($attempt, $owner, PurchaseRequestActor::from($request)->userId);
             $unlocked = $complimentary || $commerce->hasAccess((string) $attempt->id, $owner);
 
@@ -1240,7 +1258,7 @@ class AttemptReadController extends Controller
         }
 
         $completePdf = $accessState === 'ready' && $reportState === 'ready'
-            && \App\Services\Report\Pdf\CompleteAssessmentPdf::supports($scaleCode);
+            && CompleteAssessmentPdf::supports($scaleCode);
         if ($completePdf) {
             $pdfState = 'ready';
         }
@@ -1254,7 +1272,7 @@ class AttemptReadController extends Controller
                         $readUserId !== null ? (string) $readUserId : null, $readAnonId, $this->currentOrgContext()->role(), false, false,
                         purchaseActor: PurchaseRequestActor::from($request, $attempt));
                     try {
-                        app(\App\Services\Report\Pdf\IqReportPdfProjection::class)->project($attempt, $iqResult, $iqGate);
+                        app(IqReportPdfProjection::class)->project($attempt, $iqResult, $iqGate);
                         $pdfState = 'ready';
                     } catch (ApiProblemException) {
                         // Preserve readable results and text exports without advertising an unavailable PDF.
@@ -2573,7 +2591,7 @@ class AttemptReadController extends Controller
             $hasUnlock
         );
 
-        $effective = app(\App\Services\Mbti\MbtiBigFiveSynthesisService::class)->attach($effective, [
+        $effective = app(MbtiBigFiveSynthesisService::class)->attach($effective, [
             'org_id' => (int) ($attempt->org_id ?? 0),
             'user_id' => $attempt->user_id ?? null,
             'anon_id' => $attempt->anon_id ?? null,
@@ -2585,7 +2603,7 @@ class AttemptReadController extends Controller
         $effective = $this->mbtiActionJourneyContractService->attach($effective);
         $effective = $this->mbtiIntraTypeProfileService->attach($effective);
 
-        $longitudinalMemoryService = app(\App\Services\Mbti\MbtiLongitudinalMemoryService::class);
+        $longitudinalMemoryService = app(MbtiLongitudinalMemoryService::class);
         $canonicalMemory = is_array($personalization['longitudinal_memory_v1'] ?? null)
             ? $personalization['longitudinal_memory_v1']
             : [];
@@ -2612,7 +2630,7 @@ class AttemptReadController extends Controller
             $effective = $this->mbtiAdaptiveSelectionService->attach($effective);
         }
 
-        return app(\App\Services\Mbti\MbtiResultPersonalizationService::class)
+        return app(MbtiResultPersonalizationService::class)
             ->attachCtaBundleForExistingPersonalization($effective, [
                 'pack_id' => trim((string) ($personalization['pack_id'] ?? '')),
                 'dir_version' => trim((string) ($personalization['content_package_dir'] ?? '')),
@@ -2751,7 +2769,7 @@ class AttemptReadController extends Controller
 
         if ($orgId === 0 && $request->header('X-Result-Access-Token')) {
             $resumeAttempt = Attempt::query()->where('org_id', 0)->whereKey($attemptId)->first();
-            if ($resumeAttempt instanceof Attempt && app(\App\Services\Commerce\OrderManager::class)
+            if ($resumeAttempt instanceof Attempt && app(OrderManager::class)
                 ->checkoutResumeOwner($resumeAttempt, $request->header('X-Result-Access-Token')) !== null) {
                 return $resumeAttempt;
             }
@@ -2839,8 +2857,8 @@ class AttemptReadController extends Controller
 
     private function enforceEmailBindingForRead(Request $request, int $orgId, Attempt $attempt, string $scaleCode): void
     {
-        if (app(\App\Services\Commerce\MainstreamReportPurchase::class)->managed($attempt)) {
-            app(\App\Services\Commerce\MainstreamReportPurchase::class)->owner($request, $attempt);
+        if (app(MainstreamReportPurchase::class)->managed($attempt)) {
+            app(MainstreamReportPurchase::class)->owner($request, $attempt);
 
             return;
         }
@@ -2850,7 +2868,7 @@ class AttemptReadController extends Controller
         }
 
         $emailAccess = $this->resultEmailReadAccess();
-        if ($emailAccess->activeTokenBindingForRequest($request, $orgId, $attemptId) instanceof \App\Models\AttemptEmailBinding) {
+        if ($emailAccess->activeTokenBindingForRequest($request, $orgId, $attemptId) instanceof AttemptEmailBinding) {
             return;
         }
 
@@ -3181,10 +3199,10 @@ class AttemptReadController extends Controller
         $scaleCode = $this->resolveNormalizedScaleCode($responseCodes);
         try {
             $attempt = $this->resolveAttemptForReportRead($request, $id, $scaleCode);
-            $riasecPurchase = app(\App\Services\Commerce\RiasecReportPurchase::class);
+            $riasecPurchase = app(RiasecReportPurchase::class);
             if ($riasecPurchase->managed($attempt)) {
                 $owner = $riasecPurchase->owner($request, $attempt);
-                abort_unless(app(\App\Services\Commerce\CareerAssessmentPurchase::class)->hasReportAccess($attempt, $owner, PurchaseRequestActor::from($request)->userId), 403);
+                abort_unless(app(CareerAssessmentPurchase::class)->hasReportAccess($attempt, $owner, PurchaseRequestActor::from($request)->userId), 403);
             }
         } catch (ApiProblemException $e) {
             if (($scaleCode !== 'MBTI' && ! ReportAccess::isIqScale($scaleCode)) || $e->getStatusCode() !== 404) {

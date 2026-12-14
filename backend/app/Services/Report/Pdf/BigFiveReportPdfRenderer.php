@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Services\Report\Pdf;
 
+use App\Services\Report\TaiwanResultCopy;
 use Mpdf\Mpdf;
 use Mpdf\Output\Destination;
 use RuntimeException;
@@ -29,7 +30,7 @@ final class BigFiveReportPdfRenderer
         'N' => ['情绪性', 'Neuroticism'],
     ];
 
-    public function render(array $report, string $locale, bool $locked, ?\App\Services\Report\TaiwanResultCopy $catalog = null): string
+    public function render(array $report, string $locale, bool $locked, ?TaiwanResultCopy $catalog = null): string
     {
         $html = $this->html($report, $locale, $locked, $catalog);
         $tempDir = storage_path('framework/cache/mpdf');
@@ -49,7 +50,7 @@ final class BigFiveReportPdfRenderer
         return $pdf->Output('', Destination::STRING_RETURN);
     }
 
-    public function html(array $report, string $locale, bool $locked, ?\App\Services\Report\TaiwanResultCopy $catalog = null): string
+    public function html(array $report, string $locale, bool $locked, ?TaiwanResultCopy $catalog = null): string
     {
         $language = str_starts_with(strtolower($locale), 'zh') ? 0 : 1;
         $taiwan = $locale === 'zh-TW' ? ($catalog ?? new BigFiveTaiwanPdfCopy) : null;
@@ -96,7 +97,7 @@ final class BigFiveReportPdfRenderer
         return $html.'</body></html>';
     }
 
-    private function copyHtml(array $copy, BigFiveTaiwanPdfCopy|\App\Services\Report\TaiwanResultCopy|null $taiwan): string
+    private function copyHtml(array $copy, BigFiveTaiwanPdfCopy|TaiwanResultCopy|null $taiwan): string
     {
         $html = '';
         if (($copy['comparison_allowed'] ?? false) === true) {
@@ -149,7 +150,7 @@ final class BigFiveReportPdfRenderer
         };
     }
 
-    private function escape(string $text, BigFiveTaiwanPdfCopy|\App\Services\Report\TaiwanResultCopy|null $taiwan = null): string
+    private function escape(string $text, BigFiveTaiwanPdfCopy|TaiwanResultCopy|null $taiwan = null): string
     {
         return htmlspecialchars($taiwan?->text($text) ?? $text, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
     }

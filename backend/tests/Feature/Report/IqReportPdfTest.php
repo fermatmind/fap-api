@@ -11,6 +11,8 @@ use App\Services\Report\IqReportBuilder;
 use App\Services\Report\Pdf\IqReportPdfProjection;
 use App\Services\Report\Pdf\IqReportPdfRenderer;
 use App\Services\Report\Pdf\ReportPdfDocumentService;
+use App\Services\Report\TaiwanResultCopy;
+use App\Services\Storage\ArtifactPurgeService;
 use Database\Seeders\ScaleRegistrySeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\DB;
@@ -198,7 +200,7 @@ final class IqReportPdfTest extends TestCase
         [$attempt, $result, $gate] = $this->fixture('zh-CN', persist: true);
         $view = app(IqReportPdfProjection::class)->project($attempt, $result, $gate);
         $html = app(IqReportPdfRenderer::class)->html($view, 'zh-TW');
-        $copy = new \App\Services\Report\TaiwanResultCopy((string) $attempt->scale_code);
+        $copy = new TaiwanResultCopy((string) $attempt->scale_code);
         self::assertSame($html, app(IqReportPdfRenderer::class)->html($view, 'zh-TW', $copy));
         self::assertStringStartsWith('%PDF-', app(IqReportPdfRenderer::class)->render($view, 'zh-TW', $copy));
         foreach (['lang="zh-TW"', '原創 30 題矩陣推理報告', '視覺空間模式推理', '解讀限制',
@@ -307,7 +309,7 @@ final class IqReportPdfTest extends TestCase
         Storage::disk('local')->put($other, 'OTHER_ATTEMPT');
         $unrelated = dirname($next['storage_path']).'/unrelated.txt';
         Storage::disk('local')->put($unrelated, 'UNRELATED');
-        $descriptor = app(\App\Services\Storage\ArtifactPurgeService::class)->describeAttemptArtifacts($a, $r);
+        $descriptor = app(ArtifactPurgeService::class)->describeAttemptArtifacts($a, $r);
         $paths = array_values($descriptor['canonical_paths']);
         $this->assertContains($first['storage_path'], $paths);
         $this->assertContains($next['storage_path'], $paths);

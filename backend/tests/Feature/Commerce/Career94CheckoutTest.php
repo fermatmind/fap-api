@@ -6,17 +6,23 @@ namespace Tests\Feature\Commerce;
 
 use App\Jobs\Commerce\RefundOrderJob;
 use App\Models\User;
+use App\Services\Assessment\DiscReport;
 use App\Services\Commerce\CareerAssessmentPurchase;
+use App\Services\Commerce\CareerAssessmentRefund;
 use App\Services\Commerce\Checkout\AlipayCheckoutService;
 use App\Services\Commerce\EntitlementManager;
 use App\Services\Commerce\OrderManager;
+use App\Services\Commerce\PaymentGateway\WaffoGateway;
 use App\Services\Commerce\PaymentRecoveryToken;
 use App\Services\Commerce\PaymentWebhookProcessor;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Http\Client\Factory;
+use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Str;
 use PHPUnit\Framework\Attributes\DataProvider;
+use Symfony\Component\HttpFoundation\Response;
 use Tests\TestCase;
 
 final class Career94CheckoutTest extends TestCase
@@ -90,7 +96,7 @@ final class Career94CheckoutTest extends TestCase
         $this->assertDatabaseHas('attempts', ['id' => $taiwanId, 'locale' => 'zh-TW']);
         $this->withToken($other)->getJson(self::PATH.'/results/'.$taiwanId)->assertNotFound();
 
-        $bank = app(\App\Services\Assessment\DiscReport::class)->source();
+        $bank = app(DiscReport::class)->source();
         $answers = [];
         foreach ($bank['questions'] as $question) {
             $answers[$question['id']] = $question['options'][0]['id'];
@@ -200,7 +206,7 @@ final class Career94CheckoutTest extends TestCase
         $this->deliver($event, $key)->assertOk()->assertJsonPath('ok', true);
         $this->deliver($event, $key)->assertOk()->assertJsonPath('ok', true);
         $this->assertDatabaseHas('payment_attempts', [
-            'order_no' => $order, 'callback_received_at' => \Illuminate\Support\Carbon::parse($event['timestamp'])->toDateTimeString(),
+            'order_no' => $order, 'callback_received_at' => Carbon::parse($event['timestamp'])->toDateTimeString(),
         ]);
         $this->withToken($owner)->getJson(self::PATH.'/results/'.$id)->assertJsonPath('unlocked', true)->assertJsonCount(6, 'premium.dimensions');
         $this->assertDatabaseCount('benefit_grants', 1);
@@ -253,8 +259,8 @@ final class Career94CheckoutTest extends TestCase
 
         $launch = \Mockery::mock(AlipayCheckoutService::class);
         $launch->shouldReceive('launch')->twice()->withArgs(fn ($order, $scene) => ($order['redirect_checkout'] ?? false) === true)
-            ->andReturn(new \Symfony\Component\HttpFoundation\Response('', 302, ['Location' => 'https://openapi.alipay.com/gateway.do?sign=fixture']),
-                new \Symfony\Component\HttpFoundation\Response('', 302, ['Location' => 'https://untrusted.example/checkout']));
+            ->andReturn(new Response('', 302, ['Location' => 'https://openapi.alipay.com/gateway.do?sign=fixture']),
+                new Response('', 302, ['Location' => 'https://untrusted.example/checkout']));
         $this->app->instance(AlipayCheckoutService::class, $launch);
         $this->withToken($this->token())->getJson('/api/v0.3/orders/'.$order.'/pay/alipay')->assertNotFound();
         $this->withToken($owner)->getJson('/api/v0.3/orders/'.$order.'/pay/alipay')->assertOk()
@@ -397,7 +403,7 @@ final class Career94CheckoutTest extends TestCase
                 'out_request_no' => 'merchant_refund_fixture', 'total_amount' => '2.99', 'refund_amount' => '2.97',
             ], $replacement));
         $this->app->instance(AlipayCheckoutService::class, $sdk);
-        $service = app(\App\Services\Commerce\CareerAssessmentRefund::class);
+        $service = app(CareerAssessmentRefund::class);
         $order = DB::table('orders')->where('order_no', $orderNo)->first();
         try {
             $service->reconcileAlipayRefund($order, 'merchant_refund_fixture');
@@ -436,7 +442,7 @@ final class Career94CheckoutTest extends TestCase
         $order = $this->withToken($owner)->postJson('/api/v0.3/orders/checkout', [
             'attempt_id' => $id, 'sku' => CareerAssessmentPurchase::SKUS[$currency], 'provider' => 'waffo',
         ])->assertOk()->json('order_no');
-        Http::swap(new \Illuminate\Http\Client\Factory);
+        Http::swap(new Factory);
         Http::preventStrayRequests();
         Http::fake(['https://api.waffo.ai/v1/graphql' => function ($request) use ($id, $order, $currency, $state, $amount, $refund) {
             return Http::response(['data' => str_contains($request['query'], 'onetimeOrders') ? ['onetimeOrders' => [[
@@ -477,7 +483,7 @@ final class Career94CheckoutTest extends TestCase
                 'orderMetadata' => ['fap_order_no' => 'ord_timestamp', 'fap_product_id' => 'PROD_timestamp'],
             ],
         ];
-        $gateway = app(\App\Services\Commerce\PaymentGateway\WaffoGateway::class);
+        $gateway = app(WaffoGateway::class);
         $this->assertSame('2026-11-19 04:12:32', $gateway->normalizePayload($event)['paid_at']);
         $event['timestamp'] = 'tomorrow';
         $this->assertSame([], $gateway->normalizePayload($event));
@@ -512,7 +518,7 @@ final class Career94CheckoutTest extends TestCase
         $this->withToken($guest)->postJson($checkout, $payload)->assertOk()->assertJsonPath('order_no', $number);
         $this->assertDatabaseHas('orders', ['order_no' => $number, 'user_id' => null]);
         $anon = DB::table('orders')->where('order_no', $number)->value('anon_id');
-        $this->assertSame('ORDER_NOT_FOUND', app(\App\Services\Commerce\OrderManager::class)
+        $this->assertSame('ORDER_NOT_FOUND', app(OrderManager::class)
             ->getOrder(0, null, $anon, $number)['error']);
         $this->assertTrue(app(PaymentWebhookProcessor::class)->process('alipay', [
             'out_trade_no' => $number, 'trade_no' => 'guest_trade', 'trade_status' => 'TRADE_SUCCESS',
@@ -553,7 +559,7 @@ final class Career94CheckoutTest extends TestCase
             ]], $key)->assertOk();
         $this->withToken($owner)->postJson(self::PATH.'/orders/'.$number.'/refund', ['reason_code' => 'other', 'acknowledged' => true])->assertOk();
         foreach ([['succeeded', '2.97'], ['pending', '2.99'], ['succeeded', '2.99']] as [$state, $amount]) {
-            Http::swap(new \Illuminate\Http\Client\Factory);
+            Http::swap(new Factory);
             Http::preventStrayRequests();
             Http::fake(['https://api.waffo.ai/v1/graphql' => function ($request) use ($number, $state, $amount) {
                 return Http::response(['data' => str_contains($request['query'], 'refunds(') ? ['refunds' => [[
@@ -566,7 +572,7 @@ final class Career94CheckoutTest extends TestCase
             }]);
             $order = DB::table('orders')->where('order_no', $number)->first();
             try {
-                $confirmed = app(\App\Services\Commerce\CareerAssessmentRefund::class)->reconcileWaffoRefund($order);
+                $confirmed = app(CareerAssessmentRefund::class)->reconcileWaffoRefund($order);
                 $this->assertSame($state === 'succeeded', $confirmed);
             } catch (\RuntimeException $error) {
                 $this->assertSame('2.97', $amount, $error->getMessage());

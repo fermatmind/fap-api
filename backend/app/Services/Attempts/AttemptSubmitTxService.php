@@ -6,6 +6,7 @@ use App\Exceptions\Api\ApiProblemException;
 use App\Models\Result;
 use App\Services\Iq\Iq52ShadowScore;
 use App\Services\Iq\IqOwnerOriginal30BankService;
+use App\Services\Report\TaiwanResultCopy;
 use App\Support\OrgContext;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
@@ -360,8 +361,8 @@ class AttemptSubmitTxService
             if ($utm !== []) {
                 $answersSummaryMeta['utm'] = $utm;
             }
-            if (\App\Services\Report\TaiwanResultCopy::supports((string) $locked->scale_code)) {
-                $answersSummaryMeta['result_copy_version'] = \App\Services\Report\TaiwanResultCopy::VERSION;
+            if (TaiwanResultCopy::supports((string) $locked->scale_code)) {
+                $answersSummaryMeta['result_copy_version'] = TaiwanResultCopy::VERSION;
             }
             $answersSummary['meta'] = $answersSummaryMeta;
             if ($iqProfile !== [] && ($answersSummaryMeta['form_code'] ?? null) === IqOwnerOriginal30BankService::MIXED52_FORM_CODE) {
