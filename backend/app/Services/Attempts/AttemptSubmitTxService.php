@@ -360,6 +360,9 @@ class AttemptSubmitTxService
             if ($utm !== []) {
                 $answersSummaryMeta['utm'] = $utm;
             }
+            if (\App\Services\Report\TaiwanResultCopy::supports((string) $locked->scale_code)) {
+                $answersSummaryMeta['result_copy_version'] = \App\Services\Report\TaiwanResultCopy::VERSION;
+            }
             $answersSummary['meta'] = $answersSummaryMeta;
             if ($iqProfile !== [] && ($answersSummaryMeta['form_code'] ?? null) === IqOwnerOriginal30BankService::MIXED52_FORM_CODE) {
                 $answersSummary['iq_profile'] = $iqProfile;

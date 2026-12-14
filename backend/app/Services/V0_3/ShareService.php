@@ -1136,12 +1136,12 @@ class ShareService
             $segment = $locale === 'en' ? 'en' : 'zh';
             $shareUrl = $shareId ? $this->buildLocalizedShareUrl($shareId, $locale) : null;
 
-            return ['share_id' => $shareId, 'share_url' => $shareUrl, 'id' => $shareId, 'attempt_id' => $attempt->id,
+            return \App\Services\Report\TaiwanResultCopy::attach($attempt, ['share_id' => $shareId, 'share_url' => $shareUrl, 'id' => $shareId, 'attempt_id' => $attempt->id,
                 'created_at' => $createdAt, 'org_id' => 0, 'scale_code' => $attempt->scale_code, 'locale' => $locale,
                 'title' => $attempt->scale_code, 'type_code' => $result->type_code, 'type_name' => $result->type_code,
                 'subtitle' => null, 'summary' => null, 'tagline' => null, 'rarity' => null, 'tags' => [], 'dimensions' => [],
                 'primary_cta_label' => $locale === 'en' ? 'Take a test' : '开始测试', 'primary_cta_path' => '/'.$segment.'/tests',
-                'compare_enabled' => false, 'compare_cta_label' => null];
+                'compare_enabled' => false, 'compare_cta_label' => null]);
         }
         $publicSafeReport = $this->buildPublicSafeReportSnapshot($attempt, $result);
         $normalizedScaleCode = strtoupper(trim((string) ($attempt->scale_code ?? $result->scale_code ?? 'MBTI')));
@@ -1316,7 +1316,7 @@ class ShareService
             is_array($payload['public_surface_v1'] ?? null) ? $payload['public_surface_v1'] : []
         );
 
-        return $payload;
+        return \App\Services\Report\TaiwanResultCopy::attach($attempt, $payload);
     }
 
     /**

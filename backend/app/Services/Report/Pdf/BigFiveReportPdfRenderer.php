@@ -29,9 +29,9 @@ final class BigFiveReportPdfRenderer
         'N' => ['情绪性', 'Neuroticism'],
     ];
 
-    public function render(array $report, string $locale, bool $locked): string
+    public function render(array $report, string $locale, bool $locked, ?\App\Services\Report\TaiwanResultCopy $catalog = null): string
     {
-        $html = $this->html($report, $locale, $locked);
+        $html = $this->html($report, $locale, $locked, $catalog);
         $tempDir = storage_path('framework/cache/mpdf');
         if (! is_dir($tempDir)) {
             mkdir($tempDir, 0775, true);
@@ -49,10 +49,10 @@ final class BigFiveReportPdfRenderer
         return $pdf->Output('', Destination::STRING_RETURN);
     }
 
-    public function html(array $report, string $locale, bool $locked): string
+    public function html(array $report, string $locale, bool $locked, ?\App\Services\Report\TaiwanResultCopy $catalog = null): string
     {
         $language = str_starts_with(strtolower($locale), 'zh') ? 0 : 1;
-        $taiwan = $locale === 'zh-TW' ? new BigFiveTaiwanPdfCopy : null;
+        $taiwan = $locale === 'zh-TW' ? ($catalog ?? new BigFiveTaiwanPdfCopy) : null;
         $precise = ! $locked && ($report['norms']['show_precise_percentiles'] ?? false) === true;
         $html = '<!doctype html><html><head><meta charset="utf-8"><style>'
             .'body{font-family:sans-serif;color:#172033;font-size:11pt;line-height:1.6}'
@@ -96,7 +96,7 @@ final class BigFiveReportPdfRenderer
         return $html.'</body></html>';
     }
 
-    private function copyHtml(array $copy, ?BigFiveTaiwanPdfCopy $taiwan): string
+    private function copyHtml(array $copy, BigFiveTaiwanPdfCopy|\App\Services\Report\TaiwanResultCopy|null $taiwan): string
     {
         $html = '';
         if (($copy['comparison_allowed'] ?? false) === true) {
@@ -149,7 +149,7 @@ final class BigFiveReportPdfRenderer
         };
     }
 
-    private function escape(string $text, ?BigFiveTaiwanPdfCopy $taiwan = null): string
+    private function escape(string $text, BigFiveTaiwanPdfCopy|\App\Services\Report\TaiwanResultCopy|null $taiwan = null): string
     {
         return htmlspecialchars($taiwan?->text($text) ?? $text, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
     }

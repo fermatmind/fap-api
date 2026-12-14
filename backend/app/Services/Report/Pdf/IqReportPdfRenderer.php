@@ -49,7 +49,7 @@ class IqReportPdfRenderer
         '数字规律推理' => '數字規律推理',
     ];
 
-    public function render(array $view, ?string $displayLocale = null): string
+    public function render(array $view, ?string $displayLocale = null, ?\App\Services\Report\TaiwanResultCopy $catalog = null): string
     {
         $dir = storage_path('framework/cache/mpdf');
         if (! is_dir($dir)) {
@@ -62,7 +62,7 @@ class IqReportPdfRenderer
         $pdf->SetTitle($this->title($view, $displayLocale));
         $pdf->SetAuthor('FermatMind');
         $pdf->SetHTMLFooter('<div style="text-align:right;color:#64748b;font-size:9pt">FermatMind · {PAGENO} / {nbpg}</div>');
-        $pdf->WriteHTML($this->html($view, $displayLocale));
+        $pdf->WriteHTML($this->html($view, $displayLocale, $catalog));
 
         return $pdf->Output('', Destination::STRING_RETURN);
     }
@@ -86,14 +86,14 @@ class IqReportPdfRenderer
         };
     }
 
-    public function html(array $v, ?string $displayLocale = null): string
+    public function html(array $v, ?string $displayLocale = null, ?\App\Services\Report\TaiwanResultCopy $catalog = null): string
     {
         $zh = $v['locale'] === 'zh-CN';
         $taiwan = $zh && $displayLocale === 'zh-TW';
         $locale = $taiwan ? 'zh-TW' : $v['locale'];
         $l = static fn (string $a, string $b): string => $taiwan ? self::TAIWAN_COPY[$a] : ($zh ? $a : $b);
         $displayText = static fn (string $text): string => $taiwan
-            ? (self::TAIWAN_COPY[$text] ?? (new BigFiveTaiwanPdfCopy)->text($text))
+            ? (self::TAIWAN_COPY[$text] ?? ($catalog ?? new BigFiveTaiwanPdfCopy)->text($text))
             : $text;
         $unknown = $l('未提供', 'Not provided');
         $duration = $v['duration_ms'] === null ? $unknown : sprintf('%02d:%02d', (int) floor($v['duration_ms'] / 60000), (int) floor($v['duration_ms'] / 1000) % 60);

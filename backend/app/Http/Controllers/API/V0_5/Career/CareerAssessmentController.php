@@ -68,7 +68,7 @@ final class CareerAssessmentController
 
         $actor = PurchaseRequestActor::from($request);
 
-        $locale = match ($request->query('locale')) {
+        $locale = match (data_get($attempt->answers_summary_json, 'meta.result_copy_version') === \App\Services\Report\TaiwanResultCopy::VERSION ? $request->query('locale') : null) {
             'zh-TW' => 'zh-TW',
             'zh' => 'zh-CN',
             'en' => 'en',
@@ -153,7 +153,7 @@ final class CareerAssessmentController
             'scale_code' => CareerAssessmentPurchase::SCALE,
             'scale_version' => $scores['form_version'],
             'question_count' => 94,
-            'answers_summary_json' => [],
+            'answers_summary_json' => ['meta' => ['result_copy_version' => \App\Services\Report\TaiwanResultCopy::VERSION]],
             'answers_digest' => $digest,
             'client_platform' => 'web',
             'region' => $market,
