@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Services\Report\Pdf;
 
+use App\Services\Report\TaiwanResultCopy;
 use Mpdf\Mpdf;
 use Mpdf\Output\Destination;
 
@@ -49,7 +50,7 @@ class IqReportPdfRenderer
         '数字规律推理' => '數字規律推理',
     ];
 
-    public function render(array $view, ?string $displayLocale = null, ?\App\Services\Report\TaiwanResultCopy $catalog = null): string
+    public function render(array $view, ?string $displayLocale = null, ?TaiwanResultCopy $catalog = null): string
     {
         $dir = storage_path('framework/cache/mpdf');
         if (! is_dir($dir)) {
@@ -86,7 +87,7 @@ class IqReportPdfRenderer
         };
     }
 
-    public function html(array $v, ?string $displayLocale = null, ?\App\Services\Report\TaiwanResultCopy $catalog = null): string
+    public function html(array $v, ?string $displayLocale = null, ?TaiwanResultCopy $catalog = null): string
     {
         $zh = $v['locale'] === 'zh-CN';
         $taiwan = $zh && $displayLocale === 'zh-TW';
