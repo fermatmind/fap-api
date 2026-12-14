@@ -8,6 +8,8 @@ final class RiasecActivityExplorerService
 {
     private const SCHEMA_VERSION = 'riasec.activity_explorer.v0.1';
 
+    private ?array $occupationRows = null;
+
     private const CONTENT_VERSION = 'activity_task_examples_v1.zh-CN';
 
     private const SOURCE_STATUS = 'content_example_not_registry_match';
@@ -390,9 +392,8 @@ final class RiasecActivityExplorerService
      */
     private function loadOccupationExampleRowsByDimension(): array
     {
-        static $cache = null;
-        if (is_array($cache)) {
-            return $cache;
+        if ($this->occupationRows !== null) {
+            return $this->occupationRows;
         }
 
         $decodedRows = $this->occupationExampleAssetPath === null
@@ -401,14 +402,14 @@ final class RiasecActivityExplorerService
         $rowsByDimension = [];
         foreach ($decodedRows as $decoded) {
             if (! is_array($decoded) || ! $this->isValidOccupationExampleRow($decoded)) {
-                return $cache = [];
+                return $this->occupationRows = [];
             }
 
             $dimension = (string) $decoded['primary_activity_dimension'];
             $rowsByDimension[$dimension][] = $decoded;
         }
 
-        return $cache = $rowsByDimension;
+        return $this->occupationRows = $rowsByDimension;
     }
 
     /**

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Unit\Assessment;
 
+use App\Services\Assessment\CareerAssessmentDeepReport;
 use App\Services\Assessment\Scorers\CareerAssessmentScorer;
 use InvalidArgumentException;
 use PHPUnit\Framework\TestCase;
@@ -117,6 +118,29 @@ final class CareerAssessmentScorerTest extends TestCase
         self::assertSame(40.0, $partial['value']['dimensions']['stable_income']);
         unset($job['interest']['C']);
         self::assertNull($scorer->compare($oneSkipped, $job)['interest']);
+    }
+
+    public function test_taiwan_report_preserves_all_scores_and_respects_missing_answers(): void
+    {
+        $scores = (new CareerAssessmentScorer)->score('career_v1', $this->answers() + [
+            'career_v1_093' => 'cannot', 'career_v1_094' => 'cannot',
+        ]);
+        $report = new CareerAssessmentDeepReport;
+        $tw = $report->build($scores, 'zh-TW');
+        self::assertSame(['實作型', '研究型', '藝術型', '社會型', '企業型', '常規型'], array_column($tw['dimensions'], 'label'));
+        self::assertCount(11, $tw['preferences']);
+        self::assertStringContainsString('夜班或經常出差過夜', $tw['condition_note']);
+        self::assertCount(3, $tw['actions']);
+        self::assertStringContainsString('研究型、藝術型', $tw['ai_prompt']);
+        foreach (['zh', 'en'] as $locale) {
+            $other = $report->build($scores, $locale);
+            foreach (['dimensions', 'preferences'] as $section) {
+                self::assertSame(array_column($other[$section], 'score'), array_column($tw[$section], 'score'));
+            }
+        }
+        $missing = $report->build([], 'zh-TW');
+        self::assertSame([], $missing['dimensions']);
+        self::assertStringStartsWith('我會貼上', $missing['ai_prompt']);
     }
 
     public function test_legacy_version_is_rejected(): void

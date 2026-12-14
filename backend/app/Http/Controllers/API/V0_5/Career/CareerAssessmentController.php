@@ -68,7 +68,14 @@ final class CareerAssessmentController
 
         $actor = PurchaseRequestActor::from($request);
 
-        return $this->respond($this->publicResult($attempt, $purchase, $purchase->hasReportAccess($attempt, $userId, $actor->userId)));
+        $locale = match ($request->query('locale')) {
+            'zh-TW' => 'zh-TW',
+            'zh' => 'zh-CN',
+            'en' => 'en',
+            default => $attempt->locale,
+        };
+
+        return $this->respond($this->publicResult($attempt, $purchase, $purchase->hasReportAccess($attempt, $userId, $actor->userId), $locale));
     }
 
     private function submit(Request $request, CareerAssessmentScorer $scorer, bool $persist): JsonResponse
@@ -107,7 +114,7 @@ final class CareerAssessmentController
 
         if (($payload['include_report'] ?? false) === true) {
             $scores['riasec_public_projection_v2'] = app(RiasecPublicProjectionService::class)
-                ->buildForCareerAssessment($scores['axes']['interest'], $locale === 'zh-TW' ? 'zh-CN' : $locale);
+                ->buildForCareerAssessment($scores['axes']['interest'], $locale);
             $purchase = app(CareerAssessmentPurchase::class);
             if ($scores['interest_shape']['state'] === 'differentiated') {
                 $scores['purchase_markets'] = array_values(array_filter(
@@ -169,11 +176,11 @@ final class CareerAssessmentController
         return CareerAssessmentPurchase::ownerKey(PurchaseRequestActor::from($request));
     }
 
-    private function publicResult(Attempt $attempt, CareerAssessmentPurchase $purchase, bool $unlocked): array
+    private function publicResult(Attempt $attempt, CareerAssessmentPurchase $purchase, bool $unlocked, string $locale): array
     {
         $result = $attempt->result_json;
         $result['riasec_public_projection_v2'] = app(RiasecPublicProjectionService::class)
-            ->buildForCareerAssessment($result['axes']['interest'], $attempt->locale === 'zh-TW' ? 'zh-CN' : $attempt->locale);
+            ->buildForCareerAssessment($result['axes']['interest'], $locale);
 
         $order = $purchase->latestOrder($attempt->id);
         $state = $order ? Order::normalizePaymentState($order->payment_state, $order->status) : null;
@@ -189,7 +196,7 @@ final class CareerAssessmentController
             'market' => $attempt->region,
             'result' => $result,
             'unlocked' => $unlocked,
-            ...($unlocked ? ['premium' => app(CareerAssessmentDeepReport::class)->build($result, $attempt->locale)] : []),
+            ...($unlocked ? ['premium' => app(CareerAssessmentDeepReport::class)->build($result, $locale)] : []),
             'offers' => $offers,
             'order_no' => $order->order_no ?? null,
             'payment_state' => $state,

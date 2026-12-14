@@ -92,6 +92,26 @@ final class CareerAssessmentApiTest extends TestCase
             ->assertJsonCount(6, $projection.'.scores.dimensions')
             ->assertJsonStructure([$projection => ['deep_content_slots_v1' => ['slots' => [['content']]]]]);
 
+        $taiwan = $this->postJson(self::PATH.'/score', [...$payload, 'locale' => 'zh-TW'])
+            ->assertOk()
+            ->assertJsonPath($projection.'.content_locale', 'zh-TW')
+            ->assertJsonPath($projection.'.human_review_completed', false)
+            ->assertJsonPath($projection.'.holland_code.code', 'RIS')
+            ->assertJsonPath($projection.'.scores.dimensions.0.label', '實作型')
+            ->assertJsonPath($projection.'.scores.dimensions.0.score', 100)
+            ->assertJsonPath($projection.'.quality.display_v1.headline', '作答狀態穩定，可正常閱讀')
+            ->json($projection);
+        self::assertDoesNotMatchRegularExpression('/60Q|140Q|谨慎阅读|暂不显示/u', json_encode($taiwan, JSON_THROW_ON_ERROR | JSON_UNESCAPED_UNICODE));
+        $slots = collect($taiwan['deep_content_slots_v1']['slots']);
+        self::assertCount(6, $slots->where('slot_key', 'dimension_deep_copy'));
+        self::assertCount(3, $slots->where('slot_key', 'pair_blend_copy'));
+        self::assertCount(1, $slots->where('slot_key', 'triad_blend_copy'));
+        self::assertSame(['draft'], $slots->pluck('review_status')->unique()->values()->all());
+        self::assertStringContainsString('這次作答', $slots->first()['content']['high_score_reading']);
+        $this->postJson(self::PATH.'/score', $payload)->assertOk()
+            ->assertJsonPath($projection.'.scores.dimensions.0.label', '现实型')
+            ->assertJsonMissingPath($projection.'.content_locale');
+
         $payload['locale'] = 'en';
         $payload['answers']['career_v1_001'] = null;
         $payload['answers']['career_v1_007'] = null;
