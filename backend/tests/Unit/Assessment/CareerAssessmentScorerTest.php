@@ -10,14 +10,16 @@ use PHPUnit\Framework\TestCase;
 
 final class CareerAssessmentScorerTest extends TestCase
 {
-    public function test_bilingual_questionnaire_has_balanced_axes_and_stable_unique_ids(): void
+    public function test_trilingual_questionnaire_has_balanced_axes_and_stable_unique_ids(): void
     {
         $form = (new CareerAssessmentScorer)->questionnaire();
         $counts = [];
         foreach ($form['items'] as $item) {
             $counts[$item['section']][$item['axis']] = ($counts[$item['section']][$item['axis']] ?? 0) + 1;
-            foreach (['zh-CN', 'en'] as $locale) {
+            foreach (['zh-CN', 'zh-TW', 'en'] as $locale) {
                 self::assertNotEmpty($item['text'][$locale]);
+                self::assertNotEmpty($form['instructions'][$item['section']][$locale]);
+                self::assertNotEmpty($form['unknown_option'][$locale]);
                 if ($item['section'] === 'context') {
                     foreach ($item['options'] as $option) {
                         self::assertNotEmpty($option[$locale]);

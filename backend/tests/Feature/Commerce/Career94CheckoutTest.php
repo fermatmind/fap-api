@@ -77,6 +77,12 @@ final class Career94CheckoutTest extends TestCase
             ->assertOk()->assertJsonPath('unlocked', false)->assertJsonMissingPath('premium');
         $this->assertDatabaseMissing('orders', ['target_attempt_id' => $id]);
 
+        $taiwan = [...$this->submission('INTERNATIONAL'), 'locale' => 'zh-TW'];
+        $taiwanId = $this->withToken($owner)->postJson(self::PATH.'/results', $taiwan)
+            ->assertOk()->assertJsonPath('unlocked', true)->assertJsonStructure(['premium'])->json('attempt_id');
+        $this->assertDatabaseHas('attempts', ['id' => $taiwanId, 'locale' => 'zh-TW']);
+        $this->withToken($other)->getJson(self::PATH.'/results/'.$taiwanId)->assertNotFound();
+
         $bank = app(\App\Services\Assessment\DiscReport::class)->source();
         $answers = [];
         foreach ($bank['questions'] as $question) {

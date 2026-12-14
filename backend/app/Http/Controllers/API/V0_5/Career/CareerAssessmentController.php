@@ -96,14 +96,18 @@ final class CareerAssessmentController
             return $this->respond(['error_code' => 'INVALID_ASSESSMENT'], 422);
         }
 
-        $locale = ($payload['locale'] ?? null) === 'en' ? 'en' : 'zh-CN';
+        $locale = match ($payload['locale'] ?? null) {
+            'en' => 'en',
+            'zh-TW' => 'zh-TW',
+            default => 'zh-CN',
+        };
         if ($persist) {
             return $this->persist($request, $payload, $answers, $scores, $locale);
         }
 
         if (($payload['include_report'] ?? false) === true) {
             $scores['riasec_public_projection_v2'] = app(RiasecPublicProjectionService::class)
-                ->buildForCareerAssessment($scores['axes']['interest'], $locale);
+                ->buildForCareerAssessment($scores['axes']['interest'], $locale === 'zh-TW' ? 'zh-CN' : $locale);
             $purchase = app(CareerAssessmentPurchase::class);
             if ($scores['interest_shape']['state'] === 'differentiated') {
                 $scores['purchase_markets'] = array_values(array_filter(
@@ -169,7 +173,7 @@ final class CareerAssessmentController
     {
         $result = $attempt->result_json;
         $result['riasec_public_projection_v2'] = app(RiasecPublicProjectionService::class)
-            ->buildForCareerAssessment($result['axes']['interest'], $attempt->locale);
+            ->buildForCareerAssessment($result['axes']['interest'], $attempt->locale === 'zh-TW' ? 'zh-CN' : $attempt->locale);
 
         $order = $purchase->latestOrder($attempt->id);
         $state = $order ? Order::normalizePaymentState($order->payment_state, $order->status) : null;

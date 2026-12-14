@@ -22,6 +22,7 @@ final class CareerAssessmentApiTest extends TestCase
             ->assertOk()
             ->assertJsonPath('form_version', 'career_v1')
             ->assertJsonCount(94, 'items')
+            ->assertJsonPath('items.0.text.zh-TW', '用手動工具修好一扇關不嚴的門')
             ->assertJsonPath('items.0.text.en', 'Repair a door that will not close using hand tools')
             ->json();
 
@@ -53,6 +54,15 @@ final class CareerAssessmentApiTest extends TestCase
             ->assertJsonPath('axes.value.stable_income.score', 50)
             ->assertJsonPath('context.travel', 'cannot')
             ->assertJsonMissingPath('answers');
+
+        foreach (['zh', 'zh-TW', 'en'] as $locale) {
+            $localized = $this->postJson(self::PATH.'/score', [
+                'form_version' => $form['form_version'],
+                'answers' => $answers,
+                'locale' => $locale,
+            ])->assertOk();
+            self::assertSame($response->json(), $localized->json());
+        }
 
         self::assertStringContainsString('no-store', $response->headers->get('Cache-Control', ''));
     }
