@@ -40,6 +40,16 @@ final class TaiwanQuestionsTest extends TestCase
         foreach ($tw['questions']['items'] as $item) {
             self::assertSame($bank['items'][$item['question_id']], $item['text_zh'] ?? $item['text']);
         }
+        if (in_array($form, ['big5_90', 'eq_60'], true)) {
+            [$id, $zh, $traditional] = $form === 'big5_90'
+                ? [84, '我觉得自己比别人优越。', '我覺得自己比別人優越。']
+                : [9, '我很善于留意自己一天下来的情绪变化。', '我很善於留意自己一整天的情緒變化。'];
+            foreach ([[$source, $zh], [$tw, $traditional]] as [$response, $expected]) {
+                $question = array_column($response['questions']['items'], null, 'question_id')[$id];
+                self::assertSame($expected, $question['text']);
+                self::assertSame($expected, $question['text_zh'] ?? $question['text']);
+            }
+        }
         unset($tw['display_locale']);
         self::assertSame($this->withoutCopy($source), $this->withoutCopy($tw));
 
