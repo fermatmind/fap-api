@@ -7,8 +7,22 @@ namespace Tests\Feature\Commerce;
 use App\DTO\Commerce\PurchaseActor;
 use App\Http\Requests\PurchaseRequestActor;
 use App\Jobs\GenerateReportPdfJob;
+use App\Models\Attempt;
+use App\Models\Result;
 use App\Models\User;
+use App\Services\Assessment\DiscLikertScorer;
+use App\Services\Assessment\DiscReport;
+use App\Services\Assessment\Jung\JungBank;
 use App\Services\Commerce\CareerAssessmentPurchase;
+use App\Services\Commerce\MainstreamReportPurchase;
+use App\Services\Commerce\PaymentRecoveryToken;
+use App\Services\Commerce\PaymentWebhookProcessor;
+use App\Services\Report\Pdf\ResultPagePdfTokenService;
+use App\Services\Report\ReportGatekeeper;
+use App\Services\Report\ReportSnapshotStore;
+use App\Services\V0_3\ShareService;
+use Database\Seeders\JungAssessmentIndexabilitySeeder;
+use Database\Seeders\ScaleRegistrySeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
@@ -16,6 +30,7 @@ use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
 use PHPUnit\Framework\Attributes\DataProvider;
+use Symfony\Component\HttpKernel\Exception\NotFoundHttpException;
 use Tests\TestCase;
 
 final class MainstreamReportCheckoutTest extends TestCase
@@ -81,7 +96,7 @@ final class MainstreamReportCheckoutTest extends TestCase
             $this->withToken($token)->postJson('/api/v0.3/attempts/'.$id.'/invite-unlocks')->assertForbidden();
             $this->withToken($token)->getJson('/api/v0.3/attempts/'.$id.'/report-access')->assertOk()->assertJsonPath('access_state', 'locked')->assertJsonPath('report_state', 'ready')->assertJsonPath('actions.page_href', '/result/'.$id);
             $this->withToken($impostor)->getJson('/api/v0.3/attempts/'.$id.'/result')->assertNotFound();
-            $sku = \App\Services\Commerce\MainstreamReportPurchase::skuMap()[$scale][$currency];
+            $sku = MainstreamReportPurchase::skuMap()[$scale][$currency];
             $product = 'PROD_'.$scale.'_'.$currency;
             config(['payments.waffo.report_product_ids.'.$sku => $product]);
             $input = ['attempt_id' => $id, 'sku' => $sku, 'provider' => 'waffo'];
@@ -101,7 +116,7 @@ final class MainstreamReportCheckoutTest extends TestCase
             $this->flushHeaders();
             $browserPath = '/api/v0.3/orders/'.$number.'/waffo-browser';
             $this->getJson($browserPath)->assertNotFound();
-            $cookieName = \App\Services\Commerce\PaymentRecoveryToken::WAFFO_BROWSER_COOKIE;
+            $cookieName = PaymentRecoveryToken::WAFFO_BROWSER_COOKIE;
             $cookie = $this->postJson($browserPath, [], ['X-Payment-Recovery-Token' => $checkout->json('payment_resume_token')])
                 ->assertNoContent()->getCookie($cookieName, false);
             $this->withCredentials()->withUnencryptedCookie($cookieName, $cookie->getValue());
@@ -175,21 +190,21 @@ final class MainstreamReportCheckoutTest extends TestCase
 
     public function test_paid_web_report_pdf_job_runs_without_browser_identity(): void
     {
-        $this->seed(\Database\Seeders\ScaleRegistrySeeder::class);
+        $this->seed(ScaleRegistrySeeder::class);
         $disk = Storage::fake('local');
         config(['payments.career94.enabled' => true, 'payments.providers.alipay.enabled' => true,
             'pay.alipay.default.app_id' => 'fixture', 'pay.alipay.default.seller_id' => 'fixture']);
         $token = $this->token(true);
         $id = $this->fixture($token, 'ENNEAGRAM', 105, 'en');
         $pdfUrl = '/api/v0.3/attempts/'.$id.'/report.pdf';
-        $inputs = ['target_attempt_id' => $id, 'provider' => 'alipay', 'sku' => \App\Services\Commerce\MainstreamReportPurchase::skuMap()['ENNEAGRAM']['CNY']];
+        $inputs = ['target_attempt_id' => $id, 'provider' => 'alipay', 'sku' => MainstreamReportPurchase::skuMap()['ENNEAGRAM']['CNY']];
         $number = $this->withToken($token)->postJson('/api/v0.3/orders', $inputs)->assertOk()->json('order_no');
         $job = new GenerateReportPdfJob(0, $id, 'payment_unlock', $number);
         $this->app->instance('request', Request::create('/'));
         $this->app->call([$job, 'handle']);
         $this->assertDatabaseMissing('events', ['attempt_id' => $id, 'event_code' => 'report_pdf_generated']);
 
-        $outcome = app(\App\Services\Commerce\PaymentWebhookProcessor::class)->process('alipay', [
+        $outcome = app(PaymentWebhookProcessor::class)->process('alipay', [
             'out_trade_no' => $number, 'trade_no' => 'ali_'.$number, 'trade_status' => 'TRADE_SUCCESS',
             'total_amount' => '2.99', 'notify_id' => 'paid_'.$number,
         ]);
@@ -217,7 +232,7 @@ final class MainstreamReportCheckoutTest extends TestCase
             'pay.alipay.default.app_id' => 'fixture', 'pay.alipay.default.seller_id' => 'fixture']);
         Http::preventStrayRequests();
         Storage::fake('local');
-        $scorer = new \App\Services\Assessment\DiscLikertScorer;
+        $scorer = new DiscLikertScorer;
         $answers = [];
         foreach ($scorer->questions() as $item) {
             $value = ['D' => 4, 'I' => 3, 'S' => 2, 'C' => 3][$item['direction']];
@@ -248,9 +263,9 @@ final class MainstreamReportCheckoutTest extends TestCase
             $this->withToken($owner)->get($read.'.pdf')->assertForbidden();
             $number = $this->withToken($owner)->postJson('/api/v0.3/orders', [
                 'target_attempt_id' => $id, 'provider' => 'alipay',
-                'sku' => \App\Services\Commerce\MainstreamReportPurchase::skuMap()['DISC_BEHAVIOR']['CNY'],
+                'sku' => MainstreamReportPurchase::skuMap()['DISC_BEHAVIOR']['CNY'],
             ])->assertOk()->json('order_no');
-            $outcome = app(\App\Services\Commerce\PaymentWebhookProcessor::class)->process('alipay', [
+            $outcome = app(PaymentWebhookProcessor::class)->process('alipay', [
                 'out_trade_no' => $number, 'trade_no' => 'ali_'.$number,
                 'trade_status' => 'TRADE_SUCCESS', 'total_amount' => '2.99', 'notify_id' => 'paid_'.$number,
             ]);
@@ -278,14 +293,14 @@ final class MainstreamReportCheckoutTest extends TestCase
         $token = $this->token(true);
         $witnesses = json_decode(file_get_contents(base_path('tests/Fixtures/commerce/disc-existing-score-witnesses.json')), true, 512, JSON_THROW_ON_ERROR);
         foreach ($witnesses as $witness) {
-            $this->assertSame(array_intersect_key($witness, array_flip(['counts', 'leaders', 'profile_id'])), app(\App\Services\Assessment\DiscReport::class)->score($witness['answers']));
+            $this->assertSame(array_intersect_key($witness, array_flip(['counts', 'leaders', 'profile_id'])), app(DiscReport::class)->score($witness['answers']));
             $input = ['answers' => $witness['answers'], 'locale' => 'zh-TW', 'client_ref' => (string) Str::uuid()];
             $id = $this->withToken($token)->postJson('/api/v0.3/disc-assessment/results', $input)->assertOk()->assertJsonPath('report_purchase.unlocked', false)->json('attempt_id');
             $this->withToken($token)->postJson('/api/v0.3/disc-assessment/results', $input)->assertOk()->assertJsonPath('attempt_id', $id);
             $this->withToken($token)->getJson('/api/v0.3/attempts/'.$id.'/report')->assertOk()->assertJsonMissingPath('report.disc.profile');
             $this->withToken($token)->get('/api/v0.3/attempts/'.$id.'/report.pdf')->assertForbidden();
-            $number = $this->withToken($token)->postJson('/api/v0.3/orders', ['target_attempt_id' => $id, 'provider' => 'alipay', 'sku' => \App\Services\Commerce\MainstreamReportPurchase::skuMap()['DISC_BEHAVIOR']['CNY']])->assertOk()->json('order_no');
-            $outcome = app(\App\Services\Commerce\PaymentWebhookProcessor::class)->process('alipay', ['out_trade_no' => $number, 'trade_no' => 'ali_'.$number,
+            $number = $this->withToken($token)->postJson('/api/v0.3/orders', ['target_attempt_id' => $id, 'provider' => 'alipay', 'sku' => MainstreamReportPurchase::skuMap()['DISC_BEHAVIOR']['CNY']])->assertOk()->json('order_no');
+            $outcome = app(PaymentWebhookProcessor::class)->process('alipay', ['out_trade_no' => $number, 'trade_no' => 'ali_'.$number,
                 'trade_status' => 'TRADE_SUCCESS', 'total_amount' => '2.99', 'notify_id' => 'paid_'.$number]);
             $this->assertTrue($outcome['ok']);
             $this->withToken($token)->getJson('/api/v0.3/attempts/'.$id.'/report')->assertOk()
@@ -307,12 +322,12 @@ final class MainstreamReportCheckoutTest extends TestCase
         $this->configureWaffo();
         $token = $this->token(true);
         $id = $this->fixture($token, 'IQ_RAVEN', 40, 'en');
-        \App\Models\Result::withoutGlobalScopes()->where('attempt_id', $id)->update(['is_valid' => false]);
+        Result::withoutGlobalScopes()->where('attempt_id', $id)->update(['is_valid' => false]);
         $this->withToken($token)->getJson('/api/v0.3/attempts/'.$id.'/result')->assertOk()->assertJsonCount(0, 'report_purchase.offers');
-        $this->withToken($token)->postJson('/api/v0.3/orders', ['target_attempt_id' => $id, 'provider' => 'waffo', 'sku' => \App\Services\Commerce\MainstreamReportPurchase::skuMap()['IQ_RAVEN']['USD']])->assertStatus(400);
-        $attempt = \App\Models\Attempt::withoutGlobalScopes()->findOrFail($id);
+        $this->withToken($token)->postJson('/api/v0.3/orders', ['target_attempt_id' => $id, 'provider' => 'waffo', 'sku' => MainstreamReportPurchase::skuMap()['IQ_RAVEN']['USD']])->assertStatus(400);
+        $attempt = Attempt::withoutGlobalScopes()->findOrFail($id);
         $attempt->answers_summary_json = [];
-        $this->assertFalse(app(\App\Services\Commerce\MainstreamReportPurchase::class)->managed($attempt));
+        $this->assertFalse(app(MainstreamReportPurchase::class)->managed($attempt));
     }
 
     public function test_export_tokens_are_read_only_and_refund_still_revokes_their_full_access(): void
@@ -320,16 +335,16 @@ final class MainstreamReportCheckoutTest extends TestCase
         $this->configureWaffo();
         $token = $this->token(true);
         $id = $this->fixture($token, 'MBTI', 93, 'en');
-        $attempt = \App\Models\Attempt::withoutGlobalScopes()->findOrFail($id);
-        $printToken = app(\App\Services\Report\Pdf\ResultPagePdfTokenService::class)->issueForMbtiResultPageExport($attempt, ['locked' => false, 'variant' => 'full'], 'en');
+        $attempt = Attempt::withoutGlobalScopes()->findOrFail($id);
+        $printToken = app(ResultPagePdfTokenService::class)->issueForMbtiResultPageExport($attempt, ['locked' => false, 'variant' => 'full'], 'en');
         $this->flushHeaders();
         $this->getJson('/api/v0.3/attempts/'.$id.'/report-access?access_token='.urlencode($printToken))->assertOk()->assertJsonPath('report_purchase.unlocked', false);
-        $request = \Illuminate\Http\Request::create('/api/v0.3/attempts/'.$id.'/report', 'GET', ['access_token' => $printToken]);
+        $request = Request::create('/api/v0.3/attempts/'.$id.'/report', 'GET', ['access_token' => $printToken]);
         $readActor = PurchaseRequestActor::from($request, $attempt);
-        $purchase = app(\App\Services\Commerce\MainstreamReportPurchase::class);
+        $purchase = app(MainstreamReportPurchase::class);
         $this->assertSame('guest:'.$attempt->anon_id, $purchase->ownerForReport($readActor, $attempt));
         $this->assertSame($id, $readActor->trustedReadAttemptId);
-        $request = \Illuminate\Http\Request::create('/api/v0.3/attempts/'.$id.'/report', 'POST', ['access_token' => $printToken]);
+        $request = Request::create('/api/v0.3/attempts/'.$id.'/report', 'POST', ['access_token' => $printToken]);
         $this->assertNull(PurchaseRequestActor::trustedReadOwner($request, $attempt));
     }
 
@@ -369,8 +384,8 @@ final class MainstreamReportCheckoutTest extends TestCase
 
     public function test_native_public_forms_receive_server_owned_enrollment(): void
     {
-        $this->seed(\Database\Seeders\ScaleRegistrySeeder::class);
-        $this->seed(\Database\Seeders\JungAssessmentIndexabilitySeeder::class);
+        $this->seed(ScaleRegistrySeeder::class);
+        $this->seed(JungAssessmentIndexabilitySeeder::class);
         config(['payments.career94.enabled' => true]);
         $token = $this->token(true);
         $forms = ['MBTI' => ['mbti_93' => 93, 'mbti_144' => 144], 'BIG5_OCEAN' => ['big5_90' => 90],
@@ -382,9 +397,9 @@ final class MainstreamReportCheckoutTest extends TestCase
             foreach ($versions as $form => $count) {
                 $id = $this->withToken($token)->postJson('/api/v0.3/attempts/start', ['scale_code' => $scale, 'form_code' => $form, 'locale' => 'en',
                     'meta' => ['web_report_commerce' => 'off', 'web_report_guest_owner' => 'attacker-value']])->assertOk()->json('attempt_id');
-                $attempt = \App\Models\Attempt::withoutGlobalScopes()->findOrFail($id);
+                $attempt = Attempt::withoutGlobalScopes()->findOrFail($id);
                 $this->assertSame($count, $attempt->question_count);
-                $this->assertTrue(app(\App\Services\Commerce\MainstreamReportPurchase::class)->managed($attempt), $scale.' '.$form.' '.json_encode($attempt->only(['scale_code', 'org_id', 'question_count', 'answers_summary_json'])));
+                $this->assertTrue(app(MainstreamReportPurchase::class)->managed($attempt), $scale.' '.$form.' '.json_encode($attempt->only(['scale_code', 'org_id', 'question_count', 'answers_summary_json'])));
                 $this->assertSame('v1', data_get($attempt->answers_summary_json, 'meta.web_report_commerce'));
             }
         }
@@ -392,14 +407,14 @@ final class MainstreamReportCheckoutTest extends TestCase
 
     public function test_native_jung_and_current_iq_keep_full_reports_after_payment(): void
     {
-        $this->seed(\Database\Seeders\ScaleRegistrySeeder::class);
-        $this->seed(\Database\Seeders\JungAssessmentIndexabilitySeeder::class);
+        $this->seed(ScaleRegistrySeeder::class);
+        $this->seed(JungAssessmentIndexabilitySeeder::class);
         config(['payments.career94.enabled' => true, 'payments.providers.alipay.enabled' => true,
             'pay.alipay.default.app_id' => 'fixture', 'pay.alipay.default.seller_id' => 'fixture']);
         $token = $this->token(true);
         foreach (['JUNG_ARCHETYPES' => 'jung_archetypes_48', 'JUNG_COGNITIVE_FUNCTIONS' => 'jung_cognitive_functions_64', 'IQ_INTELLIGENCE_QUOTIENT' => 'IQ_MIXED_52'] as $scale => $form) {
             $id = $this->withToken($token)->postJson('/api/v0.3/attempts/start', ['scale_code' => $scale, 'form_code' => $form, 'locale' => 'en'])->assertOk()->json('attempt_id');
-            $attempt = \App\Models\Attempt::withoutGlobalScopes()->findOrFail($id);
+            $attempt = Attempt::withoutGlobalScopes()->findOrFail($id);
             $answers = [];
             if (str_starts_with($scale, 'IQ_')) {
                 $key = json_decode(file_get_contents(resource_path('iq_mixed52/banks/IQ_MIXED_52/answer_key.json')), true, 512, JSON_THROW_ON_ERROR);
@@ -407,13 +422,19 @@ final class MainstreamReportCheckoutTest extends TestCase
                     $answers[] = ['question_id' => $item['question_id'], 'code' => $item['correct_answer']];
                 }
             } else {
-                $bank = new \App\Services\Assessment\Jung\JungBank($scale);
+                $bank = new JungBank($scale);
                 foreach ($bank->data['items'] as $index => $item) {
                     $answers[] = ['question_id' => $item['id'], 'code' => (string) (($index % 5) + 1)];
                 }
             }
             $this->withToken($token)->postJson('/api/v0.3/attempts/submit', ['attempt_id' => $id, 'duration_ms' => 600000, 'answers' => $answers])->assertOk()
                 ->assertJsonPath('report_purchase.unlocked', false)->assertJsonMissingPath('report');
+            if ($scale === 'JUNG_COGNITIVE_FUNCTIONS') {
+                $this->withToken($token)->getJson('/api/v0.3/attempts/'.$id.'/report')->assertOk()
+                    ->assertJsonCount(8, 'result.cognitive_summary.scores')
+                    ->assertJsonCount(3, 'result.cognitive_summary.balance')
+                    ->assertJsonMissingPath('report.jung.chapters')->assertJsonMissingPath('report.jung.document');
+            }
             if (str_starts_with($scale, 'IQ_')) {
                 $this->withToken($token)->getJson('/api/v0.3/attempts/'.$id.'/report')->assertOk()
                     ->assertJsonPath('result.summary.irt_reference.display_score', '145+')
@@ -422,13 +443,13 @@ final class MainstreamReportCheckoutTest extends TestCase
                     ->assertJsonMissingPath('report.dimensions')
                     ->assertJsonMissingPath('result.breakdown_json');
             }
-            $sku = \App\Services\Commerce\MainstreamReportPurchase::skuMap()[$attempt->scale_code]['CNY'];
+            $sku = MainstreamReportPurchase::skuMap()[$attempt->scale_code]['CNY'];
             $number = $this->withToken($token)->postJson('/api/v0.3/orders', ['target_attempt_id' => $id, 'sku' => $sku, 'provider' => 'alipay'])->assertOk()->json('order_no');
-            $paid = app(\App\Services\Commerce\PaymentWebhookProcessor::class)->process('alipay', ['out_trade_no' => $number, 'trade_no' => 'ali_'.$number,
+            $paid = app(PaymentWebhookProcessor::class)->process('alipay', ['out_trade_no' => $number, 'trade_no' => 'ali_'.$number,
                 'trade_status' => 'TRADE_SUCCESS', 'total_amount' => '2.99', 'notify_id' => 'paid_'.$number]);
             $this->assertTrue($paid['ok']);
             if (str_starts_with($scale, 'IQ_')) {
-                $snapshot = app(\App\Services\Report\ReportSnapshotStore::class)->createSnapshotForAttempt(['org_id' => 0, 'attempt_id' => $id,
+                $snapshot = app(ReportSnapshotStore::class)->createSnapshotForAttempt(['org_id' => 0, 'attempt_id' => $id,
                     'trigger_source' => 'payment_webhook', 'order_no' => $number, 'user_id' => null, 'anon_id' => $attempt->anon_id]);
                 $this->assertTrue($snapshot['ok'] ?? false, json_encode($snapshot));
             }
@@ -442,6 +463,11 @@ final class MainstreamReportCheckoutTest extends TestCase
             $this->withToken($token)->get('/api/v0.3/attempts/'.$id.'/report.pdf')->assertNotFound();
             $this->guestKeys[$token] = $ownerKey;
             if (str_starts_with($scale, 'JUNG_')) {
+                if ($scale === 'JUNG_COGNITIVE_FUNCTIONS') {
+                    foreach (['zh-CN', 'zh-TW', 'en'] as $language) {
+                        $report->assertJsonCount(8, 'report.jung.chapters.'.$language)->assertJsonPath('report.jung.document.'.$language.'.sample', false)->assertJsonCount(5, 'report.jung.document.'.$language.'.careers');
+                    }
+                }
                 $report->assertJsonStructure(['report' => ['jung' => ['scores', 'reading' => ['archetypes', 'functions']]]]);
             } else {
                 $report->assertJsonPath('report.summary.irt_reference.display_score', '145+')
@@ -452,7 +478,7 @@ final class MainstreamReportCheckoutTest extends TestCase
 
     public function test_retired_big5_form_is_not_enrolled_for_new_web_purchases(): void
     {
-        $this->seed(\Database\Seeders\ScaleRegistrySeeder::class);
+        $this->seed(ScaleRegistrySeeder::class);
         config(['payments.career94.enabled' => true]);
         $token = $this->token(true);
         $this->withToken($token)->postJson('/api/v0.3/attempts/start', [
@@ -464,7 +490,7 @@ final class MainstreamReportCheckoutTest extends TestCase
 
     public function test_native_personality_and_eq_forms_keep_the_existing_full_report_payload(): void
     {
-        $this->seed(\Database\Seeders\ScaleRegistrySeeder::class);
+        $this->seed(ScaleRegistrySeeder::class);
         config(['payments.career94.enabled' => true, 'payments.providers.alipay.enabled' => true,
             'pay.alipay.default.app_id' => 'fixture', 'pay.alipay.default.seller_id' => 'fixture']);
         $token = $this->token(true);
@@ -473,7 +499,7 @@ final class MainstreamReportCheckoutTest extends TestCase
             foreach ($forms as $form) {
                 $questions = $this->getJson('/api/v0.3/scales/'.$scale.'/questions?locale=en&form='.$form)->assertOk()->json('questions.items');
                 $id = $this->withToken($token)->postJson('/api/v0.3/attempts/start', ['scale_code' => $scale, 'form_code' => $form, 'locale' => 'en'])->assertOk()->json('attempt_id');
-                $attempt = \App\Models\Attempt::withoutGlobalScopes()->findOrFail($id);
+                $attempt = Attempt::withoutGlobalScopes()->findOrFail($id);
                 $answers = [];
                 foreach ($questions as $index => $item) {
                     $options = $item['options'] ?? ($scale === 'EQ_60' ? array_map(static fn ($code) => ['code' => $code], ['A', 'B', 'C', 'D', 'E']) : []);
@@ -483,14 +509,14 @@ final class MainstreamReportCheckoutTest extends TestCase
                 }
                 $this->travel(12)->minutes();
                 $this->withToken($token)->postJson('/api/v0.3/attempts/submit', ['attempt_id' => $id, 'duration_ms' => 600000, 'answers' => $answers])->assertOk()->assertJsonPath('report_purchase.unlocked', false);
-                $orderResponse = $this->withToken($token)->postJson('/api/v0.3/orders', ['target_attempt_id' => $id, 'sku' => \App\Services\Commerce\MainstreamReportPurchase::skuMap()[$scale]['CNY'], 'provider' => 'alipay']);
-                $scored = \App\Models\Result::withoutGlobalScopes()->where('attempt_id', $id)->first();
+                $orderResponse = $this->withToken($token)->postJson('/api/v0.3/orders', ['target_attempt_id' => $id, 'sku' => MainstreamReportPurchase::skuMap()[$scale]['CNY'], 'provider' => 'alipay']);
+                $scored = Result::withoutGlobalScopes()->where('attempt_id', $id)->first();
                 $this->assertSame(200, $orderResponse->status(), $scale.' '.$form.' '.json_encode(['error' => $orderResponse->json('error_code'), 'message' => $orderResponse->json('message'), 'valid' => $scored->is_valid, 'quality' => data_get($scored->result_json, 'quality')]));
                 $number = $orderResponse->json('order_no');
-                $paid = app(\App\Services\Commerce\PaymentWebhookProcessor::class)->process('alipay', ['out_trade_no' => $number, 'trade_no' => 'ali_'.$number,
+                $paid = app(PaymentWebhookProcessor::class)->process('alipay', ['out_trade_no' => $number, 'trade_no' => 'ali_'.$number,
                     'trade_status' => 'TRADE_SUCCESS', 'total_amount' => '2.99', 'notify_id' => 'paid_'.$number]);
                 $this->assertTrue($paid['ok']);
-                $snapshot = app(\App\Services\Report\ReportSnapshotStore::class)->createSnapshotForAttempt(['org_id' => 0, 'attempt_id' => $id, 'trigger_source' => 'payment_webhook',
+                $snapshot = app(ReportSnapshotStore::class)->createSnapshotForAttempt(['org_id' => 0, 'attempt_id' => $id, 'trigger_source' => 'payment_webhook',
                     'order_no' => $number, 'user_id' => null, 'anon_id' => $attempt->anon_id]);
                 $this->assertTrue($snapshot['ok'] ?? false, $scale.' '.$form.' '.json_encode($snapshot));
                 $this->withToken($token)->getJson('/api/v0.3/attempts/'.$id.'/report')->assertOk()->assertJsonPath('locked', false)->assertJsonPath('report_purchase.unlocked', true)->assertJsonMissingPath('meta.snapshot_error');
@@ -505,7 +531,7 @@ final class MainstreamReportCheckoutTest extends TestCase
 
     public function test_eq_result_page_uses_real_scores_only_after_purchase(): void
     {
-        $this->seed(\Database\Seeders\ScaleRegistrySeeder::class);
+        $this->seed(ScaleRegistrySeeder::class);
         config(['payments.career94.enabled' => true, 'payments.providers.alipay.enabled' => true,
             'pay.alipay.default.app_id' => 'fixture', 'pay.alipay.default.seller_id' => 'fixture']);
         $token = $this->token(true);
@@ -513,7 +539,7 @@ final class MainstreamReportCheckoutTest extends TestCase
             foreach ($forms as $form) {
                 $questions = $this->getJson('/api/v0.3/scales/'.$scale.'/questions?locale=en&form='.$form)->assertOk()->json('questions.items');
                 $id = $this->withToken($token)->postJson('/api/v0.3/attempts/start', ['scale_code' => $scale, 'form_code' => $form, 'locale' => 'en'])->assertOk()->json('attempt_id');
-                $attempt = \App\Models\Attempt::withoutGlobalScopes()->findOrFail($id);
+                $attempt = Attempt::withoutGlobalScopes()->findOrFail($id);
                 $answers = [];
                 foreach ($questions as $index => $item) {
                     $options = $item['options'] ?? ($scale === 'EQ_60' ? array_map(static fn ($code) => ['code' => $code], ['A', 'B', 'C', 'D', 'E']) : []);
@@ -527,14 +553,14 @@ final class MainstreamReportCheckoutTest extends TestCase
                 $locked->assertJsonPath('locked', true)->assertJsonPath('eq60_unlock_v1.schema', 'eq60.unlock.v1')->assertJsonMissingPath('eq60_result_page_v1');
                 $this->assertStringNotContainsString('careers', $locked->getContent());
                 $this->assertStringNotContainsString('dimension_cards', $locked->getContent());
-                $orderResponse = $this->withToken($token)->postJson('/api/v0.3/orders', ['target_attempt_id' => $id, 'sku' => \App\Services\Commerce\MainstreamReportPurchase::skuMap()[$scale]['CNY'], 'provider' => 'alipay']);
-                $scored = \App\Models\Result::withoutGlobalScopes()->where('attempt_id', $id)->first();
+                $orderResponse = $this->withToken($token)->postJson('/api/v0.3/orders', ['target_attempt_id' => $id, 'sku' => MainstreamReportPurchase::skuMap()[$scale]['CNY'], 'provider' => 'alipay']);
+                $scored = Result::withoutGlobalScopes()->where('attempt_id', $id)->first();
                 $this->assertSame(200, $orderResponse->status(), $scale.' '.$form.' '.json_encode(['error' => $orderResponse->json('error_code'), 'message' => $orderResponse->json('message'), 'valid' => $scored->is_valid, 'quality' => data_get($scored->result_json, 'quality')]));
                 $number = $orderResponse->json('order_no');
-                $paid = app(\App\Services\Commerce\PaymentWebhookProcessor::class)->process('alipay', ['out_trade_no' => $number, 'trade_no' => 'ali_'.$number,
+                $paid = app(PaymentWebhookProcessor::class)->process('alipay', ['out_trade_no' => $number, 'trade_no' => 'ali_'.$number,
                     'trade_status' => 'TRADE_SUCCESS', 'total_amount' => '2.99', 'notify_id' => 'paid_'.$number]);
                 $this->assertTrue($paid['ok']);
-                $snapshot = app(\App\Services\Report\ReportSnapshotStore::class)->createSnapshotForAttempt(['org_id' => 0, 'attempt_id' => $id, 'trigger_source' => 'payment_webhook',
+                $snapshot = app(ReportSnapshotStore::class)->createSnapshotForAttempt(['org_id' => 0, 'attempt_id' => $id, 'trigger_source' => 'payment_webhook',
                     'order_no' => $number, 'user_id' => null, 'anon_id' => $attempt->anon_id]);
                 $this->assertTrue($snapshot['ok'] ?? false, $scale.' '.$form.' '.json_encode($snapshot));
                 $full = $this->withToken($token)->getJson('/api/v0.3/attempts/'.$id.'/report')->assertOk()->assertJsonPath('locked', false)->assertJsonPath('report_purchase.unlocked', true);
@@ -574,9 +600,9 @@ final class MainstreamReportCheckoutTest extends TestCase
         $this->json('GET', '/api/v0.3/attempts/'.$id.'/report', [
             'guest_purchase_token' => $this->guestKeys[$token],
         ])->assertNotFound();
-        $attempt = \App\Models\Attempt::withoutGlobalScopes()->findOrFail($id);
-        $result = \App\Models\Result::withoutGlobalScopes()->where('attempt_id', $id)->firstOrFail();
-        $summary = app(\App\Services\V0_3\ShareService::class)->buildPublicSummaryPayload($attempt, $result);
+        $attempt = Attempt::withoutGlobalScopes()->findOrFail($id);
+        $result = Result::withoutGlobalScopes()->where('attempt_id', $id)->firstOrFail();
+        $summary = app(ShareService::class)->buildPublicSummaryPayload($attempt, $result);
         $this->assertNull($summary['summary']);
         $this->assertEmpty($summary['dimensions']);
         $this->assertFalse($summary['compare_enabled']);
@@ -589,21 +615,21 @@ final class MainstreamReportCheckoutTest extends TestCase
         $token = $this->token(true);
         $id = $this->fixture($token, 'BIG5_OCEAN', 90, 'en');
         $this->withToken($token)->getJson('/api/v0.3/attempts/'.$id.'/report')->assertOk();
-        $attempt = \App\Models\Attempt::withoutGlobalScopes()->findOrFail($id);
+        $attempt = Attempt::withoutGlobalScopes()->findOrFail($id);
         $actor = PurchaseRequestActor::from(request(), $attempt);
-        $gate = app(\App\Services\Report\ReportGatekeeper::class);
+        $gate = app(ReportGatekeeper::class);
         $this->assertTrue($gate->ensureAccess(0, $id, null, $attempt->anon_id, purchaseActor: $actor)['locked']);
 
-        $this->expectException(\Symfony\Component\HttpKernel\Exception\NotFoundHttpException::class);
+        $this->expectException(NotFoundHttpException::class);
         $gate->ensureAccess(0, $id, null, $attempt->anon_id);
     }
 
     public function test_report_gate_accepts_explicit_guest_context_without_a_bound_request(): void
     {
         $id = $this->fixture($this->token(true), 'BIG5_OCEAN', 90, 'en');
-        $attempt = \App\Models\Attempt::withoutGlobalScopes()->findOrFail($id);
+        $attempt = Attempt::withoutGlobalScopes()->findOrFail($id);
         $actor = new PurchaseActor(0, anonId: $attempt->anon_id, guestAnonId: data_get($attempt->answers_summary_json, 'meta.web_report_guest_owner'));
-        $gate = app(\App\Services\Report\ReportGatekeeper::class);
+        $gate = app(ReportGatekeeper::class);
 
         $request = $this->app->make('request');
         $this->app->forgetInstance('request');
@@ -623,10 +649,10 @@ final class MainstreamReportCheckoutTest extends TestCase
     {
         $actor = DB::table('auth_tokens')->where('token_hash', hash('sha256', $token))->first();
         $id = (string) Str::uuid();
-        \App\Models\Attempt::withoutGlobalScopes()->create(['id' => $id, 'org_id' => 0, 'user_id' => null, 'anon_id' => $actor->anon_id, 'scale_code' => $scale,
+        Attempt::withoutGlobalScopes()->create(['id' => $id, 'org_id' => 0, 'user_id' => null, 'anon_id' => $actor->anon_id, 'scale_code' => $scale,
             'scale_version' => 'v0.3', 'client_platform' => 'web', 'region' => 'CN_MAINLAND', 'locale' => $locale, 'question_count' => $count, 'started_at' => now(), 'submitted_at' => now(),
-            'answers_summary_json' => ['meta' => ['web_report_commerce' => 'v1', 'web_report_guest_owner' => PurchaseRequestActor::guestAnonId(new \Illuminate\Http\Request([], [], [], [], [], ['HTTP_X_CAREER_GUEST_TOKEN' => $this->guestKeys[$token]]))]]]);
-        \App\Models\Result::withoutGlobalScopes()->create(['id' => (string) Str::uuid(), 'attempt_id' => $id, 'org_id' => 0, 'scale_code' => $scale, 'scale_version' => 'v0.3',
+            'answers_summary_json' => ['meta' => ['web_report_commerce' => 'v1', 'web_report_guest_owner' => PurchaseRequestActor::guestAnonId(new Request([], [], [], [], [], ['HTTP_X_CAREER_GUEST_TOKEN' => $this->guestKeys[$token]]))]]]);
+        Result::withoutGlobalScopes()->create(['id' => (string) Str::uuid(), 'attempt_id' => $id, 'org_id' => 0, 'scale_code' => $scale, 'scale_version' => 'v0.3',
             'scores_json' => [], 'scores_pct' => ['I' => 75, 'A' => 65], 'type_code' => 'fixture', 'result_json' => ['private_secret' => 'NEVER_TRANSPORT_THIS', 'status' => 'scored'], 'computed_at' => now()]);
 
         return $id;

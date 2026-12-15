@@ -10,6 +10,8 @@ use App\Services\Analytics\MbtiLandingAttribution;
 use App\Services\Analytics\MeasurementAttributionDimensions;
 use App\Services\Assessment\Jung\JungBank;
 use App\Services\BigFive\BigFiveFormCatalog;
+use App\Services\Commerce\ComplimentaryReportAccess;
+use App\Services\Commerce\MainstreamReportPurchase;
 use App\Services\Content\BigFivePackLoader;
 use App\Services\Content\ClinicalComboPackLoader;
 use App\Services\Content\ContentPacksIndex;
@@ -33,6 +35,7 @@ use App\Services\Scale\ScaleRegistry;
 use App\Services\Scale\ScaleRolloutGate;
 use App\Support\OrgContext;
 use Illuminate\Contracts\Cache\LockTimeoutException;
+use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\File;
@@ -372,10 +375,13 @@ class AttemptStartService
         // Server-owned enrollment: historical free reports retain their existing access.
         unset($answersMeta['riasec60_commerce'], $answersMeta['riasec60_guest_owner']);
         $riasecPurchase = $scaleCode === 'RIASEC' && $questionCount === 60;
-        $webPurchase = \App\Services\Commerce\MainstreamReportPurchase::supportsForm($scaleCode, $resolvedFormCode, $questionCount);
+        $webPurchase = MainstreamReportPurchase::supportsForm($scaleCode, $resolvedFormCode, $questionCount);
+        if ($scaleCode === 'JUNG_COGNITIVE_FUNCTIONS') {
+            abort_unless($resolvedFormCode === 'jung_cognitive_functions_64' && $questionCount === 64, 422, 'Invalid cognitive form.');
+        }
         $reportEnrollment = $orgId === 0 && ($riasecPurchase || $webPurchase) && (config('payments.career94.enabled')
-            || (\App\Services\Commerce\ComplimentaryReportAccess::supportsScale($scaleCode)
-                && app(\App\Services\Commerce\ComplimentaryReportAccess::class)->allowsAccount($orgId, $ctx->userId())));
+            || (ComplimentaryReportAccess::supportsScale($scaleCode)
+                && app(ComplimentaryReportAccess::class)->allowsAccount($orgId, $ctx->userId())));
         if ($reportEnrollment && $riasecPurchase) {
             abort_unless($ctx->userId() !== null || $purchaseGuest !== null, 422, 'A private browser purchase credential is required.');
             $answersMeta['riasec60_commerce'] = 'v1';
@@ -685,7 +691,7 @@ class AttemptStartService
             $query->whereNull('content_package_version');
         }
 
-        /** @var \Illuminate\Support\Collection<int,Attempt> $candidates */
+        /** @var Collection<int,Attempt> $candidates */
         $candidates = $query->get()->filter(function (Attempt $attempt) use ($resolvedFormCode): bool {
             return $this->normalizeFormCode(data_get($attempt->answers_summary_json, 'meta.form_code'))
                 === $this->normalizeFormCode($resolvedFormCode);

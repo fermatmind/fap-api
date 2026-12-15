@@ -273,9 +273,11 @@ class SitemapGenerator
                 $technicalNoteUrls = $this->getEnneagramTechnicalNoteUrls($baseUrl, $slug);
             }
 
-            if (in_array($slug, ['jung-archetypes', 'jung-cognitive-functions'], true)) {
-                $slug = 'jung-test';
-            }
+            $slug = match ($slug) {
+                'jung-archetypes' => 'jung-test',
+                'jung-cognitive-functions' => 'jung-cognitive-functions-test',
+                default => $slug,
+            };
 
             if (! array_key_exists($slug, $slugDates)) {
                 $slugDates[$slug] = $updatedAt;
