@@ -32,6 +32,14 @@ final class MbtiPrewarmCommandTest extends TestCase
         $this->artisan('fap:scales:sync-slugs');
     }
 
+    public function test_explicit_iq_codes_do_not_request_attempt_bound_questions(): void
+    {
+        $this->artisan('mbti:prewarm', ['--scales' => 'IQ_RAVEN,IQ_INTELLIGENCE_QUOTIENT', '--locales' => 'en'])
+            ->expectsOutputToContain('questions scale=IQ_RAVEN locale=en skipped=attempt_required')
+            ->expectsOutputToContain('questions scale=IQ_INTELLIGENCE_QUOTIENT locale=en skipped=attempt_required')
+            ->assertExitCode(0);
+    }
+
     public function test_mbti_prewarm_command_warms_lookup_and_questions(): void
     {
         $this->artisan('mbti:prewarm')
@@ -40,7 +48,7 @@ final class MbtiPrewarmCommandTest extends TestCase
             ->expectsOutputToContain('questions scale=MBTI locale=zh-CN form=mbti_93 status=200')
             ->expectsOutputToContain('questions scale=MBTI locale=en form=mbti_144 status=200')
             ->expectsOutputToContain('questions scale=RIASEC locale=zh-CN form=riasec_60 status=200')
-            ->expectsOutputToContain('questions scale=IQ_RAVEN locale=en form=default status=200')
+            ->expectsOutputToContain('questions scale=IQ_RAVEN locale=en skipped=attempt_required')
             ->expectsOutputToContain('Question prewarm completed successfully.')
             ->assertExitCode(0);
 

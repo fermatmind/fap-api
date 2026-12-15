@@ -12,8 +12,13 @@ use App\Models\ArticleTranslationRevision;
 use App\Services\Cms\ArticleMaterialDecisionService;
 use App\Services\Cms\CmsEditorialReviewAttestationService;
 use App\Services\Cms\EnneagramWorkplaceArticleRefresh;
+use App\Services\SeoIntel\Sources\BackendAuthorityUrlTruthSource;
+use App\Services\SeoIntel\Sources\UrlTruthInventorySource;
+use App\Support\PublicProjectionCache;
+use Illuminate\Bus\UniqueLock;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Foundation\Testing\DatabaseMigrations;
+use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\Bus;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\DB;
@@ -301,7 +306,7 @@ final class EnneagramWorkplaceArticleRefreshTest extends TestCase
         $cache = Cache::getFacadeRoot();
         $proxy = \Mockery::mock($cache);
         $proxy->shouldReceive('forget')->withAnyArgs()->andReturnUsing(fn ($key) => $cache->forget($key))->byDefault();
-        $proxy->shouldReceive('forget')->with(\App\Support\PublicProjectionCache::physicalKey(SitemapSourceController::CACHE_KEY_FRESH))->once()
+        $proxy->shouldReceive('forget')->with(PublicProjectionCache::physicalKey(SitemapSourceController::CACHE_KEY_FRESH))->once()
             ->andThrow(new RuntimeException('injected first after-commit cache failure'));
         Cache::swap($proxy);
         try {
@@ -344,13 +349,19 @@ final class EnneagramWorkplaceArticleRefreshTest extends TestCase
         }
         $this->assertFalse(DB::connection()->getPdo()->inTransaction());
         $this->assertInstanceOf(SyncPublicAuthorityUrlTruth::class, $failedJob);
-        $key = \Illuminate\Bus\UniqueLock::getKey($failedJob);
-        $this->assertFalse(Cache::lock($key, 86400)->get(), 'Failed queue admission may leave its unique lock held.');
-        $committed = $this->state();
-        $this->assertSame(['status' => 'unchanged', 'changed' => 0], app(EnneagramWorkplaceArticleRefresh::class)->publish());
-        $this->assertEquals($committed, $this->state());
-        $this->assertCurrentUrlTruthPair();
-        $this->assertFalse(Cache::lock($key, 86400)->get(), 'Recovery must not release an existing queue lock.');
+        $key = UniqueLock::getKey($failedJob);
+        // Laravel releases the failed dispatch's unique lock. Simulate a concurrent retry owning it.
+        $retryLock = Cache::lock($key, 86400);
+        $this->assertTrue($retryLock->get(), 'Failed admission must release its lock.');
+        try {
+            $committed = $this->state();
+            $this->assertSame(['status' => 'unchanged', 'changed' => 0], app(EnneagramWorkplaceArticleRefresh::class)->publish());
+            $this->assertEquals($committed, $this->state());
+            $this->assertCurrentUrlTruthPair();
+            $this->assertTrue($retryLock->isOwnedByCurrentProcess(), 'Recovery must preserve the concurrent retry lock.');
+        } finally {
+            $retryLock->release();
+        }
     }
 
     private function assertCurrentUrlTruthPair(): void
@@ -374,8 +385,8 @@ final class EnneagramWorkplaceArticleRefreshTest extends TestCase
     {
         // Keep the real CMS authority reader, evaluator, writer and scoped job;
         // unrelated Career authority is outside this Article fixture.
-        app()->bind(\App\Services\SeoIntel\Sources\UrlTruthInventorySource::class,
-            \App\Services\SeoIntel\Sources\BackendAuthorityUrlTruthSource::class);
+        app()->bind(UrlTruthInventorySource::class,
+            BackendAuthorityUrlTruthSource::class);
         config(['seo_intel.enabled' => true, 'seo_intel.write_enabled' => false,
             'seo_intel.connection' => 'seo_intel', 'seo_council.connection' => 'seo_intel',
             'seo_intel.public_canonical_host' => 'https://fermatmind.com',
@@ -642,7 +653,7 @@ final class EnneagramWorkplaceArticleRefreshTest extends TestCase
                 $data = array_intersect_key($data, array_flip(Schema::getColumnListing($table)));
                 foreach ($data as $column => &$value) {
                     if ($value !== null && str_ends_with($column, '_at') && is_string($value)) {
-                        $value = \Illuminate\Support\Carbon::parse($value)->format(DB::connection()->getQueryGrammar()->getDateFormat());
+                        $value = Carbon::parse($value)->format(DB::connection()->getQueryGrammar()->getDateFormat());
                     }
                     if (is_array($value)) {
                         $value = json_encode($value, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);

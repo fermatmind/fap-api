@@ -13,6 +13,7 @@ use App\Services\Content\Eq60PackLoader;
 use App\Services\Content\QuestionsService;
 use App\Services\Content\RiasecPackLoader;
 use App\Services\Content\Sds20PackLoader;
+use App\Services\Iq\IqOwnerOriginal30BankService;
 use Illuminate\Console\Command;
 use Illuminate\Http\Request;
 use Throwable;
@@ -83,6 +84,13 @@ final class MbtiPrewarm extends Command
             }
 
             foreach ($scales as $scaleCode) {
+                if (config('content_packs.iq_forms.default_form_code') === IqOwnerOriginal30BankService::MIXED52_FORM_CODE
+                    && in_array($scaleCode, [IqOwnerOriginal30BankService::SCALE_CODE, IqOwnerOriginal30BankService::LEGACY_SCALE_CODE], true)) {
+                    $this->line("questions scale={$scaleCode} locale={$locale} skipped=attempt_required");
+
+                    continue;
+                }
+
                 foreach ($this->formsForScaleAndLocale($scaleCode, $locale, $forms, $usesDefaultForms) as $formCode) {
                     $questionLocale = $this->normalizeQuestionLocale($locale);
                     $questionParams = [

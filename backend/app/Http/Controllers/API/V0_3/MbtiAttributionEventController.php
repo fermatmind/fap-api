@@ -7,6 +7,7 @@ namespace App\Http\Controllers\API\V0_3;
 use App\Http\Controllers\Controller;
 use App\Models\Event;
 use App\Services\Analytics\AccessTestIdentity;
+use App\Services\Analytics\EntertainmentActivity;
 use App\Services\Analytics\MbtiLandingAttribution;
 use App\Services\Analytics\MeasurementFailureEventContract;
 use App\Support\SchemaBaseline;
@@ -160,7 +161,12 @@ final class MbtiAttributionEventController extends Controller
 
     private const HISTORY_PERSON_PATH = '#\A'.self::HISTORY_PUBLIC_ROOT.'/results/[a-z0-9-]+\z#';
 
-    private const HISTORY_DESTINATION_PATH = '#\A/(?:zh|zh-TW|en)/tests/(?:mbti-personality-test-16-personality-types|iq-test-intelligence-quotient-assessment|holland-career-interest-test-riasec|career-planning-and-work-style-test)\z#';
+    private const HISTORY_DESTINATIONS = [
+        'entertainment_result_history_mbti' => 'mbti-personality-test-16-personality-types',
+        'entertainment_result_history_iq' => 'iq-test-intelligence-quotient-assessment',
+        'entertainment_result_history_holland' => 'holland-career-interest-test-riasec',
+        'entertainment_result_history_career' => 'career-planning-and-work-style-test',
+    ];
 
     /**
      * @var list<string>
@@ -180,9 +186,9 @@ final class MbtiAttributionEventController extends Controller
     {
         $authenticatedServer = $this->authorizeIngest($request);
         $this->rejectUnexpectedKeys($request->all(), self::TOP_LEVEL_KEYS, 'request');
-        if (in_array($request->input('eventName'), \App\Services\Analytics\EntertainmentActivity::EVENTS, true)) {
+        if (in_array($request->input('eventName'), EntertainmentActivity::EVENTS, true)) {
             abort_unless($authenticatedServer, 401);
-            app(\App\Services\Analytics\EntertainmentActivity::class)->record($request, $this->resolveOrgId($request));
+            app(EntertainmentActivity::class)->record($request, $this->resolveOrgId($request));
 
             return response()->json(['ok' => true], 202);
         }
@@ -272,7 +278,7 @@ final class MbtiAttributionEventController extends Controller
             'payload.source_engine' => ['nullable', 'string', 'max:32'],
             'payload.referral_source' => ['nullable', 'string', self::HISTORY_REFERRAL_SOURCE_RULE],
             'payload.source_path' => ['nullable', 'string', 'max:512', 'regex:'.self::HISTORY_SOURCE_PATH],
-            'payload.destination_path' => ['nullable', 'string', 'max:512', 'regex:'.self::HISTORY_DESTINATION_PATH],
+            'payload.destination_path' => ['nullable', 'string', 'max:512', 'regex:#\A/(?:zh|zh-TW|en)/tests/(?:'.implode('|', self::HISTORY_DESTINATIONS).')\z#'],
             'payload.consent_state' => ['nullable', 'string', 'max:32'],
             'payload.is_internal' => ['nullable', 'boolean'],
             'payload.is_qa' => ['nullable', 'boolean'],
@@ -294,6 +300,11 @@ final class MbtiAttributionEventController extends Controller
         }
 
         $payload = is_array($data['payload'] ?? null) ? $data['payload'] : [];
+        if ($eventName !== 'article_to_test_click'
+            && preg_match('/\A(?:entertainment|questionnaire)_result_[a-z0-9_]+\z/', $payload['target_action'] ?? '')
+            && ! ($eventName === 'start_test' && $this->isHistoryDestinationStart($data['path'] ?? '', $payload))) {
+            throw ValidationException::withMessages(['payload.target_action' => 'Result CTA action does not match this event.']);
+        }
         if ($eventName === MbtiLandingAttribution::CLICK_EVENT) {
             abort_unless($authenticatedServer, 401);
             $landingPath = MbtiLandingAttribution::path($payload['landing_path'] ?? null);
@@ -525,6 +536,29 @@ final class MbtiAttributionEventController extends Controller
         }
 
         return false;
+    }
+
+    // The history quiz carries its CTA attribution onto the destination's real start event.
+    private function isHistoryDestinationStart(string $path, array $payload): bool
+    {
+        $source = $payload['source_path'] ?? '';
+        $destination = $payload['destination_path'] ?? '';
+        if ($source === '' || $destination === '') {
+            return false;
+        }
+
+        // Both paths have already passed the history allowlists.
+        $locale = explode('/', $source)[1];
+        $slug = self::HISTORY_DESTINATIONS[$payload['target_action']] ?? null;
+        if ($slug === null || $destination !== "/{$locale}/tests/{$slug}") {
+            return false;
+        }
+
+        $take = $payload['target_action'] === 'entertainment_result_history_career'
+            ? ($locale === 'en' ? '/en' : '/zh').'/career/assessment/take'
+            : $destination.'/take';
+
+        return $path === $take;
     }
 
     private function isSeoPrivacyIngest(Request $request): bool

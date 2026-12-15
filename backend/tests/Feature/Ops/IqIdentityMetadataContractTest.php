@@ -30,24 +30,22 @@ final class IqIdentityMetadataContractTest extends TestCase
 
         $iq = collect($catalog->json('items'))->firstWhere('slug', 'iq-test-intelligence-quotient-assessment');
         $this->assertIsArray($iq);
-        $this->assertSame(30, (int) data_get($iq, 'questions_count'));
-        $this->assertSame(20, (int) data_get($iq, 'time_minutes'));
+        $this->assertSame('IQ_RAVEN', $iq['scale_code']);
+        $this->assertSame('IQ_INTELLIGENCE_QUOTIENT', $iq['scale_code_v2']);
+        $this->assertSame(52, (int) data_get($iq, 'questions_count'));
+        $this->assertSame(30, (int) data_get($iq, 'time_minutes'));
     }
 
-    public function test_iq_questions_accept_canonical_v2_code_and_legacy_alias(): void
+    public function test_iq_questions_require_an_attempt_for_canonical_v2_code_and_legacy_alias(): void
     {
         $this->artisan('migrate', ['--force' => true]);
         $this->artisan('fap:scales:seed-default');
 
         $canonical = $this->getJson('/api/v0.3/scales/IQ_INTELLIGENCE_QUOTIENT/questions?region=CN_MAINLAND&locale=zh-CN');
-        $canonical->assertStatus(200);
-        $canonical->assertJsonPath('ok', true);
-        $canonical->assertJsonPath('scale_code_v2', 'IQ_INTELLIGENCE_QUOTIENT');
+        $canonical->assertConflict()->assertJsonPath('error_code', 'IQ_ATTEMPT_REQUIRED')->assertJsonMissingPath('questions');
 
         $legacy = $this->getJson('/api/v0.3/scales/IQ_RAVEN/questions?region=CN_MAINLAND&locale=zh-CN');
-        $legacy->assertStatus(200);
-        $legacy->assertJsonPath('ok', true);
-        $legacy->assertJsonPath('scale_code_v2', 'IQ_INTELLIGENCE_QUOTIENT');
+        $legacy->assertConflict()->assertJsonPath('error_code', 'IQ_ATTEMPT_REQUIRED')->assertJsonMissingPath('questions');
     }
 
     public function test_iq_pack_metadata_exposes_canonical_v2_public_slug_and_legacy_noindex_alias(): void
