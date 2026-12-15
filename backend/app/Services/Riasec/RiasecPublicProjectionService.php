@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Riasec;
 
 use App\Models\Result;
+use App\Services\Assessment\Career94TaiwanReading;
 use App\Services\ReviewGovernance\PublicReviewContract;
 
 /** @review-surface riasec_content_release_review */
@@ -33,6 +34,27 @@ final class RiasecPublicProjectionService
     ) {}
 
     public function buildForCareerAssessment(array $interestAxes, string $locale): array
+    {
+        if ($locale !== 'zh-TW') {
+            return $this->careerProjection($interestAxes, $locale);
+        }
+
+        $source = $this->privateResultSource->forTaiwanCareer();
+        $reader = new self(
+            $this->measurementContract,
+            new RiasecActivityExplorerService(privateResultSource: $source),
+            $this->feedbackOverlay, $this->lifecycleCopy, $this->interpretationRuleContract,
+            $this->qualityRuleContract, $this->moduleSelector,
+            new RiasecDeepCopySlotRegistry(privateResultSource: $source),
+            $this->publicReviewContract, $source,
+        );
+        // The authority and slot envelope describe the canonical pack. Content has its own locale.
+        $projection = $reader->careerProjection($interestAxes, $locale);
+
+        return Career94TaiwanReading::localize($projection);
+    }
+
+    private function careerProjection(array $interestAxes, string $locale): array
     {
         $scores = [];
         foreach ($interestAxes as $dimension => $axis) {
@@ -566,6 +588,17 @@ final class RiasecPublicProjectionService
         }
         if (($slot['frontend_fallback_allowed'] ?? true) !== false) {
             return;
+        }
+        if ($locale === 'zh-TW' && $this->privateResultSource->isTaiwanCareer()) {
+            // Machine translations have a draft review lifecycle, never the source's approval.
+            if (str_starts_with($slot['slot_key'], '140q_')) {
+                // The Holland 60 → 140 upsell does not describe a Career94 result.
+                return;
+            }
+            if (! in_array($slot['review_status'] ?? null, ['draft', 'machine_translated', 'content_review', 'approved_for_staging', 'approved_for_production'], true)) {
+                return;
+            }
+            $slot['review_status'] = 'draft';
         }
         if ($this->deepCopySlots->validateSlot($slot) !== []) {
             return;
@@ -1119,7 +1152,7 @@ final class RiasecPublicProjectionService
             $band = $selection['score_band'] ?? '';
             $desktopAtlas = $slot['desktop_atlas'] ?? null;
             $atlas = $desktopAtlas['reading'] ?? $slot['atlas_score_reading'][$band] ?? null;
-            $panels = $locale === 'zh-CN' ? ($slot['atlas_score_panels'][$band] ?? null) : null;
+            $panels = ($locale === 'zh-CN' || $this->privateResultSource->isTaiwanCareer()) ? ($slot['atlas_score_panels'][$band] ?? null) : null;
             $focus = $panels['profile_focus'] ?? (is_array($desktopAtlas) ? ($slot['desktop_focus_by_band'][$band] ?? null) : null);
             if (is_string($focus) && trim($focus) !== '') {
                 $content['atlas_profile_focus'] = $focus;

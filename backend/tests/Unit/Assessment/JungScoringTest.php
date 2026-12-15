@@ -7,6 +7,8 @@ namespace Tests\Unit\Assessment;
 use App\Services\Assessment\Drivers\JungLikertDriver;
 use App\Services\Assessment\Jung\ArchetypeScorer;
 use App\Services\Assessment\Jung\CognitiveFunctionScorer;
+use App\Services\Assessment\Jung\CognitiveProfile;
+use App\Services\Assessment\Jung\CognitiveReport;
 use App\Services\Assessment\Jung\JungBank;
 use InvalidArgumentException;
 use PHPUnit\Framework\Attributes\DataProvider;
@@ -43,7 +45,7 @@ final class JungScoringTest extends TestCase
     {
         $scorer = new CognitiveFunctionScorer;
         foreach (['1', '3', '5'] as $code) {
-            $profile = \App\Services\Assessment\Jung\CognitiveProfile::summary($scorer->score($this->answers(JungBank::FUNCTIONS, [], $code)));
+            $profile = CognitiveProfile::summary($scorer->score($this->answers(JungBank::FUNCTIONS, [], $code)));
             self::assertSame([], $profile['candidates']);
             self::assertSame('insufficient', $profile['stability']);
             self::assertSame([0.0, 0.0, 0.0], array_column($profile['balance'], 'difference'));
@@ -55,7 +57,7 @@ final class JungScoringTest extends TestCase
             $answer['code'] = (string) (intdiv($total, 8) + (int) (intdiv($index, 8) < $total % 8));
         }
         unset($answer);
-        $example = \App\Services\Assessment\Jung\CognitiveProfile::summary($scorer->score($items));
+        $example = CognitiveProfile::summary($scorer->score($items));
         self::assertSame([50.0, 25.0, 6.25], array_column($example['balance'], 'difference'));
         self::assertSame('Ti', array_keys($example['scores'])[2]);
         self::assertSame('Fi', $example['candidates'][0]['stack'][2]);
@@ -157,15 +159,15 @@ final class JungScoringTest extends TestCase
                     }
                     $c = array_values(array_diff($keys, [$a, $b]))[0];
                     $raw = $scorer->score($this->answers(JungBank::FUNCTIONS, [$a => '5', $b => '4', $c => '3'], '2'));
-                    $d = \App\Services\Assessment\Jung\CognitiveReport::make($raw, $language);
+                    $d = CognitiveReport::make($raw, $language);
                     self::assertSame([$a, $b, $c], array_keys($d['reading']['cards']));
                     foreach (['careers' => 5, 'actions' => 5, 'method' => 5] as $field => $count) {
                         self::assertCount($count, $d[$field]);
                     }
-                    self::assertCount(9, \App\Services\Assessment\Jung\CognitiveReport::printChapters($d));
+                    self::assertCount(9, CognitiveReport::printChapters($d));
                     self::assertCount(8, $d['work']['items']);
                     self::assertCount(4, $d['relationships']['items']);
-                    $print = json_encode(\App\Services\Assessment\Jung\CognitiveReport::printChapters($d), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR);
+                    $print = json_encode(CognitiveReport::printChapters($d), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR);
                     foreach ($d['careers'] as $job) {
                         self::assertStringContainsString($job['interview'], $print);
                         self::assertStringContainsString($job['evidence'], $print);
@@ -181,13 +183,13 @@ final class JungScoringTest extends TestCase
             self::assertCount(56, array_unique($pairs));
             foreach (['1', '3', '5'] as $v) {
                 $raw = $scorer->score($this->answers(JungBank::FUNCTIONS, [], $v));
-                $d = \App\Services\Assessment\Jung\CognitiveReport::make($raw, $language);
+                $d = CognitiveReport::make($raw, $language);
                 self::assertSame('flat', $d['profile']['state']);
                 self::assertCount(8, $d['reading']['cards']);
             }
             foreach ([['Ni' => '5', 'Ne' => '5'], ['Ni' => '5', 'Te' => '4', 'Ti' => '3', 'Fi' => '3']] as $case) {
                 $raw = $scorer->score($this->answers(JungBank::FUNCTIONS, $case, '1'));
-                $d = \App\Services\Assessment\Jung\CognitiveReport::make($raw, $language);
+                $d = CognitiveReport::make($raw, $language);
                 self::assertCount(count($case) === 2 ? 8 : 4, $d['reading']['cards']);
             }
         }

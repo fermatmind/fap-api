@@ -6,10 +6,13 @@ namespace App\Http\Middleware;
 
 use App\Http\Requests\PurchaseRequestActor;
 use App\Models\Attempt;
+use App\Services\Assessment\DiscReport;
 use App\Services\Commerce\MainstreamReportPurchase;
+use App\Services\Report\TaiwanResultCopy;
 use Closure;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
+use Illuminate\Support\Str;
 use Symfony\Component\HttpFoundation\Response;
 
 final class MainstreamReportAccess
@@ -17,7 +20,7 @@ final class MainstreamReportAccess
     public function handle(Request $request, Closure $next): Response
     {
         $id = $request->route('id') ?? $request->route('attempt_id') ?? $request->input('attempt_id');
-        if (! is_string($id) || ! \Illuminate\Support\Str::isUuid($id)) {
+        if (! is_string($id) || ! Str::isUuid($id)) {
             return $next($request);
         }
         $attempt = Attempt::withoutGlobalScopes()->where('org_id', 0)->whereKey($id)->first();
@@ -41,10 +44,10 @@ final class MainstreamReportAccess
             $read = in_array($name, ['api.v0_3.attempts.result', 'api.v0_3.attempts.report'], true);
             if ($read && $commerce->result($attempt)) {
                 if (! $purchase['unlocked']) {
-                    return $this->json($commerce->overview($request, $attempt, $purchase));
+                    return $this->json(TaiwanResultCopy::attach($attempt, $commerce->overview($request, $attempt, $purchase)));
                 }
                 if ($attempt->scale_code === 'DISC_BEHAVIOR') {
-                    return $this->json(app(\App\Services\Assessment\DiscReport::class)->present($request, $attempt, $purchase));
+                    return $this->json(TaiwanResultCopy::attach($attempt, app(DiscReport::class)->present($request, $attempt, $purchase)));
                 }
             }
             if (! $purchase['unlocked'] && (str_contains($request->path(), '.pdf')

@@ -11,6 +11,7 @@ use App\Services\Assessment\DiscLikertScorer;
 use App\Services\Assessment\DiscReport;
 use App\Services\Commerce\ComplimentaryReportAccess;
 use App\Services\Commerce\MainstreamReportPurchase;
+use App\Services\Report\TaiwanResultCopy;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Cache;
@@ -61,7 +62,7 @@ final class DiscAssessmentController
                 $attempt = Attempt::withoutGlobalScopes()->create(['id' => (string) Str::uuid(), 'org_id' => 0, 'anon_id' => $anon ?? 'user:'.$user, 'user_id' => $user,
                     'scale_code' => 'DISC_BEHAVIOR', 'scale_version' => $version, 'region' => 'CN_MAINLAND', 'locale' => $data['locale'],
                     'question_count' => count($data['answers']), 'client_platform' => 'web', 'started_at' => now(), 'submitted_at' => now(), 'answers_digest' => $digest,
-                    'answers_summary_json' => ['meta' => ['form_code' => $form, 'disc_submission' => $fingerprint, 'web_report_commerce' => 'v1', 'web_report_guest_owner' => $private]],
+                    'answers_summary_json' => ['meta' => ['result_copy_version' => TaiwanResultCopy::VERSION, 'form_code' => $form, 'disc_submission' => $fingerprint, 'web_report_commerce' => 'v1', 'web_report_guest_owner' => $private]],
                 ]);
                 Result::withoutGlobalScopes()->create(['id' => (string) Str::uuid(), 'attempt_id' => $attempt->id, 'org_id' => 0, 'scale_code' => 'DISC_BEHAVIOR',
                     'scale_version' => $version, 'type_code' => $score['profile_id'], 'scores_json' => $score['raw_sums'] ?? [], 'scores_pct' => $score['scores_100'] ?? $score['counts'],

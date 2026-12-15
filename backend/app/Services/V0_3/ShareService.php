@@ -8,6 +8,8 @@ use App\Models\ReportSnapshot;
 use App\Models\Result;
 use App\Models\Share;
 use App\Services\Cms\PersonalityProfileService;
+use App\Services\Commerce\MainstreamReportPurchase;
+use App\Services\Commerce\RiasecReportPurchase;
 use App\Services\Content\EnneagramPackLoader;
 use App\Services\Enneagram\EnneagramPublicFormSummaryBuilder;
 use App\Services\InsightGraph\InsightGraphContractService;
@@ -23,6 +25,7 @@ use App\Services\PublicSurface\SeoSurfaceContractService;
 use App\Services\Report\ReportAccess;
 use App\Services\Report\ReportComposer;
 use App\Services\Report\ReportSnapshotStore;
+use App\Services\Report\TaiwanResultCopy;
 use App\Services\Riasec\RiasecPublicProjectionService;
 use App\Services\Scale\ScaleIdentityWriteProjector;
 use App\Services\Scale\ScaleRegistry;
@@ -594,7 +597,7 @@ class ShareService
     {
         $scaleCode = strtoupper(trim((string) ($attempt->scale_code ?? '')));
         if ($scaleCode === 'RIASEC') {
-            if (app(\App\Services\Commerce\RiasecReportPurchase::class)->managed($attempt)) {
+            if (app(RiasecReportPurchase::class)->managed($attempt)) {
                 return []; // Public shares expose only the interest summary of a paid result.
             }
 
@@ -1129,19 +1132,19 @@ class ShareService
         ?string $shareId,
         ?string $createdAt
     ): array {
-        if (app(\App\Services\Commerce\MainstreamReportPurchase::class)->managed($attempt)) {
+        if (app(MainstreamReportPurchase::class)->managed($attempt)) {
             // Public sharing keeps only the free identity/score overview. A public
             // link never carries paid narratives, facets, snapshots or report authority.
             $locale = $this->normalizeLocale((string) $attempt->locale);
             $segment = $locale === 'en' ? 'en' : 'zh';
             $shareUrl = $shareId ? $this->buildLocalizedShareUrl($shareId, $locale) : null;
 
-            return ['share_id' => $shareId, 'share_url' => $shareUrl, 'id' => $shareId, 'attempt_id' => $attempt->id,
+            return TaiwanResultCopy::attach($attempt, ['share_id' => $shareId, 'share_url' => $shareUrl, 'id' => $shareId, 'attempt_id' => $attempt->id,
                 'created_at' => $createdAt, 'org_id' => 0, 'scale_code' => $attempt->scale_code, 'locale' => $locale,
                 'title' => $attempt->scale_code, 'type_code' => $result->type_code, 'type_name' => $result->type_code,
                 'subtitle' => null, 'summary' => null, 'tagline' => null, 'rarity' => null, 'tags' => [], 'dimensions' => [],
                 'primary_cta_label' => $locale === 'en' ? 'Take a test' : '开始测试', 'primary_cta_path' => '/'.$segment.'/tests',
-                'compare_enabled' => false, 'compare_cta_label' => null];
+                'compare_enabled' => false, 'compare_cta_label' => null]);
         }
         $publicSafeReport = $this->buildPublicSafeReportSnapshot($attempt, $result);
         $normalizedScaleCode = strtoupper(trim((string) ($attempt->scale_code ?? $result->scale_code ?? 'MBTI')));
@@ -1316,7 +1319,7 @@ class ShareService
             is_array($payload['public_surface_v1'] ?? null) ? $payload['public_surface_v1'] : []
         );
 
-        return $payload;
+        return TaiwanResultCopy::attach($attempt, $payload);
     }
 
     /**

@@ -2,13 +2,14 @@
 
 require 'vendor/autoload.php';
 $app = require 'bootstrap/app.php';
-$app->make(Illuminate\Contracts\Console\Kernel::class)->bootstrap();
+$app->make(Kernel::class)->bootstrap();
 use App\Models\Attempt;
 use App\Services\Assessment\Jung\CognitiveFunctionScorer;
 use App\Services\Assessment\Jung\CognitiveProfile;
 use App\Services\Assessment\Jung\CognitiveReport;
 use App\Services\Assessment\Jung\JungBank;
 use App\Services\Report\Pdf\CompleteAssessmentPdf;
+use Illuminate\Contracts\Console\Kernel;
 
 if (! $app->environment('local') || config('database.default') !== 'sqlite') {
     exit(2);

@@ -11,6 +11,8 @@ use App\Services\Assessment\CareerAssessmentDeepReport;
 use App\Services\Assessment\Scorers\CareerAssessmentScorer;
 use App\Services\Commerce\CareerAssessmentPurchase;
 use App\Services\Commerce\ComplimentaryReportAccess;
+use App\Services\Commerce\OrderManager;
+use App\Services\Report\TaiwanResultCopy;
 use App\Services\Riasec\RiasecPublicProjectionService;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
@@ -56,7 +58,7 @@ final class CareerAssessmentController
         if (! $attempt && $request->header('X-Result-Access-Token')) {
             $candidate = Attempt::withoutGlobalScopes()->whereKey($id)->where('org_id', 0)
                 ->where('scale_code', CareerAssessmentPurchase::SCALE)->whereNotNull('submitted_at')->first();
-            if ($candidate && ($owner = app(\App\Services\Commerce\OrderManager::class)
+            if ($candidate && ($owner = app(OrderManager::class)
                 ->checkoutResumeOwner($candidate, $request->header('X-Result-Access-Token'))) !== null) {
                 $attempt = $candidate;
                 $userId = $owner;
@@ -68,7 +70,14 @@ final class CareerAssessmentController
 
         $actor = PurchaseRequestActor::from($request);
 
-        return $this->respond($this->publicResult($attempt, $purchase, $purchase->hasReportAccess($attempt, $userId, $actor->userId)));
+        $locale = match (data_get($attempt->answers_summary_json, 'meta.result_copy_version') === TaiwanResultCopy::VERSION ? $request->query('locale') : null) {
+            'zh-TW' => 'zh-TW',
+            'zh' => 'zh-CN',
+            'en' => 'en',
+            default => $attempt->locale,
+        };
+
+        return $this->respond($this->publicResult($attempt, $purchase, $purchase->hasReportAccess($attempt, $userId, $actor->userId), $locale));
     }
 
     private function submit(Request $request, CareerAssessmentScorer $scorer, bool $persist): JsonResponse
@@ -96,7 +105,11 @@ final class CareerAssessmentController
             return $this->respond(['error_code' => 'INVALID_ASSESSMENT'], 422);
         }
 
-        $locale = ($payload['locale'] ?? null) === 'en' ? 'en' : 'zh-CN';
+        $locale = match ($payload['locale'] ?? null) {
+            'en' => 'en',
+            'zh-TW' => 'zh-TW',
+            default => 'zh-CN',
+        };
         if ($persist) {
             return $this->persist($request, $payload, $answers, $scores, $locale);
         }
@@ -142,7 +155,7 @@ final class CareerAssessmentController
             'scale_code' => CareerAssessmentPurchase::SCALE,
             'scale_version' => $scores['form_version'],
             'question_count' => 94,
-            'answers_summary_json' => [],
+            'answers_summary_json' => ['meta' => ['result_copy_version' => TaiwanResultCopy::VERSION]],
             'answers_digest' => $digest,
             'client_platform' => 'web',
             'region' => $market,
@@ -165,11 +178,11 @@ final class CareerAssessmentController
         return CareerAssessmentPurchase::ownerKey(PurchaseRequestActor::from($request));
     }
 
-    private function publicResult(Attempt $attempt, CareerAssessmentPurchase $purchase, bool $unlocked): array
+    private function publicResult(Attempt $attempt, CareerAssessmentPurchase $purchase, bool $unlocked, string $locale): array
     {
         $result = $attempt->result_json;
         $result['riasec_public_projection_v2'] = app(RiasecPublicProjectionService::class)
-            ->buildForCareerAssessment($result['axes']['interest'], $attempt->locale);
+            ->buildForCareerAssessment($result['axes']['interest'], $locale);
 
         $order = $purchase->latestOrder($attempt->id);
         $state = $order ? Order::normalizePaymentState($order->payment_state, $order->status) : null;
@@ -185,7 +198,7 @@ final class CareerAssessmentController
             'market' => $attempt->region,
             'result' => $result,
             'unlocked' => $unlocked,
-            ...($unlocked ? ['premium' => app(CareerAssessmentDeepReport::class)->build($result, $attempt->locale)] : []),
+            ...($unlocked ? ['premium' => app(CareerAssessmentDeepReport::class)->build($result, $locale)] : []),
             'offers' => $offers,
             'order_no' => $order->order_no ?? null,
             'payment_state' => $state,

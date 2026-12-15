@@ -12,10 +12,13 @@ use App\Models\Result;
 use App\Services\Analytics\ResultVisibilityObservation;
 use App\Services\Assessment\DiscLikertScorer;
 use App\Services\Assessment\DiscReport;
+use App\Services\Assessment\Jung\CognitiveProfile;
+use App\Services\Eq\Eq60ResultPageProjection;
 use App\Services\Iq\Iq52ShadowScore;
 use App\Services\Iq\IqBetaReferenceScore;
 use App\Services\Report\Pdf\CompleteAssessmentPdf;
 use App\Services\Report\Pdf\ReportPdfDocumentService;
+use App\Support\Mbti\MbtiReportAccessPolicy;
 use Illuminate\Http\Request;
 
 /** Web-only, per-attempt purchases; old attempts keep their original access policy. */
@@ -74,7 +77,7 @@ final class MainstreamReportPurchase
         // MBTI follows its native free-full policy, including attempts enrolled
         // before this exception. Ownership remains enforced by native readers.
         return $attempt !== null
-            && ! \App\Support\Mbti\MbtiReportAccessPolicy::grantsFreeFull((string) $attempt->scale_code)
+            && ! MbtiReportAccessPolicy::grantsFreeFull((string) $attempt->scale_code)
             && (int) $attempt->org_id === 0
             && self::supportsForm((string) $attempt->scale_code, null, (int) $attempt->question_count)
             && data_get($attempt->answers_summary_json, 'meta.web_report_commerce') === 'v1';
@@ -243,7 +246,7 @@ final class MainstreamReportPurchase
             'locked' => true, 'access_level' => 'free', 'variant' => 'free',
             'free_full_report_mode' => false, 'paywall_suppressed' => false];
         if ($attempt->scale_code === 'JUNG_COGNITIVE_FUNCTIONS' && is_array(data_get($source, 'axis_scores_json.jung.scores'))) {
-            $overview['result']['cognitive_summary'] = \App\Services\Assessment\Jung\CognitiveProfile::summary((array) data_get($source, 'axis_scores_json.jung', []));
+            $overview['result']['cognitive_summary'] = CognitiveProfile::summary((array) data_get($source, 'axis_scores_json.jung', []));
         }
         if ($attempt->scale_code === 'DISC_BEHAVIOR' && (int) $attempt->question_count === 60) {
             abort_unless($result instanceof Result, 503, 'Report is unavailable.');
@@ -251,7 +254,7 @@ final class MainstreamReportPurchase
         }
         if ($attempt->scale_code === 'EQ_60') {
             $eqScore = is_array($source['normed_json'] ?? null) ? $source['normed_json'] : $score;
-            $teaser = app(\App\Services\Eq\Eq60ResultPageProjection::class)->unlock($eqScore);
+            $teaser = app(Eq60ResultPageProjection::class)->unlock($eqScore);
             if ($teaser !== null) {
                 $overview['eq60_unlock_v1'] = $teaser;
             }

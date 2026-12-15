@@ -29,9 +29,33 @@ final class CareerAssessmentDeepReport
         'visible_benefit' => ['看得见的工作成效', 'Visible impact'],
     ];
 
+    private const TAIWAN_DIMENSIONS = [
+        'R' => ['實作型', '操作工具、使用設備或處理材料'],
+        'I' => ['研究型', '分析問題，驗證不同的解釋'],
+        'A' => ['藝術型', '構思、表達與設計'],
+        'S' => ['社會型', '教學、協助與服務他人'],
+        'E' => ['企業型', '說服他人、協調資源並推動決策'],
+        'C' => ['常規型', '依照流程整理、記錄與核對資料'],
+    ];
+
+    private const TAIWAN_PREFERENCES = [
+        'coordination' => '工作過程中與同事協調的頻率',
+        'external_contact' => '對外溝通的頻率',
+        'method_discretion' => '自行選擇工作方法的自由度',
+        'physical_activity' => '工作時起身走動或活動身體的機會',
+        'task_switching' => '在不同任務之間切換的頻率',
+        'stable_income' => '收入穩定性',
+        'predictable_hours' => '能否事先掌握工時',
+        'flexible_location' => '工作地點的彈性',
+        'learning_support' => '學習與進修資源',
+        'advancement_path' => '明確的升遷管道',
+        'visible_benefit' => '看得見的工作成果',
+    ];
+
     public function build(array $scores, string $locale): array
     {
         $zh = $locale !== 'en';
+        $tw = $locale === 'zh-TW';
         $dimensions = [];
         $labels = [];
         foreach (self::DIMENSIONS as $code => $copy) {
@@ -41,17 +65,17 @@ final class CareerAssessmentDeepReport
             }
 
             $level = match (true) {
-                $score >= 75 => $zh ? '兴趣较强' : 'Higher interest',
-                $score <= 25 => $zh ? '兴趣较低' : 'Lower interest',
-                default => $zh ? '兴趣居中' : 'Mid-range interest',
+                $score >= 75 => $tw ? '興趣較強' : ($zh ? '兴趣较强' : 'Higher interest'),
+                $score <= 25 => $tw ? '興趣較低' : ($zh ? '兴趣较低' : 'Lower interest'),
+                default => $tw ? '興趣中等' : ($zh ? '兴趣居中' : 'Mid-range interest'),
             };
-            $label = $copy[$zh ? 0 : 1];
-            $dimensions[] = ['label' => $label, 'score' => $score, 'detail' => $level.' · '.$copy[$zh ? 2 : 3]];
+            [$label, $activity] = $tw ? self::TAIWAN_DIMENSIONS[$code] : [$copy[$zh ? 0 : 1], $copy[$zh ? 2 : 3]];
+            $dimensions[] = ['label' => $label, 'score' => $score, 'detail' => $level.' · '.$activity];
             $labels[$code] = $score;
         }
         arsort($labels);
         $focus = implode($zh ? '、' : ', ', array_map(
-            static fn (string $code): string => self::DIMENSIONS[$code][$zh ? 0 : 1],
+            static fn (string $code): string => $tw ? self::TAIWAN_DIMENSIONS[$code][0] : self::DIMENSIONS[$code][$zh ? 0 : 1],
             array_keys(array_slice($labels, 0, 2))
         ));
 
@@ -62,20 +86,38 @@ final class CareerAssessmentDeepReport
                 if (! is_numeric($score) || ! isset(self::PREFERENCES[$axis])) {
                     continue;
                 }
+                $detail = $section === 'value'
+                    ? ($zh ? '分数越高，表示你越看重这项条件。' : 'A higher score means this condition matters more to you.')
+                    : ($zh ? '分数越高，表示你偏好更多这种工作方式。' : 'A higher score means you prefer more of this work pattern.');
                 $preferences[] = [
-                    'label' => self::PREFERENCES[$axis][$zh ? 0 : 1],
+                    'label' => $tw ? self::TAIWAN_PREFERENCES[$axis] : self::PREFERENCES[$axis][$zh ? 0 : 1],
                     'score' => $score,
-                    'detail' => $section === 'value'
-                        ? ($zh ? '分数越高，表示你越看重这项条件。' : 'A higher score means this condition matters more to you.')
-                        : ($zh ? '分数越高，表示你偏好更多这种工作方式。' : 'A higher score means you prefer more of this work pattern.'),
+                    'detail' => $tw
+                        ? ($section === 'value' ? '分數越高，表示你越重視這項工作條件。' : '分數越高，表示你越偏好這種工作方式。')
+                        : $detail,
                 ];
             }
         }
         $constraints = [];
         foreach (['night_shifts' => ['夜班', 'night shifts'], 'travel' => ['频繁过夜出差', 'frequent overnight travel']] as $axis => $copy) {
             if (($scores['context'][$axis] ?? null) === 'cannot') {
-                $constraints[] = $copy[$zh ? 0 : 1];
+                $constraints[] = $tw && $axis === 'travel' ? '經常出差過夜' : $copy[$zh ? 0 : 1];
             }
+        }
+        if ($tw) {
+            return [
+                'dimensions' => $dimensions,
+                'preferences' => $preferences,
+                'condition_note' => $constraints === []
+                    ? '請向雇主確認實際工時、工作地點和出差需求。'
+                    : '請先確認這份工作是否需要'.implode('或', $constraints).'。',
+                'actions' => [
+                    count($labels) < 2 ? '第 1 天｜選兩則你想瞭解的職缺，各列出三項日常任務。' : '第 1 天｜從「'.$focus.'」各選一種相關工作，找出兩則實際職缺，各列出三項日常任務。',
+                    '第 3 天｜從兩份清單各挑一項任務，分別試做 30 分鐘。記下你是否想繼續做、哪裡遇到困難，以及需要哪些資源。',
+                    '第 7 天｜比較兩份工作的實際任務、合作方式與工作條件。選一個方向，找正在做這份工作的人聊聊，確認你最沒把握的一點。',
+                ],
+                'ai_prompt' => ($focus === '' ? '' : '我的職業興趣以'.$focus.'為主。').'我會貼上兩則職缺，請列出有明確依據的日常任務，比較合作方式、所需技能與工作條件，再建議兩個能在一週內完成的小實驗。資料不足的地方請標示「待確認」。',
+            ];
         }
         $conditionNote = $constraints === []
             ? ($zh ? '向招聘方核实实际工时、地点和出差要求。' : 'Verify the actual hours, location and travel requirements with the employer.')

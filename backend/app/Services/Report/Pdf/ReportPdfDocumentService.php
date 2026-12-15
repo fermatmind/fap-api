@@ -4,11 +4,19 @@ declare(strict_types=1);
 
 namespace App\Services\Report\Pdf;
 
+use App\Exceptions\Api\ApiProblemException;
 use App\Models\Attempt;
+use App\Models\PersonalityResultIntroduction;
 use App\Models\ReportSnapshot;
 use App\Models\Result;
+use App\Services\BigFive\BigFiveReadingCopyProjection;
+use App\Services\Cms\MbtiTraitExplanations;
+use App\Services\Cms\PersonalityDesktopCloneContentService;
+use App\Services\Iq\IqBetaReferenceScore;
+use App\Services\Iq\IqOwnerOriginal30BankService;
 use App\Services\Report\Pdf\Mbti\MbtiPdfPayloadBuilder;
 use App\Services\Report\ReportAccess;
+use App\Services\Report\TaiwanResultCopy;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Str;
 use Mpdf\Mpdf;
@@ -124,13 +132,13 @@ final class ReportPdfDocumentService
     public function metadata(Attempt $attempt, array $gate = [], ?Result $result = null): array
     {
         $scaleCode = strtoupper(trim((string) ($attempt->scale_code ?? '')));
-        if (\App\Services\Report\ReportAccess::isIqScale($scaleCode)) {
+        if (ReportAccess::isIqScale($scaleCode)) {
             $merged = (int) $attempt->question_count === 40;
 
             return [
                 'pdf_surface_version' => IqReportPdfRenderer::SURFACE_VERSION,
                 'scale_code' => $scaleCode,
-                'form_code' => $merged ? \App\Services\Iq\IqOwnerOriginal30BankService::MERGED_FORM_CODE : IqReportPdfProjection::BANK,
+                'form_code' => $merged ? IqOwnerOriginal30BankService::MERGED_FORM_CODE : IqReportPdfProjection::BANK,
                 'form_label' => $merged ? ($attempt->locale === 'zh-CN' ? '40题版' : '40-item form') : ($attempt->locale === 'zh-CN' ? '原创30题' : 'Original 30 items'),
                 'filename_hint' => 'fermatmind-iq-'.($merged ? '40' : 'original30').'-'.($attempt->locale === 'zh-CN' ? 'zh' : 'en').'.pdf',
                 'report_schema_version' => 'iq.report.v1',
@@ -345,7 +353,7 @@ final class ReportPdfDocumentService
     public function resolveArtifactPath(Attempt $attempt, string $variant, ?Result $result = null, ?array $gate = null): string
     {
         // IQ artifacts include the authorized report projection; only getOrGenerate can resolve that path.
-        if (\App\Services\Report\ReportAccess::isIqScale((string) $attempt->scale_code)) {
+        if (ReportAccess::isIqScale((string) $attempt->scale_code)) {
             throw new \LogicException('IQ PDF paths require a complete report gate.');
         }
 
@@ -362,7 +370,7 @@ final class ReportPdfDocumentService
     public function readArtifact(Attempt $attempt, string $variant, ?Result $result = null, ?array $gate = null): ?string
     {
         // IQ cache reads require the current full gate, owned by getOrGenerate.
-        if (\App\Services\Report\ReportAccess::isIqScale((string) $attempt->scale_code)) {
+        if (ReportAccess::isIqScale((string) $attempt->scale_code)) {
             return null;
         }
 
@@ -415,9 +423,9 @@ final class ReportPdfDocumentService
         }
 
         $iqView = null;
-        if (\App\Services\Report\ReportAccess::isIqScale((string) $attempt->scale_code)) {
+        if (ReportAccess::isIqScale((string) $attempt->scale_code)) {
             if (! $result instanceof Result) {
-                throw new \App\Exceptions\Api\ApiProblemException(409, 'IQ_PDF_NOT_AVAILABLE', 'A scored original-30 result is required.', headers: ['Cache-Control' => 'private, no-store']);
+                throw new ApiProblemException(409, 'IQ_PDF_NOT_AVAILABLE', 'A scored original-30 result is required.', headers: ['Cache-Control' => 'private, no-store']);
             }
             // Qualify before cache reads; blocked, partial or revoked access never reaches an artifact.
             $iqView = app(IqReportPdfProjection::class)->project($attempt, $result, $gate);
@@ -427,6 +435,8 @@ final class ReportPdfDocumentService
         $locked = (bool) ($gate['locked'] ?? true);
         $manifestHash = $this->resolveManifestHash($attempt, $result);
         $report = is_array($gate['report'] ?? null) ? $gate['report'] : [];
+        $catalog = $displayLocale === 'zh-TW' && TaiwanResultCopy::enabled($attempt)
+            ? new TaiwanResultCopy((string) $attempt->scale_code) : null;
         $completeHtml = null;
         if (CompleteAssessmentPdf::supports((string) $attempt->scale_code) && ! $locked && $variant === 'full') {
             $completeHtml = app(CompleteAssessmentPdf::class)->html($attempt, $gate, $displayLocale);
@@ -437,13 +447,13 @@ final class ReportPdfDocumentService
             // its read revision are part of the cache identity, including partial/locked sections.
             [$manifestHash, $report] = $this->bigFiveReadingManifest($manifestHash, $report);
             if ($displayLocale === 'zh-TW') {
-                $manifestHash = hash('sha256', $manifestHash.'|zh-TW|v1|'.BigFiveTaiwanPdfCopy::revision());
+                $manifestHash = hash('sha256', $manifestHash.'|zh-TW|v1|'.($catalog?->revision() ?? BigFiveTaiwanPdfCopy::revision()));
             }
         }
         if ($iqView !== null) {
             $manifestHash = hash('sha256', json_encode([$manifestHash, $iqView], JSON_THROW_ON_ERROR | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
             if ($displayLocale === 'zh-TW') {
-                $manifestHash = hash('sha256', $manifestHash.'|zh-TW|'.IqReportPdfRenderer::TAIWAN_COPY_VERSION.'|'.BigFiveTaiwanPdfCopy::revision());
+                $manifestHash = hash('sha256', $manifestHash.'|zh-TW|'.IqReportPdfRenderer::TAIWAN_COPY_VERSION.'|'.($catalog?->revision() ?? BigFiveTaiwanPdfCopy::revision()));
             }
         }
         $path = $this->artifactStore->path(
@@ -503,8 +513,8 @@ final class ReportPdfDocumentService
 
         $pdfBinary = match (true) {
             $completeHtml !== null => app(CompleteAssessmentPdf::class)->render($completeHtml),
-            ReportAccess::isIqScale($scaleCode) => app(IqReportPdfRenderer::class)->render($iqView, $displayLocale),
-            $scaleCode === 'BIG5_OCEAN' => app(BigFiveReportPdfRenderer::class)->render($report, $displayLocale ?? (string) $attempt->locale, $locked),
+            ReportAccess::isIqScale($scaleCode) => app(IqReportPdfRenderer::class)->render($iqView, $displayLocale, $catalog),
+            $scaleCode === 'BIG5_OCEAN' => app(BigFiveReportPdfRenderer::class)->render($report, $displayLocale ?? (string) $attempt->locale, $locked, $catalog),
             default => $this->buildDocument(
                 (string) $attempt->id,
                 (string) ($attempt->scale_code ?? ''),
@@ -532,25 +542,25 @@ final class ReportPdfDocumentService
     /** @return array{string,array<string,mixed>} */
     private function bigFiveReadingManifest(string $base, array $report): array
     {
-        $view = app(\App\Services\BigFive\BigFiveReadingCopyProjection::class)->project($report);
+        $view = app(BigFiveReadingCopyProjection::class)->project($report);
         if ($view !== null && ($view['status'] ?? null) !== 'ready') {
             throw new \RuntimeException('BIG5_READING_COPY_UNAVAILABLE');
         }
         $reading = $view['report'] ?? $report;
         $digest = hash('sha256', json_encode([
-            \App\Services\BigFive\BigFiveReadingCopyProjection::REVISION,
+            BigFiveReadingCopyProjection::REVISION,
             $reading['sections'] ?? [], $reading['norms'] ?? [], $reading['quality'] ?? [],
         ], JSON_THROW_ON_ERROR | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
 
-        return [$base.'-'.\App\Services\BigFive\BigFiveReadingCopyProjection::REVISION.'-'.$digest, $reading];
+        return [$base.'-'.BigFiveReadingCopyProjection::REVISION.'-'.$digest, $reading];
     }
 
     public function resolveManifestHash(Attempt $attempt, ?Result $result = null): string
     {
-        if (\App\Services\Report\ReportAccess::isIqScale((string) $attempt->scale_code)) {
+        if (ReportAccess::isIqScale((string) $attempt->scale_code)) {
             // Base identity; getOrGenerate additionally binds the emitted safe projection.
             return hash('sha256', json_encode([
-                IqReportPdfRenderer::SURFACE_VERSION, \App\Services\Iq\IqBetaReferenceScore::MODEL_VERSION,
+                IqReportPdfRenderer::SURFACE_VERSION, IqBetaReferenceScore::MODEL_VERSION,
                 $attempt->locale, $attempt->question_count, $result?->result_json, $result?->normed_json,
             ], JSON_THROW_ON_ERROR | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
         }
@@ -620,7 +630,7 @@ final class ReportPdfDocumentService
         $locked = (bool) ($gate['locked'] ?? true);
         $traceId = $this->newMbtiResultPageExportTraceId($attempt);
         if (! $locked && $variant === 'full' && array_key_exists('modules_allowed', $gate)
-            && array_diff(\App\Services\Report\ReportAccess::allDefaultModulesOffered('MBTI'), (array) $gate['modules_allowed']) !== []) {
+            && array_diff(ReportAccess::allDefaultModulesOffered('MBTI'), (array) $gate['modules_allowed']) !== []) {
             throw new ResultPagePdfExportException($traceId, 'PDF_CONTENT_UNAVAILABLE', 'Complete report modules are unavailable.');
         }
         $artifact = $this->resolveResultPageExportArtifact($attempt, $gate, $result, $displayLocale);
@@ -693,14 +703,14 @@ final class ReportPdfDocumentService
             $attempt->only(['form_code', 'question_count', 'content_package_version', 'scoring_spec_version']),
             $result?->only(['type_code', 'scores_pct', 'axis_states', 'result_json', 'content_package_version', 'scoring_spec_version', 'report_engine_version']),
         ], JSON_THROW_ON_ERROR));
-        $content = app(\App\Services\Cms\PersonalityDesktopCloneContentService::class)->getPublishedByType(
+        $content = app(PersonalityDesktopCloneContentService::class)->getPublishedByType(
             (string) ($result?->type_code ?? ''), (int) $attempt->org_id, 'MBTI', $apiLocale
         );
         $contentHash = $content['_meta']['content_hash'] ?? null;
         if (is_string($contentHash) && $contentHash !== '') {
-            $introHash = \App\Models\PersonalityResultIntroduction::publishedFor((string) $result?->type_code, $apiLocale)?->content_hash;
+            $introHash = PersonalityResultIntroduction::publishedFor((string) $result?->type_code, $apiLocale)?->content_hash;
             $traitHash = $apiLocale === 'zh-CN'
-                ? (app(\App\Services\Cms\MbtiTraitExplanations::class)->published()['content_hash'] ?? null)
+                ? (app(MbtiTraitExplanations::class)->published()['content_hash'] ?? null)
                 : null;
             $baseHash = hash('sha256', json_encode([$baseHash, $contentHash, $introHash, $traitHash], JSON_THROW_ON_ERROR));
         } else {
