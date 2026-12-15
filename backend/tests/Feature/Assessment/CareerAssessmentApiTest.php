@@ -23,6 +23,9 @@ final class CareerAssessmentApiTest extends TestCase
             ->assertJsonPath('form_version', 'career_v1')
             ->assertJsonCount(94, 'items')
             ->assertJsonPath('items.0.text.zh-TW', '用手動工具修好一扇關不嚴的門')
+            ->assertJsonPath('items.86.options.transition.zh-TW', '在找工作或考慮轉行')
+            ->assertJsonPath('items.87.options.over_5.zh-CN', '超过五年')
+            ->assertJsonPath('items.87.options.over_5.zh-TW', '超過五年')
             ->assertJsonPath('items.0.text.en', 'Repair a door that will not close using hand tools')
             ->json();
 

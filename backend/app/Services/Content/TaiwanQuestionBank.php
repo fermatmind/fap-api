@@ -21,10 +21,16 @@ final class TaiwanQuestionBank
 
     public static function display(array $payload, mixed $displayLocale): array
     {
+        $form = $payload['form_code'] ?? (($payload['scale_code'] ?? '') === 'EQ_60' ? 'eq_60' : '');
+        // Apply reviewed wording after cache reads, before validating the translation digest.
+        // The scoring packs also identify historical reports and must remain immutable.
+        if (($payload['locale'] ?? null) === 'zh-CN' && in_array($form, ['big5_90', 'eq_60'], true)
+            && ($payload['scale_code'] ?? null) === self::FORMS[$form]) {
+            $payload = self::revisePrompt($payload, $form);
+        }
         if ($displayLocale !== 'zh-TW') {
             return $payload;
         }
-        $form = $payload['form_code'] ?? (($payload['scale_code'] ?? '') === 'EQ_60' ? 'eq_60' : '');
         if (! isset(self::FORMS[$form]) || ($payload['locale'] ?? null) !== 'zh-CN') {
             throw self::unavailable();
         }
@@ -68,6 +74,26 @@ final class TaiwanQuestionBank
             }
             foreach (['consent', 'disclaimer'] as $key) {
                 $payload['meta']['landing'][$key]['text'] = self::label($copy['landing'][$key] ?? null);
+            }
+        }
+
+        return $payload;
+    }
+
+    private static function revisePrompt(array $payload, string $form): array
+    {
+        $path = resource_path('i18n/questions/zh-CN/revisions.json');
+        $revisions = is_readable($path) ? json_decode((string) file_get_contents($path), true) : null;
+        $revision = $revisions[$form] ?? null;
+        if (! is_array($revision)) {
+            return $payload;
+        }
+
+        foreach ($payload['questions']['items'] ?? [] as $i => $item) {
+            if ((string) $item['question_id'] === $revision['id']
+                && ($item['text_zh'] ?? $item['text']) === $revision['source']) {
+                $payload['questions']['items'][$i] = self::replaceText($item, self::label($revision['text']));
+                break;
             }
         }
 

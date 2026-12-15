@@ -33,7 +33,9 @@ final class Career94TaiwanReading
         foreach (['scores', 'quality', 'interpretation_state', 'structural_difference', 'activity_explorer_v0_1', 'deep_content_slots_v1'] as $key) {
             array_walk_recursive($projection[$key], static function (&$text): void {
                 if (is_string($text) && preg_match('/\p{Han}/u', $text)) {
-                    $text = self::COPY[$text] ?? strtr($text, self::TERMS);
+                    // Current and earlier RIASEC editions use different Taiwan terms.
+                    $lookup = strtr($text, ['品質' => '質量', '使用者' => '用戶']);
+                    $text = self::COPY[$lookup] ?? strtr($text, self::TERMS);
                 }
             });
         }
