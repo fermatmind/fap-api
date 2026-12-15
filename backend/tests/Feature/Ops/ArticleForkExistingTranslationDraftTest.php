@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Feature\Ops;
 
+use App\Console\Commands\ArticleForkExistingTranslationDraft;
 use App\Console\Commands\ArticleForkPrivateTranslationLinks as Locks;
 use App\Models\Article;
 use App\Models\ArticleSeoMeta;
@@ -13,6 +14,7 @@ use App\Services\Audit\AuditLogger;
 use App\Support\ArticleSourceTargetSnapshot;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Artisan;
+use Illuminate\Support\Facades\DB;
 use PHPUnit\Framework\Attributes\DataProvider;
 use RuntimeException;
 use Tests\TestCase;
@@ -50,6 +52,9 @@ final class ArticleForkExistingTranslationDraftTest extends TestCase
         if ($independent) {
             $old->forceFill(['source_version_hash' => $s->source_version_hash, 'translated_from_version_hash' => $s->source_version_hash])->saveQuietly();
         }
+        // Build the lock from persisted values after all draft and revision writes.
+        $s->refresh();
+        $t->refresh();
         $initialCount = ArticleTranslationRevision::count();
         [$file,$sha] = $this->package($s, $t, $independent);
         try {
@@ -58,8 +63,8 @@ final class ArticleForkExistingTranslationDraftTest extends TestCase
             $row = $t->getAttributes();
             $history = ArticleSourceTargetSnapshot::sourceRevisions($t);
             $seo = $t->seoMeta->getAttributes();
-            $this->assertSame(0, $this->callCommand($file, $sha));
-            $this->assertSame(0, $this->callCommand($file, $sha));
+            $this->assertSame(0, $this->callCommand($file, $sha), Artisan::output());
+            $this->assertSame(0, $this->callCommand($file, $sha), Artisan::output());
             $this->assertSame($target, Locks::targetHash($s));
             $this->assertSame($initialCount, ArticleTranslationRevision::count());
             $this->assertSame(0, AuditLog::count());
@@ -284,12 +289,12 @@ final class ArticleForkExistingTranslationDraftTest extends TestCase
         $old = $this->privateWorkingDraft($target, $public);
         $old->forceFill(['source_version_hash' => $source->source_version_hash, 'translated_from_version_hash' => $source->source_version_hash])->saveQuietly();
         foreach ([11, 27, 70, 71, 72] as $tagId) {
-            \Illuminate\Support\Facades\DB::table('article_tag_map')->insert(['org_id' => 0, 'article_id' => 41, 'tag_id' => $tagId]);
+            DB::table('article_tag_map')->insert(['org_id' => 0, 'article_id' => 41, 'tag_id' => $tagId]);
         }
         [$file, $sha] = $this->package($source, $target, true);
         try {
             $this->assertSame(0, $this->callCommand($file, $sha));
-            \Illuminate\Support\Facades\DB::table('article_tag_map')->where('article_id', 41)->where('tag_id', 72)->delete();
+            DB::table('article_tag_map')->where('article_id', 41)->where('tag_id', 72)->delete();
             $before = Locks::targetHash($source);
             $count = ArticleTranslationRevision::count();
             $this->assertSame(1, $this->callCommand($file, $sha, $this->execute($sha, 0, 41)));
@@ -416,7 +421,7 @@ final class ArticleForkExistingTranslationDraftTest extends TestCase
         }
         if ($independent) {
             $p['schema'] = 'fermat_existing_article_translation_independent_v3';
-            $p['target_tags_sha256'] = \App\Console\Commands\ArticleForkExistingTranslationDraft::targetTagsHash($t);
+            $p['target_tags_sha256'] = ArticleForkExistingTranslationDraft::targetTagsHash($t);
             foreach (['title', 'excerpt', 'seo_title', 'seo_description'] as $field) {
                 $p['translation'][$field] = (string) (in_array($field, ['seo_title', 'seo_description'], true)
                     ? ($t->publishedRevision->$field ?? $t->seoMeta?->$field) : $t->publishedRevision->$field);
