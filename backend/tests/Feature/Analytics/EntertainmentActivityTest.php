@@ -12,11 +12,15 @@ use App\Models\Role;
 use App\Services\Analytics\EntertainmentActivity;
 use App\Support\Rbac\PermissionNames;
 use Carbon\CarbonImmutable;
+use Filament\Facades\Filament;
+use Filament\PanelRegistry;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Http\Client\Factory;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Str;
+use Livewire\Livewire;
 use PHPUnit\Framework\Attributes\TestWith;
 use Tests\TestCase;
 
@@ -37,7 +41,7 @@ final class EntertainmentActivityTest extends TestCase
         $baseline = app(EntertainmentActivity::class)->catalog();
         Cache::forget(EntertainmentActivity::CATALOG_CACHE);
         $new = ['slug' => 'new-published-quiz', 'title' => ['en' => 'New quiz', 'zh' => '新测试'], 'path' => '/tests/explore/new-published-quiz', 'privacy' => 'explicit_opt_in', 'roles' => ['single']];
-        Http::swap(new \Illuminate\Http\Client\Factory);
+        Http::swap(new Factory);
         Http::fake(['https://fermatmind.com/api/entertainment-catalog' => Http::sequence()
             ->push(['schema' => 'entertainment.catalog.v1', 'items' => $baseline])
             ->push(['schema' => 'entertainment.catalog.v1', 'items' => [...$baseline, $new]])]);
@@ -47,7 +51,7 @@ final class EntertainmentActivityTest extends TestCase
         $this->send($data)->assertStatus(202);
         $this->send($this->envelope(slug: 'new-published-quiz'))->assertUnprocessable();
         Cache::forget(EntertainmentActivity::CATALOG_CACHE);
-        Http::swap(new \Illuminate\Http\Client\Factory);
+        Http::swap(new Factory);
         Http::fake(['https://fermatmind.com/api/entertainment-catalog' => Http::response([], 503)]);
         $state = app(EntertainmentActivity::class)->catalogState();
         $this->assertSame('last_known', $state['source']);
@@ -111,7 +115,7 @@ final class EntertainmentActivityTest extends TestCase
     private function fakeLiveCatalog(array $items): void
     {
         Cache::forget(EntertainmentActivity::CATALOG_CACHE);
-        Http::swap(new \Illuminate\Http\Client\Factory);
+        Http::swap(new Factory);
         Http::fake(['https://fermatmind.com/api/entertainment-catalog' => Http::response([
             'schema' => 'entertainment.catalog.v1',
             'items' => $items,
@@ -210,8 +214,8 @@ final class EntertainmentActivityTest extends TestCase
             $widget->applyFilters();
             $this->assertSame($page->summary, $widget->summary);
             $this->assertSame($page->rows, $widget->rows);
-            \Filament\Facades\Filament::setCurrentPanel(app(\Filament\PanelRegistry::class)->get('ops'));
-            \Livewire\Livewire::test(EntertainmentStatisticsPage::class)
+            Filament::setCurrentPanel(app(PanelRegistry::class)->get('ops'));
+            Livewire::test(EntertainmentStatisticsPage::class)
                 ->set('test', 'friendship-quiz')->set('locale', 'zh')->set('role', 'creator')
                 ->call('applyFilters')->assertSee('friendship-quiz');
             $page->fromDate = '2026-01-01';
@@ -263,14 +267,45 @@ final class EntertainmentActivityTest extends TestCase
                 $this->assertSame($shares, $page->summary['fun_share']);
                 $this->assertSame(1, $page->resultCtaClicks);
             }
-            \Filament\Facades\Filament::setCurrentPanel(app(\Filament\PanelRegistry::class)->get('ops'));
-            \Livewire\Livewire::test(EntertainmentStatisticsPage::class)
+            Filament::setCurrentPanel(app(PanelRegistry::class)->get('ops'));
+            Livewire::test(EntertainmentStatisticsPage::class)
                 ->assertSee(__('entertainment-activity.measurement_scope'))
                 ->assertSeeHtml('<option value="zh-TW">')
                 ->assertDontSee('Completion rate');
         } finally {
             CarbonImmutable::setTestNow();
         }
+    }
+
+    public function test_history_result_attribution_requires_the_matching_take_path_for_a_start(): void
+    {
+        $source = '/zh-TW/tests/explore/global-history-quiz/results/wu-zetian';
+        foreach ([
+            'mbti' => 'mbti-personality-test-16-personality-types',
+            'iq' => 'iq-test-intelligence-quotient-assessment',
+            'holland' => 'holland-career-interest-test-riasec',
+            'career' => 'career-planning-and-work-style-test',
+        ] as $action => $slug) {
+            $destination = '/zh-TW/tests/'.$slug;
+            $event = [
+                'eventName' => 'start_test',
+                'path' => $action === 'career' ? '/zh/career/assessment/take' : $destination.'/take',
+                'payload' => [
+                    'locale' => 'zh-TW',
+                    'source_path' => $source,
+                    'destination_path' => $destination,
+                    'target_action' => 'entertainment_result_history_'.$action,
+                    'referral_source' => 'direct',
+                ],
+            ];
+            $this->send($event)->assertStatus(202);
+            $this->send([...$event, 'path' => $source])->assertStatus(422);
+            $wrongAction = $action === 'iq' ? 'mbti' : 'iq';
+            $this->send([...$event, 'payload' => [...$event['payload'], 'target_action' => 'entertainment_result_history_'.$wrongAction]])->assertStatus(422);
+            $this->send([...$event, 'payload' => [...$event['payload'], 'source_path' => str_replace('/zh-TW/', '/en/', $source)]])->assertStatus(422);
+            $this->send([...$event, 'payload' => [...$event['payload'], 'target_action' => 'entertainment_result_history_other']])->assertStatus(422);
+        }
+        $this->assertSame(4, DB::table('events')->where('event_code', 'start_test')->count());
     }
 
     public function test_result_cta_ingest_and_ops_aggregate_keep_clicks_separate_from_starts(): void
@@ -300,10 +335,11 @@ final class EntertainmentActivityTest extends TestCase
                 $meta = json_decode($events->value('meta_json'), true, 512, JSON_THROW_ON_ERROR);
                 $this->assertSame($path, $meta['landing_path']);
                 $this->assertSame($event['payload']['target_action'], $meta['target_action']);
+                $this->send([...$event, 'eventName' => 'start_test'])->assertStatus(422);
+                $this->send([...$event, 'eventName' => 'complete_test'])->assertStatus(422);
             }
 
             $this->send([...$event, 'path' => '/zh-TW/results/private-attempt'])->assertStatus(422);
-            $this->send([...$event, 'eventName' => 'start_test'])->assertStatus(422);
             $this->send([...$event, 'payload' => [...$event['payload'], 'target_action' => 'questionnaireXresultXmbti']])->assertStatus(422);
             $this->send([...$event, 'payload' => [...$event['payload'], 'target_action' => 'seo_cta_mbti']])->assertStatus(202);
             $this->send([...$event, 'payload' => [...$event['payload'], 'is_qa' => true]])->assertStatus(202);
@@ -342,12 +378,12 @@ final class EntertainmentActivityTest extends TestCase
             $this->send($this->envelope('fun_complete'))->assertStatus(202);
             $catalog = app(EntertainmentActivity::class)->catalog();
             $totalRows = array_sum(array_map(fn (array $test): int => count($test['roles']) * count(EntertainmentActivity::LOCALES), $catalog));
-            \Filament\Facades\Filament::setCurrentPanel(app(\Filament\PanelRegistry::class)->get('ops'));
-            \Livewire\Livewire::test(EntertainmentStatisticsPage::class)
+            Filament::setCurrentPanel(app(PanelRegistry::class)->get('ops'));
+            Livewire::test(EntertainmentStatisticsPage::class)
                 ->assertSet('rows.0.slug', 'what-dog-breed-am-i')
                 ->assertSet('rows.0.counts.fun_complete', 1);
 
-            $component = \Livewire\Livewire::test(EntertainmentStatisticsWidget::class)
+            $component = Livewire::test(EntertainmentStatisticsWidget::class)
                 ->assertSet('fromDate', '2026-10-28')->assertSet('toDate', '2026-10-28')
                 ->assertSet('totalRows', $totalRows)->assertCount('rows', 50)
                 ->assertSet('summary.fun_start', 1)
@@ -380,7 +416,7 @@ final class EntertainmentActivityTest extends TestCase
     public function test_unauthorized_widget_read_is_denied(): void
     {
         $this->assertFalse(EntertainmentStatisticsWidget::canView());
-        \Livewire\Livewire::test(EntertainmentStatisticsWidget::class)->assertForbidden();
+        Livewire::test(EntertainmentStatisticsWidget::class)->assertForbidden();
     }
 
     public function test_unauthorized_page_read_is_denied(): void

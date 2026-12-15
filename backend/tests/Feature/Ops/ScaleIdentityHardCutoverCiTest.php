@@ -40,6 +40,11 @@ final class ScaleIdentityHardCutoverCiTest extends TestCase
             $legacyResponse->assertJsonPath('details.replacement_scale_code_v2', $v2);
 
             $v2Response = $this->getJson('/api/v0.3/scales/'.$v2.'/questions?region=CN_MAINLAND&locale=zh-CN');
+            if ($v2 === 'IQ_INTELLIGENCE_QUOTIENT') {
+                $v2Response->assertConflict()->assertJsonPath('error_code', 'IQ_ATTEMPT_REQUIRED')->assertJsonMissingPath('questions');
+
+                continue;
+            }
             $v2Response->assertStatus(200);
             $v2Response->assertJsonPath('ok', true);
             $this->assertIsArray($v2Response->json('questions.items'));

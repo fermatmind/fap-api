@@ -16,6 +16,7 @@ use App\Services\Cms\ArticleBodyHeadingGuard;
 use App\Services\Cms\ArticlePublishService;
 use App\Services\Cms\ArticleReviewedCounterpartService;
 use App\Services\Cms\CmsEditorialReviewAttestationService;
+use App\Support\PublicProjectionCache;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Cache;
@@ -92,7 +93,7 @@ final class Seo13ArticleAtomicPromotionCommandTest extends TestCase
     public function test_batch_execute_promotes_all_thirteen_atomically_and_preserves_holds(): void
     {
         $this->createCohort();
-        Cache::put(\App\Support\PublicProjectionCache::physicalKey('seo:sitemap-source:v2:fresh'), 'held-source', 600);
+        Cache::put(PublicProjectionCache::physicalKey('seo:sitemap-source:v2:fresh'), 'held-source', 600);
         Cache::put('seo:sitemap:xml:v6', 'held-xml', 600);
         Cache::put('seo:sitemap:etag:v6', 'held-etag', 600);
 
@@ -141,7 +142,7 @@ final class Seo13ArticleAtomicPromotionCommandTest extends TestCase
             );
         }
 
-        $this->assertSame('held-source', Cache::get(\App\Support\PublicProjectionCache::physicalKey('seo:sitemap-source:v2:fresh')));
+        $this->assertSame('held-source', Cache::get(PublicProjectionCache::physicalKey('seo:sitemap-source:v2:fresh')));
         $this->assertSame('held-xml', Cache::get('seo:sitemap:xml:v6'));
         $this->assertSame('held-etag', Cache::get('seo:sitemap:etag:v6'));
         $this->assertSame(1, AuditLog::query()->withoutGlobalScopes()
@@ -174,6 +175,10 @@ final class Seo13ArticleAtomicPromotionCommandTest extends TestCase
             $endpoint->seoMeta->updateQuietly(['schema_json' => $schema]);
         }
         $this->assertCount(3, $resolver->resolveForSearch($zh->fresh()));
+        // MySQL normalizes JSON object key order. Compare the persisted snapshots strictly.
+        $storedBinding = $resolver->binding($en->fresh());
+        $this->assertNotNull($storedBinding);
+        $this->assertSame($storedBinding, $resolver->binding($zh->fresh()));
         if ($reviewed) {
             $actor = AdminUser::create(['name' => 'Batch Reviewer', 'email' => 'batch-reviewer@example.test', 'password' => 'fixture', 'is_active' => true]);
             config(['review_governance.mode' => 'solo_owner', 'review_governance.solo_owner_admin_user_id' => $actor->id]);
@@ -196,10 +201,11 @@ final class Seo13ArticleAtomicPromotionCommandTest extends TestCase
         if (! $reviewed) {
             $this->assertStringContainsString('published_provenance_review_record_missing', $output);
             $this->assertSame($before, $this->revisionState());
-            $this->assertSame($binding, $resolver->binding($en->fresh()));
+            $this->assertSame($storedBinding, $resolver->binding($en->fresh()));
+            $this->assertSame($storedBinding, $resolver->binding($zh->fresh()));
         } else {
             $this->assertSame($working->id, $zh->fresh()->published_revision_id);
-            $this->assertNotSame($binding, $resolver->binding($en->fresh()));
+            $this->assertNotSame($storedBinding, $resolver->binding($en->fresh()));
         }
         $this->assertSame([$zh->id, $en->id, $tw->id], array_column($resolver->resolveForSearch($zh->fresh()), 'id'));
     }

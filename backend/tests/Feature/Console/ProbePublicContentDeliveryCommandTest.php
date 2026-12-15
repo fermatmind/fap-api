@@ -8,6 +8,10 @@ use App\Domain\Personality\Current\PersonalityCurrentPageReader;
 use App\Services\Ops\PublicContentDeliveryProbeService;
 use App\Services\Ops\PublicContentPublicationReadbackService;
 use Carbon\CarbonImmutable;
+use GuzzleHttp\Psr7\FnStream;
+use GuzzleHttp\Psr7\Utils;
+use Illuminate\Http\Client\ConnectionException;
+use Illuminate\Http\Client\Factory;
 use Illuminate\Http\Client\Request;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Cache;
@@ -160,7 +164,7 @@ final class ProbePublicContentDeliveryCommandTest extends TestCase
             } else {
                 unset($headers['X-Fermat-Content-Authority']);
             }
-            Http::swap(new \Illuminate\Http\Client\Factory);
+            Http::swap(new Factory);
             Http::fake(['*' => Http::response($body, 200, $headers)]);
             $items = app(PublicContentDeliveryProbeService::class)->probeAll();
             $this->assertFalse($items[1]['ok'], $fault);
@@ -195,9 +199,7 @@ final class ProbePublicContentDeliveryCommandTest extends TestCase
         config()->set('public_content_observability.probe.payload_budget_bytes', 1024);
         Http::fakeSequence()
             ->push(str_repeat('x', 2048), 200, ['X-Fermat-Public-Read-Cache' => 'fresh'])
-            ->push(function (): never {
-                throw new \Illuminate\Http\Client\ConnectionException('private upstream detail');
-            });
+            ->pushFailedConnection('private upstream detail');
 
         $this->assertSame(1, Artisan::call('public-content:probe-delivery', ['--json' => true]));
         $oversized = $this->jsonOutput()['items'][0];
@@ -244,9 +246,9 @@ final class ProbePublicContentDeliveryCommandTest extends TestCase
         $body = response()->json($payload)->getContent();
         foreach ([589824, 589825, 600000] as $length) {
             Cache::store('array')->flush();
-            $stream = \GuzzleHttp\Psr7\Utils::streamFor(str_pad($body, $length));
+            $stream = Utils::streamFor(str_pad($body, $length));
             $bytesRead = 0;
-            $bounded = \GuzzleHttp\Psr7\FnStream::decorate($stream, [
+            $bounded = FnStream::decorate($stream, [
                 'read' => function (int $length) use ($stream, &$bytesRead): string {
                     $chunk = $stream->read($length);
                     $bytesRead += strlen($chunk);
@@ -257,7 +259,7 @@ final class ProbePublicContentDeliveryCommandTest extends TestCase
                     throw new \RuntimeException('unbounded_read_forbidden');
                 },
             ]);
-            Http::swap(new \Illuminate\Http\Client\Factory);
+            Http::swap(new Factory);
             Http::fake(['*' => Http::response($bounded, 200, $this->currentHeaders())]);
             $item = app(PublicContentDeliveryProbeService::class)->probeNext();
             $this->assertSame(min($length, 589825), $item['bytes']);
@@ -297,7 +299,7 @@ final class ProbePublicContentDeliveryCommandTest extends TestCase
             Cache::store('array')->flush();
             $this->setMbtiBudget($override);
             config()->set('public_content_observability.probe.payload_budget_bytes', $global);
-            Http::swap(new \Illuminate\Http\Client\Factory);
+            Http::swap(new Factory);
             Http::fake(['*' => Http::response(str_pad(json_encode($this->mbtiPayload(), JSON_THROW_ON_ERROR), $length),
                 200, ['X-Fermat-Public-Read-Cache' => 'fresh'])]);
             $item = app(PublicContentDeliveryProbeService::class)->probeNext();
@@ -329,7 +331,7 @@ final class ProbePublicContentDeliveryCommandTest extends TestCase
             $targets = $original;
             $targets[2]['payload_budget_bytes'] = $invalid;
             config()->set('public_content_observability.probe.targets', $targets);
-            Http::swap(new \Illuminate\Http\Client\Factory);
+            Http::swap(new Factory);
             Http::fake();
             $this->assertSame(1, Artisan::call('public-content:probe-delivery', ['--all' => true, '--json' => true]));
             $this->assertSame('probe_configuration_or_storage_unavailable', $this->jsonOutput()['error_code']);
@@ -352,7 +354,7 @@ final class ProbePublicContentDeliveryCommandTest extends TestCase
                 'missing_authority' => $headers['X-Fermat-Content-Authority'] = '',
                 'missing_identity' => $body['profile']['type_code'] = null,
             };
-            Http::swap(new \Illuminate\Http\Client\Factory);
+            Http::swap(new Factory);
             Http::fake(['*' => Http::response($body, 200, $headers)]);
             $item = app(PublicContentDeliveryProbeService::class)->probeNext();
             $this->assertFalse($item['ok'], $fault);
@@ -368,7 +370,7 @@ final class ProbePublicContentDeliveryCommandTest extends TestCase
             $this->assertFalse($options['allow_redirects']);
             $this->assertTrue($options['stream']);
             $this->assertSame([], $request->header('Authorization'));
-            throw new \Illuminate\Http\Client\ConnectionException('cURL error 28: private timeout detail');
+            throw new ConnectionException('cURL error 28: private timeout detail');
         });
         $item = app(PublicContentDeliveryProbeService::class)->probeNext();
         $this->assertSame('connection_failed', $item['error_code']);
