@@ -327,6 +327,7 @@ class SitemapGeneratorTest extends TestCase
 
         foreach (['en', 'zh'] as $locale) {
             $this->assertSame(1, substr_count($xml, "https://fermatmind.com/{$locale}/tests/jung-test</loc>"));
+            $this->assertSame(1, substr_count($xml, "https://fermatmind.com/{$locale}/tests/jung-cognitive-functions-test</loc>"));
             $this->assertStringNotContainsString("https://fermatmind.com/{$locale}/tests/jung-archetypes</loc>", $xml);
             $this->assertStringNotContainsString("https://fermatmind.com/{$locale}/tests/jung-cognitive-functions</loc>", $xml);
         }

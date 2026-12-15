@@ -31,6 +31,14 @@ class GenericReportBuilder
 
         $jung = data_get($resultJson, 'axis_scores_json.jung');
         if (is_array($jung)) {
+            if ($attempt->scale_code === 'JUNG_COGNITIVE_FUNCTIONS') {
+                $jung['profile'] = \App\Services\Assessment\Jung\CognitiveProfile::summary($jung);
+                foreach (['en', 'zh-CN', 'zh-TW'] as $locale) {
+                    $jung['chapters'][$locale] = \App\Services\Assessment\Jung\CognitiveProfile::chapters($jung, $locale);
+                    $jung['document'][$locale] = \App\Services\Assessment\Jung\CognitiveReport::make($jung, $locale);
+                }
+            }
+
             return [
                 'schema_version' => 'report.v0.3',
                 'scale_code' => (string) $attempt->scale_code,

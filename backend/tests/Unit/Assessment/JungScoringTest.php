@@ -39,6 +39,29 @@ final class JungScoringTest extends TestCase
         self::assertSame('flat', $flat['pattern']);
     }
 
+    public function test_cognitive_balances_and_flat_profiles(): void
+    {
+        $scorer = new CognitiveFunctionScorer;
+        foreach (['1', '3', '5'] as $code) {
+            $profile = \App\Services\Assessment\Jung\CognitiveProfile::summary($scorer->score($this->answers(JungBank::FUNCTIONS, [], $code)));
+            self::assertSame([], $profile['candidates']);
+            self::assertSame('insufficient', $profile['stability']);
+            self::assertSame([0.0, 0.0, 0.0], array_column($profile['balance'], 'difference'));
+            self::assertSame(25.0 * ((int) $code - 1), $profile['scores']['Ti']);
+        }
+        $items = $this->answers(JungBank::FUNCTIONS, []);
+        foreach ($items as $index => &$answer) {
+            $total = [36, 24, 28, 32, 20, 24, 16, 12][$index % 8];
+            $answer['code'] = (string) (intdiv($total, 8) + (int) (intdiv($index, 8) < $total % 8));
+        }
+        unset($answer);
+        $example = \App\Services\Assessment\Jung\CognitiveProfile::summary($scorer->score($items));
+        self::assertSame([50.0, 25.0, 6.25], array_column($example['balance'], 'difference'));
+        self::assertSame('Ti', array_keys($example['scores'])[2]);
+        self::assertSame('Fi', $example['candidates'][0]['stack'][2]);
+        self::assertArrayNotHasKey('chapters', $example);
+    }
+
     public function test_cognitive_function_axis_and_stack_golden_vector(): void
     {
         $answers = $this->answers(JungBank::FUNCTIONS, ['Ni' => '5', 'Te' => '4', 'Fi' => '2', 'Se' => '1']);
@@ -119,5 +142,54 @@ final class JungScoringTest extends TestCase
             ],
             (new JungBank($scale))->data['items']
         );
+    }
+
+    public function test_all_ordered_process_pairs_and_flat_reports(): void
+    {
+        $keys = JungBank::FUNCTION_DIMENSIONS;
+        $scorer = new CognitiveFunctionScorer;
+        foreach (['en', 'zh-CN', 'zh-TW'] as $language) {
+            $pairs = [];
+            foreach ($keys as $a) {
+                foreach ($keys as $b) {
+                    if ($a === $b) {
+                        continue;
+                    }
+                    $c = array_values(array_diff($keys, [$a, $b]))[0];
+                    $raw = $scorer->score($this->answers(JungBank::FUNCTIONS, [$a => '5', $b => '4', $c => '3'], '2'));
+                    $d = \App\Services\Assessment\Jung\CognitiveReport::make($raw, $language);
+                    self::assertSame([$a, $b, $c], array_keys($d['reading']['cards']));
+                    foreach (['careers' => 5, 'actions' => 5, 'method' => 5] as $field => $count) {
+                        self::assertCount($count, $d[$field]);
+                    }
+                    self::assertCount(9, \App\Services\Assessment\Jung\CognitiveReport::printChapters($d));
+                    self::assertCount(8, $d['work']['items']);
+                    self::assertCount(4, $d['relationships']['items']);
+                    $print = json_encode(\App\Services\Assessment\Jung\CognitiveReport::printChapters($d), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR);
+                    foreach ($d['careers'] as $job) {
+                        self::assertStringContainsString($job['interview'], $print);
+                        self::assertStringContainsString($job['evidence'], $print);
+                    }
+                    $lead = $d['reading']['cards'][$a];
+                    foreach (['pressureCase', 'environment', 'repair', 'experiment', 'dispute', 'space'] as $field) {
+                        self::assertNotEmpty($lead[$field]);
+                        self::assertStringContainsString($lead[$field], $print);
+                    }
+                    $pairs[] = $d['profile']['pair'];
+                }
+            }
+            self::assertCount(56, array_unique($pairs));
+            foreach (['1', '3', '5'] as $v) {
+                $raw = $scorer->score($this->answers(JungBank::FUNCTIONS, [], $v));
+                $d = \App\Services\Assessment\Jung\CognitiveReport::make($raw, $language);
+                self::assertSame('flat', $d['profile']['state']);
+                self::assertCount(8, $d['reading']['cards']);
+            }
+            foreach ([['Ni' => '5', 'Ne' => '5'], ['Ni' => '5', 'Te' => '4', 'Ti' => '3', 'Fi' => '3']] as $case) {
+                $raw = $scorer->score($this->answers(JungBank::FUNCTIONS, $case, '1'));
+                $d = \App\Services\Assessment\Jung\CognitiveReport::make($raw, $language);
+                self::assertCount(count($case) === 2 ? 8 : 4, $d['reading']['cards']);
+            }
+        }
     }
 }

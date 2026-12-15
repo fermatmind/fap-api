@@ -1,0 +1,1255 @@
+{
+  "version": "jcf.editorial.2",
+  "sources": [
+    "34440e812",
+    "6d76cf0ef",
+    "career/current",
+    "cognitive.v1.json",
+    "components/cognitive/readings.json"
+  ],
+  "languages": {
+    "en": {
+      "functions": {
+        "Ni": {
+          "title": "Read a direction in scattered changes",
+          "signals": [
+            "You notice a shift in several small decisions.",
+            "You ask where a repeated pattern might lead.",
+            "You can hold a hunch before naming its cause.",
+            "You revise a forecast when an exception matters."
+          ],
+          "practice": [
+            "Write the date beside your prediction.",
+            "List two independent observations.",
+            "Ask what else could explain both.",
+            "Set a point at which you will change course."
+          ],
+          "start": "Trace a direction from several clues",
+          "next": "predict what should happen next",
+          "check": "If the forecast fails, which clue did you overvalue?",
+          "alt": "A brass telescope traces a constellation",
+          "question": "Where do these changes seem to lead?",
+          "scene": "Three launches moved back and the team dropped two features. You suspect a shift in direction. Check the booking calendar first. If the venue fell through each time and the brief stayed intact, the delays say little about strategy.",
+          "risk": "An early explanation can feel complete before anyone else has checked it.",
+          "benefit": "A project log can make a hunch testable. Write down the dates when priorities shifted, then state what should happen next if the shifts share a cause. Keep the original note so that a later surprise is visible.",
+          "hand": "A hunch can sound like a settled forecast. Label it a working explanation.",
+          "say": "I have a guess about what happened. What am I missing?",
+          "stress": "One story may feel inevitable. Check the latest raw observation.",
+          "care": "Ask what the other person expects before finishing their story.",
+          "environment": "A quiet hour to connect several reports can help. Before the meeting, flag which of your conclusions would change if one source were wrong.",
+          "pressureCase": "You might hear a short reply and start predicting how the entire project will end. Quote the reply verbatim. Ask what decision the sender intended it to convey before changing the plan.",
+          "repair": "After two cancelled dinners, “You’re pulling away” may sound like a verdict. Try “I miss our evenings together. How have the past two weeks been for you?” Wait for the answer before suggesting another date.",
+          "experiment": "Write a forecast before a meeting and one detail that would count against it. Afterward, underline any detail you had to reinterpret to make the forecast fit.",
+          "dispute": "When you sense a pattern, start with the last event. “I read the change as a sign we’re drifting. How did you see it?”",
+          "space": "Planning months ahead can feel like a commitment the other person never made. “Can we just pick this weekend and leave next month open?”"
+        },
+        "Ne": {
+          "title": "See another use for what is already here",
+          "signals": [
+            "A small detail sparks several ideas.",
+            "You borrow a practice from a different setting.",
+            "You offer another explanation when a discussion stalls.",
+            "One suggestion often leads you to a second."
+          ],
+          "practice": [
+            "Give yourself three minutes to brainstorm.",
+            "Borrow one idea from an unrelated field.",
+            "Test two options against the same constraint.",
+            "Name one idea you can leave for later."
+          ],
+          "start": "Open up several possibilities",
+          "next": "add a different route to the same goal",
+          "check": "What could you try without adding a new option?",
+          "alt": "A lamp with branching shoots",
+          "question": "What else could these clues become?",
+          "scene": "An empty table suggests a repair station, a swap shelf or a drawing corner. Ask the neighbors which they would use. If they just need somewhere to set down bags, another activity misses the point.",
+          "risk": "Generating one more option can keep a workable choice on hold.",
+          "benefit": "A connection across settings can reopen a stalled discussion. Borrow the lending system from a library to organize a tool shed. Decide what can be borrowed and what must stay on site before adding more ideas.",
+          "hand": "A list of possibilities can sound like a change of plan. Mark one as the current choice.",
+          "say": "Would you like ideas or would you rather I listen first?",
+          "stress": "New ideas can delay closure. Pick a small test by noon.",
+          "care": "Ask if your partner wants ideas or a decision.",
+          "environment": "An early design review gives alternatives room to grow. Ask when the team needs one option and which constraint should rule the others out.",
+          "pressureCase": "If each obstacle prompts a new idea, the team may lose track of the last decision. Park the new idea in a note and test whether the current plan can survive the obstacle.",
+          "repair": "A friend says the move was exhausting. Listing three other places to live may sound like criticism. “Which part took the most out of you? I can just listen.”",
+          "experiment": "For two similar decisions, stop after three options on one occasion. Note whether an extra idea on the other occasion actually changed the choice.",
+          "dispute": "Offering a fourth option can sound like dodging the original request. “Before I suggest another plan, what part of this one matters most to you?”",
+          "space": "An invitation can sound like a whole evening of commitments. “I’d love to see the show with you. We can decide about dinner afterward.”"
+        },
+        "Ti": {
+          "title": "Check what the rule actually means",
+          "signals": [
+            "You ask what a key word includes.",
+            "You notice when two examples conflict.",
+            "You follow the steps behind a conclusion.",
+            "An exception makes you reconsider a definition."
+          ],
+          "practice": [
+            "Restate the rule in one sentence.",
+            "Try a case right at its boundary.",
+            "Separate the premise from the conclusion.",
+            "Explain one exception without jargon."
+          ],
+          "start": "Examine how the explanation fits together",
+          "next": "check the assumptions against an exception",
+          "check": "Do the explanation and the success criterion use the same definition?",
+          "alt": "A set square and interlocking shapes",
+          "question": "Does the explanation hold together in an unusual case?",
+          "scene": "A game allows one trade per turn. Does a bonus move start a new turn? Run both readings through the same play. If the rules already define a turn clearly, look for a missed move before rewriting them.",
+          "risk": "A precise argument can leave the original practical question unanswered.",
+          "benefit": "Shared definitions make a decision easier to explain. If two teams agree that an issue is resolved, ask whether that means a fix was sent or the customer confirmed it worked. Try a case where only one happened.",
+          "hand": "Checking a definition may sound like opposition. Say which decision depends on the wording.",
+          "say": "Could we compare what that word means to each of us?",
+          "stress": "You may keep refining definitions. Agree on one working example.",
+          "care": "Restate the concern before pointing out an inconsistency.",
+          "environment": "A review where exceptions are welcome can be useful. Bring one example that passes the rule and one that almost passes. Ask the person doing the work to apply it unaided.",
+          "pressureCase": "You might spend the last hour refining a term that changes no decisions. Try both definitions on the disputed case. If the outcome stays the same, record the ambiguity for later.",
+          "repair": "Correcting the exact time someone arrived can sound like dismissing the wait. “I hear that you felt left on your own. Can we agree on when to send a message next time?”",
+          "experiment": "Give a rule and two borderline examples to a colleague. Ask them to explain their choices. Revise only the phrase that produced a different decision.",
+          "dispute": "A question about wording may feel like an interrogation. “When you say more notice, would a message the night before work?”",
+          "space": "Going silent to sort out a contradiction may look like withdrawal. “I’m still thinking about what you said. Can we pick it up after my walk?”"
+        },
+        "Te": {
+          "title": "Give a plan a visible finish line",
+          "signals": [
+            "You ask what will count as done.",
+            "You check who owns the next step.",
+            "You reorder tasks when resources change.",
+            "You look for a result others can verify."
+          ],
+          "practice": [
+            "Choose one observable outcome.",
+            "Agree who will do the work.",
+            "Put a review date on the calendar.",
+            "Check what the metric might miss."
+          ],
+          "start": "Organize work around a result",
+          "next": "assign an owner, a deadline and a way to check the result",
+          "check": "Could the measure improve while the real problem remains?",
+          "alt": "A clipped plan with three ascending steps",
+          "question": "What would count as progress and who can do what next?",
+          "scene": "A neighborhood event keeps slipping. Mei will confirm the venue by Friday and share the booking receipt. If the booking is done but residents still disagree on the purpose, a tighter schedule will not settle it.",
+          "risk": "Finishing quickly can take priority over checking whether the goal matters.",
+          "benefit": "A visible checkpoint can turn agreement into action. After a meeting, ask each person what they will deliver, by when and how the next person will know it is ready. That last question often reveals a missing handoff.",
+          "hand": "A deadline can sound like an order. Ask who has the time to meet it.",
+          "say": "I can help make a plan. Would that be useful now?",
+          "stress": "A tight schedule may crowd out feedback. Reserve a review slot.",
+          "care": "Ask permission before turning a concern into a checklist.",
+          "environment": "A visible handoff helps when several people share a deadline. Ask the next person what they need in order to start. A completed checklist may still leave them waiting.",
+          "pressureCase": "Under time pressure you may count closed tickets while users keep reopening them. Read the last two reopened cases before setting a higher target.",
+          "repair": "A partner mentions a difficult week. Assigning chores immediately can feel like taking over. “Would a plan help tonight, or would you like me to sit with you for a while?”",
+          "experiment": "Before handing off a task, predict what the next person will ask. Count follow-up questions and change one acceptance criterion for the next handoff.",
+          "dispute": "A deadline can sound like an ultimatum. “We have to book by Friday. What do you still need to know before deciding?”",
+          "space": "Scheduling every free hour can leave little room for rest. “Let’s set a time for the visit and leave the rest of Sunday open.”"
+        },
+        "Fi": {
+          "title": "Choose what you can stand behind",
+          "signals": [
+            "You pause before making a promise.",
+            "You notice when agreement feels forced.",
+            "You ask what a choice would cost you personally.",
+            "You make room for a minority view you care about."
+          ],
+          "practice": [
+            "Name a principle you want to keep.",
+            "Write an honest reason to decline.",
+            "Offer a smaller commitment.",
+            "Review whether the promise still feels right."
+          ],
+          "start": "Identify a personal value at stake",
+          "next": "check which choice you could genuinely support",
+          "check": "What would you choose if nobody knew your decision?",
+          "alt": "A compass with a heart at its center",
+          "question": "What matters enough to me to stand by here?",
+          "scene": "A group offers you a place ahead of a waiting list. Fairness matters to you, so you ask how places are assigned. If everyone on the list has declined, accepting may fit that same value.",
+          "risk": "An automatic yes can turn into resentment long before you explain your limits.",
+          "benefit": "Taking a moment to notice a personal boundary can make a promise easier to keep. If a friend asks for help every weekend, distinguish the part you want to offer from the time you need to protect.",
+          "hand": "A quiet reservation may go unnoticed. Name one boundary before agreeing.",
+          "say": "I care about this, but I need to think before I promise.",
+          "stress": "You might withdraw when a priority feels threatened. State the boundary.",
+          "care": "Explain why one point matters and ask which point matters to them.",
+          "environment": "When a choice affects someone with little say, reserve time to name the commitment at stake. Explain what you would protect even if another proposal won.",
+          "pressureCase": "You might read a rushed compromise as a betrayal of principle. Ask which part is temporary and who can revisit it. Decide which boundary still needs to be stated today.",
+          "repair": "Leaving the room to think can look like a refusal to talk. “I want to answer honestly. Can I take a walk and call you at eight?” Keep that appointment even if you still feel unsure.",
+          "experiment": "Describe one value in terms of an action a colleague could observe. Ask whether they saw that action and what else it could have meant.",
+          "dispute": "A firm boundary can sound like a judgment of someone else. “I can’t share that story without permission. What else could we use?”",
+          "space": "Needing time alone can be mistaken for disappointment. “I enjoyed today. I want a quiet evening and I’d like to call tomorrow.”"
+        },
+        "Fe": {
+          "title": "Check how a decision lands with others",
+          "signals": [
+            "You notice who has not spoken.",
+            "You ask how an arrangement feels.",
+            "You adjust your wording after a reaction.",
+            "You check whether agreement is shared."
+          ],
+          "practice": [
+            "Invite a quiet person to respond privately.",
+            "Give the group a way to disagree.",
+            "State one preference of your own.",
+            "Ask what support is actually wanted."
+          ],
+          "start": "Check expectations with the people involved",
+          "next": "ask someone affected what would work for them",
+          "check": "Whose agreement have you assumed without asking?",
+          "alt": "Two speech bubbles forming a bridge",
+          "question": "What does this decision mean for the people involved?",
+          "scene": "A teammate goes quiet when the meeting moves to evenings. Ask privately whether the new time works. They may be taking notes and prefer evenings, so check before proposing another change.",
+          "risk": "A quick consensus can cost you the chance to name your own objection.",
+          "benefit": "When a discussion stalls, checking who has yet to speak can reveal a need that the proposed solution missed. Notice whether you chose to mediate or simply did so because everyone expected it.",
+          "hand": "A friendly nod can be mistaken for agreement. Invite objections individually.",
+          "say": "I noticed you paused. Do you want to say more?",
+          "stress": "A quick consensus can hide dissent. Ask for one objection.",
+          "care": "Check your reading of a pause instead of assuming agreement.",
+          "environment": "Before a group decision, provide a private way to object. Compare what people write afterward with the agreement you heard in the room.",
+          "pressureCase": "You may volunteer for extra work to end an awkward silence. Before agreeing, check your calendar and name the task that would have to move.",
+          "repair": "Trying to smooth things over can leave your own disappointment invisible. “I know you were trying to help. I also felt left out when the plan changed. Could we decide together next time?”",
+          "experiment": "State your own preference before asking for everyone else’s. After the meeting, check whether someone offered an option you had assumed nobody wanted.",
+          "dispute": "An early “fine” can hide a real difference. “I agreed quickly because everyone was ready to go. Can I tell you what worried me?”",
+          "space": "Repeated check-ins can feel like pressure to respond. “No need to reply tonight. Would you like me to check in tomorrow?”"
+        },
+        "Si": {
+          "title": "Compare today with a familiar baseline",
+          "signals": [
+            "You recall how a routine used to feel.",
+            "You notice a missing step.",
+            "You check a record against your memory.",
+            "You remember the conditions that made a method work."
+          ],
+          "practice": [
+            "Describe an ordinary day first.",
+            "Locate the first difference today.",
+            "Check a dated record.",
+            "Retire a step that no longer helps."
+          ],
+          "start": "Recall a comparable experience",
+          "next": "compare it with a dated example",
+          "check": "Which condition has changed since last time?",
+          "alt": "A field notebook with a pressed leaf",
+          "question": "What actually worked the last time this came up?",
+          "scene": "The bread feels denser than last time. Compare the flour and proofing time with your notes. If both match but the kitchen is colder, copying the old timer may reproduce the problem.",
+          "risk": "A familiar solution can hide a change in the conditions.",
+          "benefit": "A familiar routine gives you a baseline. When a weekly task suddenly takes longer, walk through the last ordinary week and find the first step that changed. Check your recollection against the dated record.",
+          "hand": "An old example may sound like a rule. Say what has changed since then.",
+          "say": "I remember it differently. What stood out to you?",
+          "stress": "An old fix may feel safest. Check what changed since then.",
+          "care": "Ask which part of a shared memory they recall differently.",
+          "environment": "Access to dated examples helps when work repeats. Compare one old case with today’s request and mark the first condition that no longer holds.",
+          "pressureCase": "A past failure might make a new proposal feel too familiar. Name one safeguard added since then and check whether it covers the original problem.",
+          "repair": "Remembering someone’s old preference can feel thoughtful until it becomes an assumption. “I booked the quiet place you liked last year. Would you prefer somewhere livelier this time?”",
+          "experiment": "Try an old checklist on a changed task. Cross out a single step, then check whether the outcome suffered or only the routine felt different.",
+          "dispute": "Quoting an earlier agreement can sound like keeping score. “We agreed on a call last time. Has something changed since then?”",
+          "space": "A favorite routine may have become an obligation. “Do you still want our usual Sunday breakfast, or would you like this week to yourself?”"
+        },
+        "Se": {
+          "title": "Learn from a small change on the spot",
+          "signals": [
+            "You watch what is happening now.",
+            "You inspect a sample before choosing.",
+            "You adjust to changes in the room.",
+            "You look for feedback from a quick trial."
+          ],
+          "practice": [
+            "Describe one detail without interpreting it.",
+            "Change just one thing.",
+            "Record the immediate effect.",
+            "Look again the next day."
+          ],
+          "start": "Observe the situation directly",
+          "next": "run a small trial and watch the response",
+          "check": "What changed in front of you that the plan missed?",
+          "alt": "A camera capturing a moving sun",
+          "question": "What can I try with what is in front of me?",
+          "scene": "Two fabrics look alike online. Fold a swatch of each and see how it hangs. A smooth drape tells you little about how either fabric will wash, so check a washed sample too.",
+          "risk": "The most vivid immediate response can eclipse what happens later.",
+          "benefit": "A short demonstration makes feedback immediate. When someone describes a confusing form, watch them try it once. Where their hand stops can reveal a missing cue that neither of you thought to mention.",
+          "hand": "A quick trial can look like a final decision. Specify when you will stop and review.",
+          "say": "Can we try this once and then see how it felt?",
+          "stress": "The loudest signal may dominate. Take a second reading.",
+          "care": "Describe what you saw and let the other person explain it.",
+          "environment": "When a decision depends on how something feels in use, ask to watch a real attempt. Note where the person pauses before offering any help.",
+          "pressureCase": "A visible snag can draw all your attention. Before changing the whole setup, see if a second person meets the same obstacle under similar conditions.",
+          "repair": "Getting up to fix a problem can look like walking away from the conversation. “I can take care of that now, but I want to hear the rest first. What happened next?”",
+          "experiment": "Change one detail in a mock-up. Ask two people to try it without guidance. Record where their actions diverge before choosing a version.",
+          "dispute": "Fixing what is visible may leave the original disagreement untouched. “I can replace the cup. Was it the way I handled your things that bothered you?”",
+          "space": "A spontaneous visit can interrupt someone’s rest. “I’m nearby and would love to see you. Would another day be better?”"
+        }
+      },
+      "careers": {
+        "urban-and-regional-planners": {
+          "name": "Urban and Regional Planners",
+          "keys": [
+            "Ni",
+            "Si",
+            "Te"
+          ],
+          "task": "Compare population scenarios against recent transport records.",
+          "trial": "Do you enjoy revising a map when the counts change? Mark one change on a familiar route.",
+          "interview": "When residents disagree with a proposal, who revises the map and who explains the trade-offs at the public meeting?",
+          "connection": "Ni suggests a shift in travel patterns. Si checks the same dates last year for a seasonal explanation."
+        },
+        "writers-and-authors": {
+          "name": "Writers and authors",
+          "keys": [
+            "Ne",
+            "Fi",
+            "Ni"
+          ],
+          "task": "Develop several angles for one story and edit for an audience.",
+          "trial": "How do you handle cuts? Draft two openings and drop one after feedback.",
+          "interview": "On the last assignment, how much time went into gathering material, drafting and revising someone else’s edits?",
+          "connection": "Ne offers a second opening for the same story. Fi asks which version treats the person you interviewed fairly."
+        },
+        "computer-systems-analysts": {
+          "name": "Computer Systems Analysts",
+          "keys": [
+            "Ti",
+            "Te",
+            "Si"
+          ],
+          "task": "Turn an ambiguous request into rules and test exceptions.",
+          "trial": "Can you tolerate repeated debugging? Write three cases for a checkout rule.",
+          "interview": "When two teams describe the same requirement differently, who interviews users and who writes the acceptance cases?",
+          "connection": "Ti separates a duplicate order from a repeat purchase. Te turns that distinction into a test the team can run."
+        },
+        "project-management-specialists": {
+          "name": "Project management specialists",
+          "keys": [
+            "Te",
+            "Ni",
+            "Fe"
+          ],
+          "task": "Reschedule resources and communicate changes to a team.",
+          "trial": "Would you follow up after a missed deadline? Replan a small event after losing a day.",
+          "interview": "When a delivery slips, can this role change scope or does it mainly collect updates and escalate decisions?",
+          "connection": "Te checks who owns a late task. Ni traces which later commitments could slip as a result."
+        },
+        "craft-artists": {
+          "name": "Craft artists",
+          "keys": [
+            "Fi",
+            "Se",
+            "Si"
+          ],
+          "task": "Choose a material and refine a handmade piece through trials.",
+          "trial": "Are repeated trials appealing? Compare two paper textures for one design.",
+          "interview": "How often do you develop a new design compared with making another batch to the same standard?",
+          "connection": "Fi identifies the detail that gives a piece its character. Se tests whether the material holds that detail after shaping."
+        },
+        "training-and-development-specialists": {
+          "name": "Training and development specialists",
+          "keys": [
+            "Fe",
+            "Ne",
+            "Te"
+          ],
+          "task": "Observe where learners hesitate and adapt a training exercise.",
+          "trial": "Do you want to teach a second time? Revise a short lesson after the first try.",
+          "interview": "Who observes people using a skill after the course, and what can the trainer change in the next session?",
+          "connection": "Fe asks what makes a learner reluctant to practice in public. Ne offers a paired rehearsal or a written walk-through."
+        },
+        "historians": {
+          "name": "Historians",
+          "keys": [
+            "Si",
+            "Ti",
+            "Ni"
+          ],
+          "task": "Cross-check dates and accounts in historical documents.",
+          "trial": "Could you spend time tracing a source? Compare two reports of one event.",
+          "interview": "How much of the last project involved cataloguing sources before you could compare competing accounts?",
+          "connection": "Si compares the dates on two letters. Ti tests whether a difference in calendar conventions explains the discrepancy."
+        },
+        "photographers": {
+          "name": "Photographers",
+          "keys": [
+            "Se",
+            "Fi",
+            "Ne"
+          ],
+          "task": "Adapt framing as light and movement change.",
+          "trial": "Is sorting images as engaging as taking them? Select one of ten frames and justify it.",
+          "interview": "For a typical shoot, how many hours go to client coordination, shooting and selecting images afterward?",
+          "connection": "Se catches a fleeting gesture. Fi weighs whether using that frame respects how the subject agreed to be shown."
+        },
+        "technical-writers": {
+          "name": "Technical writers",
+          "keys": [
+            "Ti",
+            "Si",
+            "Te"
+          ],
+          "task": "Verify technical steps and write instructions another person can follow.",
+          "trial": "Will you revise after a failed attempt? Let a beginner try one paragraph.",
+          "interview": "Can the writer watch a first-time user follow the instructions, or does review stop with subject experts?",
+          "connection": "Ti spots a missing prerequisite. Si retraces the procedure on the earlier version to find when the extra step became necessary."
+        },
+        "survey-researchers": {
+          "name": "Survey researchers",
+          "keys": [
+            "Ni",
+            "Ti",
+            "Fe"
+          ],
+          "task": "Design questions that distinguish competing explanations.",
+          "trial": "Will you inspect missing responses? Pilot one question with three people.",
+          "interview": "When a pilot question confuses respondents, who can revise the wording and arrange a second trial?",
+          "connection": "Ni proposes a reason for fewer visits. Ti checks whether the question separates cost from lack of time."
+        },
+        "graphic-designers": {
+          "name": "Graphic Designer",
+          "keys": [
+            "Ne",
+            "Se",
+            "Fi"
+          ],
+          "task": "Compare visual concepts against a real communication goal.",
+          "trial": "Can you work within a brief? Make two signs using the same text.",
+          "interview": "On a recent project, how many rounds involved exploring concepts and how many were production changes for different formats?",
+          "connection": "Ne sketches several ways to lead the eye. Se checks what a reader actually notices on a small screen."
+        },
+        "instructional-coordinators": {
+          "name": "Instructional Coordinator",
+          "keys": [
+            "Fe",
+            "Te",
+            "Si"
+          ],
+          "task": "Review teaching materials and coordinate changes with instructors.",
+          "trial": "Do you like negotiating revisions? Ask two teachers how they would change one exercise.",
+          "interview": "When a lesson misses its aim, does this role observe a class, coach teachers or revise materials? Ask for the last example.",
+          "connection": "Fe gathers teachers’ concerns about a lesson. Te assigns a revision and sets a date to try it in class."
+        }
+      }
+    },
+    "zh-CN": {
+      "functions": {
+        "Ni": {
+          "title": "从几处变化中看出方向",
+          "signals": [
+            "会留意几次小决定里相似的变化。",
+            "想知道同一种迹象继续出现会怎样。",
+            "有时先有预感，之后才说得出依据。",
+            "一个关键例外会让你重想原来的趋势。"
+          ],
+          "practice": [
+            "为自己的预判写上日期。",
+            "列出两条互相独立的观察。",
+            "找一个也能解释这些现象的原因。",
+            "约定什么情况出现时就调整方向。"
+          ],
+          "start": "从几条线索里找一个可能的方向",
+          "next": "推测接下来会出现的迹象",
+          "check": "如果预测落空，哪条线索被高估了？",
+          "alt": "黄铜望远镜与连成图案的星群",
+          "question": "这些变化往下发展，可能指向哪里？",
+          "scene": "三次活动接连改期，议程也一再缩短。你猜团队准备换方向，先去看原始计划和场地记录。如果只是场地连续被占用，目标和资源都没变，就有理由收回这个判断。",
+          "risk": "太早认定只有一种解释，省略与他人核对的过程。",
+          "benefit": "把多条线索收束为可以继续验证的方向。可以用具体记录来回看这种预感的来源，以及后来有哪些证据支持或修正了它。",
+          "hand": "推测容易被听成定论。交接时标明哪些只是暂时解释。",
+          "say": "我有个猜测，你看我漏掉了什么？",
+          "stress": "若只剩一种结局，回看最新的现场记录。",
+          "care": "先问对方预期怎样发展，再说自己的判断。",
+          "environment": "给自己留一段不被打断的时间，把几份材料放在一起读。开会前圈出其中一条来源有误时会跟着改变的结论。",
+          "pressureCase": "对方只回了一句，你可能已经在想整个项目会怎样收场。先抄下原话，问清这句话具体决定了哪件事，再改计划。",
+          "repair": "两次晚饭取消后，说“你在疏远我”可能让对方忙着辩解。可以说“我有点想念一起吃饭的晚上，你这两周过得怎么样？”听完再约时间。",
+          "experiment": "会前写下一个预判和一条能推翻它的迹象。会后圈出那些必须换个说法才符合预判的细节。",
+          "dispute": "想把几件事串在一起时，先谈最近那件。“我把这次变动理解成我们在渐渐疏远。你当时怎么看？”",
+          "space": "你已经想到几个月以后，对方可能觉得还没答应就被安排好了。“先约这个周末，下个月等你想好了再说，可以吗？”"
+        },
+        "Ne": {
+          "title": "从一个提示想出几条新路",
+          "signals": [
+            "一个细节常引出好几种想法。",
+            "会把别处见过的做法借到眼前。",
+            "讨论僵住时，愿意另提一种解释。",
+            "听到一个建议，容易接着想到第二个。"
+          ],
+          "practice": [
+            "给发散留三分钟。",
+            "借用一个不同行业的点子。",
+            "用同一条件检查两个选项。",
+            "选一个可以留到下次的想法。"
+          ],
+          "start": "从现有条件里打开几种可能",
+          "next": "再找一条到达目标的路",
+          "check": "不再增加选项，你现在能试哪一个？",
+          "alt": "长出新芽的灯泡",
+          "question": "现有线索还能组合出哪些可能？",
+          "scene": "门口闲着一张桌子，你想到了维修台、交换角和画画区。问过邻居才知道，大家只想放下手里的菜再掏钥匙。这个时候，留一张空桌反而更有用。",
+          "risk": "不断增加选项，削弱原本已经可以推进的决定。",
+          "benefit": "提出替代方案，发现跨情境的联系。这个做法可以为熟悉的流程打开一个出口。给探索设置一个范围，会更容易让新点子进入实际行动。",
+          "hand": "提议太多像在反复改计划。先讲清目前采用哪一个。",
+          "say": "你想听新办法，还是想让我先听完？",
+          "stress": "若不断冒出新点子，午前选一个做小试验。",
+          "care": "先问对方现在想听点子还是想敲定方案。",
+          "environment": "方案初审时可以多提几条路。先问团队最晚什么时候要定下一个方案，以及哪条限制足以淘汰其他选项。",
+          "pressureCase": "遇到阻力就换点子，伙伴可能不知道上次的决定还算不算。先把新想法记在旁边，试试原方案能否解决眼前的困难。",
+          "repair": "朋友说搬家太累。你连提三个新住处，可能像在质疑当初的选择。试着问“哪一段最累？我可以先听你说。”",
+          "experiment": "挑两次相似的决定，一次只想三个方案。另一次继续发散，记录多出的想法有没有改变最后的选择。",
+          "dispute": "一再提供新方案，可能像在回避原先的请求。“我先不提新办法了，原计划里你最在意哪一部分？”",
+          "space": "一次邀请连带好几个活动，对方可能觉得整个晚上都要交出来。“我想和你看展，晚饭到时再决定就好。”"
+        },
+        "Ti": {
+          "title": "弄清一条规则到底指什么",
+          "signals": [
+            "会问关键词包含哪些情况。",
+            "能留意到两个例子互相矛盾。",
+            "想顺着步骤看看结论是怎么来的。",
+            "一个反例可能让你重新界定概念。"
+          ],
+          "practice": [
+            "用一句话复述规则。",
+            "找一个恰好落在边界的例子。",
+            "把前提和结论分两行写。",
+            "不用术语解释一个例外。"
+          ],
+          "start": "拆开解释，看它能否自洽",
+          "next": "用一个例外核对前提",
+          "check": "原来的解释和验收标准用的是同一个定义吗？",
+          "alt": "三角尺与相扣的几何形状",
+          "question": "这个解释自身是否一致，有没有例外？",
+          "scene": "桌游允许每回合交换一次。奖励行动算新回合吗？你把同一局按两种定义各推演一次。要是规则已经写得很清楚，就该检查有谁漏走了一步，继续改定义帮不上忙。",
+          "risk": "局部逻辑虽然严密，却没有回应当事人眼前的问题。",
+          "benefit": "澄清概念、检验推理，让规则更容易解释。你可以把它当作一项可以选择使用的策略，在讨论已经形成共识时，再问一次定义和证据是否一致。例如，“已解决”指发出处理方法，还是用户确认有效？",
+          "hand": "追问定义容易被当成反对。先说哪项决定会受影响。",
+          "say": "这个词对我们各自意味着什么，能对一下吗？",
+          "stress": "若反复推敲定义，先确定一个能用的例子。",
+          "care": "指出矛盾前，先复述对方的顾虑。",
+          "environment": "在允许讨论例外的评审里，带一个符合规则的例子和一个差一点的例子。让实际经办人独立判断一次。",
+          "pressureCase": "你可能用最后一小时打磨一个对决定没影响的词。把两种定义套进争议案例，如果结论相同，先记下歧义，留到以后处理。",
+          "repair": "急着纠正迟到几分钟，容易让对方觉得白等的感受被忽略了。可以说“我听到你说一个人等很难受。下次晚多久我们就发消息，好吗？”",
+          "experiment": "把一条规则和两个边界案例交给同事，请他说明判断过程。只修改导致两人得出不同结论的那句话。",
+          "dispute": "追问用词容易让人觉得被盘问。“你说希望我提前告诉你，前一晚发消息来得及吗？”",
+          "space": "你沉默着想弄清矛盾，对方可能以为你不愿再谈。“你刚才说的我还在想，等我散完步接着聊好吗？”"
+        },
+        "Te": {
+          "title": "让计划有看得见的终点",
+          "signals": [
+            "会先问怎样才算完成。",
+            "在意下一步由谁负责。",
+            "资源变化时会重新排任务。",
+            "希望结果能让别人核对。"
+          ],
+          "practice": [
+            "选一个能直接观察的结果。",
+            "和伙伴确认谁来执行。",
+            "在日历上写下回看日期。",
+            "查一项指标可能漏掉的变化。"
+          ],
+          "start": "围绕目标安排工作",
+          "next": "落实负责人、期限和检查标准",
+          "check": "有没有可能指标变好了，原来的问题却还在？",
+          "alt": "夹板计划表和三级台阶",
+          "question": "用什么标准判断进展，怎样把事情安排好？",
+          "scene": "邻里活动一再延期。小周负责在周五前确认场地，以收到预约回执为准。如果场地已订好，大家却还没谈拢活动目的，再加一道截止时间也解决不了分歧。",
+          "risk": "先追求完成速度，尚未确认目标是否值得做。",
+          "benefit": "将目标拆为可执行步骤，让进度可见。这个策略能帮助关系中的共识落地，尤其适合把“大家都同意”转换成“谁在何时完成什么”。",
+          "hand": "给出期限容易听成命令。先问谁有余力接手。",
+          "say": "我可以陪你排个计划，现在需要吗？",
+          "stress": "排期太紧时，留一个听取反馈的空档。",
+          "care": "把烦恼拆成任务前，先问对方是否需要建议。",
+          "environment": "几个人共用一个期限时，把交接条件写在大家看得到的地方。问下一个人拿到什么才能开工，清单打完勾也可能仍让人等。",
+          "pressureCase": "赶时间时你可能只盯着结单数，用户却一再重开工单。提高目标之前，读一读最近两次重开的原因。",
+          "repair": "伴侣说这周很难熬，马上分配家务可能让人觉得被接管了。试着问“今晚一起排个计划有用吗？还是想让我坐下来陪你一会儿？”",
+          "experiment": "交接前猜一下对方会追问什么。记下实际追问次数，下一次只调整一条验收条件。",
+          "dispute": "强调截止时间，听起来可能像在下最后通牒。“最晚周五要预订，你做决定前还想了解什么？”",
+          "space": "把空闲都排满，可能挤掉对方休息的时间。“只定好去探望的时间，周日剩下的时间都留白，好吗？”"
+        },
+        "Fi": {
+          "title": "选择自己愿意承担的事",
+          "signals": [
+            "承诺之前会先想一想。",
+            "能觉察自己什么时候答应得勉强。",
+            "会考虑一个选择对自己意味着什么。",
+            "愿意为重视的少数意见留位置。"
+          ],
+          "practice": [
+            "说出一条想守住的原则。",
+            "写下一个真实的拒绝理由。",
+            "提出一个范围更小的承诺。",
+            "事后看看这份承诺是否仍合心意。"
+          ],
+          "start": "辨认自己在意的价值",
+          "next": "核对哪个选择真心愿意支持",
+          "check": "如果没人知道你的决定，你会怎么选？",
+          "alt": "中心有心形指针的罗盘",
+          "question": "在这件事里，我真正愿意坚持的是什么？",
+          "scene": "有人邀你直接加入已满员的小组。你在意公平，先问候补名单怎么处理。如果名单上的人都已婉拒，接受邀请也可能符合你在意的原则。",
+          "risk": "等到已经很委屈，才发现先前答应的事情不符合自己的意愿。",
+          "benefit": "保持个人立场，识别愿意投入的理由。当外部期待较多时，先辨认自己愿意投入和不愿接受的部分，会帮助你做出更可持续的承诺。",
+          "hand": "没说出口的保留容易被忽略。同意前先说明一条界限。",
+          "say": "我很在意这件事，但需要想一想再答应。",
+          "stress": "若触及底线就想退出，先说出具体界限。",
+          "care": "说明自己在意哪一点，也问对方最在意什么。",
+          "environment": "决定会影响发言机会少的人时，留点时间说清牵涉哪项承诺。即使改用别人的方案，你仍想保留什么？",
+          "pressureCase": "匆忙的让步可能让你觉得原则遭到放弃。先问哪些安排只是暂时的、谁能重议，再决定今天必须说清哪条边界。",
+          "repair": "离开房间整理感受，可能被看成拒绝交流。可以说“我想诚实回答。让我走一走，八点打给你好吗？”即使没想好也按时联系。",
+          "experiment": "把重视的原则写成同事能看到的一个动作。问他有没有看到，以及他当时是怎么理解的。",
+          "dispute": "坚持底线时，对方可能听成你在评判他。“没得到同意，我不能讲那个故事。我们还能用什么例子？”",
+          "space": "想独处可能被看成失望。“我今天过得很开心，今晚想安静待一会儿，明天再打给你。”"
+        },
+        "Fe": {
+          "title": "问清一个安排对大家意味着什么",
+          "signals": [
+            "会留意谁还没发言。",
+            "愿意询问当事人的感受。",
+            "会根据回应调整措辞。",
+            "想核对大家是否真的同意。"
+          ],
+          "practice": [
+            "私下邀请安静的伙伴说说看法。",
+            "给团队留一个表达异议的渠道。",
+            "说出自己的一项偏好。",
+            "问清对方真正想要的支持。"
+          ],
+          "start": "与参与者核对彼此期待",
+          "next": "问受影响的人怎样安排更合适",
+          "check": "你把谁的沉默当成了同意？",
+          "alt": "两只对话气泡搭成的桥",
+          "question": "这件事对参与的人意味着什么？",
+          "scene": "会议改到晚上，一位同事忽然不说话了。你私下问新时间是否方便。对方也许只是在记笔记，反而喜欢晚上开会。先听回答，再决定要不要替大家提议改期。",
+          "risk": "为了快速达成共识，把自己的不同意见留到最后。",
+          "benefit": "察觉互动中的需求，帮助各方把期待说清楚。讨论卡住时，你可能先确认谁没有被听见，再尝试让大家重新对齐。需要进一步观察的是，这种协调来自自己的意愿，还是在当时不得不承担。",
+          "hand": "点头可能只是礼貌。给不同意见一次单独表达的机会。",
+          "say": "刚才你停了一下，还有什么想说的吗？",
+          "stress": "若大家很快同意，请一人提出反对理由。",
+          "care": "对方沉默时，确认一下他的想法再判断是否同意。",
+          "environment": "集体决定前留一个私下提出异议的渠道。比较会后收到的反馈和会上听见的赞同。",
+          "pressureCase": "为了结束尴尬的沉默，你可能顺手揽下额外工作。答应前看一眼日程，说清哪件原有任务要让位。",
+          "repair": "忙着打圆场时，自己的失望可能没人知道。可以说“我知道你想帮忙。计划改了我却没参与，心里有点失落。下次一起定好吗？”",
+          "experiment": "先说自己的偏好，再听大家的选择。会后看看是否有人提出了你原以为没人想要的选项。",
+          "dispute": "太快说“都行”，分歧就不容易被看见。“刚才大家急着走，我答应得有点快。能再讲讲我的顾虑吗？”",
+          "space": "连续问候可能让人觉得必须马上回复。“今晚不用回我。你希望我明天再问问吗？”"
+        },
+        "Si": {
+          "title": "用熟悉的经验比出今天的不同",
+          "signals": [
+            "会回想平常做起来是什么感觉。",
+            "容易注意到少了一步。",
+            "愿意拿记录核对记忆。",
+            "会记得旧办法生效的条件。"
+          ],
+          "practice": [
+            "先描述平常的一天。",
+            "找出今天第一处不同。",
+            "核对一份有日期的记录。",
+            "删掉一个已经没用的步骤。"
+          ],
+          "start": "想起一段可供比较的经历",
+          "next": "找一个有日期的旧例对照",
+          "check": "这次有什么条件和上次不同？",
+          "alt": "夹着一片叶子的观察笔记",
+          "question": "以前遇到相似情况时，什么真正管用？",
+          "scene": "面包比上次紧实。你翻出记录，对照面粉和发酵时间。两项都没变，厨房却冷了几度。照搬上次的计时，反而可能再做出一炉偏硬的面包。",
+          "risk": "用过去有效的方法处理一个条件已经改变的问题。",
+          "benefit": "记住细节、保持连续性，及时发现偏离。既有流程让你更容易判断下一步，也可能让你对没有先例的尝试需要更多准备。将经验写出适用条件，有助于区分可靠的方法与过时的习惯。",
+          "hand": "引用旧例容易像在立规矩。补充这次和上次的区别。",
+          "say": "我记得的不太一样，你印象最深的是什么？",
+          "stress": "若想照搬旧办法，先核实这次变了什么。",
+          "care": "回忆同一件事时，问对方记得哪些不同的细节。",
+          "environment": "处理重复任务时，找一份标有日期的旧案例和今天的要求对照，标出第一处已经不成立的条件。",
+          "pressureCase": "以前的失败可能让新提议听起来像在重蹈覆辙。找出后来加的一项保障，看看它能不能解决当初的问题。",
+          "repair": "记得对方从前的喜好很贴心，但替他决定也可能让人不自在。“我订了你去年喜欢的安静餐厅。这次会不会更想去热闹一点的地方？”",
+          "experiment": "把旧清单用在有变化的任务上。试着省去一个非必要步骤，核对结果有没有受影响，还是仅仅觉得不习惯。",
+          "dispute": "提起旧约定可能被听成翻旧账。“上次我们约好打电话，后来有什么情况变化了吗？”",
+          "space": "习惯的聚会也可能变成负担。“这周日还想像往常一样一起吃早饭吗？想自己休息也可以。”"
+        },
+        "Se": {
+          "title": "在现场试一小步，看结果怎样",
+          "signals": [
+            "会看眼前正在发生什么。",
+            "选择前想亲手看过样品。",
+            "现场一变就调整做法。",
+            "愿意从小试验里找反馈。"
+          ],
+          "practice": [
+            "只描述一个细节，暂不解释。",
+            "一次只改一件事。",
+            "记下当下的效果。",
+            "第二天再来看一次。"
+          ],
+          "start": "直接观察现场情况",
+          "next": "做个小试验看现场反应",
+          "check": "眼前出现了什么计划里没有的变化？",
+          "alt": "捕捉移动光影的相机",
+          "question": "眼前正在发生什么，我可以先做哪一步？",
+          "scene": "两块布在照片里几乎一样。你拿起小样折一下，看它怎么垂下来。手感好却不代表水洗后不变形，还要找一块洗过的小样再比较。",
+          "risk": "被眼前最明显的信号吸引，漏看后续影响。",
+          "benefit": "关注即时变化，通过实际尝试获得反馈。操作、演示和面对面反馈，可能比继续想象更能帮助你判断。例如，听到有人说表格不好填时，请他实际操作一次。手指停住的地方，也许正缺少一个提示。",
+          "hand": "马上试做可能让人以为方案已定。说好何时停下来回看。",
+          "say": "我们能先试一次，再聊聊感受吗？",
+          "stress": "若最显眼的信号占据注意，换个时间再观察一次。",
+          "care": "说出亲眼看到的行为，请对方解释。",
+          "environment": "判断取决于使用体验时，先看一次实际操作。别急着帮忙，记下对方在哪一步停住了。",
+          "pressureCase": "眼前的卡顿可能占满注意力。动手改掉整套流程前，看第二个人在相似条件下是否也会卡在同一处。",
+          "repair": "起身去解决问题，可能让对方以为你不想继续听。“这件事我现在能处理，不过我想先听完。后来发生了什么？”",
+          "experiment": "在样稿里只改一个细节。请两个人在没有提示的情况下各试一次，记下他们从哪一步开始做得不同，再选版本。",
+          "dispute": "眼前的问题修好了，分歧可能还在。“杯子我能补。你介意的是我没问就动了你的东西吗？”",
+          "space": "临时上门可能打断对方休息。“我刚好在附近，很想见你。改天会不会更方便？”"
+        }
+      },
+      "careers": {
+        "urban-and-regional-planners": {
+          "name": "城乡与国土空间规划人员",
+          "keys": [
+            "Ni",
+            "Si",
+            "Te"
+          ],
+          "task": "用近期交通记录核对人口变化假设。",
+          "trial": "愿意在数据变化时反复修图吗？在熟悉的路线图上标一处变化。",
+          "interview": "居民对方案有分歧时，谁负责改图，谁在说明会上解释取舍？",
+          "connection": "Ni 推测出行路线在变，Si 调出去年同期记录，检查是否只是季节波动。"
+        },
+        "writers-and-authors": {
+          "name": "作家与作者",
+          "keys": [
+            "Ne",
+            "Fi",
+            "Ni"
+          ],
+          "task": "从同一素材发展几种角度，按读者需要修改。",
+          "trial": "能接受删稿吗？试写两个开头，听反馈后舍弃一个。",
+          "interview": "最近一篇稿子，收集素材、起草和按编辑意见返工各花了多久？",
+          "connection": "Ne 让同一个故事有几种开头，Fi 追问哪一种更尊重受访者的本意。"
+        },
+        "computer-systems-analysts": {
+          "name": "计算机系统分析师",
+          "keys": [
+            "Ti",
+            "Te",
+            "Si"
+          ],
+          "task": "把含糊的需求写成规则，再检查例外。",
+          "trial": "愿意重复排错吗？为一条结账规则写三个测试用例。",
+          "interview": "两个团队对同一需求说法不同时，谁访谈用户，谁编写验收用例？",
+          "connection": "Ti 区分重复下单和主动复购，Te 把区别写成团队能执行的验收步骤。"
+        },
+        "project-management-specialists": {
+          "name": "项目管理专员",
+          "keys": [
+            "Te",
+            "Ni",
+            "Fe"
+          ],
+          "task": "协调资源，把进度变化传达给团队。",
+          "trial": "愿意跟进延期吗？假设少了一天，重排一场小活动。",
+          "interview": "交付延期时，这个岗位能调整范围吗？哪些决定需要汇总进度后交给上级？",
+          "connection": "Te 确认延期任务由谁跟进，Ni 顺着依赖关系推测哪些承诺也会受影响。"
+        },
+        "craft-artists": {
+          "name": "工艺艺术家",
+          "keys": [
+            "Fi",
+            "Se",
+            "Si"
+          ],
+          "task": "选择材料，通过试做调整手工作品。",
+          "trial": "喜欢反复试做吗？用两种纸张比较同一设计的效果。",
+          "interview": "设计新款和按同一标准重复制作，一周里各占多少时间？",
+          "connection": "Fi 选出最想保留的作品细节，Se 试做后查看材料成形时还留不留得住它。"
+        },
+        "training-and-development-specialists": {
+          "name": "培训与发展专员",
+          "keys": [
+            "Fe",
+            "Ne",
+            "Te"
+          ],
+          "task": "观察学员在哪里迟疑，据此调整练习。",
+          "trial": "愿意再教一遍吗？试讲一小段，按听众反应修改。",
+          "interview": "课后谁观察学员有没有用上新技能？培训师下次能调整哪些环节？",
+          "connection": "Fe 了解学员为何不愿当众演练，Ne 想出两人预演或书面推演等替代方案。"
+        },
+        "historians": {
+          "name": "历史学家与文史研究员",
+          "keys": [
+            "Si",
+            "Ti",
+            "Ni"
+          ],
+          "task": "交叉核对史料里的日期和不同叙述。",
+          "trial": "愿意追查出处吗？找两份记录对照同一件事。",
+          "interview": "上一个项目中，正式比较不同叙述之前，整理史料目录花了多久？",
+          "connection": "Si 对照两封信的落款日期，Ti 核对不同历法能否解释时间上的矛盾。"
+        },
+        "photographers": {
+          "name": "摄影师",
+          "keys": [
+            "Se",
+            "Fi",
+            "Ne"
+          ],
+          "task": "观察光线与动作变化，及时调整构图。",
+          "trial": "也喜欢选片吗？十张照片选一张，说说理由。",
+          "interview": "一次普通拍摄里，客户沟通、现场拍摄和后期选片各要几个小时？",
+          "connection": "Se 捕捉转瞬即逝的动作，Fi 考虑选用这张照片是否尊重拍摄前的约定。"
+        },
+        "technical-writers": {
+          "name": "技术写作者",
+          "keys": [
+            "Ti",
+            "Si",
+            "Te"
+          ],
+          "task": "核对技术步骤，写成别人能操作的说明。",
+          "trial": "别人照做失败后愿意再改吗？请新手试读一段。",
+          "interview": "作者能观察新用户照说明操作吗？还是只由领域专家审阅？",
+          "connection": "Ti 找出漏写的前提，Si 在旧版本重走一遍流程，确认从哪一版开始需要补这一步。"
+        },
+        "survey-researchers": {
+          "name": "调查研究员",
+          "keys": [
+            "Ni",
+            "Ti",
+            "Fe"
+          ],
+          "task": "设计能区分不同解释的调查问题。",
+          "trial": "也愿意检查漏答吗？找三个人试答同一道题。",
+          "interview": "试填时有人误解题意，谁能修改措辞并安排第二轮试填？",
+          "connection": "Ni 提出到访减少的原因，Ti 检查问法能否区分费用太高和时间不够。"
+        },
+        "graphic-designers": {
+          "name": "平面设计师",
+          "keys": [
+            "Ne",
+            "Se",
+            "Fi"
+          ],
+          "task": "对照传播目的，比较不同视觉方案。",
+          "trial": "能在限制下创作吗？用同一句话做两种标牌。",
+          "interview": "上一个项目里，有几轮在探索创意，有几轮在适配不同尺寸和媒介？",
+          "connection": "Ne 试画几条不同的视觉路线，Se 在小屏幕上观察读者第一眼落在哪儿。"
+        },
+        "instructional-coordinators": {
+          "name": "课程与教学协调员",
+          "keys": [
+            "Fe",
+            "Te",
+            "Si"
+          ],
+          "task": "审阅教学材料，与教师协调修改。",
+          "trial": "愿意协调不同意见吗？请两位老师谈同一道练习怎么改。",
+          "interview": "教学效果不及预期时，这个岗位要听课、辅导教师还是改教材？请对方讲一次最近的经历。",
+          "connection": "Fe 收集教师对一节课的顾虑，Te 确认由谁修改、哪天进课堂试用。"
+        }
+      }
+    },
+    "zh-TW": {
+      "functions": {
+        "Ni": {
+          "title": "從幾個變化看出走向",
+          "signals": [
+            "會留意幾次小決定裡相似的變化。",
+            "想知道同樣的跡象持續下去會怎樣。",
+            "有時先有預感，之後才說得出根據。",
+            "遇到關鍵例外，會回頭想原來的推測。"
+          ],
+          "practice": [
+            "在預測旁記下日期。",
+            "列出兩個彼此獨立的觀察。",
+            "試著找另一個說得通的原因。",
+            "訂出需要改變方向的條件。"
+          ],
+          "start": "把幾條線索串成一個可能的方向",
+          "next": "推想接下來會看到什麼跡象",
+          "check": "如果沒猜中，哪個線索被看得太重？",
+          "alt": "黃銅望遠鏡和連成圖案的星群",
+          "question": "這幾次變動看起來會走向哪裡？",
+          "scene": "活動接連改期，流程也愈排愈短。你猜團隊打算轉向，於是找出企畫書和場地借用紀錄。要是每次都剛好借不到教室，目標和人力也沒變，原先的推測就得調整。",
+          "risk": "太早認定只有一種解釋，就省了向別人求證的步驟。",
+          "benefit": "專案改了好幾次方向時，先把每次調整的日期記下來。如果這些變動有共同原因，下一次應該會看到什麼？保留原先的筆記，回頭看才知道哪些地方猜錯了。",
+          "hand": "推測容易被當成定論。交接時註明哪些只是暫時的解釋。",
+          "say": "我有個猜測，你覺得我漏了什麼？",
+          "stress": "若覺得結局已定，回頭看最新的現場紀錄。",
+          "care": "先問對方覺得事情會怎麼走，再說自己的判斷。",
+          "environment": "找一段不會被打斷的時間，把幾份資料攤開來看。開會前先圈出哪些結論會因為一筆資料有誤而改變。",
+          "pressureCase": "對方只回了一句，你可能已經想到整個案子會怎麼收尾。把原話寫下來，先問清楚這句話決定了什麼，再改計畫。",
+          "repair": "晚餐兩度取消，直接說「你在疏遠我」很容易讓人急著解釋。試試「我有點想念一起吃飯的晚上，你這兩週過得怎麼樣？」聽完再約時間。",
+          "experiment": "會前寫下一個預測和一個足以推翻它的跡象。會後圈出哪些細節得換個說法才符合預測。",
+          "dispute": "想把幾件事串起來時，先聊最近那件。「我把這次變動看成我們漸漸疏遠的跡象。你當時怎麼想？」",
+          "space": "你已經想到幾個月以後，對方可能覺得還沒答應就被排好行程了。「先約這週末，下個月等你想好再說，好嗎？」"
+        },
+        "Ne": {
+          "title": "從一個提示想到幾條新路",
+          "signals": [
+            "小細節會引出好幾個點子。",
+            "會把別處看過的方法挪來試試。",
+            "討論卡住時，願意換個說法。",
+            "別人的提議常讓你想到另一招。"
+          ],
+          "practice": [
+            "留三分鐘自由發想。",
+            "借用一個別行的點子。",
+            "用同一個條件比較兩個選項。",
+            "挑一個想法留待下次。"
+          ],
+          "start": "從手邊的條件打開幾種可能",
+          "next": "另外想一條達成目標的路",
+          "check": "不再加選項的話，現在能試哪一個？",
+          "alt": "長出新芽的燈泡",
+          "question": "手邊的線索還能拼出什麼可能？",
+          "scene": "大門邊多了一張桌子，你想到能辦修繕小站、交換市集或塗鴉角。問了住戶才發現，大家買菜回來只想騰出手找鑰匙。這回，桌面留白更實用。",
+          "risk": "一直加選項，原本能試的點子反而擱著。",
+          "benefit": "討論卡住時，可以借用別的場合的做法。像是把圖書館的借閱方式用在社區工具間，先想清楚什麼能借走、什麼得留在現場，再決定要不要試。",
+          "hand": "點子一多，別人可能以為計畫又變了。先說現在採用哪個。",
+          "say": "你想聽新點子，還是希望我先聽完？",
+          "stress": "點子愈來愈多時，中午前挑一個試做。",
+          "care": "先問對方想多聽幾種做法，還是想先定案。",
+          "environment": "提案初期適合多想幾條路。先問團隊最晚何時得定案，哪個限制可以幫忙刪去其他選項。",
+          "pressureCase": "一碰到阻力就換點子，夥伴可能搞不清楚上回的決定還算不算。先記下新想法，看看原方案能不能處理眼前的困難。",
+          "repair": "朋友說搬家好累。你一口氣提了三個新住處，對方可能以為你嫌他選錯了。試著問「哪一段最累？我先聽你說就好。」",
+          "experiment": "找兩次類似的決定，一次想到三個選項就停。另一次繼續發想，記下多出來的點子有沒有改變最後的選擇。",
+          "dispute": "提了一個又一個新方案，容易讓人覺得你在迴避原本的請求。「先不想新點子，原來的安排你最在意哪一段？」",
+          "space": "一次約了好幾個活動，對方可能覺得整晚都得空出來。「我想跟你去看展，晚餐到時再決定就好。」"
+        },
+        "Ti": {
+          "title": "釐清一條規則究竟在說什麼",
+          "signals": [
+            "會問關鍵詞包含哪些情況。",
+            "會注意到兩個例子互相矛盾。",
+            "想沿著步驟看結論怎麼來。",
+            "反例可能讓你重新界定概念。"
+          ],
+          "practice": [
+            "用一句話重述規則。",
+            "找一個剛好落在邊界的例子。",
+            "把前提和結論分兩行寫。",
+            "不用術語說明一個例外。"
+          ],
+          "start": "拆開說法，看看前後是否一致",
+          "next": "用一個例外核對前提",
+          "check": "原來的說法和驗收標準用的是同一個定義嗎？",
+          "alt": "三角板和相扣的幾何圖形",
+          "question": "這套說法前後一致嗎？有例外嗎？",
+          "scene": "桌遊規定每回合只能交換一次。多走一步算新回合嗎？你用兩種解讀各玩一次。若說明書已經交代清楚，回頭查有沒有人漏走一步，可能更快找到原因。",
+          "risk": "道理講得很完整，卻沒回答對方眼前的問題。",
+          "benefit": "把定義說清楚，決定才容易解釋。兩組人都說問題已解決，究竟是已寄出做法，還是顧客也確認有用？找一件只符合前者的例子來試。",
+          "hand": "追問定義容易讓人覺得你在反對。先說哪個決定會受影響。",
+          "say": "我們可以對一下這個詞各自的意思嗎？",
+          "stress": "如果一直琢磨定義，先約好一個可用的例子。",
+          "care": "指出矛盾前，先說說你聽到的顧慮。",
+          "environment": "在可以討論例外的審查會上，帶一個符合規則的例子和一個差一點的例子。請承辦人自己判斷看看。",
+          "pressureCase": "最後一小時可能都花在斟酌一個詞。把兩種定義套進爭議案例，若結果相同，先記下疑義，留待下次處理。",
+          "repair": "急著更正究竟晚了幾分鐘，對方可能覺得你沒聽見他的委屈。「我知道你自己等很難受。下次晚多久就要傳訊息，我們約一下好嗎？」",
+          "experiment": "拿一條規則和兩個邊界案例請同事判斷，聽聽理由。只改那句讓兩人做出不同決定的話。",
+          "dispute": "一直追問用詞，對方可能覺得被盤問。「你說希望我早點告訴你，前一天晚上傳訊息來得及嗎？」",
+          "space": "你安靜下來想釐清矛盾，對方可能以為你不想談了。「你剛才說的我還在想，散步回來再聊好嗎？」"
+        },
+        "Te": {
+          "title": "讓計畫有看得到的終點",
+          "signals": [
+            "會先問怎樣才算完成。",
+            "在意下一步由誰負責。",
+            "資源改變時會調整工作順序。",
+            "希望成果讓別人也能核對。"
+          ],
+          "practice": [
+            "挑一個看得到的成果。",
+            "跟夥伴確認由誰執行。",
+            "在行事曆上訂下回顧日期。",
+            "找出指標可能漏掉的變化。"
+          ],
+          "start": "依照目標安排工作",
+          "next": "確認負責人、期限和檢查標準",
+          "check": "有沒有可能數字變好，原本的問題卻還在？",
+          "alt": "夾板計畫表和三級階梯",
+          "question": "怎麼知道有進度？接下來怎麼分工？",
+          "scene": "社區活動一延再延。小周接下場地聯繫，週五前把租借確認信貼到群組。若場地早就敲定，大家對活動目的卻各有想法，多排一次進度也無法取得共識。",
+          "risk": "一心趕進度，忘了先確認目標值不值得做。",
+          "benefit": "大家都同意下一步時，請每個人說清楚何時交出什麼，接手的人又怎麼知道已經完成。最後這一問常能找出交接上的空缺。",
+          "hand": "訂期限容易聽起來像命令。先問誰有餘力接手。",
+          "say": "我可以陪你排個計畫，現在需要嗎？",
+          "stress": "行程排滿時，空出一段時間聽意見。",
+          "care": "先問對方需不需要建議，再把煩惱拆成待辦事項。",
+          "environment": "幾個人共用一個期限時，把交接條件寫在大家看得到的地方。問下一位收到什麼才能動手，清單全打勾也可能還得等。",
+          "pressureCase": "趕進度時可能只看結案數，使用者卻一再回報同一件事。調高目標以前，先看最近兩件重新開案的原因。",
+          "repair": "另一半說這週很難熬，馬上分配家事可能讓人覺得你在作主。「今晚一起排一下會有幫助嗎？還是想要我坐著陪你一會兒？」",
+          "experiment": "交接前猜猜對方會追問什麼。記下實際追問的次數，下次只調整一項驗收條件。",
+          "dispute": "強調期限可能聽起來像在逼人表態。「最晚週五得訂位，你決定前還想知道什麼？」",
+          "space": "把空檔都排滿，對方可能沒時間喘口氣。「我們只約好去探望的時間，週日其他時段先空著好嗎？」"
+        },
+        "Fi": {
+          "title": "選擇自己願意承擔的事",
+          "signals": [
+            "答應前會先想一想。",
+            "知道自己什麼時候答應得勉強。",
+            "會想一個選擇對自己有什麼意義。",
+            "願意替自己在意的少數意見留空間。"
+          ],
+          "practice": [
+            "說出一項想守住的原則。",
+            "寫下一個真心想婉拒的理由。",
+            "換成一個範圍小一點的承諾。",
+            "事後再看答應的事是否合心意。"
+          ],
+          "start": "認出自己在乎的價值",
+          "next": "確認哪個選擇真的願意支持",
+          "check": "如果沒人知道你的決定，你會怎麼選？",
+          "alt": "中央有心形指針的羅盤",
+          "question": "這件事裡，我最想守住的是什麼？",
+          "scene": "朋友邀你加入已額滿的小組。你在意先來後到，先問候補怎麼排。若候補的人都已回覆無法參加，接受邀請也能兼顧公平。",
+          "risk": "勉強答應，直到覺得委屈才發現自己其實不願意。",
+          "benefit": "先弄清楚自己的界線，答應的事才比較做得到。朋友想請你每週末幫忙，想想哪一段是自己願意做的，哪些時間需要留給自己。",
+          "hand": "沒說出口的保留容易被忽略。答應前先說一個界線。",
+          "say": "我很在乎這件事，但想先想一想再答應。",
+          "stress": "碰到底線想退開時，先說清楚界線。",
+          "care": "說明你在乎的地方，也問對方最在意哪一點。",
+          "environment": "決定會影響不常有機會發言的人時，留點時間談清楚牽涉哪個承諾。即使最後採用別人的提案，你仍想保留什麼？",
+          "pressureCase": "倉促的讓步可能讓你覺得原則被犧牲了。先問哪些只是暫時安排、誰能再談，再決定今天得講清楚哪條界線。",
+          "repair": "離開房間整理心情，可能被當成不想談。「我想好好回答你。讓我出去走走，八點打給你好嗎？」就算還沒想好也記得準時聯絡。",
+          "experiment": "把在意的原則寫成同事看得到的一個動作。問他有沒有注意到，當時又是怎麼理解的。",
+          "dispute": "堅持界線時，對方可能聽成你在批評他。「沒問過本人，我不能講那段故事。還有別的例子可以用嗎？」",
+          "space": "想獨處可能被當成不開心。「我今天很開心，晚上想自己靜一靜，明天再打給你。」"
+        },
+        "Fe": {
+          "title": "問清楚安排對大家的影響",
+          "signals": [
+            "會留意誰還沒開口。",
+            "願意問當事人的感受。",
+            "會依回應調整說法。",
+            "想確認大家是否真的同意。"
+          ],
+          "practice": [
+            "私下邀請安靜的夥伴談想法。",
+            "留一個可以表達不同意見的管道。",
+            "說出自己的一個偏好。",
+            "問清楚對方希望得到什麼協助。"
+          ],
+          "start": "跟參與者確認彼此的期待",
+          "next": "問受影響的人怎麼安排比較合適",
+          "check": "你把誰的沉默當成了同意？",
+          "alt": "兩個對話泡泡搭成的橋",
+          "question": "這個安排對參與的人各有什麼影響？",
+          "scene": "會議改在晚上，有位夥伴突然安靜下來。你私下問這個時段方不方便。對方可能只是在做筆記，還覺得晚上比較好。聽完再決定要不要提議換時間。",
+          "risk": "急著取得共識，反而把自己的不同意見留到最後。",
+          "benefit": "討論沒有進展時，看看還有誰沒機會說話，可能就會發現原來的安排漏了誰的需要。也留意一下，自己是想幫忙協調，還是大家習慣把這件事交給你。",
+          "hand": "點頭也可能只是客氣。留個私下表達不同意見的機會。",
+          "say": "剛才你停了一下，還想說點什麼嗎？",
+          "stress": "大家很快同意時，請一個人說說反對理由。",
+          "care": "對方停下來時，先確認他的想法再判斷是否同意。",
+          "environment": "做團體決定前，留個私下表達異議的管道。比一比會後收到的意見和會場裡聽到的贊同。",
+          "pressureCase": "為了打破尷尬的沉默，你可能順勢接下額外工作。答應前看一下行事曆，說清楚原本哪件事得往後挪。",
+          "repair": "忙著緩和氣氛，你的失落可能沒人看見。「我知道你想幫忙。計畫改了我卻沒參與，有點失落。下次一起決定好嗎？」",
+          "experiment": "先講自己的偏好，再聽大家的選擇。會後看看有沒有人提到你以為沒人會選的方案。",
+          "dispute": "太快說「都好」，真正的分歧就沒機會說出來。「剛才大家趕著走，我答應得太快了。可以再說說我的顧慮嗎？」",
+          "space": "連著問候可能讓人覺得得立刻回覆。「今晚不用回我。你希望我明天再問一下嗎？」"
+        },
+        "Si": {
+          "title": "拿熟悉的經驗比出今天的不同",
+          "signals": [
+            "會回想平常操作的感覺。",
+            "會注意到少做了一步。",
+            "願意拿紀錄核對記憶。",
+            "會記得舊方法管用的條件。"
+          ],
+          "practice": [
+            "先描述平常的一天。",
+            "找出今天第一處不同。",
+            "核對一份有日期的紀錄。",
+            "拿掉一個已經沒用的步驟。"
+          ],
+          "start": "想起一段能對照的經驗",
+          "next": "找有日期的舊例來比對",
+          "check": "這次有哪個條件跟上次不同？",
+          "alt": "夾著一片葉子的觀察筆記",
+          "question": "以前碰到類似情況，什麼做法真的有用？",
+          "scene": "這次麵包吃起來比較紮實。你翻出筆記核對麵粉和發酵時間。兩項都一樣，廚房卻涼了幾度。照上回的時間出爐，口感可能還是不對。",
+          "risk": "沿用舊方法，容易漏掉這次已經改變的條件。",
+          "benefit": "熟悉的流程能當作比較基準。每週例行工作突然變慢，試著回想上一次順利完成的經過，找出從哪一步開始不一樣，再對照當天的紀錄。",
+          "hand": "提以前的例子可能聽起來像在訂規矩。補充這次哪裡不同。",
+          "say": "我記得的不太一樣，你印象最深的是什麼？",
+          "stress": "想沿用老方法時，先確認這次哪裡變了。",
+          "care": "回想同一件事時，問對方記得哪些不同的細節。",
+          "environment": "遇到重複性工作，找一份有日期的舊案例，和今天的需求比一比，標出第一個已經不成立的條件。",
+          "pressureCase": "上回失敗的經驗可能讓新提案聽來像在走回頭路。找一項後來補上的配套，確認它能不能處理當時的問題。",
+          "repair": "記得以前的喜好很貼心，直接替人決定卻可能讓人不自在。「我訂了你去年喜歡的那間安靜餐廳，這次想不想換個熱鬧點的地方？」",
+          "experiment": "拿舊清單處理有變化的任務。試著略過一個非必要步驟，看看結果真的有差，還是自己不太習慣。",
+          "dispute": "提起以前的約定可能被當成翻舊帳。「上次說好要通電話，後來情況有變嗎？」",
+          "space": "固定的聚會也可能變成負擔。「這週日還想照常一起吃早餐嗎？想自己休息也可以。」"
+        },
+        "Se": {
+          "title": "在現場試一小步，看看結果",
+          "signals": [
+            "會看眼前正在發生什麼。",
+            "選擇前想親手看過樣品。",
+            "現場一變就跟著調整。",
+            "願意從小實驗找回饋。"
+          ],
+          "practice": [
+            "只描述一個細節，先不解釋。",
+            "一次只改一件事。",
+            "記下當下的效果。",
+            "隔天再看一次。"
+          ],
+          "start": "直接觀察現場狀況",
+          "next": "做個小實驗看現場反應",
+          "check": "眼前出現了什麼計畫裡沒想到的變化？",
+          "alt": "捕捉移動光影的相機",
+          "question": "眼前發生了什麼？我可以先試哪一步？",
+          "scene": "兩塊布拍起來幾乎一樣。你把布樣折起來，看看放手後的垂墜感。摸起來舒服也可能下水就縮，還得找洗過的布樣比一比。",
+          "risk": "只看當下最明顯的反應，容易忽略後續影響。",
+          "benefit": "直接示範能很快得到回饋。有人說表單不好填，請他當場操作一次。手指停住的地方，也許少了你們兩人都沒想到要提的提示。",
+          "hand": "馬上動手可能讓人以為方案已定。先說好何時停下來回顧。",
+          "say": "我們可以先試一次，再聊聊感受嗎？",
+          "stress": "若只注意到最明顯的變化，換個時間再觀察。",
+          "care": "先說出親眼看到的情況，讓對方補充原因。",
+          "environment": "遇到跟使用感受有關的決定，先看一次實際操作。先別急著幫忙，記下對方在哪一步停住。",
+          "pressureCase": "眼前的不順可能吸走所有注意力。重整整套流程前，看看下一個人在相似條件下會不會卡在同一處。",
+          "repair": "一站起來要去處理事情，對方可能以為你不想再聽。「這件事我現在能處理，不過我想先聽完。後來怎麼了？」",
+          "experiment": "在樣稿上只改一個細節。請兩個人不看提示各試一次，記下他們從哪一步開始做得不一樣，再決定版本。",
+          "dispute": "眼前的問題處理了，分歧可能還在。「杯子我可以賠。你在意的是我沒問就動了你的東西嗎？」",
+          "space": "臨時拜訪可能打斷對方休息。「我剛好在附近，很想見你。改天會不會比較方便？」"
+        }
+      },
+      "careers": {
+        "urban-and-regional-planners": {
+          "name": "都市與區域規劃人員",
+          "keys": [
+            "Ni",
+            "Si",
+            "Te"
+          ],
+          "task": "拿近期交通紀錄核對人口變化的推測。",
+          "trial": "願意跟著數據反覆修圖嗎？在熟悉的路線圖上標出一處改變。",
+          "interview": "居民對方案有不同意見時，誰負責改圖，誰在說明會上解釋取捨？",
+          "connection": "Ni 推測通勤路線正在改變，Si 翻出去年同期的紀錄，看看是否只是季節因素。"
+        },
+        "writers-and-authors": {
+          "name": "作家與內容創作者",
+          "keys": [
+            "Ne",
+            "Fi",
+            "Ni"
+          ],
+          "task": "從同一份素材想出幾個角度，依讀者需求改稿。",
+          "trial": "能接受刪稿嗎？試寫兩個開頭，聽過回應再刪一個。",
+          "interview": "上次交稿，蒐集素材、寫初稿和依編輯意見改稿各花了多久？",
+          "connection": "Ne 替同一段故事想出幾種開場，Fi 留意哪一版更貼近受訪者的原意。"
+        },
+        "computer-systems-analysts": {
+          "name": "系統分析師",
+          "keys": [
+            "Ti",
+            "Te",
+            "Si"
+          ],
+          "task": "把模糊的需求寫成規則，再檢查例外。",
+          "trial": "願意反覆除錯嗎？替一條結帳規則寫三個測試案例。",
+          "interview": "兩個團隊對需求說法不同時，誰訪談使用者，誰負責寫驗收案例？",
+          "connection": "Ti 釐清重複下單和再次購買的差別，Te 把差別寫成團隊能執行的驗收步驟。"
+        },
+        "project-management-specialists": {
+          "name": "專案管理人員",
+          "keys": [
+            "Te",
+            "Ni",
+            "Fe"
+          ],
+          "task": "調度資源，讓團隊知道進度改變。",
+          "trial": "願意追蹤延誤的工作嗎？假設少了一天，重排一場小活動。",
+          "interview": "交付延誤時，這個職位能調整範圍嗎？哪些事得先彙整進度再請主管決定？",
+          "connection": "Te 確認延誤的工作由誰接手，Ni 順著工作先後順序推估哪些承諾也會受影響。"
+        },
+        "craft-artists": {
+          "name": "工藝創作者",
+          "keys": [
+            "Fi",
+            "Se",
+            "Si"
+          ],
+          "task": "選擇材料，透過試做微調作品。",
+          "trial": "喜歡反覆試做嗎？用兩種紙比較同一款設計。",
+          "interview": "開發新款和依同一規格重複製作，每週各花多少時間？",
+          "connection": "Fi 選出作品最想保留的特色，Se 實際試做，看看材料成形後還留不留得住這個細節。"
+        },
+        "training-and-development-specialists": {
+          "name": "企業教育訓練專員",
+          "keys": [
+            "Fe",
+            "Ne",
+            "Te"
+          ],
+          "task": "觀察學員在哪裡猶豫，再調整練習。",
+          "trial": "願意再教一次嗎？試講一小段，依聽眾的反應修改。",
+          "interview": "課後誰觀察學員有沒有用上新技能？講師下一次能調整哪些環節？",
+          "connection": "Fe 先了解學員不想上台演練的原因，Ne 想出兩人先練或改用紙筆推演的方式。"
+        },
+        "historians": {
+          "name": "歷史學家與文史研究員",
+          "keys": [
+            "Si",
+            "Ti",
+            "Ni"
+          ],
+          "task": "比對史料裡的日期和不同說法。",
+          "trial": "願意花時間追查出處嗎？找兩份紀錄比對同一件事。",
+          "interview": "上個研究案在比對不同說法以前，光是編整史料目錄就花了多久？",
+          "connection": "Si 對照兩封信的署名日期，Ti 檢查曆法不同能不能解釋時間上的出入。"
+        },
+        "photographers": {
+          "name": "攝影師",
+          "keys": [
+            "Se",
+            "Fi",
+            "Ne"
+          ],
+          "task": "觀察光線和動作的變化，隨時調整構圖。",
+          "trial": "也喜歡挑照片嗎？十張挑一張，說說原因。",
+          "interview": "一次常見的拍攝工作，跟客戶溝通、現場拍照和事後挑片各要幾小時？",
+          "connection": "Se 抓住一閃而過的動作，Fi 思考選這張照片是否符合和被攝者的約定。"
+        },
+        "technical-writers": {
+          "name": "技術文件工程師",
+          "keys": [
+            "Ti",
+            "Si",
+            "Te"
+          ],
+          "task": "核對技術步驟，寫成別人能操作的說明。",
+          "trial": "別人照著做卻失敗，願意再改嗎？請新手試讀一段。",
+          "interview": "寫作者有機會看新手照說明操作嗎？還是只交給領域專家審稿？",
+          "connection": "Ti 找出漏寫的前提，Si 用舊版重新操作，確認從哪一版開始得多做這一步。"
+        },
+        "survey-researchers": {
+          "name": "調查研究員",
+          "keys": [
+            "Ni",
+            "Ti",
+            "Fe"
+          ],
+          "task": "設計能區分不同解釋的調查問題。",
+          "trial": "也願意檢查漏答嗎？找三個人試答同一題。",
+          "interview": "預試時有人誤解題意，誰能改題目用語並安排下一輪預試？",
+          "connection": "Ni 推想來訪人數減少的原因，Ti 檢查題目能不能分辨費用太高和時間不夠。"
+        },
+        "graphic-designers": {
+          "name": "平面設計師",
+          "keys": [
+            "Ne",
+            "Se",
+            "Fi"
+          ],
+          "task": "依溝通目的比較不同的視覺提案。",
+          "trial": "能在限制下創作嗎？用同一句話做兩種標示。",
+          "interview": "上一個案子有幾輪在發想概念，又有幾輪在調整尺寸和輸出格式？",
+          "connection": "Ne 畫出幾種引導視線的方式，Se 在手機上觀察讀者第一眼看哪裡。"
+        },
+        "instructional-coordinators": {
+          "name": "課程與教學統籌人員",
+          "keys": [
+            "Fe",
+            "Te",
+            "Si"
+          ],
+          "task": "檢視教材，和教師討論修訂方式。",
+          "trial": "願意協調不同意見嗎？請兩位老師談同一題要怎麼改。",
+          "interview": "教學成效未如預期時，這個職位要觀課、陪老師備課還是改教材？請對方舉最近的例子。",
+          "connection": "Fe 聽老師說這堂課哪裡難教，Te 確認誰來改、哪天進班試教。"
+        }
+      }
+    }
+  },
+  "revision": "jcf.depth.1"
+}

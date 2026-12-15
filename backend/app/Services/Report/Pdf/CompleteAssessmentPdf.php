@@ -39,7 +39,7 @@ final class CompleteAssessmentPdf
         $scale = (string) $attempt->scale_code;
         $locale = $displayLocale ?? (str_starts_with(strtolower((string) $attempt->locale), 'zh') ? 'zh-CN' : 'en');
         $disc60 = $scale === 'DISC_BEHAVIOR' && (int) $attempt->question_count === 60;
-        if ($disc60 && $attempt->locale === 'zh-TW' && $displayLocale === null) {
+        if (($disc60 || $scale === 'JUNG_COGNITIVE_FUNCTIONS') && $attempt->locale === 'zh-TW' && $displayLocale === null) {
             $locale = 'zh-TW';
         }
         $zh = $locale !== 'en';
@@ -48,7 +48,8 @@ final class CompleteAssessmentPdf
             'ENNEAGRAM' => $this->enneagram((array) data_get($report, '_meta.enneagram_report_v2', []), $zh),
             'EQ_60' => $this->eq($report, $locale),
             'RIASEC' => $this->riasec((array) data_get($report, '_meta.riasec_public_projection_v2', []), $zh),
-            'JUNG_ARCHETYPES', 'JUNG_COGNITIVE_FUNCTIONS' => $this->jung((array) ($report['jung'] ?? []), $zh),
+            'JUNG_COGNITIVE_FUNCTIONS' => isset($report['jung']['document'][$locale]) ? \App\Services\Assessment\Jung\CognitiveReport::printChapters($report['jung']['document'][$locale]) : ($report['jung']['chapters'][$locale] ?? $this->jung((array) ($report['jung'] ?? []), $zh)),
+            'JUNG_ARCHETYPES' => $this->jung((array) ($report['jung'] ?? []), $zh),
             'DISC_BEHAVIOR' => $disc60
                 ? $this->disc60((array) ($report['disc'] ?? []), $locale)
                 : $this->disc((array) ($report['disc'] ?? []), $zh),
@@ -68,9 +69,18 @@ final class CompleteAssessmentPdf
         if ((int) $attempt->question_count > 0) {
             $html .= '<p class="kicker">'.$text((int) $attempt->question_count.($zh ? ' 题' : ' questions')).'</p>';
         }
-        if ($disc60 && $locale === 'zh-TW') {
+        if (($disc60 || $scale === 'JUNG_COGNITIVE_FUNCTIONS') && $locale === 'zh-TW') {
             // These chapters already use the reviewed Taiwan content projection.
             $text = static fn (string $line): string => htmlspecialchars($line, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+        }
+        if ($scale === 'JUNG_COGNITIVE_FUNCTIONS') {
+            $sample = $report['jung']['document'][$locale]['sample'] ?? false;
+            $html .= '<p class="kicker">JCF · '.$text($sample ? match ($locale) {
+                'en' => 'Sample report · fictional scores', 'zh-CN' => '示例报告 · 固定虚构分数', 'zh-TW' => '報告範例 · 固定虛構分數'
+            } : substr((string) $attempt->submitted_at, 0, 10)).'</p>';
+            foreach (($report['jung']['profile']['scores'] ?? $report['jung']['scores'] ?? []) as $code => $score) {
+                $html .= '<div>'.$text($code.'   '.$score).'<div style="background:#207876;height:5pt;width:'.max(0.1, (float) $score).'%"></div></div>';
+            }
         }
         foreach ($chapters as [$heading, $paragraphs]) {
             $html .= '<h2>'.$text($heading).'</h2>';

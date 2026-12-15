@@ -373,6 +373,9 @@ class AttemptStartService
         unset($answersMeta['riasec60_commerce'], $answersMeta['riasec60_guest_owner']);
         $riasecPurchase = $scaleCode === 'RIASEC' && $questionCount === 60;
         $webPurchase = \App\Services\Commerce\MainstreamReportPurchase::supportsForm($scaleCode, $resolvedFormCode, $questionCount);
+        if ($scaleCode === 'JUNG_COGNITIVE_FUNCTIONS') {
+            abort_unless($resolvedFormCode === 'jung_cognitive_functions_64' && $questionCount === 64, 422, 'Invalid cognitive form.');
+        }
         $reportEnrollment = $orgId === 0 && ($riasecPurchase || $webPurchase) && (config('payments.career94.enabled')
             || (\App\Services\Commerce\ComplimentaryReportAccess::supportsScale($scaleCode)
                 && app(\App\Services\Commerce\ComplimentaryReportAccess::class)->allowsAccount($orgId, $ctx->userId())));

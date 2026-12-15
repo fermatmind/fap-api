@@ -242,6 +242,9 @@ final class MainstreamReportPurchase
             ...($receipt === null ? [] : ['result_visibility_receipt' => $receipt]),
             'locked' => true, 'access_level' => 'free', 'variant' => 'free',
             'free_full_report_mode' => false, 'paywall_suppressed' => false];
+        if ($attempt->scale_code === 'JUNG_COGNITIVE_FUNCTIONS' && is_array(data_get($source, 'axis_scores_json.jung.scores'))) {
+            $overview['result']['cognitive_summary'] = \App\Services\Assessment\Jung\CognitiveProfile::summary((array) data_get($source, 'axis_scores_json.jung', []));
+        }
         if ($attempt->scale_code === 'DISC_BEHAVIOR' && (int) $attempt->question_count === 60) {
             abort_unless($result instanceof Result, 503, 'Report is unavailable.');
             $overview['result']['disc'] = app(DiscReport::class)->likertPayload($attempt, $result);

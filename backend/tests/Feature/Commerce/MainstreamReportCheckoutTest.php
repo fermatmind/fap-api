@@ -414,6 +414,12 @@ final class MainstreamReportCheckoutTest extends TestCase
             }
             $this->withToken($token)->postJson('/api/v0.3/attempts/submit', ['attempt_id' => $id, 'duration_ms' => 600000, 'answers' => $answers])->assertOk()
                 ->assertJsonPath('report_purchase.unlocked', false)->assertJsonMissingPath('report');
+            if ($scale === 'JUNG_COGNITIVE_FUNCTIONS') {
+                $this->withToken($token)->getJson('/api/v0.3/attempts/'.$id.'/report')->assertOk()
+                    ->assertJsonCount(8, 'result.cognitive_summary.scores')
+                    ->assertJsonCount(3, 'result.cognitive_summary.balance')
+                    ->assertJsonMissingPath('report.jung.chapters')->assertJsonMissingPath('report.jung.document');
+            }
             if (str_starts_with($scale, 'IQ_')) {
                 $this->withToken($token)->getJson('/api/v0.3/attempts/'.$id.'/report')->assertOk()
                     ->assertJsonPath('result.summary.irt_reference.display_score', '145+')
@@ -442,6 +448,11 @@ final class MainstreamReportCheckoutTest extends TestCase
             $this->withToken($token)->get('/api/v0.3/attempts/'.$id.'/report.pdf')->assertNotFound();
             $this->guestKeys[$token] = $ownerKey;
             if (str_starts_with($scale, 'JUNG_')) {
+                if ($scale === 'JUNG_COGNITIVE_FUNCTIONS') {
+                    foreach (['zh-CN', 'zh-TW', 'en'] as $language) {
+                        $report->assertJsonCount(8, 'report.jung.chapters.'.$language)->assertJsonPath('report.jung.document.'.$language.'.sample', false)->assertJsonCount(5, 'report.jung.document.'.$language.'.careers');
+                    }
+                }
                 $report->assertJsonStructure(['report' => ['jung' => ['scores', 'reading' => ['archetypes', 'functions']]]]);
             } else {
                 $report->assertJsonPath('report.summary.irt_reference.display_score', '145+')
