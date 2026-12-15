@@ -92,7 +92,10 @@ final class UrlTruthBatchEfficiencyTest extends TestCase
     public function test_lossy_json_numbers_fall_back_to_the_original_writer(string $engine): void
     {
         $this->prepare($engine);
+        // The legacy and batch passes must observe the same time, even across a second boundary.
+        Carbon::setTestNow('2026-10-20T01:00:00Z');
         (new UrlTruthInventoryRecordWriter)->write([$this->record('large')]);
+        Carbon::setTestNow('2026-10-20T02:00:00Z');
         $db = DB::connection('seo_intel');
         foreach (['9223372036854775809', '1.00000000000000000001', '1e-400'] as $number) {
             $db->table('seo_urls')->update(['metadata_json' => '{"authority_revision":"fixture-v1","value":'.$number.'}']);
