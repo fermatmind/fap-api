@@ -323,6 +323,42 @@ final class IqReportPdfTest extends TestCase
         }
     }
 
+    public function test_mixed_52_chinese_reports_share_scores_and_require_full_access(): void
+    {
+        [$attempt, $result, $gate] = $this->fixture('zh-CN');
+        $attempt->question_count = 52;
+        $score = $result->result_json['normed_json'];
+        $score['bank_id'] = 'IQ_MIXED_52';
+        $score['expected_item_count'] = $score['answer_count'] = 52;
+        $score['dimension_scores'] = [];
+        foreach (['VSPR' => 14, 'VSI' => 8, 'NPR' => 8, 'LGR' => 7, 'VRB' => 5, 'WMR' => 4, 'PLN' => 3, 'ATN' => 3] as $code => $total) {
+            $score['dimension_scores'][$code] = ['item_count' => $total, 'correct_count' => $total - 2];
+        }
+        $score['raw_score'] = 36;
+        $result->result_json = ['normed_json' => $score];
+        $builder = app(IqReportBuilder::class);
+        $gate['report'] = $builder->build($attempt, $result, 'full');
+        $projection = app(IqReportPdfProjection::class);
+        $view = $projection->project($attempt, $result, $gate);
+        self::assertCount(8, $view['dimensions']);
+        $renderer = app(IqReportPdfRenderer::class);
+        $copy = new TaiwanResultCopy('IQ_RAVEN');
+        foreach (['zh-CN' => '52题推理报告', 'zh-TW' => '52 題推理報告'] as $locale => $title) {
+            $html = $renderer->html($view, $locale, $copy);
+            self::assertStringContainsString($title, $html);
+            self::assertStringContainsString('36 / 52', $html);
+            self::assertStringNotContainsString('SYNTHETIC_PRIVATE_FIELD', $html);
+            self::assertStringStartsWith('%PDF-', $renderer->render($view, $locale, $copy));
+        }
+
+        $gate['report'] = $builder->build($attempt, $result, 'free');
+        $gate['locked'] = true;
+        $gate['variant'] = 'free';
+        $gate['modules_allowed'] = ['iq_core'];
+        $this->expectException(ApiProblemException::class);
+        $projection->project($attempt, $result, $gate);
+    }
+
     private function fixture(string $locale, string $reference = 'beta', bool $persist = false): array
     {
         if ($persist) {

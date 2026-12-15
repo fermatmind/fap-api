@@ -13,6 +13,7 @@ use App\Services\Content\Eq60PackLoader;
 use App\Services\Content\QuestionsService;
 use App\Services\Content\RiasecPackLoader;
 use App\Services\Content\Sds20PackLoader;
+use App\Services\Content\TaiwanQuestionBank;
 use App\Services\Enneagram\EnneagramFormCatalog;
 use App\Services\Enneagram\EnneagramTechnicalNoteService;
 use App\Services\Iq\IqOwnerOriginal30BankService;
@@ -269,7 +270,7 @@ class ScalesController extends Controller
                     throw new ApiProblemException(422, 'INVALID_LOCALE', 'Unsupported Jung locale.');
                 }
 
-                return response()->json([
+                return response()->json(TaiwanQuestionBank::display([
                     'ok' => true,
                     'scale_code' => $resolvedScaleCode,
                     'region' => $region,
@@ -280,7 +281,7 @@ class ScalesController extends Controller
                     'form_code' => $bank->data['formCode'],
                     'questions' => ['schema' => 'fap.questions.v1', 'items' => $bank->questions($locale)],
                     'meta' => ['question_count' => count($bank->data['items']), 'content_manifest_hash' => $bank->hash],
-                ] + $scaleCodeMeta);
+                ] + $scaleCodeMeta, $request->query('display_locale')));
             }
 
             $assetsBaseUrlOverride = $request->attributes->get('assets_base_url');
@@ -1074,7 +1075,7 @@ class ScalesController extends Controller
      */
     private function cacheableJson(array $payload, string $state): JsonResponse
     {
-        $response = response()->json($payload);
+        $response = response()->json(TaiwanQuestionBank::display($payload, request()->query('display_locale')));
         $maxAge = max(0, (int) config('content_packs.questions_public_cache_max_age_seconds', 300));
         $staleWhileRevalidate = max(0, (int) config('content_packs.questions_public_cache_stale_while_revalidate_seconds', 600));
         $cacheControl = 'public, max-age='.$maxAge;
