@@ -51,7 +51,7 @@
         "dimension_map",
         "method_boundary"
       ],
-      "copy": "60Q 當前只在明確缺題或完成度不足時強降級；其他較弱訊號只做謹慎提示，不把 60Q 寫成低質量人格判斷。",
+      "copy": "60Q 當前只在明確缺題或完成度不足時強降級；其他較弱訊號只做謹慎提示，不把 60Q 寫成低品質人格判斷。",
       "reading_strength": "cautious_reading",
       "strong_interpretation_allowed": false,
       "recommended_action_type": "minimal_boundary_cautious_reading"
@@ -120,13 +120,13 @@
     }
   ],
   "runtime_copy_boundaries": {
-    "default": "質量狀態只限制本次結果的閱讀強度，不評價使用者，也不改變分數或 Holland Code。",
+    "default": "品質狀態只限制本次結果的閱讀強度，不評價使用者，也不改變分數或 Holland Code。",
     "caution": "謹慎閱讀只說明本次線索需要觀察，不是結果無效，也不是能力判斷。",
-    "minimal_60q": "60Q 的質量邊界只限制閱讀方式，不比較 60Q 和 140Q 的正確性。"
+    "minimal_60q": "60Q 的品質邊界只限制閱讀方式，不比較 60Q 和 140Q 的正確性。"
   },
   "runtime_state_titles": {
     "caution": "輕量參考",
-    "minimal_60q": "60Q 最小質量邊界"
+    "minimal_60q": "60Q 最小品質邊界"
   },
   "upsell_140q_allowed": false,
   "user_blame_allowed": false,

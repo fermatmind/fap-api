@@ -42,7 +42,7 @@
       "data_status": "planned"
     },
     {
-      "title": "質量邊界",
+      "title": "品質邊界",
       "copy": "60Q 當前只宣告最小答題完成規則，不輸出強 low_quality 判斷。",
       "section_key": "quality_boundary",
       "data_status": "currently_operational"
@@ -56,7 +56,7 @@
   ],
   "runtime_method_boundaries": {
     "career_interest_only": {
-      "label": "測量物件",
+      "label": "測量對象",
       "copy": "RIASEC 解釋職業興趣活動傾向，不測能力、人格身份、職業價值觀、心理狀態、收入潛力或職業成功機率。",
       "evidence_level": "runtime_contract",
       "content_maturity": "v0.1"
@@ -98,7 +98,7 @@
       "content_maturity": "v0.1"
     },
     "quality_boundary_60q_minimal": {
-      "label": "60Q 質量邊界",
+      "label": "60Q 品質邊界",
       "copy": "60Q 當前沒有強 low_quality rule，只能宣告 minimal_answer_completion_only。",
       "evidence_level": "measurement_contract",
       "content_maturity": "v0.1"
