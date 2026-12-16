@@ -965,7 +965,9 @@ export function assertDom(row,html,before,environment, {articleSsr=false}={}) {
   const path=pathFor(row);const url=new URL(dom.canonical[0]);
   if (url.protocol !== 'https:' || !['fermatmind.com','www.fermatmind.com',...(environment === 'staging' ? ['staging.fermatmind.com']:[])].includes(url.hostname)
     || url.pathname !== path || url.search || url.hash) throw new Error(`PUBLIC_CONTENT_53_CANONICAL_${row.page_id}`);
-  if (row.comparison_anchor) {
+  if (row.page_id === 'IQ-425' && row.comparison_anchor) {
+    if (!dom.link_labels['/en/tests/iq-test-intelligence-quotient-assessment']?.some(text => text.trim() === 'FermatMind IQ test')) throw new Error('PUBLIC_CONTENT_53_IQ_CURRENT_LINK');
+  } else if (row.comparison_anchor) {
     const tw = row.identity.locale === 'zh-TW';
     const label = tw ? '52 題綜合推理測驗與計分方式' : '52 题综合推理测试与计分方式';
     const href = (tw ? '/zh-TW' : '/zh') + '/tests/iq-test-intelligence-quotient-assessment';

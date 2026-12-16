@@ -12,6 +12,8 @@ final class ComparisonArticlePeers
 {
     public const MANIFEST = '4b86e04a302d239aa1bf1279193f4c9f8ff3cba36d57be70ade6e58d30c1c83b';
 
+    public const IQ_CURRENT = '94e918a8f38aa492f2fdbfcf722d8475eab6a27b56dffaf8f467d75d9de477fa';
+
     public const FIELD = 'comparison_peers_v1';
 
     public const IDS = [283, 297, 410, 411, 422, 425];
@@ -27,6 +29,25 @@ final class ComparisonArticlePeers
         return array_column(json_decode($raw, true, 20, JSON_THROW_ON_ERROR)['pages'], null, 'id');
     }
 
+    private static function matchesBody(int $revision, string $body, array $page): bool
+    {
+        // Keep the six-page binding stable during serial publication and rollback.
+        $raw = file_get_contents(base_path('content_assets/public_content_53/iq-current.json'));
+        if (hash('sha256', $raw) !== self::IQ_CURRENT) {
+            throw new DomainException('iq_current_manifest_mismatch');
+        }
+        $manifest = json_decode($raw, true, 12, JSON_THROW_ON_ERROR);
+        $update = $manifest['pages'][$page['id']] ?? null;
+        $hash = hash('sha256', $body);
+        if ($update === null) {
+            return $hash === $page['candidate_sha256'];
+        }
+
+        return $manifest['binding'] === self::MANIFEST && $update['before'] === $page['candidate_sha256']
+            && (($revision === $update['revision'] && $hash === $update['before'])
+                || ($revision > $update['revision'] && $hash === $update['after']));
+    }
+
     public static function matches(Article $article, array $page): bool
     {
         $r = $article->publishedRevision;
@@ -36,7 +57,7 @@ final class ComparisonArticlePeers
             && $article->source_article_id === $page['source'] && $r && $r->article_id === $article->id
             && $r->locale === $article->locale && $r->isPubliclyReadableForArticle($article)
             && $article->seoMeta?->org_id === 0 && $article->seoMeta->locale === $article->locale
-            && hash('sha256', $r->content_md) === $page['candidate_sha256'];
+            && self::matchesBody($r->id, $r->content_md, $page);
     }
 
     /** Null means no binding. Drift fails closed instead of resurrecting the old cross-topic links. */
