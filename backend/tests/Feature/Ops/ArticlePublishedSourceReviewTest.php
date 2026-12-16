@@ -4,28 +4,42 @@ declare(strict_types=1);
 
 namespace Tests\Feature\Ops;
 
+use App\Console\Commands\ArticleForkPrivateTranslationLinks;
 use App\Filament\Ops\Pages\EditorialReviewPage;
 use App\Filament\Ops\Resources\ArticleResource\Pages\EditArticle;
+use App\Filament\Ops\Resources\ArticleResource\Support\ArticleWorkspace;
+use App\Filament\Ops\Support\ArticleControlledPublicationWorkspace;
 use App\Filament\Ops\Support\EditorialReviewAudit;
 use App\Models\AdminUser;
 use App\Models\Article;
+use App\Models\ArticleCategory;
 use App\Models\ArticleSeoMeta;
+use App\Models\ArticleTag;
 use App\Models\ArticleTranslationRevision;
 use App\Models\AuditLog;
 use App\Models\EditorialReview;
+use App\Models\Organization;
 use App\Models\Permission;
 use App\Models\ReviewAttestation;
 use App\Models\Role;
 use App\Services\Audit\AuditLogger;
 use App\Services\Cms\ArticlePublishedSourceReviewService;
 use App\Services\Cms\ArticleTranslationRevisionWorkspace;
+use App\Services\Cms\ArticleTranslationWorkflowService;
+use App\Services\Cms\CmsEditorialReviewAttestationService;
+use App\Services\Cms\ReviewedTranslationPublication;
 use App\Services\Ops\ArticleTranslationOpsService;
+use App\Services\SEO\SitemapGenerator;
+use App\Support\ArticleSourceTargetSnapshot;
 use App\Support\OrgContext;
 use App\Support\Rbac\PermissionNames;
 use Filament\Facades\Filament;
 use Filament\PanelRegistry;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Facades\Schema;
 use Illuminate\Validation\ValidationException;
 use Livewire\Livewire;
 use PHPUnit\Framework\Attributes\DataProvider;
@@ -36,6 +50,15 @@ use Tests\TestCase;
 final class ArticlePublishedSourceReviewTest extends TestCase
 {
     use RefreshDatabase;
+
+    protected function setUp(): void
+    {
+        parent::setUp();
+        config(['app.frontend_url' => 'https://fermatmind.com', 'app.url' => 'https://fermatmind.com']);
+        $this->mock(SitemapGenerator::class)->shouldReceive('generateSitemapUrls')->andReturn([
+            ['loc' => 'https://fermatmind.com/en/articles', 'lastmod' => '2026-10-05T00:00:00Z'],
+        ]);
+    }
 
     public function test_review_preserves_both_publications_and_historical_provenance_and_binds_one_complete_pair(): void
     {
@@ -266,7 +289,7 @@ final class ArticlePublishedSourceReviewTest extends TestCase
         Livewire::test(EditArticle::class, ['record' => $target->id])
             ->callAction('confirmPublishedSourceReview', [...$input, 'source_reviewed' => true])->assertHasNoActionErrors()->assertRedirect();
         $this->assertTrue($service->hasCurrentReview($target));
-        \Illuminate\Support\Facades\Schema::drop('review_attestation_target_evidences');
+        Schema::drop('review_attestation_target_evidences');
         $this->assertFalse($service->hasCurrentReview($target));
     }
 
@@ -512,12 +535,12 @@ final class ArticlePublishedSourceReviewTest extends TestCase
     public function test_independent_draft_review_uses_public_source_and_keeps_private_source_and_history_unchanged(): void
     {
         [$source, $target] = $this->independentFixture();
-        $sourceBefore = \App\Console\Commands\ArticleForkPrivateTranslationLinks::sourceHash($source);
+        $sourceBefore = ArticleForkPrivateTranslationLinks::sourceHash($source);
         $oldHash = $target->workingRevision->translated_from_version_hash;
         $oldDraft = $target->workingRevision->getAttributes();
         app(OrgContext::class)->set(17, (int) auth('admin')->id(), 'admin');
         Livewire::test(EditArticle::class, ['record' => $target->id])
-            ->callAction('forkPrivateWorkingRevision', ['target_hash' => \App\Support\ArticleSourceTargetSnapshot::publicationHash($target)])
+            ->callAction('forkPrivateWorkingRevision', ['target_hash' => ArticleSourceTargetSnapshot::publicationHash($target)])
             ->assertHasNoActionErrors()->assertRedirect();
         $target->refresh();
         Livewire::test(EditArticle::class, ['record' => $target->id])->fillForm([
@@ -537,14 +560,14 @@ final class ArticlePublishedSourceReviewTest extends TestCase
             $this->assertSame($target->workingRevision->{$field}, $target->{$field}, $field);
         }
         $service = app(ArticlePublishedSourceReviewService::class);
-        $this->assertFalse(app(\App\Services\Cms\ArticleTranslationWorkflowService::class)->preflight($target)['ok']);
+        $this->assertFalse(app(ArticleTranslationWorkflowService::class)->preflight($target)['ok']);
         $input = $service->prepareIndependent($target);
         $context = json_decode($input['review_context'], true);
         $this->assertSame($source->published_revision_id, $context['source_published_revision_id']);
         $this->assertSame($source->working_revision_id, $context['source_unpublished_working_revision_id']);
         $this->assertStringContainsString('revision='.$source->published_revision_id, $context['source_preview']);
         $this->assertStringContainsString('preview=published_source', $context['source_preview']);
-        $org = \App\Models\Organization::create(['name' => 'Preview operator org', 'owner_user_id' => 9101, 'status' => 'active',
+        $org = Organization::create(['name' => 'Preview operator org', 'owner_user_id' => 9101, 'status' => 'active',
             'domain' => 'source-preview.example.test', 'timezone' => 'Asia/Shanghai', 'locale' => 'en']);
         $this->withSession(['ops_org_id' => $org->id, 'ops_admin_totp_verified_user_id' => auth('admin')->id()])
             ->get($context['source_preview'])->assertOk()->assertSee('当前源文')
@@ -557,54 +580,54 @@ final class ArticlePublishedSourceReviewTest extends TestCase
             ->assertHasNoActionErrors()->assertRedirect();
         $this->assertTrue($service->hasCurrentIndependentReview($target));
         $this->assertFalse($target->fresh()->isTranslationStale());
-        $workflow = app(\App\Services\Cms\ArticleTranslationWorkflowService::class);
+        $workflow = app(ArticleTranslationWorkflowService::class);
         $this->assertTrue($workflow->preflight($target->fresh())['ok']);
         $workflow->approveEditorialWorkingRevision($target, (int) auth('admin')->id());
         $target = $target->fresh(['workingRevision', 'seoMeta']);
         $this->assertTrue($service->hasCurrentIndependentReview($target));
-        $this->assertTrue(app(\App\Services\Cms\CmsEditorialReviewAttestationService::class)
+        $this->assertTrue(app(CmsEditorialReviewAttestationService::class)
             ->hasApprovedEvidence('article_translation_revision', $source->publishedRevision));
         $this->assertSame($oldHash, $target->workingRevision->translated_from_version_hash);
-        $this->assertSame($sourceBefore, \App\Console\Commands\ArticleForkPrivateTranslationLinks::sourceHash($source->fresh()));
+        $this->assertSame($sourceBefore, ArticleForkPrivateTranslationLinks::sourceHash($source->fresh()));
         $this->assertDatabaseCount('editorial_reviews', 0);
-        $history = \App\Support\ArticleSourceTargetSnapshot::sourceRevisions($target, [(int) $target->working_revision_id]);
-        $fingerprint = \App\Console\Commands\ArticleForkPrivateTranslationLinks::class;
+        $history = ArticleSourceTargetSnapshot::sourceRevisions($target, [(int) $target->working_revision_id]);
+        $fingerprint = ArticleForkPrivateTranslationLinks::class;
         $package = ['schema' => 'reviewed_article_translation_publication_v1', 'source_id' => (int) $source->id,
             'target_id' => (int) $target->id, 'source_published_revision_id' => (int) $source->published_revision_id,
             'working_revision_id' => (int) $target->working_revision_id, 'source_snapshot_hash' => $fingerprint::sourceHash($source),
             'target_snapshot_hash' => $fingerprint::targetHash($source), 'body_sha256' => hash('sha256', $target->workingRevision->content_md)];
-        $publication = app(\App\Services\Cms\ReviewedTranslationPublication::class);
+        $publication = app(ReviewedTranslationPublication::class);
         $this->assertTrue($publication->run($package, false, false, '', true)['ok']);
         config(['ops.content_release_observability.cache_invalidation_urls' => ['https://cache.example.test/revalidate'],
             'ops.content_release_observability.cache_invalidation_secret' => 'fixture-only-secret']);
-        \Illuminate\Support\Facades\Http::fake(function ($request) {
+        Http::fake(function ($request) {
             $payload = $request->data();
             $locale = $payload['content']['locale'];
             $slug = $payload['content']['slug'];
             $paths = array_values(array_unique([...$payload['cache_signal']['paths'], '/zh/articles', '/en/articles',
                 '/zh/articles/'.$slug, '/en/articles/'.$slug, '/llms.txt', '/llms-full.txt']));
 
-            return \Illuminate\Support\Facades\Http::response(['ok' => true, 'revalidated_paths' => $paths, 'rejected_paths' => [],
+            return Http::response(['ok' => true, 'revalidated_paths' => $paths, 'rejected_paths' => [],
                 'invalidated_tags' => ['article-detail:'.$locale.':'.$slug, 'article-seo:'.$locale.':'.$slug]]);
         });
-        $publishInput = app(\App\Filament\Ops\Support\ArticleControlledPublicationWorkspace::class)->prepare($target);
+        $publishInput = app(ArticleControlledPublicationWorkspace::class)->prepare($target);
         Livewire::test(EditArticle::class, ['record' => $target->id])->callAction('publishControlled', [
             ...$publishInput, 'preview_approved' => true, 'make_indexable' => true,
         ])->assertHasNoActionErrors()->assertRedirect();
-        \Illuminate\Support\Facades\Http::assertSent(fn ($request): bool => $request->url() === 'https://cache.example.test/revalidate');
+        Http::assertSent(fn ($request): bool => $request->url() === 'https://cache.example.test/revalidate');
         $target = $target->fresh(['workingRevision', 'publishedRevision', 'seoMeta']);
         $this->assertTrue($target->is_public);
         $this->assertSame($package['working_revision_id'], $target->published_revision_id);
-        $this->assertSame($history, \App\Support\ArticleSourceTargetSnapshot::sourceRevisions($target, [(int) $target->working_revision_id]));
+        $this->assertSame($history, ArticleSourceTargetSnapshot::sourceRevisions($target, [(int) $target->working_revision_id]));
         $this->assertSame($sourceBefore, $fingerprint::sourceHash($source->fresh()));
         $this->assertTrue($service->hasCurrentIndependentReview($target));
-        $code = \Illuminate\Support\Facades\Artisan::call('articles:seo-gate-rollout', [
+        $code = Artisan::call('articles:seo-gate-rollout', [
             '--article-ids' => (string) $target->id, '--translation-group-id' => $target->translation_group_id,
             '--expected-slugs' => $target->slug, '--enable-article-schema' => true, '--enable-breadcrumb-schema' => true,
             '--hold-faq-schema' => true, '--execute' => true, '--no-publish' => true, '--no-search' => true,
             '--no-sitemap-llms-change' => true, '--no-content-change' => true, '--no-revalidation' => true, '--json' => true,
         ]);
-        $this->assertSame(0, $code, \Illuminate\Support\Facades\Artisan::output());
+        $this->assertSame(0, $code, Artisan::output());
         $this->assertTrue($service->hasCurrentIndependentReview($target->fresh()));
         $this->assertFalse($target->fresh()->isTranslationStale());
         $seo = $target->seoMeta->fresh();
@@ -618,10 +641,10 @@ final class ArticlePublishedSourceReviewTest extends TestCase
     public function test_published_source_http_preview_is_explicit_revision_bound_and_preserves_working_preview(string $case): void
     {
         [$source, $target] = $this->independentFixture();
-        $org = \App\Models\Organization::create(['name' => 'Preview operator org', 'owner_user_id' => 9101, 'status' => 'active',
+        $org = Organization::create(['name' => 'Preview operator org', 'owner_user_id' => 9101, 'status' => 'active',
             'domain' => 'source-preview.example.test', 'timezone' => 'Asia/Shanghai', 'locale' => 'en']);
         $this->withSession(['ops_org_id' => $org->id, 'ops_admin_totp_verified_user_id' => auth('admin')->id()]);
-        $url = \App\Filament\Ops\Resources\ArticleResource\Support\ArticleWorkspace::publishedSourcePreviewUrl($source);
+        $url = ArticleWorkspace::publishedSourcePreviewUrl($source);
         $this->get($url)->assertOk()->assertSee('当前源文')->assertDontSee('Separate unpublished Chinese draft');
         $this->get(route('ops.articles.preview', ['article' => $source->id]))->assertOk()->assertSee('Separate unpublished Chinese draft');
         $this->get(route('ops.articles.preview', ['article' => $source->id, 'revision' => $source->published_revision_id]))->assertStatus(409);
@@ -722,8 +745,8 @@ final class ArticlePublishedSourceReviewTest extends TestCase
     {
         [$source, $target] = $this->independentFixture();
         $old = $target->workingRevision->getAttributes();
-        $before = \App\Console\Commands\ArticleForkPrivateTranslationLinks::sourceHash($source);
-        $hash = \App\Support\ArticleSourceTargetSnapshot::publicationHash($target);
+        $before = ArticleForkPrivateTranslationLinks::sourceHash($source);
+        $hash = ArticleSourceTargetSnapshot::publicationHash($target);
         app(OrgContext::class)->set(17, (int) auth('admin')->id(), 'admin');
         Livewire::test(EditArticle::class, ['record' => $target->id])
             ->callAction('forkPrivateWorkingRevision', ['target_hash' => $hash])->assertHasNoActionErrors()->assertRedirect();
@@ -732,7 +755,7 @@ final class ArticlePublishedSourceReviewTest extends TestCase
         $this->assertSame($old, ArticleTranslationRevision::withoutGlobalScopes()->find($old['id'])->getAttributes());
         $this->assertSame($old['id'], $target->workingRevision->supersedes_revision_id);
         $this->assertNull($target->published_revision_id);
-        $this->assertSame($before, \App\Console\Commands\ArticleForkPrivateTranslationLinks::sourceHash($source->fresh()));
+        $this->assertSame($before, ArticleForkPrivateTranslationLinks::sourceHash($source->fresh()));
         try {
             app(ArticleTranslationRevisionWorkspace::class)->forkPrivateWorkingRevision($target, $hash, (int) auth('admin')->id());
             $this->fail('Stale snapshot must reject.');
@@ -746,7 +769,7 @@ final class ArticlePublishedSourceReviewTest extends TestCase
         [$source, $target] = $this->fixture();
         Filament::setCurrentPanel(app(PanelRegistry::class)->get('ops'));
         app(OrgContext::class)->set(17, (int) auth('admin')->id(), 'admin');
-        $sourceBefore = \App\Console\Commands\ArticleForkPrivateTranslationLinks::sourceHash($source);
+        $sourceBefore = ArticleForkPrivateTranslationLinks::sourceHash($source);
         $old = $target->publishedRevision->getAttributes();
         $projection = $target->only(['title', 'excerpt', 'content_md', 'published_revision_id', 'status', 'is_public']);
         Livewire::test(EditArticle::class, ['record' => $target->id])->fillForm([
@@ -757,7 +780,7 @@ final class ArticlePublishedSourceReviewTest extends TestCase
         $this->assertSame($old, $target->publishedRevision->getAttributes());
         $this->assertNotSame($old['id'], $target->working_revision_id);
         $this->assertSame('## Pending complete body', $target->workingRevision->content_md);
-        $this->assertSame($sourceBefore, \App\Console\Commands\ArticleForkPrivateTranslationLinks::sourceHash($source->fresh()));
+        $this->assertSame($sourceBefore, ArticleForkPrivateTranslationLinks::sourceHash($source->fresh()));
     }
 
     #[DataProvider('independentOgFields')]
@@ -765,14 +788,14 @@ final class ArticlePublishedSourceReviewTest extends TestCase
     {
         [$source, $target] = $this->independentFixture();
         $target->seoMeta->forceFill([$field => 'Different reviewed OG content'])->saveQuietly();
-        $before = \App\Console\Commands\ArticleForkPrivateTranslationLinks::targetHash($source);
+        $before = ArticleForkPrivateTranslationLinks::targetHash($source);
         try {
             app(ArticlePublishedSourceReviewService::class)->prepareIndependent($target);
             $this->fail('An OG difference must reject before review or publication.');
         } catch (ValidationException $e) {
             $this->assertSame(['independent_source_publication_projection_mismatch'], $e->errors()['source_reviewed']);
         }
-        $this->assertSame($before, \App\Console\Commands\ArticleForkPrivateTranslationLinks::targetHash($source));
+        $this->assertSame($before, ArticleForkPrivateTranslationLinks::targetHash($source));
         $this->assertFalse($target->fresh()->is_public);
         $this->assertDatabaseCount('review_attestations', 0);
     }
@@ -786,16 +809,16 @@ final class ArticlePublishedSourceReviewTest extends TestCase
     {
         [$source, $target] = $this->independentFixture();
         $target->workingRevision->forceFill(['revision_status' => 'approved', 'approved_at' => now(), 'reviewed_by' => auth('admin')->id()])->saveQuietly();
-        app(\App\Services\Cms\CmsEditorialReviewAttestationService::class)->bindOrCreateApproved(null, 'cms_article_review',
+        app(CmsEditorialReviewAttestationService::class)->bindOrCreateApproved(null, 'cms_article_review',
             'test:unbound:'.$target->working_revision_id, [['surface_id' => 'article_translation_revision', 'record' => $target->workingRevision->fresh()]], (int) auth('admin')->id());
-        $f = \App\Console\Commands\ArticleForkPrivateTranslationLinks::class;
+        $f = ArticleForkPrivateTranslationLinks::class;
         $package = ['schema' => 'reviewed_article_translation_publication_v1', 'source_id' => (int) $source->id,
             'target_id' => (int) $target->id, 'source_published_revision_id' => (int) $source->published_revision_id,
             'working_revision_id' => (int) $target->working_revision_id, 'source_snapshot_hash' => $f::sourceHash($source),
             'target_snapshot_hash' => $f::targetHash($source), 'body_sha256' => hash('sha256', $target->workingRevision->content_md)];
         $before = $f::targetHash($source);
         try {
-            app(\App\Services\Cms\ReviewedTranslationPublication::class)->run($package, true, true,
+            app(ReviewedTranslationPublication::class)->run($package, true, true,
                 'I explicitly approve Codex to publish article id '.$target->id.' after preflight passes.', true);
             $this->fail('Separate private source must not be implicitly accepted.');
         } catch (RuntimeException $e) {
@@ -816,8 +839,8 @@ final class ArticlePublishedSourceReviewTest extends TestCase
         $target->forceFill(['status' => 'draft', 'is_public' => false, 'is_indexable' => false, 'published_at' => null,
             'published_revision_id' => null, 'working_revision_id' => $targetRevision->id, 'translation_status' => 'human_review',
             'title' => $targetRevision->title, 'excerpt' => $targetRevision->excerpt, 'content_md' => $targetRevision->content_md])->saveQuietly();
-        $category = \App\Models\ArticleCategory::create(['org_id' => 0, 'name' => 'Big Five', 'slug' => 'big-five', 'is_active' => true]);
-        $tag = \App\Models\ArticleTag::create(['org_id' => 0, 'name' => 'Big Five', 'slug' => 'big-five', 'is_active' => true]);
+        $category = ArticleCategory::create(['org_id' => 0, 'name' => 'Big Five', 'slug' => 'big-five', 'is_active' => true]);
+        $tag = ArticleTag::create(['org_id' => 0, 'name' => 'Big Five', 'slug' => 'big-five', 'is_active' => true]);
         $target->forceFill(['category_id' => $category->id, 'author_name' => 'FermatMind Editorial',
             'cover_image_url' => 'https://assets.fermatmind.com/cover.jpg', 'cover_image_alt' => 'Illustration of personality development'])->saveQuietly();
         $target->tags()->sync([$tag->id => ['org_id' => 0]]);

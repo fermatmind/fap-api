@@ -19,13 +19,11 @@ use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Storage;
-use Tests\Fixtures\Seo\WithArticleSitemapAuthority;
 use Tests\TestCase;
 
 final class ReviewedBlogPublicationTest extends TestCase
 {
     use RefreshDatabase;
-    use WithArticleSitemapAuthority;
 
     public function test_frozen_review_cannot_be_reused_for_changed_cover_or_missing_locale(): void
     {

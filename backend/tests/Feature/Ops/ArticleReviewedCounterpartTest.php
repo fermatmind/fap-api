@@ -26,6 +26,7 @@ use App\Services\Cms\ArticlePublishService;
 use App\Services\Cms\ArticleReviewedCounterpartService;
 use App\Services\Cms\ArticleSeoService;
 use App\Services\Cms\CmsEditorialReviewAttestationService;
+use App\Services\SEO\SitemapGenerator;
 use App\Support\CanonicalTranslationPayloadHash as Hash;
 use Filament\Facades\Filament;
 use Filament\PanelRegistry;
@@ -39,13 +40,20 @@ use Livewire\Livewire;
 use PHPUnit\Framework\Attributes\DataProvider;
 use RuntimeException;
 use Symfony\Component\HttpKernel\Exception\HttpException;
-use Tests\Fixtures\Seo\WithArticleSitemapAuthority;
 use Tests\TestCase;
 
 final class ArticleReviewedCounterpartTest extends TestCase
 {
     use RefreshDatabase;
-    use WithArticleSitemapAuthority;
+
+    protected function setUp(): void
+    {
+        parent::setUp();
+        config(['app.frontend_url' => 'https://fermatmind.com', 'app.url' => 'https://fermatmind.com']);
+        $this->mock(SitemapGenerator::class)->shouldReceive('generateSitemapUrls')->andReturn([
+            ['loc' => 'https://fermatmind.com/en/articles', 'lastmod' => '2026-10-05T00:00:00Z'],
+        ]);
+    }
 
     public function test_native_action_links_two_independent_sources_without_changing_their_history(): void
     {

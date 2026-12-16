@@ -20,13 +20,11 @@ use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Http;
 use PHPUnit\Framework\Attributes\DataProvider;
-use Tests\Fixtures\Seo\WithArticleSitemapAuthority;
 use Tests\TestCase;
 
 final class DirectArticlePublicationTest extends TestCase
 {
     use RefreshDatabase;
-    use WithArticleSitemapAuthority;
 
     private AdminUser $actor;
 
@@ -35,6 +33,10 @@ final class DirectArticlePublicationTest extends TestCase
     protected function setUp(): void
     {
         parent::setUp();
+        config(['app.frontend_url' => 'https://fermatmind.com', 'app.url' => 'https://fermatmind.com']);
+        $this->mock(SitemapGenerator::class)->shouldReceive('generateSitemapUrls')->andReturn([
+            ['loc' => 'https://fermatmind.com/en/articles', 'lastmod' => '2026-10-05T00:00:00Z'],
+        ]);
         $this->actor = AdminUser::create([
             'email' => 'publisher@example.test', 'name' => 'Blog publisher', 'password' => bcrypt('test'), 'is_active' => true,
         ]);

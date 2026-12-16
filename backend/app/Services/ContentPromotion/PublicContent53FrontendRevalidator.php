@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace App\Services\ContentPromotion;
 
-use App\Console\Commands\WarmSitemapSourceCacheCommand;
 use App\Models\Article;
 use DomainException;
 use Illuminate\Http\Client\ConnectionException;
@@ -19,13 +18,9 @@ final class PublicContent53FrontendRevalidator
     {
         [$endpoint, $secret] = $this->configuration();
         $rateLimitWaited = false;
-        $index = isset($rows[0]['traditional_article_index']) || isset($rows[0]['traditional_cms_index']);
-        if ($index && Artisan::call('seo:warm-sitemap-source-cache', ['--refresh-if-changed' => true, '--json' => true]) !== 0) {
+        if ((isset($rows[0]['traditional_article_index']) || isset($rows[0]['traditional_cms_index']))
+            && Artisan::call('seo:warm-sitemap-source-cache', ['--refresh-if-changed' => true, '--json' => true]) !== 0) {
             throw new DomainException('public_content_53_traditional_index_sitemap_refresh_failed');
-        }
-        if (! $index && in_array('article', array_column($rows, 'kind'), true)
-            && ! WarmSitemapSourceCacheCommand::refreshAfterPublication()) {
-            throw new DomainException('public_content_53_article_sitemap_refresh_failed');
         }
         $requests = match (true) {
             isset($rows[0]['traditional_article_index']) => $this->traditionalIndexRequests($rows),

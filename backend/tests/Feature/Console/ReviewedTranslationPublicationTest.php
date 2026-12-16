@@ -18,6 +18,7 @@ use App\Models\Permission;
 use App\Models\Role;
 use App\Services\Audit\AuditLogger;
 use App\Services\Cms\CmsEditorialReviewAttestationService as Reviews;
+use App\Services\SEO\SitemapGenerator;
 use App\Support\OrgContext;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Artisan;
@@ -26,13 +27,20 @@ use Illuminate\Support\Facades\Http;
 use Illuminate\Validation\ValidationException;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Symfony\Component\HttpKernel\Exception\HttpException;
-use Tests\Fixtures\Seo\WithArticleSitemapAuthority;
 use Tests\TestCase;
 
 final class ReviewedTranslationPublicationTest extends TestCase
 {
     use RefreshDatabase;
-    use WithArticleSitemapAuthority;
+
+    protected function setUp(): void
+    {
+        parent::setUp();
+        config(['app.frontend_url' => 'https://fermatmind.com', 'app.url' => 'https://fermatmind.com']);
+        $this->mock(SitemapGenerator::class)->shouldReceive('generateSitemapUrls')->andReturn([
+            ['loc' => 'https://fermatmind.com/en/articles', 'lastmod' => '2026-10-05T00:00:00Z'],
+        ]);
+    }
 
     public function test_repeat_dry_run_and_publish_without_fabricated_seo_faq(): void
     {

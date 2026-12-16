@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Services\ContentPromotion\Adapters;
 
+use App\Console\Commands\WarmSitemapSourceCacheCommand;
 use App\Models\ContentReleaseSnapshot;
 use App\Services\ContentPromotion\Contracts\ExactPackagePromotionAdapter;
 use App\Services\ContentPromotion\PromotionAdapterResultFactory;
@@ -12,14 +13,17 @@ use App\Services\ContentPromotion\PromotionPhaseIdentity;
 use App\Services\ContentPromotion\PromotionReceiptStore;
 use App\Services\ContentPromotion\PromotionRollbackSnapshotService;
 use App\Services\ContentPromotion\PromotionTargetSet;
+use App\Services\ContentPromotion\PublicContent53FrontendRevalidator;
 use App\Services\ContentPromotion\PublicContent53Package;
 use App\Services\ContentPromotion\PublicContent53State;
 use App\Services\ContentPromotion\PublicContent53Writer;
 use App\Services\ContentPromotion\ReviewedBlogPublication;
+use App\Services\ContentPromotion\RiasecCodeSampleArticles;
 use App\Services\ContentPromotion\TraditionalArticleIndexPackage;
 use App\Services\ContentPromotion\TraditionalCmsIndexRelease;
 use App\Services\SEO\SeoDiscoverabilityCacheInvalidator;
 use DomainException;
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\DB;
 use Throwable;
 
@@ -59,7 +63,7 @@ final class PublicContent53PromotionAdapter implements ExactPackagePromotionAdap
     public function preflight(PromotionContext $context): array
     {
         $rows = $this->rows($context);
-        app(\App\Services\ContentPromotion\PublicContent53FrontendRevalidator::class)->assertConfigured();
+        app(PublicContent53FrontendRevalidator::class)->assertConfigured();
         $this->states->assertBaseline($rows);
 
         return $this->result($context, 0, 0, null, $this->states->read($context->packageSha256));
@@ -264,14 +268,26 @@ final class PublicContent53PromotionAdapter implements ExactPackagePromotionAdap
         }
         foreach ($rows as $row) {
             if ($row['kind'] === 'page') {
-                \Illuminate\Support\Facades\Cache::forget('content_page:v1:0:'.$row['identity']['slug'].':'.$row['identity']['locale']);
+                Cache::forget('content_page:v1:0:'.$row['identity']['slug'].':'.$row['identity']['locale']);
             }
         }
         if (array_filter($rows, static fn (array $row): bool => ! ($row['new_traditional_landing'] ?? false) && ! ($row['new_traditional_topic'] ?? false)
             && ! in_array($row['kind'], ['page', 'guide', 'mbti-result'], true))) {
             $this->cache->flushArticleDiscoverabilityCaches(false);
         }
-        app(\App\Services\ContentPromotion\PublicContent53FrontendRevalidator::class)->revalidate($rows);
+        $this->closePublication($rows);
+    }
+
+    private function closePublication(array $rows): void
+    {
+        // The two index packages already warm in their own closeout. Standalone
+        // detail revalidation has no authority to rebuild the global source.
+        if (! isset($rows[0]['traditional_article_index']) && ! isset($rows[0]['traditional_cms_index'])
+            && in_array('article', array_column($rows, 'kind'), true)
+            && ! WarmSitemapSourceCacheCommand::refreshAfterPublication()) {
+            throw new DomainException('public_content_53_article_sitemap_refresh_failed');
+        }
+        app(PublicContent53FrontendRevalidator::class)->revalidate($rows);
     }
 
     private function result(PromotionContext $context, int $written, int $published, ?string $reference, array $state, int $created = 0): array
@@ -288,8 +304,8 @@ final class PublicContent53PromotionAdapter implements ExactPackagePromotionAdap
             $result = array_replace($result, TraditionalArticleIndexPackage::mutationCounts($context)
                 ?? TraditionalCmsIndexRelease::mutationCounts($context) ?? []);
         }
-        if ($published > 0 && $written > 0 && (\App\Services\ContentPromotion\RiasecCodeSampleArticles::matchesContext($context)
-            || \App\Services\ContentPromotion\ReviewedBlogPublication::matchesContext($context))) {
+        if ($published > 0 && $written > 0 && (RiasecCodeSampleArticles::matchesContext($context)
+            || ReviewedBlogPublication::matchesContext($context))) {
             $result['created_count'] = $created;
             $result['updated_count'] = $written - $created;
             foreach (['indexability_mutation_count', 'sitemap_mutation_count', 'llms_mutation_count'] as $field) {

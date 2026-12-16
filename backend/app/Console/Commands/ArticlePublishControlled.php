@@ -166,10 +166,14 @@ final class ArticlePublishControlled extends Command
                             $summary['publication'] = 'committed';
                             $publishedIds[] = $id;
                         });
-                    $summary['sitemap'] = WarmSitemapSourceCacheCommand::refreshAfterPublication() ? 'success' : 'pending';
-                    if ($summary['sitemap'] === 'pending') {
-                        $errors[] = $this->issue('sitemap', 'committed_sitemap_refresh_failed', 'Publication committed. Retry only the sitemap refresh.');
-                    }
+                    // An enclosing publication transaction owns its own closeout.
+                    $summary['sitemap'] = 'deferred';
+                    DB::afterCommit(function () use (&$summary, &$errors): void {
+                        $summary['sitemap'] = WarmSitemapSourceCacheCommand::refreshAfterPublication() ? 'success' : 'pending';
+                        if ($summary['sitemap'] === 'pending') {
+                            $errors[] = $this->issue('sitemap', 'committed_sitemap_refresh_failed', 'Publication committed. Retry only the sitemap refresh.');
+                        }
+                    });
                     if ($strictCloseout) {
                         ContentReleaseFollowUp::dispatchArticlePathsStrict(Article::withoutGlobalScopes()->with(['publishedRevision', 'seoMeta'])->findOrFail((int) $plan['article_id']), 'controlled_codex_publish');
                         $summary['cache_closeout'] = 'success';
