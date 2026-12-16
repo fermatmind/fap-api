@@ -10,6 +10,7 @@ use App\Models\ArticleSeoMeta;
 use App\Services\Audit\AuditLogger;
 use App\Services\Cms\ArticlePublicationRequest;
 use App\Support\ArticleSourceTargetSnapshot;
+use App\Support\SchemaBaseline;
 use DomainException;
 use Illuminate\Console\Command;
 use Illuminate\Http\Request;
@@ -70,14 +71,14 @@ final class CorrectIqArticleCta extends Command
             auth(config('admin.guard', 'admin'))->setUser($user);
             $seo->schema_json = $schema;
             $seo->saveOrFail();
-            if ($seo->refresh()->schema_json != $schema || ! \App\Support\SchemaBaseline::hasTable('audit_logs')) {
+            if ($seo->refresh()->schema_json != $schema || ! SchemaBaseline::hasTable('audit_logs')) {
                 throw new DomainException('Readback or audit unavailable');
             }
             $audit->log(Request::create('/console/articles/correct-iq-cta', 'POST'), $plan['action'], 'article', '837', $plan, 'Align IQ CTA with current assessment');
 
             return $plan;
         });
-        $this->line(json_encode($plan,JSON_THROW_ON_ERROR));
+        $this->line(json_encode($plan, JSON_THROW_ON_ERROR));
 
         return self::SUCCESS;
     }
