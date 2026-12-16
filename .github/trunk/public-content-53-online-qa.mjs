@@ -965,8 +965,19 @@ export function assertDom(row,html,before,environment, {articleSsr=false}={}) {
   const path=pathFor(row);const url=new URL(dom.canonical[0]);
   if (url.protocol !== 'https:' || !['fermatmind.com','www.fermatmind.com',...(environment === 'staging' ? ['staging.fermatmind.com']:[])].includes(url.hostname)
     || url.pathname !== path || url.search || url.hash) throw new Error(`PUBLIC_CONTENT_53_CANONICAL_${row.page_id}`);
+  if (row.comparison_anchor) {
+    const tw = row.identity.locale === 'zh-TW';
+    const label = tw ? '52 題綜合推理測驗與計分方式' : '52 题综合推理测试与计分方式';
+    const href = (tw ? '/zh-TW' : '/zh') + '/tests/iq-test-intelligence-quotient-assessment';
+    if (!dom.link_labels[href]?.some(text => text.trim() === label)) throw new Error('PUBLIC_CONTENT_53_IQ_LINK');
+  }
   for (const link of copy?.matchAll(/\[[^\]]+\]\((\/(?:en|zh)\/[^)]+)\)/g) ?? []) {
     const target=new URL(link[1],'https://fermatmind.com');
+    // Traditional reader localizes this unchanged Holland link. Require its actual route on both reads.
+    if (row.page_id === 'IQ-411' && row.comparison_anchor && target.pathname === '/en/tests/holland-career-interest-test-riasec') {
+      target.pathname = '/zh-TW/tests/holland-career-interest-test-riasec';
+      if (!before.dom.links.includes(target.pathname)) throw new Error('PUBLIC_CONTENT_53_HOLLAND_PRESTATE');
+    }
     if (target.pathname.includes('\\') || !dom.links.some(href=>{try{return internalTarget(href,environment)?.pathname === target.pathname;}catch{return false;}})) throw new Error(`PUBLIC_CONTENT_53_LINK_${row.page_id}`);
   }
   if (row.page_id === 'PAGE-37') {
