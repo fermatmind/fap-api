@@ -31,6 +31,7 @@ use App\Services\Cms\ArticleTranslationRevisionWorkspace;
 use App\Services\Cms\ArticleTranslationWorkflowException;
 use App\Services\Cms\ArticleTranslationWorkflowService;
 use App\Services\Cms\CmsEditorialReviewAttestationService;
+use App\Services\SEO\SitemapGenerator;
 use App\Support\ArticleSourceTargetSnapshot;
 use App\Support\OrgContext;
 use Filament\Facades\Filament;
@@ -47,13 +48,20 @@ use Livewire\Livewire;
 use PHPUnit\Framework\Attributes\DataProvider;
 use ReflectionMethod;
 use RuntimeException;
-use Tests\Fixtures\Seo\WithArticleSitemapAuthority;
 use Tests\TestCase;
 
 final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends TestCase
 {
     use RefreshDatabase;
-    use WithArticleSitemapAuthority;
+
+    protected function setUp(): void
+    {
+        parent::setUp();
+        config(['app.frontend_url' => 'https://fermatmind.com', 'app.url' => 'https://fermatmind.com']);
+        $this->mock(SitemapGenerator::class)->shouldReceive('generateSitemapUrls')->andReturn([
+            ['loc' => 'https://fermatmind.com/en/articles', 'lastmod' => '2026-10-05T00:00:00Z'],
+        ]);
+    }
 
     private const TRANSLATION_GROUP_ID = 'article-4';
 

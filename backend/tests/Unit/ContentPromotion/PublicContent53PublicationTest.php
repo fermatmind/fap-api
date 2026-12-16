@@ -46,13 +46,20 @@ use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Sleep;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Symfony\Component\Process\Process;
-use Tests\Fixtures\Seo\WithArticleSitemapAuthority;
 use Tests\TestCase;
 
 final class PublicContent53PublicationTest extends TestCase
 {
     use RefreshDatabase;
-    use WithArticleSitemapAuthority;
+
+    protected function setUp(): void
+    {
+        parent::setUp();
+        config(['app.frontend_url' => 'https://fermatmind.com', 'app.url' => 'https://fermatmind.com']);
+        $this->mock(SitemapGenerator::class)->shouldReceive('generateSitemapUrls')->andReturn([
+            ['loc' => 'https://fermatmind.com/en/articles', 'lastmod' => '2026-10-05T00:00:00Z'],
+        ]);
+    }
 
     public function test_traditional_stage_parity_seeds_reviewed_source_and_sibling_as_non_indexable(): void
     {
@@ -561,7 +568,7 @@ final class PublicContent53PublicationTest extends TestCase
         Http::fake();
         $this->mock(SitemapGenerator::class)->shouldReceive('generateSitemapUrls')->once()->andReturn([]);
         try {
-            app(PublicContent53FrontendRevalidator::class)->revalidate([['kind' => 'page'], ['kind' => 'article']]);
+            (new \ReflectionMethod(PublicContent53PromotionAdapter::class, 'closePublication'))->invoke(app(PublicContent53PromotionAdapter::class), [['kind' => 'page'], ['kind' => 'article']]);
             self::fail('Expected failed article refresh');
         } catch (DomainException $error) {
             self::assertSame('public_content_53_article_sitemap_refresh_failed', $error->getMessage());
