@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Services\ContentPromotion;
 
+use App\Events\PublicAuthorityChanged;
 use App\Filament\Ops\Resources\CareerGuideResource\Support\CareerGuideWorkspace;
 use App\Models\Article;
 use App\Models\ArticleSeoMeta;
@@ -339,7 +340,7 @@ final class PublicContent53Writer
                     $this->restoreValues('article_seo_meta', $saved['relations']['article_seo_meta'][0]);
                     $article = Article::withoutGlobalScopes()->findOrFail($saved['values']['id']);
                     $decision = $this->material->recordUnpublished($article, now());
-                    event(new \App\Events\PublicAuthorityChanged('article', (string) $article->id, $article->locale, $decision->material_fingerprint, 'unpublish'));
+                    event(new PublicAuthorityChanged('article', (string) $article->id, $article->locale, $decision->material_fingerprint, 'unpublish'));
 
                     continue;
                 }
@@ -459,6 +460,22 @@ final class PublicContent53Writer
             throw new DomainException('public_content_53_article_source_identity');
         }
         $sourceHash = $source->id === $article->id ? $hash : $source->source_version_hash;
+        if (isset($row['comparison_anchor'])) {
+            // This small correction is based on the original translation, never the newer conversion article.
+            if ([(int) $article->id, (int) $old['id'], (int) $source->id] !== $row['comparison_anchor']
+                || $article->working_revision_id !== $article->published_revision_id
+                || $old['authority_source_package'] !== PublicContent53Package::PACKAGE
+                || $old['content_md'] !== $row['before']['content_md']
+                || $article->getRawOriginal('content_md') !== $old['content_md']
+                || ! filled($old['translated_from_version_hash'])
+                || $old['source_version_hash'] !== $old['translated_from_version_hash']
+                || $article->translated_from_version_hash !== $old['translated_from_version_hash']
+                || (bool) $article->is_indexable !== ($article->locale === 'zh-TW')
+                || (bool) $article->sitemap_eligible !== ($article->locale === 'zh-TW')) {
+                throw new DomainException('comparison_article_drift');
+            }
+            $sourceHash = $old['translated_from_version_hash'];
+        }
         $payload = $old;
         if ($creating) {
             $payload['article_id'] = $article->id;

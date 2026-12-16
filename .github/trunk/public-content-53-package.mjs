@@ -55,6 +55,7 @@ const packages = {
   'seo-alignment': ['fermatmind.public_content_seo_alignment.v1', ['seo-alignment.json','seo-alignment-review.json']],
   'copy-amendment': ['fermatmind.public_content_copy_amendment.v1', ['copy-amendment.json','copy-amendment-review.json']],
   'guide-amendment': ['fermatmind.public_content_guide_amendment.v1', ['guide-amendment.json','guide-amendment-review.json']],
+  'comparison': ['fermatmind.public_content_53.comparison_amendment.v1', ['comparison.json', 'comparison-review.json', 'comparison-411.md', 'comparison-422.md']],
   'article-amendment': ['fermatmind.public_content_article_amendment.v1', ['article-amendment.json','article-amendment-review.json']],
   'translation-batch': ['fermatmind.public_content_translation.v1', ['translation-batch.json','translation-review.json']],
   assets: ['fermatmind.public_content_53.v1', ['assets.json','independent-review.json','enneagram_metrics.en.json','enneagram_public_copy.en.json','riasec_technical_note.en.json']],

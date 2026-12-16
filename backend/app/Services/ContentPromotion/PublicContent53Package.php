@@ -125,6 +125,9 @@ final class PublicContent53Package
     public function read(string $backendRoot, string $expectedSha256, string $environment = 'production'): array
     {
         $root = realpath($backendRoot);
+        if ($expectedSha256 === 'c7d9c984ca417507641a096104b685800004f94fe53ba4922ebc95e130760779') {
+            return $this->comparison($root, $expectedSha256, $environment);
+        }
         $indexFile = TraditionalArticleIndexPackage::FILE;
         if (is_file($root.'/'.self::PACKAGE.'/'.$indexFile)) {
             $bytes = $this->bytes($root, $indexFile);
@@ -1282,6 +1285,54 @@ final class PublicContent53Package
     }
 
     /** Body amendments and the exact AI gate-only pair retain native CAS and rollback. */
+    private function comparison(string $root, string $sha, string $environment): array
+    {
+        $schema = 'fermatmind.public_content_53.comparison_amendment.v1';
+        $chain = $schema."\n";
+        foreach (['comparison.json', 'comparison-review.json', 'comparison-411.md', 'comparison-422.md'] as $file) {
+            $bytes[$file] = $this->bytes($root, $file);
+            $chain .= $file."\n".hash('sha256', $bytes[$file])."\n";
+        }
+        $manifest = json_decode($bytes['comparison.json'], true, 24, JSON_THROW_ON_ERROR);
+        $review = json_decode($bytes['comparison-review.json'], true, 24, JSON_THROW_ON_ERROR);
+        if (! hash_equals($sha, hash('sha256', $chain)) || $manifest['schema'] !== $schema
+            || ! in_array($environment, ['production', 'staging'], true)
+            || $review['schema'] !== 'fermatmind.public_content_53.comparison_amendment.review.v1'
+            || $review['candidate_sha256'] !== hash('sha256', $bytes['comparison.json']) || $review['verdict'] !== 'PASS') {
+            throw new DomainException('comparison_package_invalid');
+        }
+        $rows = [];
+        foreach ($manifest['pages'] as $page) {
+            $id = $page['id'];
+            if ($review['pages'][$id] !== 'PASS') {
+                throw new DomainException('comparison_review_missing');
+            }
+            if (! in_array($id, [411, 422], true)) {
+                continue;
+            }
+            $tw = $id === 411;
+            $body = $bytes["comparison-$id.md"];
+            $old = $tw ? '[30 題推理測驗與計分方式](/en/tests/' : '[30 题推理测验与计分方式](/en/tests/';
+            $new = $tw ? '[52 題綜合推理測驗與計分方式](/zh-TW/tests/' : '[52 题综合推理测试与计分方式](/zh/tests/';
+            $suffix = 'iq-test-intelligence-quotient-assessment)';
+            $after = str_replace($old.$suffix, $new.$suffix, $body, $count);
+            if ($count !== 1 || $page['locale'] !== ($tw ? 'zh-TW' : 'zh-CN')
+                || hash('sha256', $body) !== $page['body_sha256'] || hash('sha256', $after) !== $page['candidate_sha256']) {
+                throw new DomainException('comparison_body_mismatch');
+            }
+            $rows[] = [
+                'page_id' => 'IQ-'.$id, 'kind' => 'article',
+                'identity' => ['org_id' => 0, 'locale' => $page['locale'], 'slug' => $page['slug']],
+                'before' => ['content_md' => $body], 'staging_before' => ['content_md' => $body],
+                'snapshot' => ['content_md' => $after],
+                'source_identity' => ['source_locale' => 'en', 'translation_group_id' => $page['original_group']],
+                'comparison_anchor' => $environment === 'staging' ? ($tw ? [367, 919, 284] : [379, 931, 284]) : [$id, $page['revision'], 283],
+            ];
+        }
+
+        return ['candidates' => $rows, 'package_sha256' => $sha];
+    }
+
     private function readArticleAmendment(string $root, string $sha, string $name = 'article-amendment'): array
     {
         $bytes = $this->bytes($root, $name.'.json');

@@ -102,6 +102,22 @@ final class ArticleReviewedCounterpartService
     /** null leaves the legacy group in charge. A stale binding cannot be replaced by a group match. */
     public function resolveForSearch(Article $article): ?array
     {
+        $peers = ComparisonArticlePeers::members($article);
+        if ($peers !== null) {
+            // Selection guides have no equivalent indexable sibling.
+            if (! in_array($article->id, [283, 297, 410], true)) {
+                return [];
+            }
+            foreach ($peers as $peer) {
+                $package = $peer->seoMeta->schema_json['editorial_package_v1'] ?? [];
+                if (! $this->eligible($peer, true) || ($package['hreflang_gate_v1']['enabled'] ?? null) !== true
+                    || ($package['hreflang_hold'] ?? false) || $this->binding($peer) !== null) {
+                    return [];
+                }
+            }
+
+            return $peers;
+        }
         $pair = $this->resolve($article);
         if ($pair === null && $article->locale === 'zh-TW' && $article->source_locale === 'zh-CN') {
             $source = Article::withoutGlobalScopes()->where('org_id', 0)
@@ -228,6 +244,10 @@ final class ArticleReviewedCounterpartService
     /** @return array<string, string> Published reader destinations, independent of search eligibility. */
     public function readerLanguageSlugs(Article $article): array
     {
+        $peers = ComparisonArticlePeers::members($article);
+        if ($peers !== null) {
+            return collect($peers)->pluck('slug', 'locale')->all();
+        }
         if ((int) $article->org_id !== 0 || ! in_array($article->locale, ArticleSourceTargetSnapshot::TRANSLATION_TARGET_LOCALES, true)) {
             return [];
         }
