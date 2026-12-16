@@ -7,6 +7,7 @@ namespace Tests\Unit\ContentPromotion;
 use App\Models\Article;
 use App\Models\ArticleCategory;
 use App\Models\MediaAsset;
+use App\Services\Cms\ArticleReviewedCounterpartService;
 use App\Services\Cms\ArticleSeoService;
 use App\Services\Cms\MediaVariantGenerator;
 use App\Services\ContentPromotion\PromotionContext;
@@ -18,11 +19,13 @@ use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Storage;
+use Tests\Fixtures\Seo\WithArticleSitemapAuthority;
 use Tests\TestCase;
 
 final class ReviewedBlogPublicationTest extends TestCase
 {
     use RefreshDatabase;
+    use WithArticleSitemapAuthority;
 
     public function test_frozen_review_cannot_be_reused_for_changed_cover_or_missing_locale(): void
     {
@@ -132,7 +135,7 @@ final class ReviewedBlogPublicationTest extends TestCase
             $publisher->enableGates($rows);
         });
         $articles = Article::withoutGlobalScopes()->where('slug', 'reviewed-blog-example')->get()->keyBy('locale');
-        $counterparts = app(\App\Services\Cms\ArticleReviewedCounterpartService::class);
+        $counterparts = app(ArticleReviewedCounterpartService::class);
         $seo = app(ArticleSeoService::class);
         $source = $articles['zh-TW'];
         $this->assertTrue($source->isSourceArticle());

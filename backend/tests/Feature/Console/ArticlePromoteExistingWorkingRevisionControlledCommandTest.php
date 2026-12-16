@@ -5,27 +5,55 @@ declare(strict_types=1);
 namespace Tests\Feature\Console;
 
 use App\Console\Commands\ArticlePromoteExistingWorkingRevisionControlled;
+use App\Filament\Ops\Pages\EditorialReviewPage;
+use App\Filament\Ops\Pages\OpsLogin;
+use App\Filament\Ops\Pages\SelectOrgPage;
+use App\Filament\Ops\Pages\TwoFactorChallenge;
+use App\Filament\Ops\Resources\ArticleResource\Support\ArticleWorkspace;
+use App\Filament\Ops\Support\ArticleControlledPublicationWorkspace;
+use App\Filament\Ops\Support\EditorialReviewAudit;
+use App\Filament\Ops\Support\EditorialReviewChecklist;
+use App\Models\AdminUser;
 use App\Models\Article;
 use App\Models\ArticleCategory;
 use App\Models\ArticleEditorialPackageImport;
 use App\Models\ArticleSeoMeta;
 use App\Models\ArticleTag;
 use App\Models\ArticleTranslationRevision;
+use App\Models\EditorialReview;
+use App\Models\Organization;
+use App\Models\Permission;
+use App\Models\Role;
+use App\Services\Auth\AdminTotpService;
 use App\Services\Cms\ArticlePublishService;
+use App\Services\Cms\ArticleSeoService;
+use App\Services\Cms\ArticleTranslationRevisionWorkspace;
+use App\Services\Cms\ArticleTranslationWorkflowException;
+use App\Services\Cms\ArticleTranslationWorkflowService;
+use App\Services\Cms\CmsEditorialReviewAttestationService;
 use App\Support\ArticleSourceTargetSnapshot;
 use App\Support\OrgContext;
+use Filament\Facades\Filament;
+use Filament\PanelRegistry;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Arr;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Facades\Redis;
+use Illuminate\Validation\ValidationException;
+use Livewire\Livewire;
 use PHPUnit\Framework\Attributes\DataProvider;
 use ReflectionMethod;
 use RuntimeException;
+use Tests\Fixtures\Seo\WithArticleSitemapAuthority;
 use Tests\TestCase;
 
 final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends TestCase
 {
     use RefreshDatabase;
+    use WithArticleSitemapAuthority;
 
     private const TRANSLATION_GROUP_ID = 'article-4';
 
@@ -48,7 +76,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
         $oldBody = $article->publishedRevision->content_md;
         $oldRevision = $article->publishedRevision;
         $candidate = $article->workingRevision;
-        $workspace = app(\App\Filament\Ops\Support\ArticleControlledPublicationWorkspace::class);
+        $workspace = app(ArticleControlledPublicationWorkspace::class);
         $prepared = $workspace->prepare($article);
         $this->assertTrue(json_decode($prepared['preflight'], true)['ok'], $prepared['preflight']);
         $result = $workspace->publish($article, ['target_hash' => $prepared['target_hash'], 'preview_approved' => true]);
@@ -82,7 +110,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
         $article = $article->fresh(['workingRevision', 'publishedRevision', 'seoMeta']);
         $options = ['--dry-run' => true, '--json' => true];
         if ($failure !== 'snapshot') {
-            $options['--expected-article-state-sha256'] = \App\Support\ArticleSourceTargetSnapshot::publicationHash($article);
+            $options['--expected-article-state-sha256'] = ArticleSourceTargetSnapshot::publicationHash($article);
         }
         $this->assertSame(1, Artisan::call('articles:promote-existing-working-revision', $this->commandOptions($article, $options)));
         $this->assertErrorCode($this->jsonOutput(), 'existing_article_not_indexable');
@@ -108,7 +136,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
         $article = $this->bodyOnlyArticle($hasSeo, $canonical);
         $source = $this->makeEnglishTranslation($article);
         if ($hasSeo) {
-            \App\Models\EditorialReview::withoutGlobalScopes()->create([
+            EditorialReview::withoutGlobalScopes()->create([
                 'org_id' => 0, 'content_type' => 'article', 'content_id' => $source->id,
                 'workflow_state' => 'approved', 'last_transition_at' => now()->addSecond(),
             ]);
@@ -123,12 +151,12 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
             'created_by' => $actorId, 'reviewed_by' => null, 'reviewed_at' => null, 'approved_at' => null,
         ])->save();
         $article = $article->fresh(['workingRevision', 'publishedRevision', 'seoMeta']);
-        $this->assertSame([], \App\Filament\Ops\Support\EditorialReviewChecklist::missing('article', $article));
-        \App\Filament\Ops\Support\EditorialReviewAudit::assignOwner($actorId, 'article', $article);
-        \App\Filament\Ops\Support\EditorialReviewAudit::assignReviewer($actorId, 'article', $article);
+        $this->assertSame([], EditorialReviewChecklist::missing('article', $article));
+        EditorialReviewAudit::assignOwner($actorId, 'article', $article);
+        EditorialReviewAudit::assignReviewer($actorId, 'article', $article);
         app(OrgContext::class)->set(10, $actorId, 'admin');
-        \Filament\Facades\Filament::setCurrentPanel(app(\Filament\PanelRegistry::class)->get('ops'));
-        $review = \Livewire\Livewire::test(\App\Filament\Ops\Pages\EditorialReviewPage::class);
+        Filament::setCurrentPanel(app(PanelRegistry::class)->get('ops'));
+        $review = Livewire::test(EditorialReviewPage::class);
         $row = collect($review->get('reviewItems'))->firstWhere('id', (int) $article->id);
         $this->assertTrue($row['can_submit']);
         $review->call('submitItem', 'article', (int) $article->id)
@@ -137,11 +165,11 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
         $article = $article->fresh(['workingRevision', 'publishedRevision', 'seoMeta']);
         $this->assertSame(ArticleTranslationRevision::STATUS_APPROVED, $article->workingRevision->revision_status);
         $this->assertSame($actorId, (int) $article->workingRevision->reviewed_by);
-        $this->assertTrue(app(\App\Services\Cms\CmsEditorialReviewAttestationService::class)
+        $this->assertTrue(app(CmsEditorialReviewAttestationService::class)
             ->hasApprovedEvidence('article_translation_revision', $article->workingRevision));
         $old = (int) $article->published_revision_id;
         $seo = $article->seoMeta?->getAttributes();
-        $workspace = app(\App\Filament\Ops\Support\ArticleControlledPublicationWorkspace::class);
+        $workspace = app(ArticleControlledPublicationWorkspace::class);
         $prepared = $workspace->prepare($article);
         $this->assertTrue(json_decode($prepared['preflight'], true)['ok'], $prepared['preflight']);
         $result = $workspace->publish($article, ['target_hash' => $prepared['target_hash'], 'preview_approved' => true]);
@@ -172,11 +200,11 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
             $article->workingRevision->forceFill([$failure => 'Different metadata'])->save();
         }
         if ($failure !== 'snapshot') {
-            $this->assertContains('seo title', \App\Filament\Ops\Support\EditorialReviewChecklist::missing('article', $article->fresh()));
+            $this->assertContains('seo title', EditorialReviewChecklist::missing('article', $article->fresh()));
         }
         $options = ['--dry-run' => true, '--json' => true];
         if ($failure !== 'snapshot') {
-            $options['--expected-article-state-sha256'] = \App\Support\ArticleSourceTargetSnapshot::publicationHash($article->fresh());
+            $options['--expected-article-state-sha256'] = ArticleSourceTargetSnapshot::publicationHash($article->fresh());
         }
         $this->assertSame(1, Artisan::call('articles:promote-existing-working-revision', $this->commandOptions($article, $options)));
         $this->assertErrorCode($this->jsonOutput(), 'cover_image_or_alt_missing');
@@ -204,7 +232,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
         $article->workingRevision->forceFill(['revision_status' => ArticleTranslationRevision::STATUS_HUMAN_REVIEW,
             'reviewed_by' => null, 'reviewed_at' => null, 'approved_at' => null])->save();
         if (in_array($failure, ['rejected', 'changes_requested', 'in_review', 'ready'], true)) {
-            \App\Models\EditorialReview::withoutGlobalScopes()->create(['org_id' => 0, 'content_type' => 'article',
+            EditorialReview::withoutGlobalScopes()->create(['org_id' => 0, 'content_type' => 'article',
                 'content_id' => $source->id, 'workflow_state' => $failure, 'last_transition_at' => now()->addSecond()]);
         } elseif ($failure === 'source_hash') {
             $source->workingRevision->forceFill(['source_version_hash' => str_repeat('b', 64)])->save();
@@ -219,7 +247,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
         }
         $sourceBefore = $source->fresh()->getAttributes();
         $oldPublished = (int) $article->published_revision_id;
-        $service = app(\App\Services\Cms\ArticleTranslationWorkflowService::class);
+        $service = app(ArticleTranslationWorkflowService::class);
         try {
             if ($failure === 'ordinary_translation') {
                 $service->approveTranslation($article->fresh());
@@ -227,7 +255,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
                 $service->approveEditorialWorkingRevision($article->fresh(), (int) auth('admin')->id());
             }
             $this->fail('The original approval blockers must remain effective.');
-        } catch (\App\Services\Cms\ArticleTranslationWorkflowException) {
+        } catch (ArticleTranslationWorkflowException) {
             $this->assertSame(ArticleTranslationRevision::STATUS_HUMAN_REVIEW, $article->fresh()->workingRevision->revision_status);
             $this->assertSame($oldPublished, (int) $article->fresh()->published_revision_id);
             $this->assertSame($sourceBefore, $source->fresh()->getAttributes());
@@ -251,7 +279,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
             'excerpt' => '既有摘要', 'content_md' => '既有已发布正文。',
             'status' => 'published', 'is_public' => true, 'published_at' => now()->subDay(),
         ]));
-        $hash = app(\App\Services\Cms\ArticleTranslationRevisionWorkspace::class)->hashForRevision($source, $source->getAttributes());
+        $hash = app(ArticleTranslationRevisionWorkspace::class)->hashForRevision($source, $source->getAttributes());
         $revision = ArticleTranslationRevision::withoutGlobalScopes()->create([
             'org_id' => 0, 'article_id' => $source->id, 'source_article_id' => $source->id,
             'translation_group_id' => self::TRANSLATION_GROUP_ID, 'locale' => 'zh-CN', 'source_locale' => 'zh-CN',
@@ -320,7 +348,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
         Http::fake(['*' => Http::response(['ok' => false], 503)]);
         $article = $this->createExistingArticleWithWorkingRevision();
         $target = (int) $article->working_revision_id;
-        $workspace = app(\App\Filament\Ops\Support\ArticleControlledPublicationWorkspace::class);
+        $workspace = app(ArticleControlledPublicationWorkspace::class);
         $prepared = $workspace->prepare($article);
         $this->assertTrue(json_decode($prepared['preflight'], true)['ok']);
         $data = ['target_hash' => $prepared['target_hash'], 'preview_approved' => true];
@@ -333,7 +361,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
         try {
             $workspace->publish($article, $data);
             $this->fail('A committed promotion cannot replay its old snapshot.');
-        } catch (\Illuminate\Validation\ValidationException $exception) {
+        } catch (ValidationException $exception) {
             $this->assertStringContainsString('article_publication_state_changed', $exception->getMessage());
         }
         Http::assertSentCount(1);
@@ -343,7 +371,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
     {
         $article = $this->createExistingArticleWithWorkingRevision();
         $published = (int) $article->published_revision_id;
-        $hash = \App\Support\ArticleSourceTargetSnapshot::publicationHash($article);
+        $hash = ArticleSourceTargetSnapshot::publicationHash($article);
         $article->seoMeta->forceFill(['og_title' => 'Concurrent metadata edit'])->saveQuietly();
         $this->assertSame(1, Artisan::call('articles:promote-existing-working-revision', $this->commandOptions($article, [
             '--expected-article-state-sha256' => $hash,
@@ -366,7 +394,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
         $article = $this->createExistingArticleWithWorkingRevision();
         $old = $article->publishedRevision->getRawOriginal();
         $candidate = $article->workingRevision->getRawOriginal();
-        $workspace = app(\App\Filament\Ops\Support\ArticleControlledPublicationWorkspace::class);
+        $workspace = app(ArticleControlledPublicationWorkspace::class);
         $prepared = $workspace->prepare($article);
         $dispatcher = ArticleTranslationRevision::getEventDispatcher();
         ArticleTranslationRevision::setEventDispatcher(clone $dispatcher);
@@ -379,7 +407,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
             try {
                 $workspace->publish($article, ['target_hash' => $prepared['target_hash'], 'preview_approved' => true]);
                 $this->fail('Failed transaction must be rejected.');
-            } catch (\Illuminate\Validation\ValidationException) {
+            } catch (ValidationException) {
                 $this->assertSame((int) $old['id'], (int) $article->fresh()->published_revision_id);
                 $this->assertSame($candidate, $article->fresh()->workingRevision->getRawOriginal());
                 $this->assertSame($old, $article->fresh()->publishedRevision->getRawOriginal());
@@ -394,7 +422,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
         $this->assertTrue($result['ok']);
         $this->assertSame('success', $result['cache_closeout']);
         $this->assertSame((int) $candidate['id'], (int) $article->fresh()->published_revision_id);
-        $this->assertSame(\Illuminate\Support\Arr::except([...$old, 'revision_status' => 'stale'], ['updated_at']), \Illuminate\Support\Arr::except(ArticleTranslationRevision::withoutGlobalScopes()->findOrFail($old['id'])->getRawOriginal(), ['updated_at']));
+        $this->assertSame(Arr::except([...$old, 'revision_status' => 'stale'], ['updated_at']), Arr::except(ArticleTranslationRevision::withoutGlobalScopes()->findOrFail($old['id'])->getRawOriginal(), ['updated_at']));
         $this->assertDatabaseCount('article_translation_revisions', 2);
         Http::assertSentCount(1);
     }
@@ -402,9 +430,9 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
     private function loginPublisher(): void
     {
         config(['admin.totp.enabled' => true]);
-        $role = \App\Models\Role::create(['name' => 'publisher-'.uniqid()]);
-        $role->permissions()->attach(\App\Models\Permission::firstOrCreate(['name' => 'admin.owner'], ['description' => 'Owner']));
-        $admin = \App\Models\AdminUser::create(['name' => 'Publisher', 'email' => uniqid().'@example.test', 'password' => 'test-only-password', 'is_active' => true]);
+        $role = Role::create(['name' => 'publisher-'.uniqid()]);
+        $role->permissions()->attach(Permission::firstOrCreate(['name' => 'admin.owner'], ['description' => 'Owner']));
+        $admin = AdminUser::create(['name' => 'Publisher', 'email' => uniqid().'@example.test', 'password' => 'test-only-password', 'is_active' => true]);
         $admin->roles()->attach($role);
         $this->actingAs($admin, 'admin');
         session(['ops_admin_totp_verified_user_id' => (int) $admin->id]);
@@ -469,7 +497,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
         $article->refresh();
         $this->assertSame($revisionId, (int) $article->published_revision_id);
         $this->assertTrue($article->is_public);
-        $this->assertSame(\Illuminate\Support\Arr::except([...$oldPublished, 'revision_status' => ArticleTranslationRevision::STATUS_STALE], ['updated_at']), \Illuminate\Support\Arr::except(ArticleTranslationRevision::withoutGlobalScopes()->findOrFail($oldPublished['id'])->getRawOriginal(), ['updated_at']));
+        $this->assertSame(Arr::except([...$oldPublished, 'revision_status' => ArticleTranslationRevision::STATUS_STALE], ['updated_at']), Arr::except(ArticleTranslationRevision::withoutGlobalScopes()->findOrFail($oldPublished['id'])->getRawOriginal(), ['updated_at']));
         Http::assertNothingSent();
     }
 
@@ -482,55 +510,55 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
     {
         // Exercise real login/MFA without coupling this article test to a Redis
         // daemon. The distributed limiter's key semantics have their own suite.
-        \Illuminate\Support\Facades\Redis::shouldReceive('del')->times(4)->andReturn(1);
+        Redis::shouldReceive('del')->times(4)->andReturn(1);
         config(['admin.panel_enabled' => true, 'admin.totp.enabled' => true]);
-        \Filament\Facades\Filament::setCurrentPanel(app(\Filament\PanelRegistry::class)->get('ops'));
+        Filament::setCurrentPanel(app(PanelRegistry::class)->get('ops'));
         $password = 'Isolated-test-password-42!';
-        $actor = \App\Models\AdminUser::query()->create([
+        $actor = AdminUser::query()->create([
             'name' => 'isolated-test-owner', 'email' => 'isolated-owner@example.test',
             'password' => bcrypt($password), 'is_active' => 1,
         ]);
-        $permission = \App\Models\Permission::query()->firstOrCreate(
+        $permission = Permission::query()->firstOrCreate(
             ['name' => 'admin.owner'], ['guard_name' => 'admin']
         );
-        $role = \App\Models\Role::query()->create(['name' => 'isolated-test-owner', 'guard_name' => 'admin']);
+        $role = Role::query()->create(['name' => 'isolated-test-owner', 'guard_name' => 'admin']);
         $role->permissions()->attach($permission);
         $actor->roles()->attach($role);
-        $org = \App\Models\Organization::query()->create([
+        $org = Organization::query()->create([
             'name' => 'Isolated acceptance', 'owner_user_id' => 0, 'status' => 'active',
             'domain' => 'isolated.example.test', 'timezone' => 'UTC', 'locale' => 'zh-CN',
         ]);
         config(['review_governance.solo_owner_admin_user_id' => (int) $actor->id]);
-        $totp = app(\App\Services\Auth\AdminTotpService::class);
+        $totp = app(AdminTotpService::class);
         $secret = $totp->generateSecret();
         $totp->enableForUser($actor, $secret, []);
         $article = $this->createExistingArticleWithWorkingRevision(['working_revision_status' => 'human_review']);
         $revision = $article->workingRevision;
         $revision->forceFill(['reviewed_by' => null, 'reviewed_at' => null, 'approved_at' => null])->save();
         $article->refresh();
-        $preview = \App\Filament\Ops\Resources\ArticleResource\Support\ArticleWorkspace::previewUrl($article, (int) $revision->id);
+        $preview = ArticleWorkspace::previewUrl($article, (int) $revision->id);
 
         $this->get($preview)->assertUnauthorized();
-        \Livewire\Livewire::test(\App\Filament\Ops\Pages\OpsLogin::class)
+        Livewire::test(OpsLogin::class)
             ->fillForm(['email' => $actor->email, 'password' => $password])
             ->call('authenticate')->assertHasNoFormErrors();
         $this->assertAuthenticatedAs($actor, 'admin');
         $this->get($preview)->assertRedirect(route('filament.ops.pages.two-factor-challenge'));
         $code = (new ReflectionMethod($totp, 'totpAt'))->invoke($totp, $secret, (int) floor(time() / 30));
-        \Livewire\Livewire::test(\App\Filament\Ops\Pages\TwoFactorChallenge::class)
+        Livewire::test(TwoFactorChallenge::class)
             ->set('code', $code)->call('verify')->assertRedirect('/ops/select-org');
         $this->assertSame((int) $actor->id, session('ops_admin_totp_verified_user_id'));
-        \Livewire\Livewire::test(\App\Filament\Ops\Pages\SelectOrgPage::class)
+        Livewire::test(SelectOrgPage::class)
             ->call('selectOrg', (int) $org->id)->assertRedirect('/ops');
         $this->get($preview)->assertOk()->assertSee($revision->title)
             ->assertHeader('X-Robots-Tag', 'noindex, noarchive, nosnippet');
 
-        $approved = app(\App\Services\Cms\ArticleTranslationWorkflowService::class)
+        $approved = app(ArticleTranslationWorkflowService::class)
             ->approveEditorialWorkingRevision($article, (int) $actor->id);
         $this->assertSame('approved', $approved->revision_status);
         $this->assertSame((int) $actor->id, (int) $approved->reviewed_by);
         $this->assertNotNull($approved->approved_at);
-        $reviews = app(\App\Services\Cms\CmsEditorialReviewAttestationService::class);
+        $reviews = app(CmsEditorialReviewAttestationService::class);
         $this->assertTrue($reviews->hasApprovedEvidence('article', $article->fresh()));
         $this->assertTrue($reviews->hasApprovedEvidence('article_translation_revision', $approved));
         $this->get($preview)->assertConflict();
@@ -554,9 +582,9 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
             'ops.content_release_observability.cache_invalidation_secret' => 'fixture-only-secret']);
         $article = $this->createExistingArticleWithWorkingRevision();
         $target = (int) $article->working_revision_id;
-        $baseline = \Illuminate\Support\Facades\DB::transactionLevel();
+        $baseline = DB::transactionLevel();
         Http::fake(function ($request) use ($article, $target, $baseline) {
-            $this->assertSame($baseline, \Illuminate\Support\Facades\DB::transactionLevel());
+            $this->assertSame($baseline, DB::transactionLevel());
             $this->assertSame($target, (int) $article->fresh()->published_revision_id);
             $this->assertContains(self::CANONICAL, $request['cache_signal']['paths']);
 
@@ -567,6 +595,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
         $payload = $this->jsonOutput();
         $this->assertSame('committed', $payload['publication']);
         $this->assertSame('success', $payload['cache_closeout']);
+        $this->assertSame('success', $payload['sitemap']);
         Http::assertSentCount(1);
         $count = ArticleTranslationRevision::withoutGlobalScopes()->count();
         $this->assertSame(1, Artisan::call('articles:promote-existing-working-revision', $options));
@@ -576,7 +605,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
             ->assertOk()->assertJsonPath('article.title', $article->fresh()->title);
     }
 
-    #[\PHPUnit\Framework\Attributes\DataProvider('cacheCloseoutFailures')]
+    #[DataProvider('cacheCloseoutFailures')]
     public function test_cache_failure_is_reported_as_committed_without_repromoting(int $status, mixed $body): void
     {
         config(['ops.content_release_observability.cache_invalidation_urls' => ['https://cache.example.test/revalidate'],
@@ -601,7 +630,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
         $article = $this->createExistingArticleWithWorkingRevision();
         $target = (int) $article->working_revision_id;
         $options = $this->revalidationOptions($article);
-        \Illuminate\Support\Facades\File::partialMock()
+        File::partialMock()
             ->shouldReceive('ensureDirectoryExists')->once()
             ->andThrow(new RuntimeException('Public projection mutation lock unavailable.'));
         $this->assertSame(1, Artisan::call('articles:promote-existing-working-revision', $options));
@@ -638,14 +667,14 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
         $article = $this->createExistingArticleWithWorkingRevision();
         $published = (int) $article->published_revision_id;
         $target = (int) $article->working_revision_id;
-        $baseline = \Illuminate\Support\Facades\DB::transactionLevel();
+        $baseline = DB::transactionLevel();
         $entered = false;
         $dispatcher = ArticleTranslationRevision::getEventDispatcher();
         ArticleTranslationRevision::setEventDispatcher(clone $dispatcher);
         try {
             ArticleTranslationRevision::updating(function (ArticleTranslationRevision $revision) use ($article, $target, $baseline, &$entered): void {
                 if ((int) $revision->id === $target && $revision->revision_status === ArticleTranslationRevision::STATUS_PUBLISHED) {
-                    $this->assertGreaterThan($baseline, \Illuminate\Support\Facades\DB::transactionLevel());
+                    $this->assertGreaterThan($baseline, DB::transactionLevel());
                     // The article pointer was written before this revision event.
                     $this->assertSame($target, (int) $article->fresh()->published_revision_id);
                     $entered = true;
@@ -677,7 +706,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
             [200, ['ok' => true]], [200, $missing], [200, $extra]];
     }
 
-    #[\PHPUnit\Framework\Attributes\DataProvider('configuredCacheSecrets')]
+    #[DataProvider('configuredCacheSecrets')]
     public function test_new_mode_uses_the_existing_sender_secret_precedence(string $hmac, string $legacy, string $effective): void
     {
         config(['ops.content_release_observability.cache_invalidation_urls' => ['https://cache.example.test/revalidate'],
@@ -872,7 +901,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
     public function test_independent_promotion_rejects_tag_drift_and_rolls_back_transaction(): void
     {
         $article = $this->createExistingArticleWithWorkingRevision();
-        $tagsHash = \App\Support\ArticleSourceTargetSnapshot::tagsHash($article);
+        $tagsHash = ArticleSourceTargetSnapshot::tagsHash($article);
         $revision = $article->workingRevision;
         $revision->forceFill(['authority_metadata_json' => [
             ...($revision->authority_metadata_json ?? []),
@@ -885,7 +914,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
                 (int) $article->id, (int) $revision->id, (int) $article->published_revision_id,
                 dispatchFollowUp: false,
                 transactionGuard: function (Article $lockedArticle): void {
-                    \Illuminate\Support\Facades\DB::table('article_tag_map')->where('article_id', $lockedArticle->id)->delete();
+                    DB::table('article_tag_map')->where('article_id', $lockedArticle->id)->delete();
                 },
             );
             $this->fail('tag drift must reject promotion');
@@ -893,7 +922,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
             $this->assertSame('independent_candidate_tags_drift', $exception->getMessage());
         }
         $this->assertSame($before, $article->fresh()->getAttributes());
-        $this->assertSame($tagsHash, \App\Support\ArticleSourceTargetSnapshot::tagsHash($article));
+        $this->assertSame($tagsHash, ArticleSourceTargetSnapshot::tagsHash($article));
         $this->assertSame('approved', $revision->fresh()->revision_status);
         $revision->forceFill(['authority_metadata_json' => [...($revision->authority_metadata_json ?? []), 'target_tags_sha256' => str_repeat('a', 64)]])->saveQuietly();
         $this->assertSame(1, Artisan::call('articles:promote-existing-working-revision', $this->commandOptions($article, ['--dry-run' => true, '--json' => true])));
@@ -919,7 +948,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
         ];
         $this->assertSame(1, Artisan::call('articles:promote-existing-working-revision', $this->commandOptions($article, $options + ['--dry-run' => true])));
         $this->assertErrorCode($this->jsonOutput(), 'single_target_snapshot_required');
-        $options['--expected-article-state-sha256'] = \App\Support\ArticleSourceTargetSnapshot::publicationHash($article);
+        $options['--expected-article-state-sha256'] = ArticleSourceTargetSnapshot::publicationHash($article);
         $this->assertSame(1, Artisan::call('articles:promote-existing-working-revision', $this->commandOptions($article, array_replace($options, [
             '--dry-run' => true,
             '--remove-related-test-cta' => 'wrong-test',
@@ -986,7 +1015,7 @@ final class ArticlePromoteExistingWorkingRevisionControlledCommandTest extends T
 
         $this->assertSame($firstPublishedAt, $article->published_at->toISOString());
         $this->assertNotSame($firstPublishedAt, $article->publishedRevision->published_at->toISOString());
-        $jsonLd = app(\App\Services\Cms\ArticleSeoService::class)->generateJsonLd($article, $article->publishedRevision);
+        $jsonLd = app(ArticleSeoService::class)->generateJsonLd($article, $article->publishedRevision);
         $this->assertSame($article->published_at->toAtomString(), $jsonLd['datePublished']);
         $this->assertSame($article->publishedRevision->updated_at->toAtomString(), $jsonLd['dateModified']);
         $this->getJson('/api/v0.5/articles/'.self::SLUG.'?org_id=0&locale=zh-CN')

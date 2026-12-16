@@ -8,6 +8,7 @@ use App\Console\Commands\UpdateArticlePublicReaderMetadata as NativeUpdater;
 use App\Filament\Ops\Resources\ArticleResource\Pages\EditArticle;
 use App\Filament\Ops\Support\ArticleControlledPublicationWorkspace;
 use App\Filament\Ops\Support\ArticleHreflangWorkspace;
+use App\Filament\Ops\Support\ArticlePublishedFaqWorkspace;
 use App\Filament\Ops\Support\ContentReleaseFollowUp;
 use App\Models\AdminUser;
 use App\Models\Article;
@@ -29,6 +30,7 @@ use App\Support\CanonicalTranslationPayloadHash as Hash;
 use Filament\Facades\Filament;
 use Filament\PanelRegistry;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Http\Client\Factory;
 use Illuminate\Support\Arr;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Http;
@@ -36,11 +38,14 @@ use Illuminate\Validation\ValidationException;
 use Livewire\Livewire;
 use PHPUnit\Framework\Attributes\DataProvider;
 use RuntimeException;
+use Symfony\Component\HttpKernel\Exception\HttpException;
+use Tests\Fixtures\Seo\WithArticleSitemapAuthority;
 use Tests\TestCase;
 
 final class ArticleReviewedCounterpartTest extends TestCase
 {
     use RefreshDatabase;
+    use WithArticleSitemapAuthority;
 
     public function test_native_action_links_two_independent_sources_without_changing_their_history(): void
     {
@@ -141,7 +146,7 @@ final class ArticleReviewedCounterpartTest extends TestCase
         }
         $this->release($en->fresh(), $zh->fresh());
         $revision = $zh->published_revision_id;
-        $workspace = app(\App\Filament\Ops\Support\ArticlePublishedFaqWorkspace::class);
+        $workspace = app(ArticlePublishedFaqWorkspace::class);
         $data = $workspace->prepare($zh->fresh());
         $data['faq_items'][0]['answer'] = 'It is unsuitable; use another approach.';
         $this->assertTrue($workspace->update($zh->fresh(), $data)['ok']);
@@ -184,7 +189,7 @@ final class ArticleReviewedCounterpartTest extends TestCase
     public function test_failed_cache_is_committed_once_and_does_not_republish(): void
     {
         [$en, $zh] = $this->pair();
-        Http::swap((new \Illuminate\Http\Client\Factory)->fake(['*' => Http::response(['ok' => false], 503)]));
+        Http::swap((new Factory)->fake(['*' => Http::response(['ok' => false], 503)]));
         $data = app(ArticleHreflangWorkspace::class)->prepare($en, $zh->id);
         $data['pair_reviewed'] = true;
         $this->assertSame(['ok' => false, 'hreflang' => 'committed', 'cache_closeout' => 'failed'], app(ArticleHreflangWorkspace::class)->release($en, $data));
@@ -230,7 +235,7 @@ final class ArticleReviewedCounterpartTest extends TestCase
         try {
             $workspace->release($en, $data);
             $this->fail('Invalid release must be rejected.');
-        } catch (ValidationException|\Symfony\Component\HttpKernel\Exception\HttpException) {
+        } catch (ValidationException|HttpException) {
             $this->assertSame($before, [NativeUpdater::state($en->fresh()), NativeUpdater::state($zh->fresh())]);
         }
         Http::assertNothingSent();
@@ -257,7 +262,7 @@ final class ArticleReviewedCounterpartTest extends TestCase
         $draft->updateQuietly(['reviewed_by' => $actor, 'reviewed_at' => now()->subSecond()]);
         $this->approveProvenanceTarget($en, $draft, $actor);
 
-        app(\App\Services\Cms\ArticlePublishService::class)->promoteExistingWorkingRevision(
+        app(ArticlePublishService::class)->promoteExistingWorkingRevision(
             $en->id, $draft->id, $old, dispatchFollowUp: false,
         );
 
@@ -289,7 +294,7 @@ final class ArticleReviewedCounterpartTest extends TestCase
         });
 
         try {
-            app(\App\Services\Cms\ArticlePublishService::class)->promoteExistingWorkingRevision(
+            app(ArticlePublishService::class)->promoteExistingWorkingRevision(
                 $en->id, $draft->id, $old, dispatchFollowUp: false,
             );
             $this->fail('An incomplete post-publication pair must reject the entire promotion.');
@@ -524,11 +529,11 @@ final class ArticleReviewedCounterpartTest extends TestCase
     {
         $this->login();
         session()->forget('ops_admin_totp_verified_user_id');
-        $code = \Illuminate\Support\Facades\Artisan::call('articles:promote-existing-working-revision', [
+        $code = Artisan::call('articles:promote-existing-working-revision', [
             '--preserve-reviewed-counterpart' => true, '--dry-run' => true, '--json' => true,
         ]);
         $this->assertSame(1, $code);
-        $this->assertStringContainsString('authenticated_release_required', \Illuminate\Support\Facades\Artisan::output());
+        $this->assertStringContainsString('authenticated_release_required', Artisan::output());
     }
 
     private function traditionalEdition(Article $zh): Article

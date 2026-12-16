@@ -33,9 +33,12 @@ use App\Services\ContentPromotion\StagingArticleOriginals;
 use App\Services\ContentPromotion\TraditionalArticlePublication;
 use App\Services\ContentPromotion\TraditionalArticleStageParity;
 use App\Services\ContentPromotion\TraditionalCmsIndexRelease;
+use App\Services\SEO\SitemapGenerator;
 use Database\Seeders\ScaleRegistrySeeder;
 use DomainException;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Http\Client\ConnectionException;
+use Illuminate\Http\Client\Factory;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\DB;
@@ -43,11 +46,13 @@ use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Sleep;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Symfony\Component\Process\Process;
+use Tests\Fixtures\Seo\WithArticleSitemapAuthority;
 use Tests\TestCase;
 
 final class PublicContent53PublicationTest extends TestCase
 {
     use RefreshDatabase;
+    use WithArticleSitemapAuthority;
 
     public function test_traditional_stage_parity_seeds_reviewed_source_and_sibling_as_non_indexable(): void
     {
@@ -426,7 +431,7 @@ final class PublicContent53PublicationTest extends TestCase
         ];
     }
 
-    #[\PHPUnit\Framework\Attributes\DataProvider('stagingOriginalPackages')]
+    #[DataProvider('stagingOriginalPackages')]
     public function test_staging_originals_restore_and_republish_only_unchanged_owned_drafts(string $file, int $expectedRows): void
     {
         config(['content_promotion.public_content_53_environment' => 'staging']);
@@ -549,6 +554,21 @@ final class PublicContent53PublicationTest extends TestCase
         app(PublicContent53Package::class)->read(base_path(), str_repeat('0', 64));
     }
 
+    public function test_article_refresh_failure_blocks_frontend_revalidation(): void
+    {
+        config(['ops.content_release_observability.hmac_revalidation_url' => 'https://example.test/api/content-release/revalidate',
+            'ops.content_release_observability.hmac_revalidation_secret' => 'fixture-only-key']);
+        Http::fake();
+        $this->mock(SitemapGenerator::class)->shouldReceive('generateSitemapUrls')->once()->andReturn([]);
+        try {
+            app(PublicContent53FrontendRevalidator::class)->revalidate([['kind' => 'page'], ['kind' => 'article']]);
+            self::fail('Expected failed article refresh');
+        } catch (DomainException $error) {
+            self::assertSame('public_content_53_article_sitemap_refresh_failed', $error->getMessage());
+        }
+        Http::assertNothingSent();
+    }
+
     public function test_cache_revalidation_is_signed_bounded_and_rejects_failed_receipts(): void
     {
         $this->seedTargets();
@@ -584,7 +604,7 @@ final class PublicContent53PublicationTest extends TestCase
                 self::assertSame($status === 200 ? 'public_content_53_revalidation_failed' : 'public_content_53_revalidation_http_'.$status, $e->getMessage());
             }
         }
-        Http::fake(fn () => throw new \Illuminate\Http\Client\ConnectionException('private transport details'));
+        Http::fake(fn () => throw new ConnectionException('private transport details'));
         try {
             app(PublicContent53FrontendRevalidator::class)->revalidate($rows);
             self::fail('Must reject a failed transport');
@@ -594,7 +614,7 @@ final class PublicContent53PublicationTest extends TestCase
         Sleep::fake();
         try {
             $limited = true;
-            Http::swap(new \Illuminate\Http\Client\Factory);
+            Http::swap(new Factory);
             Http::preventStrayRequests();
             Http::fake(function ($request) use (&$limited) {
                 $timestamp = $request->header('X-FM-Content-Release-Timestamp')[0];
@@ -618,7 +638,7 @@ final class PublicContent53PublicationTest extends TestCase
             $requests = Http::recorded();
             self::assertNotSame($requests[0][0]->header('X-FM-Content-Release-Nonce'), $requests[1][0]->header('X-FM-Content-Release-Nonce'));
             Sleep::fake();
-            Http::swap(new \Illuminate\Http\Client\Factory);
+            Http::swap(new Factory);
             Http::preventStrayRequests();
             Http::fake(fn () => Http::response(['ok' => false, 'error_code' => 'RATE_LIMITED'], 429, ['Retry-After' => '600']));
             try {

@@ -6,11 +6,15 @@ namespace Tests\Unit\ContentPromotion;
 
 use App\Events\PublicAuthorityChanged;
 use App\Models\Article;
+use App\Models\ArticleSeoMeta;
+use App\Services\ContentPromotion\Adapters\PublicContent53PromotionAdapter;
+use App\Services\ContentPromotion\ExactPackagePromotionService;
 use App\Services\ContentPromotion\PromotionContext;
 use App\Services\ContentPromotion\PublicContent53FrontendRevalidator;
 use App\Services\ContentPromotion\PublicContent53Package;
 use App\Services\ContentPromotion\PublicContent53State;
 use App\Services\ContentPromotion\PublicContent53Writer;
+use App\Services\ContentPromotion\RiasecCodeSampleArticles;
 use DomainException;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Cache;
@@ -18,11 +22,13 @@ use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Event;
 use Illuminate\Support\Facades\Http;
 use PHPUnit\Framework\Attributes\DataProvider;
+use Tests\Fixtures\Seo\WithArticleSitemapAuthority;
 use Tests\TestCase;
 
 final class RiasecCodeSamplePublicationTest extends TestCase
 {
     use RefreshDatabase;
+    use WithArticleSitemapAuthority;
 
     private function context(string $commit = 'a'): PromotionContext
     {
@@ -47,7 +53,7 @@ final class RiasecCodeSamplePublicationTest extends TestCase
                     $bytes = json_encode($copy, JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR);
                     $proof['candidate_sha256'] = hash('sha256', $bytes);
                     try {
-                        $parsed = \App\Services\ContentPromotion\RiasecCodeSampleArticles::package($bytes, json_encode($proof, JSON_THROW_ON_ERROR), str_repeat('f', 64));
+                        $parsed = RiasecCodeSampleArticles::package($bytes, json_encode($proof, JSON_THROW_ON_ERROR), str_repeat('f', 64));
                         self::assertSame($limit, $length, $field.' overflow was accepted');
                         self::assertCount(6, $parsed['candidates']);
                     } catch (DomainException $error) {
@@ -158,7 +164,7 @@ final class RiasecCodeSamplePublicationTest extends TestCase
         $before = $states->read($context->packageSha256);
         $after = DB::transaction(fn () => $writer->publish($context, $before));
         DB::transaction(fn () => $writer->restore($context, $before, $after['state']));
-        $seo = \App\Models\ArticleSeoMeta::withoutGlobalScopes()->firstOrFail();
+        $seo = ArticleSeoMeta::withoutGlobalScopes()->firstOrFail();
         if (str_ends_with($field, '_hold')) {
             $schema = $seo->schema_json;
             $schema['editorial_package_v1'][$field] = true;
@@ -184,7 +190,7 @@ final class RiasecCodeSamplePublicationTest extends TestCase
         $writer = app(PublicContent53Writer::class);
         $before = $states->read($context->packageSha256);
         DB::transaction(fn () => $writer->publish($context, $before));
-        $seo = \App\Models\ArticleSeoMeta::withoutGlobalScopes()->firstOrFail();
+        $seo = ArticleSeoMeta::withoutGlobalScopes()->firstOrFail();
         $schema = $seo->schema_json;
         $schema['editorial_package_v1']['article_schema_enabled'] = false;
         $seo->forceFill(['schema_json' => $schema])->saveQuietly();
@@ -232,7 +238,7 @@ final class RiasecCodeSamplePublicationTest extends TestCase
         });
         $directory = sys_get_temp_dir().'/riasec-sample-service-'.bin2hex(random_bytes(8));
         mkdir($directory, 0700);
-        $service = app(\App\Services\ContentPromotion\ExactPackagePromotionService::class);
+        $service = app(ExactPackagePromotionService::class);
         $previous = '';
         $publicationReference = '';
         try {
@@ -264,7 +270,7 @@ final class RiasecCodeSamplePublicationTest extends TestCase
                 $previous = $path;
             }
             self::assertSame('success', $outcome);
-            app(\App\Services\ContentPromotion\Adapters\PublicContent53PromotionAdapter::class)->rollback($context, $publicationReference);
+            app(PublicContent53PromotionAdapter::class)->rollback($context, $publicationReference);
             $context = $this->context('f');
             $previous = '';
             foreach (['preflight', 'draft-import', 'publish', 'live-qa'] as $phase) {
