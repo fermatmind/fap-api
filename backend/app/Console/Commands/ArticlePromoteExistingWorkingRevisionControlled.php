@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Console\Commands;
 
+use App\Filament\Ops\Support\ContentAccess;
 use App\Filament\Ops\Support\ContentReleaseFollowUp;
 use App\Models\Article;
 use App\Models\ArticleEditorialPackageImport;
@@ -17,6 +18,7 @@ use App\Services\Cms\ArticlePublishService;
 use App\Services\Cms\ArticleReviewedCounterpartService;
 use App\Services\Cms\ArticleSeoService;
 use App\Services\Cms\ArticleTranslationWorkflowService;
+use App\Services\Cms\BlogV1RevisionWorkspace;
 use App\Services\Cms\CmsEditorialReviewAttestationService;
 use App\Services\Cms\ContentReleasePathPlanner;
 use App\Services\Cms\DelegatedBlogReview;
@@ -100,7 +102,7 @@ final class ArticlePromoteExistingWorkingRevisionControlled extends Command
         $preserveReviewedCounterpart = (bool) $this->option('preserve-reviewed-counterpart');
         if ($preserveReviewedCounterpart) {
             $guard = (string) config('admin.guard', 'admin');
-            if (! \App\Filament\Ops\Support\ContentAccess::canRelease()
+            if (! ContentAccess::canRelease()
                 || ((bool) config('admin.totp.enabled', true)
                     && (int) session('ops_admin_totp_verified_user_id', 0) !== (int) auth($guard)->id())) {
                 $this->emitSummary(['ok' => false, 'errors' => [
@@ -286,6 +288,11 @@ final class ArticlePromoteExistingWorkingRevisionControlled extends Command
                 $this->logPromotion($auditLogger, $article, $plan, $confirmation);
                 if ($revalidate) {
                     DB::afterCommit(function () use ($article, $endpoints, &$summary): void {
+                        $summary['sitemap'] = WarmSitemapSourceCacheCommand::refreshAfterPublication() ? 'success' : 'pending';
+                        if ($summary['sitemap'] === 'pending') {
+                            $summary['ok'] = false;
+                            $summary['errors'][] = $this->issue('sitemap', 'committed_sitemap_refresh_failed', 'Publication committed. Retry only the sitemap refresh.');
+                        }
                         try {
                             $record = $article->fresh(['publishedRevision', 'seoMeta']);
                             $planner = app(ContentReleasePathPlanner::class);
@@ -396,7 +403,7 @@ final class ArticlePromoteExistingWorkingRevisionControlled extends Command
                     throw new RuntimeException('blog_mixed_promotion_lane_forbidden');
                 }
             }
-            $workspace = app(\App\Services\Cms\BlogV1RevisionWorkspace::class);
+            $workspace = app(BlogV1RevisionWorkspace::class);
             $sha = (string) $this->option('blog-v1-sha256');
             $package = $workspace->loadSource((string) $this->option('blog-v1-file'), $sha);
             $ack = (string) $this->option('ack-claim-warning');

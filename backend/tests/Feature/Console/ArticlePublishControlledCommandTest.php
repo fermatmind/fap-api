@@ -5,27 +5,41 @@ declare(strict_types=1);
 namespace Tests\Feature\Console;
 
 use App\Console\Commands\ArticlePublishControlled;
+use App\Filament\Ops\Resources\ArticleResource\Pages\EditArticle;
+use App\Filament\Ops\Support\ArticleControlledPublicationWorkspace;
+use App\Models\AdminUser;
 use App\Models\Article;
 use App\Models\ArticleCategory;
 use App\Models\ArticleEditorialPackageImport;
 use App\Models\ArticleSeoMeta;
 use App\Models\ArticleTag;
 use App\Models\ArticleTranslationRevision;
+use App\Models\Permission;
+use App\Models\Role;
 use App\Services\Audit\AuditLogger;
 use App\Services\Cms\ArticlePublishService;
+use App\Support\ArticleSourceTargetSnapshot;
 use App\Support\OrgContext;
+use Filament\Facades\Filament;
+use Filament\PanelRegistry;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Http;
+use Illuminate\Validation\ValidationException;
+use Livewire\Livewire;
 use PHPUnit\Framework\Attributes\DataProvider;
 use ReflectionMethod;
 use RuntimeException;
+use Symfony\Component\HttpKernel\Exception\HttpException;
+use Tests\Fixtures\Seo\WithArticleSitemapAuthority;
 use Tests\TestCase;
 
 final class ArticlePublishControlledCommandTest extends TestCase
 {
     use RefreshDatabase;
+    use WithArticleSitemapAuthority;
 
     public function test_editor_owner_runs_the_native_new_article_command_with_exact_saved_state(): void
     {
@@ -34,11 +48,11 @@ final class ArticlePublishControlledCommandTest extends TestCase
         Http::fake(['*' => Http::response(self::frontendArticleReceipt())]);
         $article = $this->createControlledDraft();
         $target = (int) $article->working_revision_id;
-        $workspace = app(\App\Filament\Ops\Support\ArticleControlledPublicationWorkspace::class);
+        $workspace = app(ArticleControlledPublicationWorkspace::class);
         $prepared = $workspace->prepare($article);
         $this->assertTrue(json_decode($prepared['preflight'], true)['ok']);
-        \Filament\Facades\Filament::setCurrentPanel(app(\Filament\PanelRegistry::class)->get('ops'));
-        \Livewire\Livewire::test(\App\Filament\Ops\Resources\ArticleResource\Pages\EditArticle::class, ['record' => $article->id])
+        Filament::setCurrentPanel(app(PanelRegistry::class)->get('ops'));
+        Livewire::test(EditArticle::class, ['record' => $article->id])
             ->callAction('publishControlled', ['target_hash' => $prepared['target_hash'], 'preview_approved' => true, 'make_indexable' => true])
             ->assertHasNoActionErrors()->assertRedirect()
             ->assertNotified(__('ops.resources.articles.controlled_publish.success'));
@@ -54,10 +68,10 @@ final class ArticlePublishControlledCommandTest extends TestCase
         $this->loginPublisher();
         config(['ops.content_release_observability.cache_invalidation_urls' => ['https://cache.example.test/api/content-release/revalidate'], 'ops.content_release_observability.cache_invalidation_secret' => 'fixture-only-secret']);
         $article = $this->createControlledDraft();
-        $workspace = app(\App\Filament\Ops\Support\ArticleControlledPublicationWorkspace::class);
+        $workspace = app(ArticleControlledPublicationWorkspace::class);
         $prepared = $workspace->prepare($article);
         if ($case === 'post_commit_exception') {
-            \Illuminate\Support\Facades\File::partialMock()->shouldReceive('ensureDirectoryExists')->once()
+            File::partialMock()->shouldReceive('ensureDirectoryExists')->once()
                 ->andThrow(new RuntimeException('Synthetic post-commit reader failure.'));
         }
         Http::fake(['*' => Http::response($case === 'bad_receipt' ? ['ok' => true] : ['ok' => false], $case === 'http_503' ? 503 : 200)]);
@@ -70,7 +84,7 @@ final class ArticlePublishControlledCommandTest extends TestCase
         try {
             $workspace->publish($article, $data);
             $this->fail('A committed publication must not replay its old snapshot.');
-        } catch (\Illuminate\Validation\ValidationException $exception) {
+        } catch (ValidationException $exception) {
             $this->assertStringContainsString('article_publication_state_changed', $exception->getMessage());
         }
         $this->assertDatabaseCount('article_translation_revisions', 1);
@@ -86,13 +100,13 @@ final class ArticlePublishControlledCommandTest extends TestCase
         $this->loginPublisher();
         config(['ops.content_release_observability.cache_invalidation_urls' => []]);
         $article = $this->createControlledDraft();
-        $workspace = app(\App\Filament\Ops\Support\ArticleControlledPublicationWorkspace::class);
+        $workspace = app(ArticleControlledPublicationWorkspace::class);
         $prepared = $workspace->prepare($article);
         $this->assertFalse(json_decode($prepared['preflight'], true)['ok']);
         try {
             $workspace->publish($article, ['target_hash' => $prepared['target_hash'], 'preview_approved' => true, 'make_indexable' => true]);
             $this->fail('A missing cache transport must block the new path.');
-        } catch (\Illuminate\Validation\ValidationException $exception) {
+        } catch (ValidationException $exception) {
             $this->assertStringContainsString('single_article_cache_configuration_required', $exception->getMessage());
         }
         $this->assertNull($article->fresh()->published_revision_id);
@@ -114,7 +128,7 @@ final class ArticlePublishControlledCommandTest extends TestCase
     {
         $this->loginPublisher();
         $article = $this->createControlledDraft();
-        $workspace = app(\App\Filament\Ops\Support\ArticleControlledPublicationWorkspace::class);
+        $workspace = app(ArticleControlledPublicationWorkspace::class);
         $prepared = $workspace->prepare($article);
         $data = ['target_hash' => $prepared['target_hash'], 'preview_approved' => true, 'make_indexable' => true];
         if ($case === 'no_preview') {
@@ -133,15 +147,15 @@ final class ArticlePublishControlledCommandTest extends TestCase
             $this->loginPublisher('admin.content.'.($case === 'writer' ? 'write' : 'read'));
         } elseif ($case === 'unreviewed') {
             $article->workingRevision->forceFill(['revision_status' => 'human_review'])->saveQuietly();
-            $data['target_hash'] = \App\Support\ArticleSourceTargetSnapshot::publicationHash($article);
+            $data['target_hash'] = ArticleSourceTargetSnapshot::publicationHash($article);
         } elseif ($case === 'missing_import') {
             ArticleEditorialPackageImport::withoutGlobalScopes()->where('article_id', $article->id)->delete();
-            $data['target_hash'] = \App\Support\ArticleSourceTargetSnapshot::publicationHash($article);
+            $data['target_hash'] = ArticleSourceTargetSnapshot::publicationHash($article);
         }
         try {
             $workspace->publish($article, $data);
             $this->fail('Publication must reject '.$case);
-        } catch (\Illuminate\Validation\ValidationException|\Symfony\Component\HttpKernel\Exception\HttpException $exception) {
+        } catch (ValidationException|HttpException $exception) {
             $this->assertNull($article->fresh()->published_revision_id);
             $this->assertFalse($article->fresh()->is_public);
         }
@@ -155,7 +169,7 @@ final class ArticlePublishControlledCommandTest extends TestCase
     public function test_native_transaction_rejects_metadata_changed_after_editor_preflight(): void
     {
         $article = $this->createControlledDraft();
-        $hash = \App\Support\ArticleSourceTargetSnapshot::publicationHash($article);
+        $hash = ArticleSourceTargetSnapshot::publicationHash($article);
         $command = app(ArticlePublishControlled::class);
         $plan = (new ReflectionMethod($command, 'preflightArticle'))->invoke($command, (int) $article->id, [], true);
         $article->seoMeta->forceFill(['og_title' => 'Concurrent edit'])->saveQuietly();
@@ -201,9 +215,9 @@ final class ArticlePublishControlledCommandTest extends TestCase
     private function loginPublisher(string $permission = 'admin.owner'): void
     {
         config(['admin.totp.enabled' => true]);
-        $role = \App\Models\Role::create(['name' => 'publisher-'.uniqid()]);
-        $role->permissions()->attach(\App\Models\Permission::firstOrCreate(['name' => $permission], ['description' => $permission]));
-        $admin = \App\Models\AdminUser::create(['name' => 'Publisher', 'email' => uniqid().'@example.test', 'password' => 'test-only-password', 'is_active' => true]);
+        $role = Role::create(['name' => 'publisher-'.uniqid()]);
+        $role->permissions()->attach(Permission::firstOrCreate(['name' => $permission], ['description' => $permission]));
+        $admin = AdminUser::create(['name' => 'Publisher', 'email' => uniqid().'@example.test', 'password' => 'test-only-password', 'is_active' => true]);
         $admin->roles()->attach($role);
         $this->actingAs($admin, 'admin');
         session(['ops_admin_totp_verified_user_id' => (int) $admin->id]);

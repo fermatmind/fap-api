@@ -4,13 +4,18 @@ declare(strict_types=1);
 
 namespace App\Console\Commands;
 
+use App\Domain\Career\Publish\CareerRuntimePublishProjectionLookup;
 use App\Http\Controllers\API\V0_5\SEO\SitemapSourceController;
 use App\Services\Career\PublicProjectionMigration;
+use App\Services\Ops\CacheLifecycleAlerts;
+use App\Services\SEO\SitemapGenerator;
 use App\Support\PublicProjectionCache as Cache;
 use Illuminate\Cache\Lock;
 use Illuminate\Console\Command;
 use Illuminate\Contracts\Cache\LockTimeoutException;
 use Illuminate\Support\Sleep;
+use Symfony\Component\Console\Input\ArrayInput;
+use Symfony\Component\Console\Output\NullOutput;
 
 final class WarmSitemapSourceCacheCommand extends Command
 {
@@ -39,6 +44,21 @@ final class WarmSitemapSourceCacheCommand extends Command
     private array $fingerprintDiagnostics = [];
 
     protected $description = 'Warm the SEO sitemap-source fresh and stale caches outside the HTTP request path.';
+
+    /** Keep the parent publication receipt intact, including when run through Artisan::call. */
+    public static function refreshAfterPublication(): bool
+    {
+        try {
+            $warm = app(self::class);
+            $warm->setLaravel(app());
+
+            return $warm->run(new ArrayInput(['--refresh-if-changed' => true, '--json' => true]), new NullOutput) === self::SUCCESS;
+        } catch (\Throwable $exception) {
+            report($exception);
+
+            return false;
+        }
+    }
 
     public function handle(): int
     {
@@ -92,8 +112,8 @@ final class WarmSitemapSourceCacheCommand extends Command
         try {
             // Resolve authority readers after contention, so waiting cannot bind an old projection.
             $controller = app(SitemapSourceController::class);
-            $generator = app(\App\Services\SEO\SitemapGenerator::class);
-            $projection = app(\App\Domain\Career\Publish\CareerRuntimePublishProjectionLookup::class);
+            $generator = app(SitemapGenerator::class);
+            $projection = app(CareerRuntimePublishProjectionLookup::class);
             $authorityUrls = $generator->generateSitemapUrls();
             $payload = $controller->buildPayloadFromAuthorityUrls($authorityUrls, $projection);
             if ((int) ($payload['count'] ?? 0) < 1) {
@@ -348,7 +368,7 @@ final class WarmSitemapSourceCacheCommand extends Command
 
     private function emitResult(string $status, int $count, float $elapsed, ?string $error = null): int
     {
-        app(\App\Services\Ops\CacheLifecycleAlerts::class)->observe('sitemap_refresh',
+        app(CacheLifecycleAlerts::class)->observe('sitemap_refresh',
             ! in_array($status, ['failed', 'locked'], true), $error === 'REDIS_OOM');
         if ((bool) $this->option('json')) {
             $payload = [

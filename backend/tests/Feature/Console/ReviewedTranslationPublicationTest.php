@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Tests\Feature\Console;
 
 use App\Console\Commands\ArticleForkPrivateTranslationLinks as F;
+use App\Filament\Ops\Support\ArticleControlledPublicationWorkspace;
 use App\Models\AdminUser;
 use App\Models\Article;
 use App\Models\ArticleCategory;
@@ -13,15 +14,25 @@ use App\Models\ArticleTag;
 use App\Models\ArticleTranslationRevision;
 use App\Models\AuditLog;
 use App\Models\EditorialReview;
+use App\Models\Permission;
+use App\Models\Role;
+use App\Services\Audit\AuditLogger;
 use App\Services\Cms\CmsEditorialReviewAttestationService as Reviews;
+use App\Support\OrgContext;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Artisan;
+use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Http;
+use Illuminate\Validation\ValidationException;
 use PHPUnit\Framework\Attributes\DataProvider;
+use Symfony\Component\HttpKernel\Exception\HttpException;
+use Tests\Fixtures\Seo\WithArticleSitemapAuthority;
 use Tests\TestCase;
 
 final class ReviewedTranslationPublicationTest extends TestCase
 {
     use RefreshDatabase;
+    use WithArticleSitemapAuthority;
 
     public function test_repeat_dry_run_and_publish_without_fabricated_seo_faq(): void
     {
@@ -75,7 +86,7 @@ final class ReviewedTranslationPublicationTest extends TestCase
         [$s, $t, $p] = $this->fixture();
         $before = F::targetHash($s);
         $sourceBefore = F::sourceHash($s);
-        $this->mock(\App\Services\Audit\AuditLogger::class, function ($mock): void {
+        $this->mock(AuditLogger::class, function ($mock): void {
             $mock->shouldReceive('log')->andThrow(new \RuntimeException('audit_unavailable'));
         });
         $this->assertSame(1, $this->runPublish($p, true, ['--make-indexable' => true]));
@@ -236,7 +247,7 @@ final class ReviewedTranslationPublicationTest extends TestCase
     {
         [$s, $t, $p, $published] = $this->existingFixture(false);
         $before = F::targetHash($s);
-        $this->mock(\App\Services\Audit\AuditLogger::class, function ($mock): void {
+        $this->mock(AuditLogger::class, function ($mock): void {
             $mock->shouldReceive('log')->andThrow(new \RuntimeException('audit_unavailable'));
         });
         $this->assertSame(1, $this->runPublish($p, true));
@@ -253,13 +264,13 @@ final class ReviewedTranslationPublicationTest extends TestCase
         $old->forceFill(['revision_number' => 2, 'revision_status' => 'stale'])->saveQuietly();
         $history = $old->fresh()->getAttributes();
         $source = F::sourceHash($s->fresh());
-        $workspace = app(\App\Filament\Ops\Support\ArticleControlledPublicationWorkspace::class);
+        $workspace = app(ArticleControlledPublicationWorkspace::class);
         $before = F::targetHash($s);
         $prepared = $workspace->prepare($t);
         $this->assertTrue(json_decode($prepared['preflight'], true)['ok']);
         $this->assertSame($before, F::targetHash($s));
         $this->assertDatabaseCount('audit_logs', 0);
-        app(\App\Support\OrgContext::class)->set(91, null, 'admin');
+        app(OrgContext::class)->set(91, null, 'admin');
         $result = $workspace->publish($t, ['target_hash' => $prepared['target_hash'], 'preview_approved' => true, 'make_indexable' => true]);
         $this->assertTrue($result['ok']);
         $this->assertSame('success', $result['cache_closeout']);
@@ -277,7 +288,7 @@ final class ReviewedTranslationPublicationTest extends TestCase
     {
         [$s, $t] = $this->fixture();
         $this->editorSession();
-        $workspace = app(\App\Filament\Ops\Support\ArticleControlledPublicationWorkspace::class);
+        $workspace = app(ArticleControlledPublicationWorkspace::class);
         $prepared = $workspace->prepare($t);
         $data = ['target_hash' => $prepared['target_hash'], 'preview_approved' => true, 'make_indexable' => true];
         if ($case === 'source') {
@@ -301,7 +312,7 @@ final class ReviewedTranslationPublicationTest extends TestCase
         try {
             $workspace->publish($t->fresh(), $data);
             $this->fail('Must reject '.$case);
-        } catch (\Illuminate\Validation\ValidationException|\Symfony\Component\HttpKernel\Exception\HttpException $exception) {
+        } catch (ValidationException|HttpException $exception) {
             $this->assertNull($t->fresh()->published_revision_id);
             $this->assertSame($before, F::targetHash($s->fresh()));
             $this->assertDatabaseCount('audit_logs', 0);
@@ -317,7 +328,7 @@ final class ReviewedTranslationPublicationTest extends TestCase
     {
         [$s, $t] = $this->fixture();
         $this->editorSession(badCache: true);
-        $workspace = app(\App\Filament\Ops\Support\ArticleControlledPublicationWorkspace::class);
+        $workspace = app(ArticleControlledPublicationWorkspace::class);
         $prepared = $workspace->prepare($t);
         $data = ['target_hash' => $prepared['target_hash'], 'preview_approved' => true, 'make_indexable' => true];
         $result = $workspace->publish($t, $data);
@@ -325,7 +336,7 @@ final class ReviewedTranslationPublicationTest extends TestCase
         $this->assertSame('committed', $result['publication']);
         $this->assertSame('failed', $result['cache_closeout']);
         $this->assertSame($t->working_revision_id, $t->fresh()->published_revision_id);
-        $this->expectException(\Illuminate\Validation\ValidationException::class);
+        $this->expectException(ValidationException::class);
         $workspace->publish($t, $data);
     }
 
@@ -338,7 +349,7 @@ final class ReviewedTranslationPublicationTest extends TestCase
             $t->forceFill(['category_id' => $category->id])->saveQuietly();
         } elseif ($case !== 'valid') {
             if ($case === 'dangling') {
-                \Illuminate\Support\Facades\DB::table('article_tag_map')->insert(['article_id' => $t->id, 'tag_id' => 999999, 'org_id' => 0, 'created_at' => now()]);
+                DB::table('article_tag_map')->insert(['article_id' => $t->id, 'tag_id' => 999999, 'org_id' => 0, 'created_at' => now()]);
             } else {
                 $tag = ArticleTag::withoutGlobalScopes()->create(['org_id' => $case === 'foreign_tag' ? 91 : 0, 'name' => 'Other', 'slug' => 'other']);
                 $t->tags()->attach($tag->id, ['org_id' => $case === 'foreign_pivot' ? 91 : 0]);
@@ -346,7 +357,7 @@ final class ReviewedTranslationPublicationTest extends TestCase
         }
         $p['target_snapshot_hash'] = F::targetHash($s);
         $before = F::targetHash($s);
-        app(\App\Support\OrgContext::class)->set(91, null, 'admin');
+        app(OrgContext::class)->set(91, null, 'admin');
         $this->assertSame($case === 'valid' ? 0 : 1, $this->runPublish($p), Artisan::output());
         $this->assertSame($before, F::targetHash($s));
         $this->assertFalse($t->fresh()->is_public);
@@ -363,19 +374,19 @@ final class ReviewedTranslationPublicationTest extends TestCase
 
     private function editorSession(bool $badCache = false): void
     {
-        $role = \App\Models\Role::create(['name' => 'translation-publisher']);
-        $role->permissions()->attach(\App\Models\Permission::firstOrCreate(['name' => 'admin.owner'], ['description' => 'Owner']));
+        $role = Role::create(['name' => 'translation-publisher']);
+        $role->permissions()->attach(Permission::firstOrCreate(['name' => 'admin.owner'], ['description' => 'Owner']));
         auth('admin')->user()->roles()->attach($role);
         config(['admin.totp.enabled' => true,
             'ops.content_release_observability.cache_invalidation_urls' => ['https://cache.example.test/api/content-release/revalidate'],
             'ops.content_release_observability.cache_invalidation_secret' => 'fixture-only-secret']);
         session(['ops_admin_totp_verified_user_id' => (int) auth('admin')->id()]);
-        \Illuminate\Support\Facades\Http::fake(['*' => function ($request) use ($badCache) {
+        Http::fake(['*' => function ($request) use ($badCache) {
             if ($badCache) {
-                return \Illuminate\Support\Facades\Http::response(['ok' => true]);
+                return Http::response(['ok' => true]);
             }
 
-            return \Illuminate\Support\Facades\Http::response(['ok' => true,
+            return Http::response(['ok' => true,
                 'revalidated_paths' => array_values(array_unique([...data_get($request->data(), 'cache_signal.paths', []),
                     '/zh/articles', '/en/articles', '/zh/articles/reviewed-translation', '/en/articles/reviewed-translation', '/llms.txt', '/llms-full.txt'])),
                 'rejected_paths' => [], 'invalidated_tags' => ['article-detail:en:reviewed-translation', 'article-seo:en:reviewed-translation']]);

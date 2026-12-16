@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Services\Cms;
 
+use App\Console\Commands\WarmSitemapSourceCacheCommand;
 use App\Filament\Ops\Resources\ArticleResource;
 use App\Filament\Ops\Support\ContentReleaseFollowUp;
 use App\Models\Article;
@@ -39,6 +40,10 @@ final class DirectArticlePublication
             }
 
             if (in_array($result['status'], ['published', 'already_published'], true)) {
+                // The signed detail-only retry must not expand its cache scope.
+                if (! isset($row['cache_request_sha256'])) {
+                    $result['sitemap'] = WarmSitemapSourceCacheCommand::refreshAfterPublication() ? 'success' : 'pending';
+                }
                 try {
                     $article = Article::withoutGlobalScopes()->findOrFail($id);
                     if (isset($row['cache_request_sha256']) && $article->locale === 'zh-TW') {
@@ -55,7 +60,7 @@ final class DirectArticlePublication
             $results[] = ['article_id' => $id, ...$result];
         }
 
-        return ['ok' => collect($results)->every(fn ($row) => $row['status'] !== 'blocked' && ($row['cache'] ?? null) !== 'pending'),
+        return ['ok' => collect($results)->every(fn ($row) => $row['status'] !== 'blocked' && ($row['cache'] ?? null) !== 'pending' && ($row['sitemap'] ?? null) !== 'pending'),
             'dry_run' => ! $apply, 'articles' => $results];
     }
 

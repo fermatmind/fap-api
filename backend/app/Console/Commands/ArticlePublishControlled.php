@@ -15,6 +15,8 @@ use App\Services\Cms\ArticlePublicationRequest;
 use App\Services\Cms\ArticlePublishService;
 use App\Services\Cms\CmsEditorialReviewAttestationService;
 use App\Services\Cms\DirectArticlePublication;
+use App\Services\Cms\EditorialPackage\EditorialPackageDraftImporter;
+use App\Services\Cms\ReviewedTranslationPublication;
 use App\Support\ArticleSourceTargetSnapshot;
 use Illuminate\Console\Command;
 use Illuminate\Http\Request;
@@ -74,10 +76,17 @@ final class ArticlePublishControlled extends Command
                 if ($this->articleIds() !== [(int) ($package['target_id'] ?? 0)]) {
                     throw new RuntimeException('translation_article_lock_mismatch');
                 }
-                $summary = app(\App\Services\Cms\ReviewedTranslationPublication::class)->run(
+                $summary = app(ReviewedTranslationPublication::class)->run(
                     $package, ! (bool) $this->option('dry-run'), (bool) $this->option('preview-approved'),
                     (string) $this->option('confirm'), (bool) $this->option('make-indexable'),
                 );
+                if ($summary['published_article_ids'] !== []) {
+                    $summary['sitemap'] = WarmSitemapSourceCacheCommand::refreshAfterPublication() ? 'success' : 'pending';
+                    if ($summary['sitemap'] === 'pending') {
+                        $summary['ok'] = false;
+                        $summary['errors'][] = $this->issue('sitemap', 'committed_sitemap_refresh_failed', 'Publication committed. Retry only the sitemap refresh.');
+                    }
+                }
             } catch (\Throwable $exception) {
                 $summary = ['ok' => false, 'dry_run' => (bool) $this->option('dry-run'), 'published_article_ids' => [],
                     'errors' => [$this->issue('translation', 'translation_publication_rejected', $exception instanceof RuntimeException
@@ -157,9 +166,16 @@ final class ArticlePublishControlled extends Command
                             $summary['publication'] = 'committed';
                             $publishedIds[] = $id;
                         });
+                    $summary['sitemap'] = WarmSitemapSourceCacheCommand::refreshAfterPublication() ? 'success' : 'pending';
+                    if ($summary['sitemap'] === 'pending') {
+                        $errors[] = $this->issue('sitemap', 'committed_sitemap_refresh_failed', 'Publication committed. Retry only the sitemap refresh.');
+                    }
                     if ($strictCloseout) {
                         ContentReleaseFollowUp::dispatchArticlePathsStrict(Article::withoutGlobalScopes()->with(['publishedRevision', 'seoMeta'])->findOrFail((int) $plan['article_id']), 'controlled_codex_publish');
                         $summary['cache_closeout'] = 'success';
+                    }
+                    if ($summary['sitemap'] === 'pending') {
+                        break;
                     }
                 } catch (\Throwable $exception) {
                     if (! $strictCloseout && ! $exception instanceof RuntimeException) {
@@ -324,7 +340,7 @@ final class ArticlePublishControlled extends Command
             ? (array) data_get($seoMeta->schema_json, 'editorial_package_v1', [])
             : [];
         $bodyHash = $revision instanceof ArticleTranslationRevision
-            ? app(\App\Services\Cms\EditorialPackage\EditorialPackageDraftImporter::class)->normalizedBodyHash((string) $revision->content_md)
+            ? app(EditorialPackageDraftImporter::class)->normalizedBodyHash((string) $revision->content_md)
             : '';
         $claimStatus = (string) data_get($import?->claim_result_json, 'status', '');
         $claimMatches = is_array(data_get($import?->claim_result_json, 'matches'))

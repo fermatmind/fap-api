@@ -13,16 +13,20 @@ use App\Models\MediaAsset;
 use App\Services\Cms\ArticlePublicationRequest;
 use App\Services\Cms\ArticleSeoService;
 use App\Services\Cms\MediaVariantGenerator;
+use App\Services\SEO\SitemapGenerator;
 use App\Support\ArticleSourceTargetSnapshot;
+use App\Support\PublicProjectionCache;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Http;
 use PHPUnit\Framework\Attributes\DataProvider;
+use Tests\Fixtures\Seo\WithArticleSitemapAuthority;
 use Tests\TestCase;
 
 final class DirectArticlePublicationTest extends TestCase
 {
     use RefreshDatabase;
+    use WithArticleSitemapAuthority;
 
     private AdminUser $actor;
 
@@ -60,6 +64,28 @@ final class DirectArticlePublicationTest extends TestCase
         });
     }
 
+    public function test_failed_authority_rebuild_preserves_commit_and_same_request_can_finish_closeout(): void
+    {
+        $article = $this->draft('en');
+        $row = $this->row($article);
+        $this->mock(SitemapGenerator::class)->shouldReceive('generateSitemapUrls')->twice()
+            ->andReturn([], [['loc' => 'https://fermatmind.com/en/articles', 'lastmod' => '2026-10-05T00:00:00Z']]);
+        [, $dry] = $this->invoke([$row], dryRun: true);
+        self::assertArrayNotHasKey('sitemap', $dry['articles'][0]);
+        [$status, $result, $bytes] = $this->invoke([$row]);
+        self::assertNotSame(0, $status);
+        self::assertSame('published', $result['articles'][0]['status']);
+        self::assertSame('pending', $result['articles'][0]['sitemap']);
+        $revision = $article->fresh()->published_revision_id;
+        self::assertNotNull($revision);
+        [$retry, $receipt] = $this->invoke([], bytes: $bytes);
+        self::assertSame(0, $retry, json_encode($receipt));
+        self::assertSame('already_published', $receipt['articles'][0]['status']);
+        self::assertSame('success', $receipt['articles'][0]['sitemap']);
+        self::assertSame($revision, $article->fresh()->published_revision_id);
+        self::assertSame('backend_sitemap_generator', PublicProjectionCache::get('seo:sitemap-source:v2:fresh')['source']);
+    }
+
     public function test_existing_governed_body_and_retries_do_not_create_review_records(): void
     {
         $article = $this->draft('en');
@@ -88,6 +114,7 @@ final class DirectArticlePublicationTest extends TestCase
         [$cacheExit, $cacheResult] = $this->invoke([$cacheOnly]);
         $this->assertSame(0, $cacheExit, json_encode($cacheResult));
         $this->assertSame('already_published', $cacheResult['articles'][0]['status']);
+        self::assertArrayNotHasKey('sitemap', $cacheResult['articles'][0]);
         $this->assertSame('success', $cacheResult['articles'][0]['cache']);
         $cacheOnly['cache_request_sha256'] = hash('sha256', $firstBytes);
         [$rejected, $conflict] = $this->invoke([$cacheOnly]);
