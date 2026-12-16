@@ -63,8 +63,17 @@ final class CareerPageProjectorTest extends TestCase
         $projector = $this->projector();
         $page = $projector->read('architectural-and-civil-drafters', 'zh-CN');
         $assessment = $page['display']['components']['personality_fit_block']['assessments'][1];
-        self::assertSame('查看大五人格（英文）', $assessment['cta_label']);
-        self::assertStringStartsWith('/en/tests/', $assessment['cta_href']);
+        self::assertSame('查看大五人格', $assessment['cta_label']);
+        self::assertSame('/zh/tests/big-five-personality-test-ocean-model', $assessment['cta_href']);
+
+        // An expressly requested English destination must still survive projection.
+        $explicit = $page;
+        $explicit['display']['components']['personality_fit_block']['assessments'][1]['cta_label'] = '查看大五人格（英文）';
+        $explicit['display']['components']['personality_fit_block']['assessments'][1]['cta_href'] = '/en/tests/big-five-personality-test-ocean-model';
+        $preserved = $projector->normalizeLinks($explicit)['display']['components']['personality_fit_block']['assessments'][1];
+        self::assertSame('查看大五人格（英文）', $preserved['cta_label']);
+        self::assertSame('/en/tests/big-five-personality-test-ocean-model', $preserved['cta_href']);
+
         $actors = $projector->read('actors', 'en');
         $legacy = $actors;
         $legacy['display']['components']['personality_fit_block']['assessments'][0]['cta_href'] = '/zh/tests/holland-career-interest-test-riasec';
