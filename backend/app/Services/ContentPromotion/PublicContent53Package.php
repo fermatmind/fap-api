@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Services\ContentPromotion;
 
+use App\Services\Cms\ComparisonArticlePeers;
 use DomainException;
 
 /** Exact reviewed native content packages. No writes. @review-surface article */
@@ -127,6 +128,9 @@ final class PublicContent53Package
         $root = realpath($backendRoot);
         if ($expectedSha256 === 'c7d9c984ca417507641a096104b685800004f94fe53ba4922ebc95e130760779') {
             return $this->comparison($root, $expectedSha256, $environment);
+        }
+        if ($expectedSha256 === '0c65b82d9a1cbe75c4ee70779de28ae6cf0be0035e59f349bacc6c91f86fc96f') {
+            return $this->iqCurrent($root, $expectedSha256, $environment);
         }
         $indexFile = TraditionalArticleIndexPackage::FILE;
         if (is_file($root.'/'.self::PACKAGE.'/'.$indexFile)) {
@@ -1285,6 +1289,39 @@ final class PublicContent53Package
     }
 
     /** Body amendments and the exact AI gate-only pair retain native CAS and rollback. */
+    // Only the historical English translation needs the package writer.
+    // Current originals and their matching translation use normal CMS publication.
+    private function iqCurrent(string $root, string $sha, string $environment): array
+    {
+        $chain = "fermatmind.public_content_53.iq_current.v1\n";
+        foreach (['iq-current.json', 'iq-current-review.json', 'iq-current-old.md', 'iq-current-new.md'] as $file) {
+            $bytes[$file] = $this->bytes($root, $file);
+            $chain .= $file."\n".hash('sha256', $bytes[$file])."\n";
+        }
+        $manifest = json_decode($bytes['iq-current.json'], true, 12, JSON_THROW_ON_ERROR);
+        $review = json_decode($bytes['iq-current-review.json'], true, 12, JSON_THROW_ON_ERROR);
+        $page = $manifest['pages'][425];
+        $before = $bytes['iq-current-old.md'];
+        $body = $bytes['iq-current-new.md'];
+        if (! hash_equals($sha, hash('sha256', $chain)) || ! in_array($environment, ['production', 'staging'], true)
+            || $manifest['binding'] !== ComparisonArticlePeers::MANIFEST
+            || hash('sha256', $bytes['iq-current.json']) !== ComparisonArticlePeers::IQ_CURRENT
+            || $review['candidate_sha256'] !== ComparisonArticlePeers::IQ_CURRENT
+            || $review['verdict'] !== 'PASS' || $review['reviewer'] !== 'fm_independent_reviewer'
+            || hash('sha256', $before) !== $page['before'] || hash('sha256', $body) !== $page['after']) {
+            throw new DomainException('iq_current_package_invalid');
+        }
+
+        return ['candidates' => [[
+            'page_id' => 'IQ-425', 'kind' => 'article',
+            'identity' => ['org_id' => 0, 'locale' => 'en', 'slug' => 'free-personality-tests-results-compared-six-tools'],
+            'before' => ['content_md' => $before], 'staging_before' => ['content_md' => $before],
+            'snapshot' => ['content_md' => $body],
+            'source_identity' => ['source_locale' => 'zh-CN', 'translation_group_id' => '0709326a-bc39-483d-acfb-fbd595d5b37a'],
+            'comparison_anchor' => $environment === 'staging' ? [382, 934, 292] : [425, $page['revision'], 297],
+        ]], 'package_sha256' => $sha];
+    }
+
     private function comparison(string $root, string $sha, string $environment): array
     {
         $schema = 'fermatmind.public_content_53.comparison_amendment.v1';
