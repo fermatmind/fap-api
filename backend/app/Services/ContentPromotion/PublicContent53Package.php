@@ -1293,6 +1293,8 @@ final class PublicContent53Package
     // Current originals and their matching translation use normal CMS publication.
     private function iqCurrent(string $root, string $sha, string $environment): array
     {
+        // The standalone row reader has no Composer loader. Historical packages do not carry this class.
+        require_once $root.'/app/Services/Cms/ComparisonArticlePeers.php';
         $chain = "fermatmind.public_content_53.iq_current.v1\n";
         foreach (['iq-current.json', 'iq-current-review.json', 'iq-current-old.md', 'iq-current-new.md'] as $file) {
             $bytes[$file] = $this->bytes($root, $file);
