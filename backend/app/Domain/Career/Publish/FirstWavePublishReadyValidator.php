@@ -60,10 +60,7 @@ final class FirstWavePublishReadyValidator
         $manifest = $this->manifestReader->read();
         $aliasCatalog = $this->aliasCatalogReader->bySlug();
 
-        $jobListSlugs = array_fill_keys(array_map(
-            static fn (object $item): string => (string) ($item->identity['canonical_slug'] ?? ''),
-            $this->jobListBundleBuilder->build()
-        ), true);
+        $jobListSlugs = $this->jobListBundleBuilder->publicSlugSet();
         $runtimeSurfaceChecksActive = $jobListSlugs !== [] && ! app()->runningUnitTests();
 
         $items = [];
