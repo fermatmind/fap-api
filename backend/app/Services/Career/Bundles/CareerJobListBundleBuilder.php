@@ -59,9 +59,9 @@ final class CareerJobListBundleBuilder
     ) {}
 
     /**
-     * @return list<CareerJobListItemBundle>
+     * @return array{Collection<int, CareerJobListItemBundle>, array, array<string, true>|null}
      */
-    public function build(bool $includeNonIndexable = false): array
+    private function compiledAndDocxItems(bool $includeNonIndexable): array
     {
         $compileRunId = $this->latestCompletedJobListCompileRunId();
         $runtimeDetailItems = $this->runtimePublishProjection->publicDetailItems();
@@ -161,14 +161,23 @@ final class CareerJobListBundleBuilder
             $items = $items->concat($docxItems)->values();
         }
 
+        return [$items, $runtimeDetailItems, $hasRuntimeDetailAuthority ? $runtimeDetailSlugs : null];
+    }
+
+    /**
+     * @return list<CareerJobListItemBundle>
+     */
+    public function build(bool $includeNonIndexable = false): array
+    {
+        [$items, $runtimeDetailItems, $allowedSlugs] = $this->compiledAndDocxItems($includeNonIndexable);
+
         $visibleSlugs = $items
             ->map(static fn (CareerJobListItemBundle $item): string => (string) ($item->identity['canonical_slug'] ?? ''))
             ->filter()
             ->all();
-        $directoryDraftItems = $this->buildDirectoryDraftCareerJobItems(
-            $visibleSlugs,
-            $hasRuntimeDetailAuthority ? $runtimeDetailSlugs : null,
-        );
+        $directoryDraftItems = $this->directoryDraftOccupations($visibleSlugs, $allowedSlugs, true)
+            ->map(fn (Occupation $occupation): CareerJobListItemBundle => $this->buildDirectoryDraftCareerJobItem($occupation))
+            ->all();
         if ($directoryDraftItems !== []) {
             $items = $items->concat($directoryDraftItems)->values();
         }
@@ -193,6 +202,27 @@ final class CareerJobListBundleBuilder
         ])->values();
 
         return $items->all();
+    }
+
+    /**
+     * Validation needs membership, not the display assets or page payloads of every draft.
+     *
+     * @return array<string, true>
+     */
+    public function publicSlugSet(): array
+    {
+        [$items, $runtimeDetailItems, $allowedSlugs] = $this->compiledAndDocxItems(false);
+        $slugs = $items->map(static fn (CareerJobListItemBundle $item): string => (string) ($item->identity['canonical_slug'] ?? ''))->all();
+        $drafts = $this->directoryDraftOccupations($slugs, $allowedSlugs, false);
+        $slugs = array_merge($slugs, $drafts->pluck('canonical_slug')->all());
+        $remaining = $this->runtimeItemsBySlug($slugs, false, $runtimeDetailItems);
+        if ($remaining !== []) {
+            $slugs = array_merge($slugs, Occupation::query()
+                ->whereIn('canonical_slug', array_keys($remaining))
+                ->pluck('canonical_slug')->all());
+        }
+
+        return array_fill_keys($slugs, true);
     }
 
     /**
@@ -248,17 +278,13 @@ final class CareerJobListBundleBuilder
     /**
      * @param  list<string>  $excludedSlugs
      * @param  array<string, true>|null  $allowedSlugs
-     * @return list<CareerJobListItemBundle>
+     * @return Collection<int, Occupation>
      */
-    private function buildDirectoryDraftCareerJobItems(array $excludedSlugs, ?array $allowedSlugs = null): array
+    private function directoryDraftOccupations(array $excludedSlugs, ?array $allowedSlugs, bool $withDisplay): Collection
     {
         $excluded = array_flip(array_filter($excludedSlugs));
 
         $query = Occupation::query()
-            ->with([
-                'crosswalks',
-                'displayAssets' => static fn ($query) => $query->runtimeColumns(),
-            ])
             ->where('crosswalk_mode', self::DIRECTORY_DRAFT_CROSSWALK_MODE)
             ->orderBy('canonical_title_en')
             ->orderBy('canonical_slug')
@@ -268,12 +294,19 @@ final class CareerJobListBundleBuilder
             $query->whereIn('canonical_slug', array_keys($allowedSlugs));
         }
 
+        if ($withDisplay) {
+            $query->with([
+                'crosswalks',
+                'displayAssets' => static fn ($query) => $query->runtimeColumns(),
+            ]);
+        } else {
+            $query->select('canonical_slug');
+        }
+
         return $query->get()
             ->filter(fn (Occupation $occupation): bool => ! isset($excluded[(string) $occupation->canonical_slug])
                 && $this->runtimePublishProjection->datasetVisible((string) $occupation->canonical_slug))
-            ->values()
-            ->map(fn (Occupation $occupation): CareerJobListItemBundle => $this->buildDirectoryDraftCareerJobItem($occupation))
-            ->all();
+            ->values();
     }
 
     /**
@@ -286,21 +319,7 @@ final class CareerJobListBundleBuilder
         bool $includeNonIndexable,
         ?array $runtimeDetailItems = null
     ): array {
-        $excluded = array_flip(array_filter($excludedSlugs));
-        $projectionItemsBySlug = [];
-
-        foreach (($runtimeDetailItems ?? $this->runtimePublishProjection->publicDetailItems()) as $item) {
-            $slug = trim((string) ($item['slug'] ?? ''));
-            if ($slug === '' || isset($excluded[$slug])) {
-                continue;
-            }
-
-            if (! $includeNonIndexable && ($item['robots_indexable'] ?? false) !== true) {
-                continue;
-            }
-
-            $projectionItemsBySlug[$slug] = $item;
-        }
+        $projectionItemsBySlug = $this->runtimeItemsBySlug($excludedSlugs, $includeNonIndexable, $runtimeDetailItems);
 
         if ($projectionItemsBySlug === []) {
             return [];
@@ -317,6 +336,28 @@ final class CareerJobListBundleBuilder
                 $projectionItemsBySlug[(string) $occupation->canonical_slug] ?? [],
             ))
             ->all();
+    }
+
+    /** @return array<string, array<string, mixed>> */
+    private function runtimeItemsBySlug(array $excludedSlugs, bool $includeNonIndexable, ?array $runtimeDetailItems): array
+    {
+        $excluded = array_flip(array_filter($excludedSlugs));
+        $projectionItemsBySlug = [];
+
+        foreach (($runtimeDetailItems ?? $this->runtimePublishProjection->publicDetailItems()) as $item) {
+            $slug = trim((string) ($item['slug'] ?? ''));
+            if ($slug === '' || isset($excluded[$slug])) {
+                continue;
+            }
+
+            if (! $includeNonIndexable && ($item['robots_indexable'] ?? false) !== true) {
+                continue;
+            }
+
+            $projectionItemsBySlug[$slug] = $item;
+        }
+
+        return $projectionItemsBySlug;
     }
 
     /**

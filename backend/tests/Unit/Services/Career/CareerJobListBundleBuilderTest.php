@@ -13,6 +13,7 @@ use App\Models\OccupationFamily;
 use App\Services\Career\Bundles\CareerJobListBundleBuilder;
 use App\Services\Career\CareerRecommendationCompiler;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Carbon;
 use Tests\Fixtures\Career\CareerFoundationFixture;
 use Tests\Fixtures\Career\CareerRuntimePublishProjectionVisibilityFixture;
 use Tests\TestCase;
@@ -43,7 +44,9 @@ final class CareerJobListBundleBuilderTest extends TestCase
             compileRun: $indexable['compileRun'],
         );
 
-        $items = app(CareerJobListBundleBuilder::class)->build();
+        $builder = app(CareerJobListBundleBuilder::class);
+        $items = $builder->build();
+        $this->assertEqualsCanonicalizing(array_column(array_column($items, 'identity'), 'canonical_slug'), array_keys($builder->publicSlugSet()));
 
         $this->assertCount(1, $items);
         $payload = $items[0]->toArray();
@@ -92,7 +95,9 @@ final class CareerJobListBundleBuilderTest extends TestCase
 
         $this->compileJobChain($chain, now()->subMinute());
 
-        $items = app(CareerJobListBundleBuilder::class)->build();
+        $builder = app(CareerJobListBundleBuilder::class);
+        $items = $builder->build();
+        $this->assertEqualsCanonicalizing(array_column(array_column($items, 'identity'), 'canonical_slug'), array_keys($builder->publicSlugSet()));
 
         $this->assertSame([], $items);
     }
@@ -133,7 +138,9 @@ final class CareerJobListBundleBuilderTest extends TestCase
             ]),
         );
 
-        $items = app(CareerJobListBundleBuilder::class)->build();
+        $builder = app(CareerJobListBundleBuilder::class);
+        $items = $builder->build();
+        $this->assertEqualsCanonicalizing(array_column(array_column($items, 'identity'), 'canonical_slug'), array_keys($builder->publicSlugSet()));
         $payloads = array_map(static fn ($item): array => $item->toArray(), $items);
 
         $this->assertCount(1, $payloads);
@@ -143,6 +150,41 @@ final class CareerJobListBundleBuilderTest extends TestCase
         $this->assertSame('indexable', data_get($payloads[0], 'seo_contract.index_state'));
         $this->assertTrue((bool) data_get($payloads[0], 'seo_contract.index_eligible'));
         $this->assertContains('runtime_publish_projection', data_get($payloads[0], 'seo_contract.reason_codes'));
+    }
+
+    public function test_public_membership_skips_display_assets_and_respects_projection_filters(): void
+    {
+        $draft = $this->createRuntimeProjectionOccupation('visible-draft');
+        $draft->update(['crosswalk_mode' => 'directory_draft']);
+        foreach (['hidden-draft', 'outside-authority', 'runtime-only', 'not-indexable'] as $slug) {
+            $row = $draft->replicate();
+            $row->canonical_slug = $slug;
+            $row->crosswalk_mode = in_array($slug, ['runtime-only', 'not-indexable'], true) ? 'exact' : 'directory_draft';
+            $row->save();
+        }
+        $this->app->instance(CareerRuntimePublishProjectionVisibility::class,
+            new CareerRuntimePublishProjectionVisibilityFixture(
+                datasetVisible: ['hidden-draft' => false],
+                items: [
+                    ['slug' => 'visible-draft', 'robots_indexable' => true],
+                    ['slug' => 'hidden-draft', 'robots_indexable' => false],
+                    ['slug' => 'runtime-only', 'robots_indexable' => true],
+                    ['slug' => 'not-indexable', 'robots_indexable' => false],
+                    ['slug' => 'missing-occupation', 'robots_indexable' => true],
+                ],
+            ));
+        $builder = app(CareerJobListBundleBuilder::class);
+        $db = $draft->getConnection();
+        $db->enableQueryLog();
+        try {
+            $set = $builder->publicSlugSet();
+            $queries = array_column($db->getQueryLog(), 'query');
+        } finally {
+            $db->disableQueryLog();
+        }
+        $this->assertSame(['visible-draft' => true, 'runtime-only' => true], $set);
+        $this->assertStringNotContainsString('career_job_display_assets', implode(' ', $queries));
+        $this->assertEqualsCanonicalizing(array_column(array_column($builder->build(), 'identity'), 'canonical_slug'), array_keys($set));
     }
 
     public function test_display_asset_backed_directory_item_uses_the_selected_asset_version(): void
@@ -233,7 +275,7 @@ final class CareerJobListBundleBuilderTest extends TestCase
      * @param  array<string, mixed>|null  $subjectMeta
      * @return array<string, mixed>
      */
-    private function compileJobChain(array $chain, ?\Illuminate\Support\Carbon $compiledAt = null, ?array $subjectMeta = null, ?CareerCompileRun $compileRun = null): array
+    private function compileJobChain(array $chain, ?Carbon $compiledAt = null, ?array $subjectMeta = null, ?CareerCompileRun $compileRun = null): array
     {
         $importRun = $compileRun?->importRun ?? CareerImportRun::query()->create([
             'dataset_name' => 'fixture',
