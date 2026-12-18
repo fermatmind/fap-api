@@ -118,6 +118,7 @@ final readonly class ArticlePublicationRequest
             throw new DomainException('article_publication_locale_conflict');
         }
         $this->assertFields($article, $revision, $row, $lock);
+        CareerComparisonLinkRevision::assertCandidate($article, $revision, $row['fields'], $lock);
 
         if (! $article->isSourceArticle()) {
             $source = $row['source'] ?? null;
