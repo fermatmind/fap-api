@@ -696,6 +696,11 @@ class ArticleResource extends Resource
             return (string) __('ops.resources.articles.placeholders.source_current');
         }
 
+        if (in_array($record->id, [308, 424], true) && $record->workingRevision
+            && \App\Services\Cms\CareerComparisonLinkRevision::compatible($record, $record->workingRevision, $record->currentSourceVersionHash())) {
+            return __('ops.resources.articles.placeholders.stale').' · r844 → r'.$record->sourceArticle()->published_revision_id.' · '.__('ops.resources.articles.fields.published_revision_id').' #'.$record->published_revision_id;
+        }
+
         return self::hasStaleTranslation($record)
             ? (string) __('ops.resources.articles.placeholders.stale')
             : (string) __('ops.resources.articles.placeholders.current');

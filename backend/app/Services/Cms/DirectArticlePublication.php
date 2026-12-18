@@ -156,12 +156,15 @@ final class DirectArticlePublication
             $meta->forceFill($seo)->save();
         }
 
+        $continuity = CareerComparisonLinkRevision::publicationEvidence($published, (int) $row['published_revision_id']);
+
         AuditLog::withoutGlobalScopes()->create([
             'org_id' => 0, 'actor_admin_id' => $request->actorId, 'action' => self::SOURCE,
             'target_type' => 'article', 'target_id' => (string) $id, 'reason' => 'article_service_publication',
             'result' => 'success', 'created_at' => now(),
             'meta_json' => [
                 'request_sha256' => $request->requestHash,
+                ...$continuity,
                 'previous_revision_id' => $row['published_revision_id'],
                 'published_revision_id' => $revision->id,
                 'fields' => $row['fields'],
