@@ -7,6 +7,7 @@ namespace App\Services\Cms;
 use App\Models\Article;
 use App\Models\ArticleTranslationRevision as Revision;
 use DomainException;
+use Illuminate\Database\Eloquent\Collection;
 
 /** Published translation compatibility for one English navigation correction.
  * Never changes translation provenance or authorizes a draft.
@@ -66,7 +67,7 @@ final class CareerComparisonLinkRevision
         ]];
     }
 
-    private static function members(bool $lock): \Illuminate\Database\Eloquent\Collection
+    private static function members(bool $lock): Collection
     {
         return Article::withoutGlobalScopes()->where('org_id', 0)->where('translation_group_id', self::GROUP)
             ->whereNull('deleted_at')->orderBy('id')->when($lock, fn ($q) => $q->lockForUpdate())->get();
