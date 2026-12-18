@@ -25,6 +25,7 @@ use App\Services\Cms\ArticlePublishedProvenanceBinder;
 use App\Services\Cms\ArticlePublishService;
 use App\Services\Cms\ArticleReviewedCounterpartService;
 use App\Services\Cms\ArticleSeoService;
+use App\Services\Cms\ArticleTranslationWorkflowService;
 use App\Services\Cms\CmsEditorialReviewAttestationService;
 use App\Services\SEO\SitemapGenerator;
 use App\Support\CanonicalTranslationPayloadHash as Hash;
@@ -465,7 +466,7 @@ final class ArticleReviewedCounterpartTest extends TestCase
         $this->assertSame('author-ledger:article-revision:'.$working->id.':inherited-from:'.$previous->id,
             data_get($working->fresh()->authority_metadata_json, 'visible_provenance.author.authority_ref'));
         $this->assertCount(3, $this->alternates([$en->fresh(), $zh->fresh(), $tw]));
-        $service = app(CmsEditorialReviewAttestationService::class);
+        $service = app(ArticleTranslationWorkflowService::class);
         $published = $working->fresh();
         $this->assertTrue($service->hasReviewedPublishedSourceRevision($en->fresh(), $published));
         $this->assertNotNull($published->authority_metadata_json);
