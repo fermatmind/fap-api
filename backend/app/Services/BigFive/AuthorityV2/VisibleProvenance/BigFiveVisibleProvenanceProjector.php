@@ -75,8 +75,12 @@ final class BigFiveVisibleProvenanceProjector
             : [];
         $author = $public ? $this->author(data_get($metadata, 'visible_provenance.author')) : null;
         if ($author !== null) {
-            if ($revision->created_by === null
-                || $author['identity'] !== 'admin_user:'.(int) $revision->created_by) {
+            if ($revision->created_by === null) {
+                $verified = app(ArticlePublishedProvenanceBinder::class)->verifiedImportAuthor($article, $revision);
+                if ($verified === null || $author !== $this->author($verified)) {
+                    $author = null;
+                }
+            } elseif ($author['identity'] !== 'admin_user:'.(int) $revision->created_by) {
                 $author = null;
             } elseif (filled($article->author_name) && $author['label'] !== trim((string) $article->author_name)) {
                 $author = null;

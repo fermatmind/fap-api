@@ -415,7 +415,14 @@ final class ArticlePublishService
             if ($direct !== null && $article->isSourceArticle()) {
                 $workingRevision->source_version_hash = $article->source_version_hash;
             }
-            if ($direct !== null && ! $article->isSourceArticle()) {
+            $reviewedTranslation = $counterpartProjection !== null && $direct === null
+                && $article->slug === 'big-five-emotional-stability-stress-recovery-communication'
+                && $article->locale === 'zh-TW' && $article->source_locale === 'zh-CN';
+            if ($reviewedTranslation && (! is_array(data_get($workingRevision->authority_metadata_json, 'published_translation_source_v1'))
+                || ! ArticleSourceTargetSnapshot::boundPublishedSourceIsCurrent($article, $workingRevision, lock: true))) {
+                throw new RuntimeException('published_translation_source_drift');
+            }
+            if (($direct !== null || $reviewedTranslation) && ! $article->isSourceArticle()) {
                 $article->forceFill([
                     'translation_status' => Article::TRANSLATION_STATUS_PUBLISHED,
                     'translated_from_version_hash' => $workingRevision->translated_from_version_hash,

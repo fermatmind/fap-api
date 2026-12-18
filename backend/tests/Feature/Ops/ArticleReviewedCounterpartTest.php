@@ -428,6 +428,52 @@ final class ArticleReviewedCounterpartTest extends TestCase
         ];
     }
 
+    #[DataProvider('importScenarios')]
+    public function test_reviewed_link_import_requires_exact_lineage(string $scenario): void
+    {
+        [$en, $zh, $tw, $previous, , $working] = $this->provenancePromotionFixture('link');
+        if ($scenario !== 'missing') {
+            $this->recordExistingUpdateImport($en, $working);
+            $row = ArticleEditorialPackageImport::withoutGlobalScopes()->where('article_id', $en->id)->latest('id')->firstOrFail();
+            $row->updateQuietly([
+                'validation_summary_json' => [...$row->validation_summary_json, 'article_id' => $en->id,
+                    'working_revision_id' => $working->id, 'published_revision_id' => $previous->id],
+                'exactness_json' => [...$row->exactness_json, 'article_id' => $en->id, 'slug' => $en->slug,
+                    'translation_group_id' => $en->translation_group_id, 'body_hash' => $row->body_hash],
+            ]);
+        }
+        if ($scenario === 'drift') {
+            $working->updateQuietly(['content_md' => $working->content_md."\nAltered."]);
+        }
+        if ($scenario === 'author') {
+            $previous->updateQuietly(['created_by' => null]);
+        }
+        if ($scenario !== 'ok') {
+            $this->expectExceptionMessage($scenario === 'author' ? 'reviewed_counterpart_not_current' : 'published_provenance_revision_invalid');
+        }
+        try {
+            app(ArticlePublishService::class)->promoteExistingWorkingRevision(
+                $en->id, $working->id, $previous->id, dispatchFollowUp: false,
+            );
+        } finally {
+            if ($scenario !== 'ok') {
+                $this->assertSame($previous->id, $en->fresh()->published_revision_id);
+                $this->assertSame('approved', $working->fresh()->revision_status);
+            }
+        }
+        $this->assertNull($working->fresh()->created_by);
+        $this->assertSame('author-ledger:article-revision:'.$working->id.':inherited-from:'.$previous->id,
+            data_get($working->fresh()->authority_metadata_json, 'visible_provenance.author.authority_ref'));
+        $this->assertCount(3, $this->alternates([$en->fresh(), $zh->fresh(), $tw]));
+        $row->updateQuietly(['body_hash' => str_repeat('0', 64)]);
+        $this->assertNull(app(ArticlePublishedProvenanceBinder::class)->verifiedImportAuthor($en->fresh(), $working->fresh()));
+    }
+
+    public static function importScenarios(): array
+    {
+        return [['ok'], ['missing'], ['drift'], ['author']];
+    }
+
     private function provenancePromotionFixture(?string $failure = null): array
     {
         [$en, $zh] = $this->pair();
@@ -453,6 +499,22 @@ final class ArticleReviewedCounterpartTest extends TestCase
         $binder = app(ArticlePublishedProvenanceBinder::class);
         $binder->apply($binder->plan($en->fresh(), ['body_sha256' => hash('sha256', $body),
             'editorial_review_audit_id' => $audit->id, 'citations' => $citations, 'preview_qa_acknowledged' => true], false));
+        if ($failure === 'link') {
+            $slug = 'big-five-emotional-stability-stress-recovery-communication';
+            $en->updateQuietly(['slug' => $slug]);
+            $en->seoMeta->updateQuietly(['canonical_url' => '/en/articles/'.$slug]);
+            $this->release($en->fresh(), $zh);
+            $tw = $this->traditionalEdition($zh);
+            $working = $this->revision($en->fresh(), 2);
+            $link = 'When reading a report, check [how neuroticism relates to stress sensitivity](https://fermatmind.com/en/personality/big-five/neuroticism) before interpreting one difficult day.';
+            $working->updateQuietly(['supersedes_revision_id' => $ancestor->id, 'published_at' => null, 'revision_status' => 'approved',
+                'content_md' => str_replace('## Body', "## Body\n\n".$link, $body),
+                'reviewed_by' => $actor, 'reviewed_at' => now()->subSecond()]);
+            $en->updateQuietly(['working_revision_id' => $working->id]);
+            $this->approveProvenanceTarget($en, $working, $actor);
+
+            return [$en, $zh, $tw, $ancestor, null, $working, $citations];
+        }
         $ancestor->refresh()->updateQuietly(['revision_status' => 'stale']);
 
         // The CLI import preserved the language graph but carried neither an authenticated creator nor structured-data provenance.

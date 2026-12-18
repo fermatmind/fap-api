@@ -6,6 +6,7 @@ namespace App\Services\Cms;
 
 use App\Models\AdminUser;
 use App\Models\Article;
+use App\Models\ArticleEditorialPackageImport;
 use App\Models\ArticleTranslationRevision;
 use App\Models\AuditLog;
 use App\Models\ReviewAttestationTargetEvidence;
@@ -154,12 +155,12 @@ final class ArticlePublishedProvenanceBinder
             return;
         }
 
-        $plan = $this->plan($article, [
+        $plan = $this->bindingPlan($article, [
             'body_sha256' => hash('sha256', (string) $revision->content_md),
             'editorial_review_audit_id' => $auditId,
             'citations' => $this->inheritedCitations($previous),
             'preview_qa_acknowledged' => true, // The existing Ops promotion requires approval of the exact preview.
-        ], lock: true);
+        ], lock: true, previous: $previous);
         $this->apply($plan);
 
         $jsonld = app(ArticleSeoService::class)->generateJsonLd($article, $plan['revision']);
@@ -222,7 +223,81 @@ final class ArticlePublishedProvenanceBinder
             ->when($lock, fn ($query) => $query->lockForUpdate())->first();
     }
 
+    // An authenticated reviewer is not the creator of a CLI import. Only the
+    // exact contextual addition may retain the previous editorial authorship.
+    private function importAuthor(Article $article, ArticleTranslationRevision $revision, ArticleTranslationRevision $previous, bool $lock): ?array
+    {
+        if ($article->slug !== 'big-five-emotional-stability-stress-recovery-communication'
+            || (int) $article->org_id !== 0 || $revision->created_by !== null
+            || $revision->supersedes_revision_id !== $previous->id
+            || ! $previous->created_by || $previous->revision_status !== ArticleTranslationRevision::STATUS_STALE) {
+            return null;
+        }
+        $paragraph = match ($article->locale) {
+            'zh-CN' => '读报告时，先看[神经质和压力敏感度的关系](https://fermatmind.com/zh/personality/big-five/neuroticism)，再回想当天的具体情境。',
+            'en' => 'When reading a report, check [how neuroticism relates to stress sensitivity](https://fermatmind.com/en/personality/big-five/neuroticism) before interpreting one difficult day.',
+            'zh-TW' => '解讀報告時，可先看[神經質與壓力敏感度的關係](https://fermatmind.com/zh-TW/personality/big-five/neuroticism)，再回想那天的情境。',
+            default => null,
+        };
+        $body = trim((string) $revision->content_md);
+        if (! $paragraph || substr_count($body, "\n\n".$paragraph."\n\n") !== 1
+            || str_replace($paragraph."\n\n", '', $body) !== trim((string) $previous->content_md)) {
+            return null;
+        }
+        $author = data_get($previous->authority_metadata_json, 'visible_provenance.author');
+        if (($author['identity'] ?? null) !== 'admin_user:'.$previous->created_by
+            || ($author['authority_ref'] ?? null) !== 'revision-author:'.$previous->id
+            || ($author['role'] ?? null) !== 'editorial_author'
+            || ($author['label'] ?? null) !== $article->author_name) {
+            return null;
+        }
+        $import = ArticleEditorialPackageImport::withoutGlobalScopes()->where('article_id', $article->id)
+            ->where('org_id', 0)->where('validation_summary_json->working_revision_id', $revision->id)
+            ->when($lock, fn ($q) => $q->lockForUpdate())->latest('id')->first();
+        // Read the published import independently of any future private draft.
+        $snapshot = (clone $article)->forceFill(['working_revision_id' => $revision->id]);
+        if (! app(ArticlePublishService::class)->isBodyOnlyUpdate($snapshot, $revision, $import, $previous->id, true)) {
+            return null;
+        }
+
+        return [...$author, 'authority_ref' => 'author-ledger:article-revision:'.$revision->id.':inherited-from:'.$previous->id];
+    }
+
+    public function verifiedImportAuthor(Article $article, ArticleTranslationRevision $revision): ?array
+    {
+        $binding = data_get($revision->authority_metadata_json, 'published_provenance_binding_v1');
+        if (($binding['revision_id'] ?? null) !== $revision->id
+            || ($binding['body_sha256'] ?? null) !== hash('sha256', (string) $revision->content_md)
+            || ! $revision->reviewed_at || ! $revision->approved_at || ! $revision->published_at
+            || $revision->approved_at->gt($revision->published_at) || $revision->reviewed_at->gt($revision->published_at)) {
+            return null;
+        }
+        $previous = $this->publishedPredecessor($revision, false);
+        $author = $previous ? $this->importAuthor($article, $revision, $previous, false) : null;
+        if (! $author || ! AdminUser::query()->whereKey($previous->created_by)->exists()
+            || ! AdminUser::query()->whereKey($revision->reviewed_by)->exists()) {
+            return null;
+        }
+        try {
+            [, , $evidence] = $this->reviewEvidence($article, $revision, $binding['editorial_review_audit_id'] ?? null, false);
+            if (($binding['review_target_evidence_id'] ?? null) !== $evidence->id
+                || ($binding['review_attestation_id'] ?? null) !== $evidence->review_attestation_id
+                || ! Hash::sameValue($this->inheritedCitations($previous, false), $this->inheritedCitations($revision, false))) {
+                return null;
+            }
+        } catch (RuntimeException) {
+            return null;
+        }
+
+        return $author;
+    }
+
     public function plan(Article $article, array $input, bool $lock): array
+    {
+        return $this->bindingPlan($article, $input, $lock);
+    }
+
+    private function bindingPlan(Article $article, array $input, bool $lock, ?ArticleTranslationRevision $previous = null): array
     {
         if (array_diff(array_keys($input), ['body_sha256', 'editorial_review_audit_id', 'citations', 'preview_qa_acknowledged']) !== []
             || ($input['preview_qa_acknowledged'] ?? null) !== true
@@ -233,18 +308,19 @@ final class ArticlePublishedProvenanceBinder
         }
         $revision = ArticleTranslationRevision::withoutGlobalScopes()->whereKey($article->published_revision_id)
             ->when($lock, fn ($q) => $q->lockForUpdate())->first();
+        $inherited = $revision && $previous ? $this->importAuthor($article, $revision, $previous, $lock) : null;
         if (! $revision instanceof ArticleTranslationRevision || $revision->article_id !== $article->id
             || $revision->org_id !== $article->org_id || $revision->locale !== $article->locale
             || $revision->translation_group_id !== $article->translation_group_id
             || $revision->revision_status !== ArticleTranslationRevision::STATUS_PUBLISHED
-            || ! $revision->created_by || ! $revision->reviewed_by || ! $revision->reviewed_at
+            || (! $revision->created_by && ! $inherited) || ! $revision->reviewed_by || ! $revision->reviewed_at
             || ! $revision->approved_at || ! $revision->published_at || $revision->published_at->isFuture()
             || $revision->reviewed_at->gt($revision->published_at)
             || $revision->approved_at->gt($revision->published_at)
             || ! hash_equals(hash('sha256', (string) $revision->content_md), (string) ($input['body_sha256'] ?? ''))) {
             throw new RuntimeException('published_provenance_revision_invalid');
         }
-        foreach ([$revision->created_by, $revision->reviewed_by] as $id) {
+        foreach ([$revision->created_by ?? $previous?->created_by, $revision->reviewed_by] as $id) {
             if (! AdminUser::query()->whereKey($id)->exists()) {
                 throw new RuntimeException('published_provenance_actor_missing');
             }
@@ -282,7 +358,7 @@ final class ArticlePublishedProvenanceBinder
         $reviewerLabel = filled($article->reviewer_name)
             ? trim((string) $article->reviewer_name) : ArticleBrandByline::editorialName((string) $article->locale);
         $provenance = [
-            'author' => ['identity' => 'admin_user:'.$revision->created_by, 'label' => $article->author_name,
+            'author' => $inherited ?? ['identity' => 'admin_user:'.$revision->created_by, 'label' => $article->author_name,
                 'role' => 'editorial_author', 'authority_ref' => 'revision-author:'.$revision->id],
             'reviewer' => ['identity' => 'admin_user:'.$revision->reviewed_by, 'label' => $reviewerLabel,
                 'role' => 'editorial_reviewer', 'authority_ref' => 'review-ledger:attestation:'.$evidence->review_attestation_id.':target:'.$evidence->id,
