@@ -8,11 +8,12 @@ use App\Models\Article;
 use App\Models\ArticleTranslationRevision as Revision;
 use App\Services\Cms\CareerComparisonLinkRevision;
 use DomainException;
+use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
 final class CareerComparisonLinkRevisionTest extends TestCase
 {
-    use \Illuminate\Foundation\Testing\RefreshDatabase;
+    use RefreshDatabase;
 
     public function test_only_the_frozen_navigation_delta_can_reach_group_validation(): void
     {

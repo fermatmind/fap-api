@@ -17,6 +17,7 @@ use App\Models\ArticleTranslationRevision;
 use App\Models\MediaAsset;
 use App\Services\Cms\ArticlePublishedSourceReviewService;
 use App\Services\Cms\ArticleTranslationRevisionWorkspace;
+use App\Services\Cms\CareerComparisonLinkRevision;
 use App\Services\Cms\MediaVariantGenerator;
 use App\Services\Ops\SeoContentScopeViewModel;
 use App\Services\Ops\SeoOperationsService;
@@ -697,7 +698,7 @@ class ArticleResource extends Resource
         }
 
         if (in_array($record->id, [308, 424], true) && $record->workingRevision
-            && \App\Services\Cms\CareerComparisonLinkRevision::compatible($record, $record->workingRevision, $record->currentSourceVersionHash())) {
+            && CareerComparisonLinkRevision::compatible($record, $record->workingRevision, $record->currentSourceVersionHash())) {
             return __('ops.resources.articles.placeholders.stale').' · r844 → r'.$record->sourceArticle()->published_revision_id.' · '.__('ops.resources.articles.fields.published_revision_id').' #'.$record->published_revision_id;
         }
 
