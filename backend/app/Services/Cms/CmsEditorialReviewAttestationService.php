@@ -20,6 +20,8 @@ use App\Services\ReviewGovernance\ReviewAttestationFactory;
 use App\Services\ReviewGovernance\ReviewAttestationSchema;
 use App\Services\ReviewGovernance\ReviewAttestationService;
 use App\Services\ReviewGovernance\ReviewAttestationValidationException;
+use App\Support\CanonicalTranslationPayloadHash;
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 
 /**
@@ -217,6 +219,27 @@ final readonly class CmsEditorialReviewAttestationService
             return false;
         }
 
+        // The reviewed link import had null metadata when signed. Its two
+        // derived records are written in the publication transaction.
+        $bindingId = null;
+        if ($source->slug === 'big-five-emotional-stability-stress-recovery-communication'
+            && $revision->created_by === null && $revision->authority_metadata_json !== null) {
+            $metadata = $revision->authority_metadata_json;
+            $binding = $metadata['published_provenance_binding_v1'] ?? [];
+            $author = app(ArticlePublishedProvenanceBinder::class)->verifiedImportAuthor($source, $revision);
+            if (! $author || ! CanonicalTranslationPayloadHash::sameValue($metadata['visible_provenance']['author'] ?? null, $author)
+                || count($metadata) !== 2 || ! is_int($binding['review_attestation_id'] ?? null)) {
+                return false;
+            }
+            $bindingId = $binding['review_attestation_id'];
+            $revision = clone $revision;
+            $revision->authority_metadata_json = null;
+            $original = $this->targets([['surface_id' => 'article_translation_revision', 'record' => $revision]])[0];
+            if (! CanonicalTranslationPayloadHash::sameValue($original, $binding['original_approved_target'] ?? null)) {
+                return false;
+            }
+        }
+
         $targets = $this->targets([
             ['surface_id' => 'article', 'record' => $source],
             ['surface_id' => 'article_translation_revision', 'record' => $revision],
@@ -234,6 +257,10 @@ final readonly class CmsEditorialReviewAttestationService
                 ->where('review_source', (string) config('review_governance.attestation.review_source'))
                 ->whereIn('scope_type', self::ARTICLE_APPROVAL_SCOPES)
             : $this->delegatedArticleAttestations();
+
+        if ($bindingId !== null) {
+            $evidence->whereKey($bindingId);
+        }
 
         return $evidence->where('decision', 'approved_all')
             ->where('attested_by_admin_user_id', $reviewer)
@@ -274,7 +301,7 @@ final readonly class CmsEditorialReviewAttestationService
             ->exists();
     }
 
-    private function delegatedArticleAttestations(): \Illuminate\Database\Eloquent\Builder
+    private function delegatedArticleAttestations(): Builder
     {
         return ReviewAttestation::query()
             ->where('review_mode', ReviewAttestationSchema::DELEGATED_BLOG_MODE)
