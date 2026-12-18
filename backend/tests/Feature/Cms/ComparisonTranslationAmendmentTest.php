@@ -52,10 +52,10 @@ final class ComparisonTranslationAmendmentTest extends TestCase
 
     public function test_amendments_are_scoped_to_the_exact_translation_and_source_pair(): void
     {
-        foreach ([407, 421, 423, 424, 274, 283, 297, 410] as $id) {
+        foreach ([407, 421, 423, 42, 308, 274, 283, 297, 410] as $id) {
             self::assertNull(Amendment::forArticle($id));
         }
-        foreach ([422 => [2746, 1175, 2749], 425 => [2748, 1176, 2750]] as $id => [$base, $old, $live]) {
+        foreach ([422 => [2746, 1175, 2749], 424 => [1305, 844, 2861], 425 => [2748, 1176, 2750]] as $id => [$base, $old, $live]) {
             $rule = Amendment::forArticle($id);
             self::assertSame($id, $rule->target);
             self::assertSame($base, $rule->base);
@@ -64,5 +64,19 @@ final class ComparisonTranslationAmendmentTest extends TestCase
             self::assertNotSame($rule->history['hash'], $rule->current['hash']);
             self::assertNotSame($rule->body, Amendment::forArticle(411)->body);
         }
+    }
+
+    public function test_chinese_career_links_require_the_frozen_body_and_original_source(): void
+    {
+        $rule = Amendment::forArticle(424);
+        self::assertSame('1122f3c27520d44e00aec49cd6aa9d6c26bba6edcb7eb879d27d0b50a89d0b78', $rule->body);
+        $revision = (new Revision)->forceFill([
+            'id' => 3000, 'article_id' => 424, 'locale' => 'zh-CN', 'source_locale' => 'en',
+            'source_article_id' => 42, 'supersedes_revision_id' => 1305,
+            'source_version_hash' => $rule->history['hash'], 'translated_from_version_hash' => $rule->history['hash'],
+            'authority_metadata_json' => $rule->metadata(), 'content_md' => 'changed links',
+        ]);
+        self::assertFalse($rule->matchesRevision($revision));
+        self::assertNotContains(424, Peers::IDS);
     }
 }
