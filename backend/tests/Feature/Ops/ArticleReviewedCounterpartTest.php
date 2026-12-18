@@ -465,6 +465,16 @@ final class ArticleReviewedCounterpartTest extends TestCase
         $this->assertSame('author-ledger:article-revision:'.$working->id.':inherited-from:'.$previous->id,
             data_get($working->fresh()->authority_metadata_json, 'visible_provenance.author.authority_ref'));
         $this->assertCount(3, $this->alternates([$en->fresh(), $zh->fresh(), $tw]));
+        $service = app(CmsEditorialReviewAttestationService::class);
+        $published = $working->fresh();
+        $this->assertTrue($service->hasReviewedPublishedSourceRevision($en->fresh(), $published));
+        $this->assertNotNull($published->authority_metadata_json);
+        $tampered = clone $published;
+        $tampered->authority_metadata_json = [...$published->authority_metadata_json, 'extra' => true];
+        $this->assertFalse($service->hasReviewedPublishedSourceRevision($en->fresh(), $tampered));
+        $tampered = clone $published;
+        $tampered->content_md .= ' changed';
+        $this->assertFalse($service->hasReviewedPublishedSourceRevision($en->fresh(), $tampered));
         $row->updateQuietly(['body_hash' => str_repeat('0', 64)]);
         $this->assertNull(app(ArticlePublishedProvenanceBinder::class)->verifiedImportAuthor($en->fresh(), $working->fresh()));
     }
@@ -511,7 +521,7 @@ final class ArticleReviewedCounterpartTest extends TestCase
                 'content_md' => str_replace('## Body', "## Body\n\n".$link, $body),
                 'reviewed_by' => $actor, 'reviewed_at' => now()->subSecond()]);
             $en->updateQuietly(['working_revision_id' => $working->id]);
-            $this->approveProvenanceTarget($en, $working, $actor);
+            $this->approveProvenanceTarget($en, $working, $actor, true);
 
             return [$en, $zh, $tw, $ancestor, null, $working, $citations];
         }
@@ -550,12 +560,12 @@ final class ArticleReviewedCounterpartTest extends TestCase
         ]);
     }
 
-    private function approveProvenanceTarget(Article $article, ArticleTranslationRevision $revision, int $actor): AuditLog
+    private function approveProvenanceTarget(Article $article, ArticleTranslationRevision $revision, int $actor, bool $includeArticle = false): AuditLog
     {
         config(['review_governance.mode' => 'solo_owner', 'review_governance.solo_owner_admin_user_id' => $actor]);
         $attestation = app(CmsEditorialReviewAttestationService::class)->bindOrCreateApproved(null,
             'cms_editorial_review', 'article:'.$article->id.':workflow:'.$revision->id,
-            [['surface_id' => 'article_translation_revision', 'record' => $revision]], $actor);
+            [...($includeArticle ? [['surface_id' => 'article', 'record' => $article]] : []), ['surface_id' => 'article_translation_revision', 'record' => $revision]], $actor);
 
         return AuditLog::query()->create(['org_id' => 0, 'actor_admin_id' => $actor,
             'action' => 'editorial_review_approved', 'target_type' => 'article', 'target_id' => (string) $article->id,
