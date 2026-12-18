@@ -98,8 +98,8 @@ final class SeoContentPackageExistingArticleUpdater
             if ($sourceGuard !== [] && ! ArticleSourceTargetSnapshot::matchesPublishedSource($locked, $sourceGuard, lock: true)) {
                 throw new RuntimeException('published_translation_source_drift');
             }
-            if ($locked->id === Amendment::TARGET && ($locked->working_revision_id !== Amendment::BASE
-                || ! Amendment::eligible($locked, $sourceGuard, $item['body_markdown'], true))) {
+            if (($amendment = Amendment::forArticle($locked->id)) && ($locked->working_revision_id !== $amendment->base
+                || ! $amendment->eligible($locked, $sourceGuard, $item['body_markdown'], true))) {
                 throw new RuntimeException('comparison_translation_amendment_mismatch');
             }
             $locked = $this->ensureIsolatedWorkingRevision($locked, $forkWorkingRevision, $sourceGuard);
@@ -214,8 +214,8 @@ final class SeoContentPackageExistingArticleUpdater
                 $item['baseline_guard'] = $baselineGuard;
                 $item['source_guard'] = $sourceGuard;
                 $item['fork_working_revision'] = (bool) ($options['fork_working_revision'] ?? false);
-                if ($article->id === Amendment::TARGET && ($article->working_revision_id !== Amendment::BASE
-                    || ! Amendment::eligible($article, $sourceGuard, (string) $item['body_markdown'], false))) {
+                if (($amendment = Amendment::forArticle($article->id)) && ($article->working_revision_id !== $amendment->base
+                    || ! $amendment->eligible($article, $sourceGuard, (string) $item['body_markdown'], false))) {
                     $errors[] = $this->issue('source_guard', 'comparison_translation_amendment_mismatch', 'The comparison body or historical source changed.');
                 }
                 $this->validateItemAgainstLocks($item, $article, $expectedSlug, $expectedCanonical, $expectedTranslationGroupId, $errors);
@@ -987,9 +987,9 @@ final class SeoContentPackageExistingArticleUpdater
             ->max('revision_number')) + 1;
 
         $metadata = $sourceGuard === [] ? [] : ['authority_metadata_json' => ['published_translation_source_v1' => $sourceGuard]];
-        if ($article->id === Amendment::TARGET) {
-            $sourceGuard = Amendment::HISTORY;
-            $metadata = ['authority_metadata_json' => Amendment::metadata()];
+        if (($amendment = Amendment::forArticle($article->id))) {
+            $sourceGuard = $amendment->history;
+            $metadata = ['authority_metadata_json' => $amendment->metadata()];
         }
         $working = ArticleTranslationRevision::query()->withoutGlobalScopes()->create([
             'org_id' => (int) $base->org_id,

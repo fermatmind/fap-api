@@ -15,6 +15,7 @@ final class ComparisonTranslationAmendmentTest extends TestCase
 {
     public function test_exact_body_and_lineage_only_preserve_the_bound_reader_group(): void
     {
+        $amendment = Amendment::forArticle(411);
         $page = Peers::pages()[411];
         $original = str_replace('[30 題推理測驗與計分方式](/en/tests/', '[52 題綜合推理測驗與計分方式](/zh-TW/tests/',
             file_get_contents(base_path('content_assets/public_content_53/comparison-411.md')));
@@ -23,7 +24,7 @@ final class ComparisonTranslationAmendmentTest extends TestCase
         $article->setRelation('seoMeta', (new ArticleSeoMeta)->forceFill(['org_id' => 0, 'locale' => 'zh-TW']));
         $revision = (new Revision)->forceFill(['id' => 2747, 'article_id' => 411, 'locale' => 'zh-TW', 'source_locale' => 'en',
             'source_article_id' => 283, 'revision_status' => 'published', 'content_md' => $original,
-            'source_version_hash' => Amendment::HISTORY['hash'], 'translated_from_version_hash' => Amendment::HISTORY['hash']]);
+            'source_version_hash' => $amendment->history['hash'], 'translated_from_version_hash' => $amendment->history['hash']]);
         $article->setRelation('publishedRevision', $revision);
         self::assertTrue(Peers::matches($article, $page));
         $candidate = strtr($original, [
@@ -34,18 +35,34 @@ final class ComparisonTranslationAmendmentTest extends TestCase
             '官方 MBTI 評量' => 'MBTI 官方提供的評量',
             '提供 60 題和 140 題版本' => '提供 60 題版本',
         ]);
-        self::assertSame(Amendment::BODY, hash('sha256', $candidate));
+        self::assertSame($amendment->body, hash('sha256', $candidate));
         $revision->forceFill(['id' => 3000, 'supersedes_revision_id' => 2747, 'content_md' => $candidate]);
         self::assertFalse(Peers::matches($article, $page));
-        $revision->authority_metadata_json = Amendment::metadata();
+        $revision->authority_metadata_json = $amendment->metadata();
         self::assertTrue(Peers::matches($article, $page));
-        $wrong = Amendment::metadata();
+        $wrong = $amendment->metadata();
         $wrong['historical_translation_source_v1']['revision_id'] = '1175';
         foreach (['content_md' => $candidate."\n", 'source_article_id' => 297, 'supersedes_revision_id' => 2746,
-            'translated_from_version_hash' => Amendment::CURRENT['hash'], 'authority_metadata_json' => $wrong,
-            'source_version_hash' => Amendment::CURRENT['hash'], 'article_id' => 422, 'source_locale' => 'zh-CN'] as $field => $value) {
+            'translated_from_version_hash' => $amendment->current['hash'], 'authority_metadata_json' => $wrong,
+            'source_version_hash' => $amendment->current['hash'], 'article_id' => 422, 'source_locale' => 'zh-CN'] as $field => $value) {
             $article->setRelation('publishedRevision', (clone $revision)->forceFill([$field => $value]));
             self::assertFalse(Peers::matches($article, $page), $field);
+        }
+    }
+
+    public function test_amendments_are_scoped_to_the_exact_translation_and_source_pair(): void
+    {
+        foreach ([407, 421, 423, 424, 274, 283, 297, 410] as $id) {
+            self::assertNull(Amendment::forArticle($id));
+        }
+        foreach ([422 => [2746, 1175, 2749], 425 => [2748, 1176, 2750]] as $id => [$base, $old, $live]) {
+            $rule = Amendment::forArticle($id);
+            self::assertSame($id, $rule->target);
+            self::assertSame($base, $rule->base);
+            self::assertSame($old, $rule->metadata()['historical_translation_source_v1']['revision_id']);
+            self::assertSame($live, $rule->metadata()['comparison_source_lock_v1']['revision_id']);
+            self::assertNotSame($rule->history['hash'], $rule->current['hash']);
+            self::assertNotSame($rule->body, Amendment::forArticle(411)->body);
         }
     }
 }
