@@ -66,10 +66,15 @@ final class CareerComparisonLinkRevision
         ]];
     }
 
+    private static function members(bool $lock): \Illuminate\Database\Eloquent\Collection
+    {
+        return Article::withoutGlobalScopes()->where('org_id', 0)->where('translation_group_id', self::GROUP)
+            ->whereNull('deleted_at')->orderBy('id')->when($lock, fn ($q) => $q->lockForUpdate())->get();
+    }
+
     private static function assertTranslations(bool $lock): void
     {
-        $members = Article::withoutGlobalScopes()->where('org_id', 0)->where('translation_group_id', self::GROUP)
-            ->whereNull('deleted_at')->orderBy('id')->when($lock, fn ($q) => $q->lockForUpdate())->get();
+        $members = self::members($lock);
         if ($members->modelKeys() !== [42, 308, 424]) {
             throw new DomainException('career_comparison_group_drift');
         }
@@ -82,6 +87,24 @@ final class CareerComparisonLinkRevision
                 throw new DomainException('career_comparison_translation_drift');
             }
         }
+    }
+
+    /** Validate the published base even when the isolated working revision already exists. */
+    public static function canAmendChineseLinks(Article $article, bool $lock): bool
+    {
+        if ($article->id !== 424 || $article->published_revision_id !== self::TRANSLATIONS[424][0]
+            || ! $article->publishedRevision || ! self::translationMatches($article, $article->publishedRevision, true)) {
+            return false;
+        }
+
+        $members = self::members($lock);
+        if ($members->modelKeys() !== [42, 308, 424]) {
+            return false;
+        }
+        $sibling = $members->find(308);
+        $revision = $sibling->publishedRevision()->withoutGlobalScopes()->when($lock, fn ($q) => $q->lockForUpdate())->first();
+
+        return $revision && self::compatible($sibling, $revision, self::NEW_VERSION);
     }
 
     public static function compatible(Article $target, Revision $revision, ?string $version): bool
@@ -97,14 +120,25 @@ final class CareerComparisonLinkRevision
             && $source->publishedRevision && self::sourceMatches($source, $source->publishedRevision, true);
     }
 
-    private static function translationMatches(Article $a, Revision $r): bool
+    private static function translationMatches(Article $a, Revision $r, bool $checkingBase = false): bool
     {
         if (! isset(self::TRANSLATIONS[$a->id])) {
             return false;
         }
         [$id,$locale,$index,$body] = self::TRANSLATIONS[$a->id];
 
-        return $a->org_id === 0 && $a->working_revision_id === $id && $a->published_revision_id === $id
+        if ($a->id === 424 && $r->id !== $id) {
+            $rule = ComparisonTranslationAmendment::forArticle(424);
+            if (! $rule->matchesRevision($r)) {
+                return false;
+            }
+            $id = $r->id;
+            $body = $rule->body;
+        }
+
+        return $a->org_id === 0 && ($a->working_revision_id === $id
+            || ($checkingBase && $a->id === 424 && $a->workingRevision
+                && ComparisonTranslationAmendment::forArticle(424)->matchesRevision($a->workingRevision))) && $a->published_revision_id === $id
             && $a->is_indexable === $index && $a->is_public && $a->status === 'published' && ! $a->trashed()
             && $a->translation_group_id === self::GROUP && $a->locale === $locale && $a->source_locale === 'en'
             && $a->source_article_id === self::SOURCE && $a->translated_from_article_id === self::SOURCE

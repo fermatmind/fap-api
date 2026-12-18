@@ -37,6 +37,11 @@ final readonly class ComparisonTranslationAmendment
                 ['revision_id' => 1175, 'hash' => '81222914690449a7eb3de7617ed8ab76ed06a672180f05e7c52cb7c3c9bbbb34'],
                 ['revision_id' => 2749, 'hash' => 'd3a4f20100f01175237fabdf22390bfc76cbfbd55ed61564bbc6d1ce7013b53c'],
                 'a72362fac4d97c49d40e3257fbc8c2653ce54dad991240619b6d08314220d76a'),
+            424 => new self(424, 1305, '1122f3c27520d44e00aec49cd6aa9d6c26bba6edcb7eb879d27d0b50a89d0b78',
+                42, 'en', 'zh-CN',
+                ['revision_id' => 844, 'hash' => 'b89a93d025d8683c0aed0515337739b86ff7d6112f39368622d86414454236f5'],
+                ['revision_id' => 2861, 'hash' => 'b67c60733a05c9ccbdb41da3939be7ecea4c1c7925e0d6202ac9f728db300821'],
+                '7d30fa25948d01afb8991596566f6670ce7e0226af3eac85413f11c9cf51ba11'),
             425 => new self(425, 2748, '3e357c8efc9331b2716c83fd2dbfbdb895abfe65fb914c957424ae86f96feed2',
                 297, 'zh-CN', 'en',
                 ['revision_id' => 1176, 'hash' => '45bada6fe26fa0dfa18304213d987cdad930a9b99509bc19b98432f192b52176'],
@@ -81,7 +86,9 @@ final readonly class ComparisonTranslationAmendment
             || $article->translated_from_version_hash !== $this->history['hash']
             || $current !== $this->current || hash('sha256', $body) !== $this->body
             || ! ArticleSourceTargetSnapshot::matchesPublishedSource($article, $current, $lock)
-            || ! ComparisonArticlePeers::members($article)) {
+            || ! ($this->target === 424
+                ? CareerComparisonLinkRevision::canAmendChineseLinks($article, $lock)
+                : ComparisonArticlePeers::members($article))) {
             return false;
         }
 
