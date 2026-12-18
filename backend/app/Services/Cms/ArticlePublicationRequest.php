@@ -123,8 +123,8 @@ final readonly class ArticlePublicationRequest
         if (! $article->isSourceArticle()) {
             $source = $row['source'] ?? null;
             $current = $source;
-            if ($article->id === ComparisonTranslationAmendment::TARGET) {
-                ComparisonTranslationAmendment::assertPublication($article, $revision, $row, $lock);
+            if ($amendment = ComparisonTranslationAmendment::forArticle($article->id)) {
+                $amendment->assertPublication($article, $revision, $row, $lock);
                 $current = $source['current'];
             }
             if (! is_array($source) || ! is_int($source['revision_id'] ?? null) || ! is_string($source['hash'] ?? null)

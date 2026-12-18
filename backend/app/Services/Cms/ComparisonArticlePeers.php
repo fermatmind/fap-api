@@ -58,7 +58,7 @@ final class ComparisonArticlePeers
             && $r->locale === $article->locale && $r->isPubliclyReadableForArticle($article)
             && $article->seoMeta?->org_id === 0 && $article->seoMeta->locale === $article->locale
             && (self::matchesBody($r->id, $r->content_md, $page)
-                || ($article->id === ComparisonTranslationAmendment::TARGET && ComparisonTranslationAmendment::matchesRevision($r)));
+                || ComparisonTranslationAmendment::forArticle($article->id)?->matchesRevision($r));
     }
 
     /** Null means no binding. Drift fails closed instead of resurrecting the old cross-topic links. */

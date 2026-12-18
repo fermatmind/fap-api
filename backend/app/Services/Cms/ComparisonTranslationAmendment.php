@@ -9,39 +9,61 @@ use App\Models\ArticleTranslationRevision as Revision;
 use App\Support\ArticleSourceTargetSnapshot;
 use DomainException;
 
-/** A body-only amendment to the translation of r1175. The live source is a drift lock only. */
-final class ComparisonTranslationAmendment
+/** Body-only amendments. The current source locks drift, never historical attribution. */
+final readonly class ComparisonTranslationAmendment
 {
-    public const TARGET = 411;
+    private function __construct(
+        public int $target,
+        public int $base,
+        public string $body,
+        private int $source,
+        private string $sourceLocale,
+        private string $locale,
+        public array $history,
+        public array $current,
+        private string $originalFields,
+    ) {}
 
-    public const BASE = 2747;
-
-    public const BODY = '4123ccb777fac83bb5bd5d2af54193d60dc77a8c9b90fbac95394dee51c41171';
-
-    public const HISTORY = ['revision_id' => 1175, 'hash' => '81222914690449a7eb3de7617ed8ab76ed06a672180f05e7c52cb7c3c9bbbb34'];
-
-    public const CURRENT = ['revision_id' => 2749, 'hash' => 'd3a4f20100f01175237fabdf22390bfc76cbfbd55ed61564bbc6d1ce7013b53c'];
-
-    private const ORIGINAL_FIELDS = 'a72362fac4d97c49d40e3257fbc8c2653ce54dad991240619b6d08314220d76a';
-
-    public static function metadata(): array
+    public static function forArticle(int $id): ?self
     {
-        return ['historical_translation_source_v1' => self::HISTORY, 'comparison_source_lock_v1' => self::CURRENT];
+        return match ($id) {
+            411 => new self(411, 2747, '4123ccb777fac83bb5bd5d2af54193d60dc77a8c9b90fbac95394dee51c41171',
+                283, 'en', 'zh-TW',
+                ['revision_id' => 1175, 'hash' => '81222914690449a7eb3de7617ed8ab76ed06a672180f05e7c52cb7c3c9bbbb34'],
+                ['revision_id' => 2749, 'hash' => 'd3a4f20100f01175237fabdf22390bfc76cbfbd55ed61564bbc6d1ce7013b53c'],
+                'a72362fac4d97c49d40e3257fbc8c2653ce54dad991240619b6d08314220d76a'),
+            422 => new self(422, 2746, '9dedcfaca121b2d1460d5a82c4265bd6d11f70abd8f7ae8bb769e8fc59588afe',
+                283, 'en', 'zh-CN',
+                ['revision_id' => 1175, 'hash' => '81222914690449a7eb3de7617ed8ab76ed06a672180f05e7c52cb7c3c9bbbb34'],
+                ['revision_id' => 2749, 'hash' => 'd3a4f20100f01175237fabdf22390bfc76cbfbd55ed61564bbc6d1ce7013b53c'],
+                'a72362fac4d97c49d40e3257fbc8c2653ce54dad991240619b6d08314220d76a'),
+            425 => new self(425, 2748, '3e357c8efc9331b2716c83fd2dbfbdb895abfe65fb914c957424ae86f96feed2',
+                297, 'zh-CN', 'en',
+                ['revision_id' => 1176, 'hash' => '45bada6fe26fa0dfa18304213d987cdad930a9b99509bc19b98432f192b52176'],
+                ['revision_id' => 2750, 'hash' => '330e2c9a9a1d874c46bb6c936ff45cf9d0bc5ae2bf933bfc527515658c6fc40d'],
+                '836cc2b04830b55cf95ea3808780c4ac3729d8ef7ada025565704cc98cdd15b9'),
+            default => null,
+        };
     }
 
-    public static function matchesRevision(Revision $revision): bool
+    public function metadata(): array
+    {
+        return ['historical_translation_source_v1' => $this->history, 'comparison_source_lock_v1' => $this->current];
+    }
+
+    public function matchesRevision(Revision $revision): bool
     {
         $meta = $revision->authority_metadata_json;
 
-        return $revision->article_id === self::TARGET && $revision->id > self::BASE
-            && (int) $revision->supersedes_revision_id === self::BASE
-            && $revision->source_article_id === 283 && $revision->source_locale === 'en'
-            && $revision->source_version_hash === self::HISTORY['hash']
-            && $revision->translated_from_version_hash === self::HISTORY['hash']
+        return $revision->locale === $this->locale && $revision->article_id === $this->target && $revision->id > $this->base
+            && (int) $revision->supersedes_revision_id === $this->base
+            && $revision->source_article_id === $this->source && $revision->source_locale === $this->sourceLocale
+            && $revision->source_version_hash === $this->history['hash']
+            && $revision->translated_from_version_hash === $this->history['hash']
             && is_array($meta) && count($meta) === 2
-            && self::matchesGuard($meta['historical_translation_source_v1'] ?? null, self::HISTORY)
-            && self::matchesGuard($meta['comparison_source_lock_v1'] ?? null, self::CURRENT)
-            && hash('sha256', (string) $revision->content_md) === self::BODY;
+            && self::matchesGuard($meta['historical_translation_source_v1'] ?? null, $this->history)
+            && self::matchesGuard($meta['comparison_source_lock_v1'] ?? null, $this->current)
+            && hash('sha256', (string) $revision->content_md) === $this->body;
     }
 
     private static function matchesGuard(mixed $actual, array $expected): bool
@@ -52,39 +74,39 @@ final class ComparisonTranslationAmendment
             && ($actual['hash'] ?? null) === $expected['hash'];
     }
 
-    public static function eligible(Article $article, array $current, string $body, bool $lock): bool
+    public function eligible(Article $article, array $current, string $body, bool $lock): bool
     {
-        if ($article->source_article_id !== 283 || $article->locale !== 'zh-TW'
-            || $article->id !== self::TARGET || $article->org_id !== 0 || $article->published_revision_id !== self::BASE
-            || $article->translated_from_version_hash !== self::HISTORY['hash']
-            || $current !== self::CURRENT || hash('sha256', $body) !== self::BODY
+        if ($article->source_article_id !== $this->source || $article->locale !== $this->locale
+            || $article->id !== $this->target || $article->org_id !== 0 || $article->published_revision_id !== $this->base
+            || $article->translated_from_version_hash !== $this->history['hash']
+            || $current !== $this->current || hash('sha256', $body) !== $this->body
             || ! ArticleSourceTargetSnapshot::matchesPublishedSource($article, $current, $lock)
             || ! ComparisonArticlePeers::members($article)) {
             return false;
         }
 
         $prior = $article->publishedRevision;
-        if (! $prior || $prior->source_version_hash !== self::HISTORY['hash']
-            || $prior->translated_from_version_hash !== self::HISTORY['hash']
-            || $prior->source_article_id !== 283 || $prior->source_locale !== 'en') {
+        if (! $prior || $prior->source_version_hash !== $this->history['hash']
+            || $prior->translated_from_version_hash !== $this->history['hash']
+            || $prior->source_article_id !== $this->source || $prior->source_locale !== $this->sourceLocale) {
             return false;
         }
 
-        $original = Revision::withoutGlobalScopes()->where('org_id', 0)->where('article_id', 283)
-            ->whereKey(self::HISTORY['revision_id'])->when($lock, fn ($q) => $q->lockForUpdate())->first();
+        $original = Revision::withoutGlobalScopes()->where('org_id', 0)->where('article_id', $this->source)
+            ->whereKey($this->history['revision_id'])->when($lock, fn ($q) => $q->lockForUpdate())->first();
 
-        return $original && $original->source_article_id === 283 && $original->locale === 'en'
+        return $original && $original->source_article_id === $this->source && $original->locale === $this->sourceLocale
             && $original->translation_group_id === $article->translation_group_id
             && $original->revision_status === Revision::STATUS_STALE && $original->published_at !== null
-            && $original->source_version_hash === self::HISTORY['hash']
-            && hash('sha256', json_encode([$original->title, $original->excerpt, $original->content_md], JSON_THROW_ON_ERROR)) === self::ORIGINAL_FIELDS;
+            && $original->source_version_hash === $this->history['hash']
+            && hash('sha256', json_encode([$original->title, $original->excerpt, $original->content_md], JSON_THROW_ON_ERROR)) === $this->originalFields;
     }
 
-    public static function assertPublication(Article $article, Revision $revision, array $row, bool $lock): void
+    public function assertPublication(Article $article, Revision $revision, array $row, bool $lock): void
     {
-        if ($row['fields'] !== ['content_md'] || ! self::matchesRevision($revision)
-            || ($row['source'] ?? null) !== self::HISTORY + ['current' => self::CURRENT]
-            || ! self::eligible($article, self::CURRENT, $revision->content_md, $lock)
+        if ($row['fields'] !== ['content_md'] || ! $this->matchesRevision($revision)
+            || ($row['source'] ?? null) !== $this->history + ['current' => $this->current]
+            || ! $this->eligible($article, $this->current, $revision->content_md, $lock)
             || $revision->only(['title', 'excerpt', 'seo_title', 'seo_description']) !== $article->publishedRevision->only(['title', 'excerpt', 'seo_title', 'seo_description'])) {
             throw new DomainException('comparison_translation_amendment_mismatch');
         }
