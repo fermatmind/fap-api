@@ -20,7 +20,6 @@ use App\Services\ReviewGovernance\ReviewAttestationFactory;
 use App\Services\ReviewGovernance\ReviewAttestationSchema;
 use App\Services\ReviewGovernance\ReviewAttestationService;
 use App\Services\ReviewGovernance\ReviewAttestationValidationException;
-use App\Support\CanonicalTranslationPayloadHash;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 
@@ -210,34 +209,13 @@ final readonly class CmsEditorialReviewAttestationService
      * A guarded translation follows the exact published revision. The public
      * article projection changes at promotion, while its reviewed revision does not.
      */
-    public function hasReviewedPublishedSourceRevision(Article $source, ArticleTranslationRevision $revision): bool
+    public function hasReviewedPublishedSourceRevision(Article $source, ArticleTranslationRevision $revision, ?int $bindingId = null): bool
     {
         if (! $this->usesSoloOwnerMode() || ! $source->isSourceArticle()
             || (int) $source->published_revision_id !== (int) $revision->id
             || $revision->revision_status !== ArticleTranslationRevision::STATUS_PUBLISHED
             || (int) $revision->reviewed_by <= 0 || $revision->reviewed_at === null || $revision->approved_at === null) {
             return false;
-        }
-
-        // The reviewed link import had null metadata when signed. Its two
-        // derived records are written in the publication transaction.
-        $bindingId = null;
-        if ($source->slug === 'big-five-emotional-stability-stress-recovery-communication'
-            && $revision->created_by === null && $revision->authority_metadata_json !== null) {
-            $metadata = $revision->authority_metadata_json;
-            $binding = $metadata['published_provenance_binding_v1'] ?? [];
-            $author = app(ArticlePublishedProvenanceBinder::class)->verifiedImportAuthor($source, $revision);
-            if (! $author || ! CanonicalTranslationPayloadHash::sameValue($metadata['visible_provenance']['author'] ?? null, $author)
-                || count($metadata) !== 2 || ! is_int($binding['review_attestation_id'] ?? null)) {
-                return false;
-            }
-            $bindingId = $binding['review_attestation_id'];
-            $revision = clone $revision;
-            $revision->authority_metadata_json = null;
-            $original = $this->targets([['surface_id' => 'article_translation_revision', 'record' => $revision]])[0];
-            if (! CanonicalTranslationPayloadHash::sameValue($original, $binding['original_approved_target'] ?? null)) {
-                return false;
-            }
         }
 
         $targets = $this->targets([

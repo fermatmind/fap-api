@@ -16,6 +16,7 @@ use App\Models\EditorialReview;
 use App\Services\Audit\AuditLogger;
 use App\Services\SEO\SeoDiscoverabilityCacheInvalidator;
 use App\Support\ArticleSourceTargetSnapshot;
+use App\Support\CanonicalTranslationPayloadHash;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 
@@ -328,6 +329,32 @@ final class ArticleTranslationWorkflowService
         });
     }
 
+    public function hasReviewedPublishedSourceRevision(Article $source, ArticleTranslationRevision $revision): bool
+    {
+        // The reviewed link import had null metadata when signed. Its two
+        // derived records are written in the publication transaction.
+        $bindingId = null;
+        if ($source->slug === 'big-five-emotional-stability-stress-recovery-communication'
+            && $revision->created_by === null && $revision->authority_metadata_json !== null) {
+            $metadata = $revision->authority_metadata_json;
+            $binding = $metadata['published_provenance_binding_v1'] ?? [];
+            $author = app(ArticlePublishedProvenanceBinder::class)->verifiedImportAuthor($source, $revision);
+            if (! $author || ! CanonicalTranslationPayloadHash::sameValue($metadata['visible_provenance']['author'] ?? null, $author)
+                || count($metadata) !== 2 || ! is_int($binding['review_attestation_id'] ?? null)) {
+                return false;
+            }
+            $bindingId = $binding['review_attestation_id'];
+            $revision = clone $revision;
+            $revision->authority_metadata_json = null;
+            $original = $this->reviewAttestations->targets([['surface_id' => 'article_translation_revision', 'record' => $revision]])[0];
+            if (! CanonicalTranslationPayloadHash::sameValue($original, $binding['original_approved_target'] ?? null)) {
+                return false;
+            }
+        }
+
+        return $this->reviewAttestations->hasReviewedPublishedSourceRevision($source, $revision, $bindingId);
+    }
+
     private function canReviewExistingBodyIndependently(Article $target, ArticleTranslationRevision $working): bool
     {
         if ($target->isSourceArticle() || $target->published_revision_id === null) {
@@ -448,7 +475,7 @@ final class ArticleTranslationWorkflowService
                     && ! EditorialReview::withoutGlobalScopes()->where('org_id', $source->org_id)
                         ->where('content_type', 'article')->where('content_id', $source->id)
                         ->whereIn('workflow_state', [EditorialReviewAudit::STATE_REJECTED, EditorialReviewAudit::STATE_CHANGES_REQUESTED])->exists()
-                    && $this->reviewAttestations->hasReviewedPublishedSourceRevision($source, $source->publishedRevision)) {
+                    && $this->hasReviewedPublishedSourceRevision($source, $source->publishedRevision)) {
                     $scopeBlockers = array_values(array_diff($scopeBlockers, ['source article editorial approval missing']));
                 } else {
                     $scopeBlockers[] = 'source article editorial approval missing';
