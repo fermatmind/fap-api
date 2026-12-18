@@ -121,12 +121,17 @@ final readonly class ArticlePublicationRequest
 
         if (! $article->isSourceArticle()) {
             $source = $row['source'] ?? null;
+            $current = $source;
+            if ($article->id === ComparisonTranslationAmendment::TARGET) {
+                ComparisonTranslationAmendment::assertPublication($article, $revision, $row, $lock);
+                $current = $source['current'];
+            }
             if (! is_array($source) || ! is_int($source['revision_id'] ?? null) || ! is_string($source['hash'] ?? null)
                 || (int) $revision->source_article_id !== (int) $article->source_article_id
                 || $revision->source_locale !== $article->source_locale
                 || $revision->source_version_hash !== $source['hash']
                 || $revision->translated_from_version_hash !== $source['hash']
-                || ! $this->matchesPublishedSource($article, $source, $lock)
+                || ! $this->matchesPublishedSource($article, $current, $lock)
                 || (($bound = data_get($revision->authority_metadata_json, 'published_translation_source_v1')) !== null
                     && (! is_array($bound) || ($bound['revision_id'] ?? null) !== $source['revision_id'] || ($bound['hash'] ?? null) !== $source['hash']))) {
                 throw new DomainException('article_publication_source_changed');

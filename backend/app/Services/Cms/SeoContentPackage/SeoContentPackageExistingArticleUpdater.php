@@ -9,6 +9,7 @@ use App\Models\ArticleEditorialPackageImport;
 use App\Models\ArticleTranslationRevision;
 use App\Services\Cms\ArticleBodyHeadingGuard;
 use App\Services\Cms\ArticleTranslationRevisionWorkspace;
+use App\Services\Cms\ComparisonTranslationAmendment as Amendment;
 use App\Support\ArticleSourceTargetSnapshot;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
@@ -96,6 +97,10 @@ final class SeoContentPackageExistingArticleUpdater
             $sourceGuard = $item['source_guard'];
             if ($sourceGuard !== [] && ! ArticleSourceTargetSnapshot::matchesPublishedSource($locked, $sourceGuard, lock: true)) {
                 throw new RuntimeException('published_translation_source_drift');
+            }
+            if ($locked->id === Amendment::TARGET && ($locked->working_revision_id !== Amendment::BASE
+                || ! Amendment::eligible($locked, $sourceGuard, $item['body_markdown'], true))) {
+                throw new RuntimeException('comparison_translation_amendment_mismatch');
             }
             $locked = $this->ensureIsolatedWorkingRevision($locked, $forkWorkingRevision, $sourceGuard);
 
@@ -209,6 +214,10 @@ final class SeoContentPackageExistingArticleUpdater
                 $item['baseline_guard'] = $baselineGuard;
                 $item['source_guard'] = $sourceGuard;
                 $item['fork_working_revision'] = (bool) ($options['fork_working_revision'] ?? false);
+                if ($article->id === Amendment::TARGET && ($article->working_revision_id !== Amendment::BASE
+                    || ! Amendment::eligible($article, $sourceGuard, (string) $item['body_markdown'], false))) {
+                    $errors[] = $this->issue('source_guard', 'comparison_translation_amendment_mismatch', 'The comparison body or historical source changed.');
+                }
                 $this->validateItemAgainstLocks($item, $article, $expectedSlug, $expectedCanonical, $expectedTranslationGroupId, $errors);
                 $this->validateJsonFieldSerialization($item, $errors, $warnings);
             }
@@ -977,6 +986,11 @@ final class SeoContentPackageExistingArticleUpdater
             ->where('article_id', (int) $article->id)
             ->max('revision_number')) + 1;
 
+        $metadata = $sourceGuard === [] ? [] : ['authority_metadata_json' => ['published_translation_source_v1' => $sourceGuard]];
+        if ($article->id === Amendment::TARGET) {
+            $sourceGuard = Amendment::HISTORY;
+            $metadata = ['authority_metadata_json' => Amendment::metadata()];
+        }
         $working = ArticleTranslationRevision::query()->withoutGlobalScopes()->create([
             'org_id' => (int) $base->org_id,
             'article_id' => (int) $article->id,
@@ -994,7 +1008,7 @@ final class SeoContentPackageExistingArticleUpdater
             'seo_title' => $base->seo_title,
             'seo_description' => $base->seo_description,
             'supersedes_revision_id' => (int) $base->id,
-            ...($sourceGuard === [] ? [] : ['authority_metadata_json' => ['published_translation_source_v1' => $sourceGuard]]),
+            ...$metadata,
         ]);
 
         $article->forceFill(['working_revision_id' => (int) $working->id])->saveQuietly();
