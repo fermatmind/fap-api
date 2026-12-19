@@ -12,6 +12,7 @@ use App\Models\OccupationFamily;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Artisan;
 use Mockery;
+use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\TestCase;
 
 final class CareerConfirmReviewedOnetCrosswalksTest extends TestCase
@@ -238,7 +239,7 @@ final class CareerConfirmReviewedOnetCrosswalksTest extends TestCase
         return [['batch51'], ['batch51_wave2']];
     }
 
-    #[\PHPUnit\Framework\Attributes\DataProvider('historicalBatches')]
+    #[DataProvider('historicalBatches')]
     public function test_batch_five_rejects_stale_evidence_before_any_write(string $batch): void
     {
         $path = database_path("data/career_onet_crosswalk_review_{$batch}_20261111.json");
