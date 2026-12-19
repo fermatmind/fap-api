@@ -11943,7 +11943,7 @@
             "应对重点": "Set the acceptance rule for credential record."
           }
         ],
-        "answer": "Review text and records in anesthesia quality records.",
+        "answer": "A draft can organize the anesthesia assessment, monitoring record and recovery handoff. The responsible anesthesia professional checks the patient’s current condition and confirms what occurred before signing.",
         "authority_links": [
           {
             "来源": "O*NET display of the BLS occupational wage row",
@@ -11964,17 +11964,17 @@
             "链接": null
           }
         ],
-        "difference_intro": "Review text and records in anesthesia quality records.",
+        "difference_intro": "A chart review before anesthesia and a handoff after a procedure answer different questions.",
         "difference_rows": [
           {
-            "AI主要改变": "Sort fields for a first read.",
-            "仍由人负责": "Trace the source for quality audit.",
-            "方向": "quality audit"
+            "AI主要改变": "A draft may group prior anesthesia history and current findings.",
+            "仍由人负责": "Verify details with the patient and assess individual risk.",
+            "方向": "Preanesthesia assessment"
           },
           {
-            "AI主要改变": "Show inconsistent entries.",
-            "仍由人负责": "Keep clinical records and all anesthesia decisions with authorized staff.",
-            "方向": "date field"
+            "AI主要改变": "A summary may organize recent observations and outstanding concerns.",
+            "仍由人负责": "Confirm the current condition and communicate unresolved issues to receiving staff.",
+            "方向": "Recovery handoff"
           }
         ],
         "evidence_intro": "Review text and records in anesthesia quality records.",
@@ -12009,55 +12009,55 @@
         },
         "method_cards": [
           {
-            "含义": "Input",
-            "概念": "quality audit"
+            "含义": "Verify patient history before using a chart summary.",
+            "概念": "Assessment"
           },
           {
-            "含义": "Comparison",
-            "概念": "reviewer field"
+            "含义": "Check when each recorded observation was made.",
+            "概念": "Monitoring"
           },
           {
-            "含义": "Record to review",
-            "概念": "credential record"
+            "含义": "Distinguish reported concerns from actions already taken.",
+            "概念": "Handoff"
           }
         ],
         "questions": [
           {
-            "回答": "Begin with the approved fields.",
+            "回答": "Use a fictional handoff with a time, a reviewer and an unresolved observation. Check each entry against the original.",
             "来源": "Work sample",
             "链接": null,
-            "问题": "What goes into quality audit?"
+            "问题": "What should a practice audit include?"
           },
           {
-            "回答": "Keep clinical records and all anesthesia decisions with authorized staff.",
+            "回答": "The clinician responsible for the handoff checks the observations and outstanding concerns before communicating them.",
             "来源": "Role scope",
             "链接": null,
-            "问题": "Who checks reviewer field?"
+            "问题": "Who reviews a draft anesthesia handoff?"
           },
           {
-            "回答": "File it with the record it describes.",
+            "回答": "A value from earlier in the procedure may no longer describe the patient’s condition at transfer.",
             "来源": "Example",
             "链接": null,
-            "问题": "Where does date field go?"
+            "问题": "Why does the observation time matter?"
           }
         ],
-        "responsibility_intro": "Review text and records in anesthesia quality records.",
+        "responsibility_intro": "Trace the record from assessment to recovery.",
         "responsibility_steps": [
           {
-            "步骤": "Gather",
-            "说明": "Identify the latest quality audit."
+            "步骤": "Identify the encounter",
+            "说明": "Check that notes belong to the right patient and procedure."
           },
           {
-            "步骤": "Compare",
-            "说明": "Match each note against reviewer field."
+            "步骤": "Reconcile times",
+            "说明": "Compare the recorded sequence with the monitoring record."
           },
           {
-            "步骤": "Escalate",
-            "说明": "Include the date field reference."
+            "步骤": "Flag gaps",
+            "说明": "Ask the responsible clinician to resolve conflicting entries."
           },
           {
-            "步骤": "Close",
-            "说明": "Archive the reviewed credential record."
+            "步骤": "Confirm receipt",
+            "说明": "Verify who accepted the recovery handoff and what remains open."
           }
         ],
         "risk_rows": [
@@ -12079,31 +12079,31 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "Keep exact values",
-            "任务": "quality audit",
-            "工作方向": "Read",
-            "当前变化": "List headers"
+            "人的控制点": "Confirm details with the patient and care team.",
+            "任务": "Review patient history before anesthesia.",
+            "工作方向": "Assessment",
+            "当前变化": "A draft could group prior anesthesia records."
           },
           {
-            "人的控制点": "Look up the original",
-            "任务": "reviewer field",
-            "工作方向": "Check",
-            "当前变化": "Mark empty cells"
+            "人的控制点": "Authorized clinicians review individual risks.",
+            "任务": "Prepare an anesthesia plan within the practice arrangement.",
+            "工作方向": "Planning",
+            "当前变化": "A tool could flag missing assessment fields."
           },
           {
-            "人的控制点": "Retain every identifier",
-            "任务": "date field",
-            "工作方向": "Sort",
-            "当前变化": "Group unresolved items"
+            "人的控制点": "The anesthesia professional interprets changes and responds.",
+            "任务": "Monitor the patient during anesthesia.",
+            "工作方向": "Monitoring",
+            "当前变化": "A display can organize trends in vital signs."
           },
           {
-            "人的控制点": "Keep clinical records and all anesthesia decisions with authorized staff.",
-            "任务": "credential record",
-            "工作方向": "Confirm",
-            "当前变化": "Show handoff status"
+            "人的控制点": "Verify current findings and confirm the handoff.",
+            "任务": "Communicate the patient’s status to recovery staff.",
+            "工作方向": "Recovery",
+            "当前变化": "A draft could summarize the anesthesia record."
           }
         ],
-        "transition": "Review text and records in anesthesia quality records."
+        "transition": "An audit can reveal missing information. Clinical decisions require direct review by the anesthesia team."
       },
       "breadcrumb": {
         "label": "Nurse Anesthetists",
@@ -13510,7 +13510,7 @@
       "text": "Nurse Anesthetist Careers: Training, Scope, and Pay"
     }
   },
-  "source_content_sha256": "7c9ec9b87399e51cdd719d1da9aeb7b65e663cd86d3e3559ca5504e008c1a012",
+  "source_content_sha256": "2117ec96e92f5eadfa8197d2bceebdf14ba56b4cbadc9300bfe6a7c9acc29796",
   "subject": {
     "canonical_slug": "nurse-anesthetists",
     "name": "Nurse Anesthetists",

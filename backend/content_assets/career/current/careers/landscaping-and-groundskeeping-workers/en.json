@@ -7552,7 +7552,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Generative AI may trial organizing approved fictional work orders or pending-verification records; scheduling software, irrigation controllers, and sensors differ from generative AI. AA can compare manual work with tool recomputation of 96, identification of the guard/pedestrian/facility pending items, and the erroneous draft, and no efficiency gain is claimed without measurement. On-site judgment, equipment inspection, stopping on anomalies, and approved actual work remain the responsibility of people, and no substitution probability or timetable is given. AI Impact Score 8% is an editorial estimate. Model impact index for three equally weighted representative core tasks; not a measured share of working time or a job-loss probability. floor((25+0+0)/3+0.5)=8; fermatmind-ai-impact-v1; 2026-10-18.The three tasks, ratings and sources are listed in the FermatMind method source record on this page."
+              "Groundskeepers could organize maintenance areas and draft schedules with a text tool. Crews inspect equipment and site conditions and handle exceptions under local procedures. Irrigation controllers and sensors serve different purposes. No measured efficiency gain, replacement probability or timeline is established. AI Impact Score 8% is an editorial estimate. Model impact index for three equally weighted representative core tasks; not a measured share of working time or a job-loss probability. floor((25+0+0)/3+0.5)=8; fermatmind-ai-impact-v1; 2026-10-18. The three tasks, ratings and sources are listed in the FermatMind method source record on this page."
             ]
           },
           "id": "landscaping-and-groundskeeping-workers.ai-impact.ai-impact-table.2",
@@ -7589,7 +7589,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Difference note | Record summaries or scheduling drafts may be used for an AA paper comparison; on-site plant causes, guard and personnel conditions, and underground facilities must not be confirmed from model output alone, and conventional control automation is kept separate from generative AI."
+              "A mock schedule can help test record matching. It cannot establish the cause of plant damage, the location of bystanders or the condition of equipment."
             ]
           },
           "id": "landscaping-and-groundskeeping-workers.ai-impact.ai-impact-table.4",
@@ -7621,7 +7621,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Tool use | First do AA manually and then check the tool draft back; record correctness, time, and failures, and do not claim a change in efficiency without measurement, while actual work is still checked for safety, training, and authorization."
+              "Recalculate areas on the sample order and check whether the draft omits unfinished sections. Log errors and time. Actual work requires appropriate training, authority and site checks."
             ]
           },
           "id": "landscaping-and-groundskeeping-workers.ai-impact.ai-impact-table.6",
@@ -9140,15 +9140,15 @@
         "action_rows": [
           {
             "人群": "Entrants",
-            "应对重点": "Practice with reviewable work samples."
+            "应对重点": "Distinguish planned and finished areas on a mock plot map."
           },
           {
             "人群": "Incumbents",
-            "应对重点": "Keep process and failure records."
+            "应对重点": "Document inaccessible plots and unfinished maintenance."
           },
           {
             "人群": "Managers",
-            "应对重点": "Define permissions and stop conditions first."
+            "应对重点": "Assign staff to receive equipment and site hazard reports."
           }
         ],
         "answer": {
@@ -9221,13 +9221,13 @@
         },
         "difference_rows": [
           {
-            "AI主要改变": "Approved task and scheduling drafts may be trialed; efficiency gains are not measured",
-            "仍由人负责": "Responsibility and authorization",
+            "AI主要改变": "Match maintenance areas and schedules to plots.",
+            "仍由人负责": "Check measured boundaries and sections left unfinished.",
             "方向": "Dispatch and scheduling assistance"
           },
           {
-            "AI主要改变": "On-site record retrieval prompts may be trialed; plant causes and equipment status must be checked on site",
-            "仍由人负责": "Original record check",
+            "AI主要改变": "Retrieve equipment inspection records.",
+            "仍由人负责": "Staff verify plant condition, guards, pedestrians and underground utilities.",
             "方向": "On-site judgment and operation"
           }
         ],
@@ -9417,25 +9417,25 @@
         ],
         "risk_rows": [
           {
-            "为什么重要": "Amplifies erroneous conclusions.",
-            "控制方式": "Check the original materials.",
+            "为什么重要": "Old boundaries can distort waste and labor estimates.",
+            "控制方式": "Check the plot map revision and measurements.",
             "风险": "Erroneous input"
           },
           {
             "为什么重要": "Changes the responsibility boundary.",
-            "控制方式": "Handle according to the authorization chain.",
+            "控制方式": "Confirm the work area with the site lead.",
             "风险": "Exceeding permissions"
           },
           {
             "为什么重要": "May miss exceptions.",
-            "控制方式": "Retain human judgment.",
+            "控制方式": "Inspect plants and fixtures in person.",
             "风险": "Automated misreading"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "Recompute AA96, check the pause conditions, and do not write \"completed\".",
-            "任务": "Check the fictional task areas and the pending status",
+            "人的控制点": "Recalculate the area and separate pending work from completed sections.",
+            "任务": "Check the area to maintain and schedule the work.",
             "工作方向": "Dispatch and scheduling",
             "当前变化": {
               "$item": "landscaping-and-groundskeeping-workers.ai-impact.ai-impact-table.7",
@@ -9453,7 +9453,7 @@
             },
             "任务": "Maintain and plant according to the approved task",
             "工作方向": "Maintenance and planting",
-            "当前变化": "Assist with information consolidation"
+            "当前变化": "Group planting and maintenance notes by plot."
           },
           {
             "人的控制点": "Pause the affected tasks when the guard, pedestrians, or facilities are unknown.",
@@ -9463,9 +9463,9 @@
           },
           {
             "人的控制点": "Distinguish the task from the completed area, and keep the not-performed note and version.",
-            "任务": "Removal records and not-performed acceptance",
+            "任务": "Review debris removal records and list unfinished plots.",
             "工作方向": "Removal and records",
-            "当前变化": "May assist with organizing"
+            "当前变化": "Match removal tickets to completed work by plot."
           }
         ],
         "transition": {
@@ -11734,7 +11734,7 @@
       "text": "Landscaping and Groundskeeping Worker: Planting and Upkeep"
     }
   },
-  "source_content_sha256": "6266372124ec7e3a953b34e66c7942cdc875458ae844d70b1ce4e7b115c7620e",
+  "source_content_sha256": "4ac9f427295e1c56b65da5023b4ac9874d6cee87215d4b1b7e549e2646c0b5ac",
   "subject": {
     "canonical_slug": "landscaping-and-groundskeeping-workers",
     "name": "Landscaping and Groundskeeping Worker",

@@ -7651,7 +7651,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Editorial trial suggestion | Have a tool organize fictional area tasks, time windows, and consumable records, then check omissions, duplicates, and conflicts against the exercise. This trial does not operate robots, generate real chemical formulas, or control equipment."
+              "Compare supply lists and flag gaps or overlaps without controlling equipment or generating chemical formulas."
             ]
           },
           "id": "janitors-and-building-cleaners.ai-impact.ai-impact-table.7",
@@ -9141,15 +9141,15 @@
         "action_rows": [
           {
             "人群": "New entrants",
-            "应对重点": "Practice reviewable work samples."
+            "应对重点": "Find uncovered areas on a mock floor schedule."
           },
           {
             "人群": "Current practitioners",
-            "应对重点": "Retain process and failure records."
+            "应对重点": "Hand over unfinished cleaning tasks and their causes."
           },
           {
             "人群": "Managers",
-            "应对重点": "Define permissions and stopping conditions first."
+            "应对重点": "Specify which equipment concerns require work to stop and a report."
           }
         ],
         "answer": {
@@ -9222,13 +9222,13 @@
         },
         "difference_rows": [
           {
-            "AI主要改变": "Editorial recommendation: trial information organization; actual effects remain to be verified",
-            "仍由人负责": "Responsibility and authorization",
+            "AI主要改变": "Flag overlapping cleaning windows by area.",
+            "仍由人负责": "Confirm access times and staff assignments.",
             "方向": "Scheduling and standardized operations"
           },
           {
-            "AI主要改变": "Editorial recommendation: trial information organization; actual effects remain to be verified",
-            "仍由人负责": "Original record checks",
+            "AI主要改变": "Group incident notes and pending work.",
+            "仍由人负责": "Check surfaces, equipment condition and reporting contacts on site.",
             "方向": "Safety and anomaly handling"
           }
         ],
@@ -9399,25 +9399,25 @@
         ],
         "risk_rows": [
           {
-            "为什么重要": "Will amplify incorrect conclusions.",
-            "控制方式": "Check original materials.",
+            "为什么重要": "An outdated access window could leave an area inaccessible.",
+            "控制方式": "Confirm access times with the site contact.",
             "风险": "Incorrect inputs"
           },
           {
             "为什么重要": "Will change responsibility boundaries.",
-            "控制方式": "Follow the authorization chain.",
+            "控制方式": "Verify who may operate the equipment.",
             "风险": "Exceeding authority"
           },
           {
             "为什么重要": "May overlook exceptions.",
-            "控制方式": "Retain human judgment.",
+            "控制方式": "Inspect the cleaned space before closing the ticket.",
             "风险": "Automation misinterpretation"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "Check original records and failure modes.",
-            "任务": "Fictional time windows and task sheets",
+            "人的控制点": "Confirm access hours and scheduling conflicts with staff.",
+            "任务": "Schedule cleaning by area and access window",
             "工作方向": "Scheduling and standardization",
             "当前变化": {
               "$item": "janitors-and-building-cleaners.ai-impact.ai-impact-table.7",
@@ -9441,13 +9441,13 @@
             "人的控制点": "Escalate under statutory authority and the chain of command.",
             "任务": "Classify anomalies and draft handover forms",
             "工作方向": "Anomalies and reporting",
-            "当前变化": "No automatic authorization"
+            "当前变化": "Group cleaning issues by area and list reports still pending."
           },
           {
             "人的控制点": "The responsible person confirms conclusions.",
             "任务": "Draft handovers against task sheets",
             "工作方向": "Safety and handover",
-            "当前变化": "May assist with organization"
+            "当前变化": "Compare the cleaning list with the shift report to flag omissions."
           }
         ],
         "transition": {
@@ -11461,7 +11461,7 @@
       "text": "Janitor and Building Cleaner: Public Areas and Shift Handoffs"
     }
   },
-  "source_content_sha256": "bc05055ee28251819865911e4a2f7daf8ff31283bbd8accf708858855f1249fb",
+  "source_content_sha256": "e534fbb229c41a9d392c949584d33911fbba82066373e5c1fedd1bcdc17e5ad1",
   "subject": {
     "canonical_slug": "janitors-and-building-cleaners",
     "name": "Janitor and Building Cleaner",

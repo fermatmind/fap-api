@@ -7426,7 +7426,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Check the source and review status."
+              "Ticket comparisons can reveal loads missing from the landing ledger. Crews verify the load and dispatch destination."
             ]
           },
           "id": "logging-workers.ai-impact.ai-impact-table.2",
@@ -8688,28 +8688,28 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "Confirm which load ticket is current.",
+            "人的控制点": "Check the load against the original ticket.",
             "任务": "load ticket",
             "工作方向": "Intake",
-            "当前变化": "Organize matching fields."
+            "当前变化": "Group loads by ticket number."
           },
           {
             "人的控制点": "Review dates in the landing ledger.",
             "任务": "landing ledger",
             "工作方向": "Draft",
-            "当前变化": "Group unfinished entries."
+            "当前变化": "Compare totals with recorded departures."
           },
           {
             "人的控制点": "Refer paperwork and site exceptions to the authorized crew lead.",
             "任务": "dispatch route",
             "工作方向": "Review",
-            "当前变化": "Mark mismatched rows."
+            "当前变化": "Flag conflicting destinations."
           },
           {
             "人的控制点": "Record unresolved entries in the destination code.",
             "任务": "destination code",
             "工作方向": "Handoff",
-            "当前变化": "Format an exception list."
+            "当前变化": "List loads awaiting receipt."
           }
         ],
         "transition": {
@@ -10096,7 +10096,7 @@
       "text": "Logging Work: Crew Roles, Field Conditions, and Safety"
     }
   },
-  "source_content_sha256": "62c0eb480912d4fcf67abd8a0b97e4c4a40ce7c1327224d5cc9d349238d399c4",
+  "source_content_sha256": "ddbd126471585646bd5b0a71efde78924623e04eb8b1ae3bd28a51212972dd39",
   "subject": {
     "canonical_slug": "logging-workers",
     "name": "Logging Workers",

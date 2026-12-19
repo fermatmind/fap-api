@@ -16411,7 +16411,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Check the source and review status."
+              "Software can connect requirements with test reports. Engineers decide whether the tested configuration supports a design claim."
             ]
           },
           "id": "aerospace-engineers.ai-impact.ai-impact-table.18",
@@ -16458,7 +16458,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Check the review owner and disposition."
+              "Engineers verify test conditions and decide whether a result applies to the current design."
             ]
           },
           "id": "aerospace-engineers.ai-impact.ai-impact-table.78",
@@ -16473,7 +16473,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Check the review owner and disposition."
+              "Trace each test result to the aircraft configuration it supports."
             ]
           },
           "id": "aerospace-engineers.ai-impact.ai-impact-table.122",
@@ -21006,7 +21006,7 @@
             "问题": "Where can I start in design assurance?"
           },
           {
-            "回答": "Watch for an R3 result tagged as evidence for R4.",
+            "回答": "Check that the test results refer to the same drawing revision as the design under review.",
             "来源": "Editorial scenario",
             "链接": null,
             "问题": "What needs a closer look?"
@@ -21061,28 +21061,28 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "Confirm which verification matrix is current.",
+            "人的控制点": "Verify test coverage against the design baseline.",
             "任务": "verification matrix",
             "工作方向": "Intake",
-            "当前变化": "Organize matching fields."
+            "当前变化": "Map requirements to test runs."
           },
           {
             "人的控制点": "Review dates in the test report.",
             "任务": "test report",
             "工作方向": "Draft",
-            "当前变化": "Group unfinished entries."
+            "当前变化": "Index results by configuration."
           },
           {
             "人的控制点": "Trace the run and drawing revision before accepting evidence.",
             "任务": "loads dataset",
             "工作方向": "Review",
-            "当前变化": "Mark mismatched rows."
+            "当前变化": "Flag inconsistent load units."
           },
           {
             "人的控制点": "Record unresolved entries in the configuration baseline.",
             "任务": "configuration baseline",
             "工作方向": "Handoff",
-            "当前变化": "Format an exception list."
+            "当前变化": "List changes since testing."
           }
         ],
         "transition": {
@@ -23830,7 +23830,7 @@
       "text": "Aerospace Engineering: Design, Test, and Design Approval"
     }
   },
-  "source_content_sha256": "0f0a60b94bc093f05483ed3c0fb4e29c9c6292c8bcbecc5eede59c3cae5be7ea",
+  "source_content_sha256": "925d69236163391ad29ccbbec8e93ec0a5a836438fd2105926906eb4c3e72a20",
   "subject": {
     "canonical_slug": "aerospace-engineers",
     "name": "Aerospace Engineers",

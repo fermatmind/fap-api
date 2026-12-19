@@ -8790,28 +8790,28 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "Confirm which dock timestamp is current.",
+            "人的控制点": "Confirm dock times against the actual stop.",
             "任务": "dock timestamp",
             "工作方向": "Intake",
-            "当前变化": "Organize matching fields."
+            "当前变化": "Compare recorded arrival and departure."
           },
           {
             "人的控制点": "Review dates in the route window.",
             "任务": "route window",
             "工作方向": "Draft",
-            "当前变化": "Group unfinished entries."
+            "当前变化": "Flag overlapping delivery windows."
           },
           {
             "人的控制点": "Let dispatch record follow-up with the carrier and consignee.",
             "任务": "delivery receipt",
             "工作方向": "Review",
-            "当前变化": "Mark mismatched rows."
+            "当前变化": "Identify missing signatures."
           },
           {
             "人的控制点": "Record unresolved entries in the dispatch ticket.",
             "任务": "dispatch ticket",
             "工作方向": "Handoff",
-            "当前变化": "Format an exception list."
+            "当前变化": "List unresolved delivery exceptions."
           }
         ],
         "transition": {
@@ -10181,7 +10181,7 @@
       "text": "Light Truck Delivery Work: Routes, Credentials, and Pay"
     }
   },
-  "source_content_sha256": "ad8638670b48a1c95b97e59487ac2bb7b604a2928f2da586ad2f069ef0a12837",
+  "source_content_sha256": "65aac94f5ef19e0a3b2897a2b35c134d763dda41a5ec6087d6c45b361c5dddbb",
   "subject": {
     "canonical_slug": "light-truck-drivers",
     "name": "Light Truck Drivers",

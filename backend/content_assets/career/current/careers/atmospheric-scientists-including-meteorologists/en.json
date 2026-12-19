@@ -16103,7 +16103,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Check the review owner and disposition."
+              "Compare observations with the correct forecast cycle and explain remaining uncertainty."
             ]
           },
           "id": "atmospheric-scientists-including-meteorologists.ai-impact.ai-impact-table.122",
@@ -20500,28 +20500,28 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "Confirm which model cycle is current.",
+            "人的控制点": "Verify model run time and forecast horizon.",
             "任务": "model cycle",
             "工作方向": "Intake",
-            "当前变化": "Organize matching fields."
+            "当前变化": "Align forecast runs by initialization time."
           },
           {
             "人的控制点": "Review dates in the observations.",
             "任务": "observations",
             "工作方向": "Draft",
-            "当前变化": "Group unfinished entries."
+            "当前变化": "Flag gaps in station readings."
           },
           {
             "人的控制点": "Separate the model output from what instruments observed.",
             "任务": "ensemble spread",
             "工作方向": "Review",
-            "当前变化": "Mark mismatched rows."
+            "当前变化": "Plot variation across members."
           },
           {
             "人的控制点": "Record unresolved entries in the forecast bulletin.",
             "任务": "forecast bulletin",
             "工作方向": "Handoff",
-            "当前变化": "Format an exception list."
+            "当前变化": "Highlight changes from the previous forecast."
           }
         ],
         "transition": {
@@ -23201,7 +23201,7 @@
       "text": "How Meteorologists Build Forecasts and Explain Uncertainty"
     }
   },
-  "source_content_sha256": "3e7f31c79a68df2d929118a946add38362ab5694b6cc7983d9d6ce0c177d82ce",
+  "source_content_sha256": "f59d57493458675bb1419b7214f3e4b49b2a74bb1ca114c010cdbbdefafab214",
   "subject": {
     "canonical_slug": "atmospheric-scientists-including-meteorologists",
     "name": "Atmospheric Scientists and Meteorologists",

@@ -11823,7 +11823,7 @@
             "应对重点": "Set the acceptance rule for readiness form."
           }
         ],
-        "answer": "Review text and records in work-site equipment records.",
+        "answer": "Equipment logs can flag incomplete checks. Operators confirm machine identity and readiness on site.",
         "authority_links": [
           {
             "来源": "O*NET display of the BLS occupational wage row",
@@ -11959,28 +11959,28 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "Confirm which equipment identifier is current.",
+            "人的控制点": "Verify the machine tag on site.",
             "任务": "equipment identifier",
             "工作方向": "Intake",
-            "当前变化": "Organize matching fields."
+            "当前变化": "Match machine numbers to shift logs."
           },
           {
             "人的控制点": "Review dates in the assignment sheet.",
             "任务": "assignment sheet",
             "工作方向": "Draft",
-            "当前变化": "Group unfinished entries."
+            "当前变化": "Flag overlapping assignments."
           },
           {
             "人的控制点": "Keep authorization for machinery use with site-approved personnel.",
             "任务": "training record",
             "工作方向": "Review",
-            "当前变化": "Mark mismatched rows."
+            "当前变化": "Compare training dates by equipment type."
           },
           {
             "人的控制点": "Record unresolved entries in the readiness form.",
             "任务": "readiness form",
             "工作方向": "Handoff",
-            "当前变化": "Format an exception list."
+            "当前变化": "List checks without a recorded result."
           }
         ],
         "transition": "Review text and records in work-site equipment records."
@@ -13310,7 +13310,7 @@
       "text": "Construction Equipment Operators: Training and Field Work"
     }
   },
-  "source_content_sha256": "cc9f1f12884dc70a418935fe00429e04f369bc8b815d81a3e339ad1e35fbb204",
+  "source_content_sha256": "81e7166351dd5d6f268b434a8f5e4f720441ac112f8a4547310523dbd042de1a",
   "subject": {
     "canonical_slug": "operating-engineers-and-other-construction-equipment-operators",
     "name": "Construction Equipment Operators",

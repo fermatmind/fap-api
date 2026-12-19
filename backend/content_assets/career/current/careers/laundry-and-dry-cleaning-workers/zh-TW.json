@@ -7647,7 +7647,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "任務試驗｜僅整理AC模擬件數和分組，核總6、草稿多1、C1待核；不推薦真實化學品配比、溫度或裝置程式。"
+              "可按洗護類別彙總件數並標出重複記錄，分組仍需核對衣物標籤。"
             ]
           },
           "id": "laundry-and-dry-cleaning-workers.ai-impact.ai-impact-table.7",
@@ -7664,7 +7664,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "實體控制｜物品實際狀態與安全須真實檢查，模型提示不證明已清洗；未知標籤或洩漏暫停交僱主受訓授權人員核。"
+              "核實標籤與實物對應關係。"
             ]
           },
           "id": "laundry-and-dry-cleaning-workers.ai-impact.ai-impact-table.8",
@@ -9562,9 +9562,9 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "核對原始記錄與失敗模式。",
-            "任务": "核AC件數與待核",
-            "工作方向": "模擬訂單記錄",
+            "人的控制点": "對照訂單逐件清點。",
+            "任务": "核對各類衣物件數和未確認項目",
+            "工作方向": "收件登記",
             "当前变化": {
               "$item": "laundry-and-dry-cleaning-workers.ai-impact.ai-impact-table.7",
               "block": "ai-impact",
@@ -9579,21 +9579,21 @@
               "copy_key": "career.item.ai-impact-table",
               "type": "prose"
             },
-            "任务": "執行核心任務",
+            "任务": "按訂單查詢洗護批次",
             "工作方向": "分批與追蹤",
-            "当前变化": "輔助資訊彙總"
+            "当前变化": "可關聯衣物標籤與批次記錄。"
           },
           {
-            "人的控制点": "真實標籤工藝授權與質量檢查另核。",
-            "任务": "關鍵判斷",
-            "工作方向": "質量與檢查",
-            "当前变化": "不作自動授權"
+            "人的控制点": "現場檢查後再確認交付狀態。",
+            "任务": "核對洗後衣物狀況",
+            "工作方向": "質量檢查",
+            "当前变化": "可彙總待複查的汙漬記錄。"
           },
           {
-            "人的控制点": "由責任人確認結論。",
-            "任务": "形成復盤記錄",
-            "工作方向": "化學品與安全",
-            "当前变化": "可能輔助整理"
+            "人的控制点": "按程式核實要求，不用草稿確定配方或裝置參數。",
+            "任务": "交接未確認的洗護要求",
+            "工作方向": "洗護安全",
+            "当前变化": "可列出標籤不清的衣物。"
           }
         ],
         "transition": {
@@ -11736,7 +11736,7 @@
       "text": "洗衣與乾洗工做什麼：分揀、批次記錄與布草交接"
     }
   },
-  "source_content_sha256": "a07f49a55a7a4eed512bd1c9727bc3dc535eb1ef2a87ecf8c9701d2da7ef6973",
+  "source_content_sha256": "6e707aa929122886fc6e9f7f7cd4028d1e3f83f28ad2a78013b02aa3f1fb7d60",
   "subject": {
     "canonical_slug": "laundry-and-dry-cleaning-workers",
     "name": "洗衣與乾洗工",

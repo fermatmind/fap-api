@@ -20539,28 +20539,28 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "Confirm which packing list is current.",
+            "人的控制点": "Check the shipment against physical labels.",
             "任务": "packing list",
             "工作方向": "Intake",
-            "当前变化": "Organize matching fields."
+            "当前变化": "Match items to purchase orders."
           },
           {
             "人的控制点": "Review dates in the dock count.",
             "任务": "dock count",
             "工作方向": "Draft",
-            "当前变化": "Group unfinished entries."
+            "当前变化": "Compare quantities received with quantities listed."
           },
           {
             "人的控制点": "Retain true count and assign stock adjustments to authorized staff.",
             "任务": "bin transfer",
             "工作方向": "Review",
-            "当前变化": "Mark mismatched rows."
+            "当前变化": "Flag conflicting bin numbers."
           },
           {
             "人的控制点": "Record unresolved entries in the exception ticket.",
             "任务": "exception ticket",
             "工作方向": "Handoff",
-            "当前变化": "Format an exception list."
+            "当前变化": "Group unresolved shortages by shipment."
           }
         ],
         "transition": {
@@ -23183,7 +23183,7 @@
       "text": "Warehouse Clerks: Receiving, Shipping, and Stock Records"
     }
   },
-  "source_content_sha256": "a1d4369137bba76d9f87ebd0035e3ff86ae0016593c9fda421354a0d8a6bea20",
+  "source_content_sha256": "3a2e9140e80d92ee3318a4c0cd308dfe1d711a123e2f59ec7819755999fb0396",
   "subject": {
     "canonical_slug": "shipping-receiving-and-inventory-clerks",
     "name": "Shipping, Receiving, and Inventory Clerks",
