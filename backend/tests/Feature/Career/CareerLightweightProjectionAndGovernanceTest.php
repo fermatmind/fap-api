@@ -36,7 +36,7 @@ final class CareerLightweightProjectionAndGovernanceTest extends TestCase
     {
         $this->publication(true);
 
-        foreach (['accountants-and-auditors', 'electrical-engineers', 'acupuncturists'] as $slug) {
+        foreach (['accountants-and-auditors', 'electrical-engineers', 'acupuncturists', 'retail-sales-workers'] as $slug) {
             foreach (['en', 'zh-CN', 'zh-TW'] as $locale) {
                 $v1Response = $this->getJson("/api/v0.5/career/jobs/{$slug}?locale={$locale}&projection_contract=career.detail.page.v1&include_alternate_index=1")
                     ->assertOk();
@@ -205,28 +205,33 @@ final class CareerLightweightProjectionAndGovernanceTest extends TestCase
 
         // 1. Clean page with matching fingerprint verdict => true; missing or drifted fingerprint => false.
         $cleanPage = $projector->read('acupuncturists', 'zh-TW');
+        $version = $cleanPage['contract_version'];
         $hash = $cleanPage['source_content_sha256'];
         self::assertSame([], CareerPublicGovernanceResolver::detectAiTaskDefects($cleanPage));
         self::assertFalse($resolver->evaluateAiLinkEligible('acupuncturists', 'zh-TW', 'published', true, $cleanPage));
-        self::assertTrue($resolver->evaluateAiLinkEligible('acupuncturists', 'zh-TW', 'published', true, $cleanPage, [
+        self::assertFalse($resolver->evaluateAiLinkEligible('acupuncturists', 'zh-TW', 'published', true, $cleanPage, [
             "acupuncturists|zh-TW|{$hash}" => 'clean',
+            "acupuncturists|zh-TW|stale|{$hash}" => 'clean',
+        ]));
+        self::assertTrue($resolver->evaluateAiLinkEligible('acupuncturists', 'zh-TW', 'published', true, $cleanPage, [
+            "acupuncturists|zh-TW|{$version}|{$hash}" => 'clean',
         ]));
         // Fingerprint drift immediately revokes eligibility.
         self::assertFalse($resolver->evaluateAiLinkEligible('acupuncturists', 'zh-TW', 'published', true, $cleanPage, [
-            'acupuncturists|zh-TW|'.str_repeat('0', 64) => 'clean',
+            "acupuncturists|zh-TW|{$version}|".str_repeat('0', 64) => 'clean',
         ]));
         // Non-published / withdrawn / noindex / unresolved hint all stay false.
         self::assertFalse($resolver->evaluateAiLinkEligible('acupuncturists', 'zh-TW', 'withdrawn', true, $cleanPage, [
-            "acupuncturists|zh-TW|{$hash}" => 'clean',
+            "acupuncturists|zh-TW|{$version}|{$hash}" => 'clean',
         ]));
         self::assertFalse($resolver->evaluateAiLinkEligible('acupuncturists', 'zh-TW', 'unknown', true, $cleanPage, [
-            "acupuncturists|zh-TW|{$hash}" => 'clean',
+            "acupuncturists|zh-TW|{$version}|{$hash}" => 'clean',
         ]));
         self::assertFalse($resolver->evaluateAiLinkEligible('acupuncturists', 'zh-TW', 'published', false, $cleanPage, [
-            "acupuncturists|zh-TW|{$hash}" => 'clean',
+            "acupuncturists|zh-TW|{$version}|{$hash}" => 'clean',
         ]));
         self::assertFalse($resolver->evaluateAiLinkEligible('acupuncturists', 'zh-TW', 'published', true, $cleanPage, [
-            "acupuncturists|zh-TW|{$hash}" => 'hint',
+            "acupuncturists|zh-TW|{$version}|{$hash}" => 'hint',
         ]));
 
         // 2. Known sample-leak and structure-corruption pages from WorkBuddy batch-01 MUST be caught deterministically
@@ -245,7 +250,7 @@ final class CareerLightweightProjectionAndGovernanceTest extends TestCase
             self::assertNotEmpty($defects, "Expected defect detection on {$badSlug}|{$badLocale}");
             $pubLoc = CareerPublicGovernanceResolver::toPublicLocale($badLocale);
             self::assertFalse($resolver->evaluateAiLinkEligible($badSlug, $badLocale, 'published', true, $badPage, [
-                "{$badSlug}|{$pubLoc}|{$badPage['source_content_sha256']}" => 'clean',
+                "{$badSlug}|{$pubLoc}|{$badPage['contract_version']}|{$badPage['source_content_sha256']}" => 'clean',
             ]));
         }
     }

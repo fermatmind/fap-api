@@ -84,7 +84,7 @@ final class CareerPublicGovernanceResolver
 
     /**
      * Optional version- and fingerprint-bound verification verdict map.
-     * Key format: "{canonical_slug}|{public_locale}|{source_content_sha256}"
+     * Key format: "{canonical_slug}|{public_locale}|{contract_version}|{source_content_sha256}"
      * Value: 'clean' | 'anomaly' | 'hint' | 'excluded'
      *
      * @var array<string, string>
@@ -348,7 +348,11 @@ final class CareerPublicGovernanceResolver
 
         // 4. Version- and fingerprint-bound verification evidence required (fail-closed).
         $ledger = $verificationLedgerOverride ?? $this->verificationLedger;
-        $bindingKey = "{$slug}|{$publicLocale}|{$sourceHash}";
+        $version = $page['contract_version'] ?? null;
+        if (! in_array($version, [CareerPageProjector::VERSION, CareerPageProjector::LIGHTWEIGHT_VERSION], true)) {
+            return false;
+        }
+        $bindingKey = "{$slug}|{$publicLocale}|{$version}|{$sourceHash}";
         $verdict = $ledger[$bindingKey] ?? null;
 
         return $verdict === 'clean';

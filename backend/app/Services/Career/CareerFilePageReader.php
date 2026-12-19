@@ -136,7 +136,12 @@ final class CareerFilePageReader
             }
         }
         [$occupation, $aliases, $compatibilityCrosswalks] = $this->occupationReferences($slug, ! $lightweight);
-        $currentCrosswalks = CareerPageOccupationCrosswalks::resolve($page['content']);
+        // The lightweight response keeps the classification badges only in the top-level hero.
+        $classificationContent = $page['content'];
+        if ($lightweight) {
+            $classificationContent['hero'] = $page['hero'];
+        }
+        $currentCrosswalks = CareerPageOccupationCrosswalks::resolve($classificationContent);
         $crosswalks = $currentCrosswalks === null ? $compatibilityCrosswalks : [
             ...array_filter($compatibilityCrosswalks, static fn (array $row): bool => ! in_array($row['source_system'], ['us_soc', 'onet_soc_2019'], true)),
             ...$currentCrosswalks,
