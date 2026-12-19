@@ -197,8 +197,6 @@ final class CareerPageProjector
                     'type' => $item['type'],
                     'availability' => $item['availability'],
                     'data' => ['_projected_in_display' => true],
-                    'fact_refs' => [],
-                    'source_refs' => [],
                 ];
             }
             $lightweight['content']['blocks'][$blockIndex]['items'] = $compactedItems;
