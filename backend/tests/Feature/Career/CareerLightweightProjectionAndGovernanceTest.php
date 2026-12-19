@@ -64,26 +64,26 @@ final class CareerLightweightProjectionAndGovernanceTest extends TestCase
                 self::assertArrayNotHasKey('hero', $v2['career_page']['content']);
                 self::assertArrayNotHasKey('seo', $v2['career_page']['content']);
 
-                // Native items, FAQ items, and sources items remain 100% verbatim in blocks.
+                // Native items, FAQ items, sources, and missing markers remain 100% verbatim in blocks;
+                // projected display items collapse to one stub per unique (copy_key, type) per block.
                 $nativeIds = array_flip(array_column($v1['career_page']['display']['native_items'] ?? [], 'id'));
                 foreach ($v1['career_page']['content']['blocks'] as $bIdx => $v1Block) {
                     $v2Block = $v2['career_page']['content']['blocks'][$bIdx];
                     self::assertSame($v1Block['id'], $v2Block['id']);
                     self::assertSame($v1Block['availability'], $v2Block['availability']);
-                    foreach ($v1Block['items'] as $iIdx => $v1Item) {
-                        $v2Item = $v2Block['items'][$iIdx];
-                        self::assertSame($v1Item['id'], $v2Item['id']);
-                        self::assertSame($v1Item['copy_key'], $v2Item['copy_key']);
-                        self::assertSame($v1Item['type'], $v2Item['type']);
-                        self::assertSame($v1Item['availability'], $v2Item['availability']);
+                    $v2ById = array_column($v2Block['items'], null, 'id');
+                    $v1CopyKeys = array_values(array_unique(array_column($v1Block['items'], 'copy_key')));
+                    $v2CopyKeys = array_values(array_unique(array_column($v2Block['items'], 'copy_key')));
+                    self::assertSame($v1CopyKeys, $v2CopyKeys, "{$slug}|{$locale}|{$v1Block['id']} copy_keys");
+                    foreach ($v1Block['items'] as $v1Item) {
                         if (
                             $v1Item['availability'] !== 'available'
                             || in_array($v1Item['type'], ['sources', 'faq'], true)
                             || isset($nativeIds[$v1Item['id']])
                         ) {
-                            self::assertSame($v1Item, $v2Item, "{$slug}|{$locale}|{$v1Item['id']}");
-                        } else {
-                            self::assertSame(['_projected_in_display' => true], $v2Item['data']);
+                            self::assertSame($v1Item, $v2ById[$v1Item['id']] ?? null, "{$slug}|{$locale}|{$v1Item['id']}");
+                        } elseif (isset($v2ById[$v1Item['id']])) {
+                            self::assertSame(['_projected_in_display' => true], $v2ById[$v1Item['id']]['data']);
                         }
                     }
                 }

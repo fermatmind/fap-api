@@ -167,7 +167,9 @@ final class CareerPageProjector
             if (! is_array($block) || ! isset($block['items']) || ! is_array($block['items'])) {
                 continue;
             }
-            foreach ($block['items'] as $itemIndex => $item) {
+            $compactedItems = [];
+            $seenProjectedKeys = [];
+            foreach ($block['items'] as $item) {
                 if (! is_array($item)) {
                     continue;
                 }
@@ -179,9 +181,17 @@ final class CareerPageProjector
                     || $itemType === 'sources'
                     || $itemType === 'faq'
                     || isset($nativeIds[$itemId])) {
+                    $compactedItems[] = $item;
+
                     continue;
                 }
-                $lightweight['content']['blocks'][$blockIndex]['items'][$itemIndex] = [
+                // Collapse duplicate projected stubs sharing the same (copy_key, type) within a block.
+                $dedupKey = ((string) ($item['copy_key'] ?? '')).'|'.$itemType;
+                if (isset($seenProjectedKeys[$dedupKey])) {
+                    continue;
+                }
+                $seenProjectedKeys[$dedupKey] = true;
+                $compactedItems[] = [
                     'id' => $item['id'],
                     'copy_key' => $item['copy_key'],
                     'type' => $item['type'],
@@ -191,6 +201,7 @@ final class CareerPageProjector
                     'source_refs' => [],
                 ];
             }
+            $lightweight['content']['blocks'][$blockIndex]['items'] = $compactedItems;
         }
 
         return $lightweight;
