@@ -7563,7 +7563,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Editorial trial hypothesis: tools only organize this page's fictional R1/R2/R3 table and handover draft. Humans check A12≠A21, R3's pending state, and Z's out-of-authority request. Do not upload real medical records, interpret vital signs, or generate doses or diagnoses. US 2025 software recruitment mentions cannot validate generative AI clinical performance, organizational adoption, or job replacement. AI Impact Score 33% is an editorial estimate. Model impact index for three equally weighted representative core tasks; not a measured share of working time or a job-loss probability. floor((25+75+0)/3+0.5)=33; fermatmind-ai-impact-v1; 2026-10-18.The three tasks, ratings and sources are listed in the FermatMind method source record on this page."
+              "Medical assistants can practice checking registration discrepancies and pending approvals on mock forms. Preserve the original entries for review. Keep actual charts out of the exercise and leave clinical interpretation, dosing and diagnosis to authorized clinicians. Software mentions in 2025 postings do not establish clinical performance, adoption or replacement. AI Impact Score 33% is an editorial estimate. Model impact index for three equally weighted representative core tasks; not a measured share of working time or a job-loss probability. floor((25+75+0)/3+0.5)=33; fermatmind-ai-impact-v1; 2026-10-18. The three tasks, ratings and sources are listed in the FermatMind method source record on this page."
             ]
           },
           "id": "medical-assistants.ai-impact.ai-impact-table.2",
@@ -7647,7 +7647,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Check R2's character differences, R3's pending approval, and Z's request; preserve original values without automatic approval or execution."
+              "Check discrepancies against registration records. Keep original entries and route pending requests for authorization."
             ]
           },
           "id": "medical-assistants.ai-impact.ai-impact-table.8",
@@ -9325,19 +9325,19 @@
             },
             "任务": "Registration, scheduling, and medical records",
             "工作方向": "Medical Records and Administration",
-            "当前变化": "Editorial hypothesis: organize fictional registration/handover only, without clinical procedures."
+            "当前变化": "A mock appointment list can be checked for inconsistent registration details and overlapping time slots."
           },
           {
             "人的控制点": "Authorized personnel confirm execution and result destinations.",
             "任务": "Draw blood and process specimens",
             "工作方向": "Specimens and Testing",
-            "当前变化": "Editorial hypothesis: organize fictional registration/handover only, without clinical procedures."
+            "当前变化": "A practice handover log can flag a missing specimen identifier or an unrecorded receipt. It cannot confirm collection or testing."
           },
           {
             "人的控制点": "Authorized personnel confirm according to medical orders.",
             "任务": "Prepare and hand over according to medical orders",
             "工作方向": "Medication and Handover",
-            "当前变化": "Editorial hypothesis: organize fictional registration/handover only, without clinical procedures."
+            "当前变化": "A draft handover can separate the instructions on a mock order from the outstanding sign-off. It cannot determine a dose or confirm administration."
           }
         ],
         "transition": {
@@ -11470,7 +11470,7 @@
       "text": "Medical Assistant: Clinic Support, Records and Patient Flow"
     }
   },
-  "source_content_sha256": "e34309f3e398cdb95e0525a55f60e22cf36e54c18d6602c6479107e219682eb9",
+  "source_content_sha256": "9900392aeec7570a9444078aa8d331b0e384345c94ce1bb8958f72ec098e144b",
   "subject": {
     "canonical_slug": "medical-assistants",
     "name": "Medical Assistant",

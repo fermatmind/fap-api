@@ -8673,28 +8673,28 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "Confirm which shipment status is current.",
+            "人的控制点": "Confirm actual milestones with carriers.",
             "任务": "shipment status",
             "工作方向": "Intake",
-            "当前变化": "Organize matching fields."
+            "当前变化": "Flag shipments without recent updates."
           },
           {
             "人的控制点": "Review dates in the picking route.",
             "任务": "picking route",
             "工作方向": "Draft",
-            "当前变化": "Group unfinished entries."
+            "当前变化": "Compare travel distances."
           },
           {
             "人的控制点": "Check actual constraints before changing warehouse or dispatch plans.",
             "任务": "dock schedule",
             "工作方向": "Review",
-            "当前变化": "Mark mismatched rows."
+            "当前变化": "Identify overlapping dock bookings."
           },
           {
             "人的控制点": "Record unresolved entries in the inventory location.",
             "任务": "inventory location",
             "工作方向": "Handoff",
-            "当前变化": "Format an exception list."
+            "当前变化": "List mismatched bin assignments."
           }
         ],
         "transition": {
@@ -10093,7 +10093,7 @@
       "text": "Logistics Engineering: Layout, Flow, and Delivery Metrics"
     }
   },
-  "source_content_sha256": "c298b39cd19f74b6d8b0d8bf625f3aeabab05ca34c810664ac30ec1845832809",
+  "source_content_sha256": "1ba1e56e8b9858b44ae35311dbdc0e53bc841496e6e6764806b626ab6c4a9086",
   "subject": {
     "canonical_slug": "logistics-engineers",
     "name": "Logistics Engineers",

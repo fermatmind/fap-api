@@ -20868,28 +20868,28 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "Confirm which booking sheet is current.",
+            "人的控制点": "Check treatment duration and room availability.",
             "任务": "booking sheet",
             "工作方向": "Intake",
-            "当前变化": "Organize matching fields."
+            "当前变化": "Flag overlapping treatment bookings."
           },
           {
             "人的控制点": "Review dates in the staff credentials.",
             "任务": "staff credentials",
             "工作方向": "Draft",
-            "当前变化": "Group unfinished entries."
+            "当前变化": "Index expiry dates by service."
           },
           {
             "人的控制点": "Check that each staff member may deliver the assigned service.",
             "任务": "sanitation schedule",
             "工作方向": "Review",
-            "当前变化": "Mark mismatched rows."
+            "当前变化": "List rooms awaiting cleaning confirmation."
           },
           {
             "人的控制点": "Record unresolved entries in the service menu.",
             "任务": "service menu",
             "工作方向": "Handoff",
-            "当前变化": "Format an exception list."
+            "当前变化": "Highlight services without assigned staff."
           }
         ],
         "transition": {
@@ -23503,7 +23503,7 @@
       "text": "Spa Management: Staffing, Service Scope, and Costs"
     }
   },
-  "source_content_sha256": "98c540b43c1e3efe4898e724a61c64dec1d450180c34281b8720e25ab448e38a",
+  "source_content_sha256": "44883005e72665a8a777608f4c0137d3b522f456d6d40063662f0cdc2ccb642b",
   "subject": {
     "canonical_slug": "spa-managers",
     "name": "Spa Managers",

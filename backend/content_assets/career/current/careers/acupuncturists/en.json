@@ -8931,16 +8931,16 @@
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "Federal clinical team acupuncturist",
-            "应对重点": "Use only permitted services. The assigned clinician confirms the facts in the record."
+            "人群": "Clinic acupuncturist",
+            "应对重点": "Review the symptom history and the response to treatment before signing a visit note."
           },
           {
-            "人群": "Independent practice owner",
-            "应对重点": "A clinic needs to verify access, booking rules and who handles exceptions."
+            "人群": "Practice owner",
+            "应对重点": "Separate appointment reminders from clinical notes and check who may access each."
           },
           {
-            "人群": "Clinic credential coordinator",
-            "应对重点": "Check what the specific clinic has approved and who may use it."
+            "人群": "Clinical supervisor",
+            "应对重点": "Check how trainees flag uncertainty in their notes and who reviews corrections."
           }
         ],
         "answer": {
@@ -8972,14 +8972,14 @@
         "difference_intro": "Compare a tool's output with the responsibility of the role.",
         "difference_rows": [
           {
-            "AI主要改变": "AWS describes generating draft notes from supported ambient capture.",
-            "仍由人负责": "Use only permitted services. The assigned clinician confirms the facts in the record.",
-            "方向": "Prepare a draft visit note"
+            "AI主要改变": "A draft may organize the patient’s symptoms and history by date.",
+            "仍由人负责": "Ask the patient to clarify omissions and assess whether acupuncture is appropriate.",
+            "方向": "First visit"
           },
           {
-            "AI主要改变": "The 2026 Amazon Connect Health launch includes patient access tools.",
-            "仍由人负责": "A clinic needs to verify access, booking rules and who handles exceptions.",
-            "方向": "Review a schedule tool"
+            "AI主要改变": "A comparison can show changes in reported symptoms between visits.",
+            "仍由人负责": "Check the account with the patient before deciding how to adjust care.",
+            "方向": "Return visit"
           }
         ],
         "evidence_intro": "The source register gives the named records and product documentation.",
@@ -9009,19 +9009,19 @@
             "链接": "#career-visual-group-sources"
           }
         ],
-        "heading": "How the tools affect this work in 2026",
+        "heading": "What can AI help an acupuncturist document?",
         "method_cards": [
           {
-            "含义": "AWS describes generating draft notes from supported ambient capture.",
-            "概念": "Prepare a draft visit note"
+            "含义": "Keep the patient’s own description separate from the practitioner’s assessment.",
+            "概念": "Patient account"
           },
           {
-            "含义": "The 2026 Amazon Connect Health launch includes patient access tools.",
-            "概念": "Review a schedule tool"
+            "含义": "Compare the draft with the actual procedure and the response observed during the visit.",
+            "概念": "Treatment record"
           },
           {
-            "含义": "AWS publishes product and service availability details.",
-            "概念": "Set documentation access"
+            "含义": "Check which symptoms were reassessed before interpreting a change in the notes.",
+            "概念": "Follow-up"
           }
         ],
         "questions": [
@@ -9050,66 +9050,66 @@
         "responsibility_intro": "Check the relevant record and identify the person responsible for the decision.",
         "responsibility_steps": [
           {
-            "步骤": "Prepare a draft visit note",
-            "说明": "Use only permitted services. The assigned clinician confirms the facts in the record."
+            "步骤": "Confirm permission",
+            "说明": "Use only documentation tools approved for the visit and the information being recorded."
           },
           {
-            "步骤": "Review a schedule tool",
-            "说明": "A clinic needs to verify access, booking rules and who handles exceptions."
+            "步骤": "Check the history",
+            "说明": "Clarify symptoms, prior treatment and timing with the patient."
           },
           {
-            "步骤": "Set documentation access",
-            "说明": "Check what the specific clinic has approved and who may use it."
+            "步骤": "Verify the procedure",
+            "说明": "Compare the note with the treatment delivered and record any unexpected response."
           },
           {
-            "步骤": "Coordinate access to draft documentation",
-            "说明": "Ask the organization's privacy owner which provider, review and signing roles may use it."
+            "步骤": "Review and sign",
+            "说明": "Resolve discrepancies in the clinic’s record system before the responsible practitioner signs."
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "AWS describes generating draft notes from supported ambient capture.",
-            "控制方式": "Use only permitted services. The assigned clinician confirms the facts in the record.",
-            "风险": "Federal clinical team acupuncturist"
+            "为什么重要": "A short summary can omit a concern raised late in the visit.",
+            "控制方式": "Check the full history with the patient.",
+            "风险": "Missing symptoms"
           },
           {
-            "为什么重要": "The 2026 Amazon Connect Health launch includes patient access tools.",
-            "控制方式": "A clinic needs to verify access, booking rules and who handles exceptions.",
-            "风险": "Independent practice owner"
+            "为什么重要": "A prior procedure may be carried into a new note.",
+            "控制方式": "Match each entry to the correct visit.",
+            "风险": "Copied treatment details"
           },
           {
-            "为什么重要": "AWS publishes product and service availability details.",
-            "控制方式": "Check what the specific clinic has approved and who may use it.",
-            "风险": "Clinic credential coordinator"
+            "为什么重要": "Scheduling staff may need appointment details without the clinical narrative.",
+            "控制方式": "Keep access tied to the assigned purpose.",
+            "风险": "Excess access"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "Use only permitted services. The assigned clinician confirms the facts in the record.",
-            "任务": "Work within a referral-based clinic and carry assigned documentation and coordination responsibilities.",
-            "工作方向": "Prepare a draft visit note",
-            "当前变化": "AWS describes generating draft notes from supported ambient capture."
+            "人的控制点": "Confirm the history and any omissions with the patient.",
+            "任务": "Document the reason for the visit and relevant history.",
+            "工作方向": "Intake",
+            "当前变化": "A draft can group symptoms by date."
           },
           {
-            "人的控制点": "A clinic needs to verify access, booking rules and who handles exceptions.",
-            "任务": "Set the calendar, maintain practice records, and cover local business expenses alongside licensed practice.",
-            "工作方向": "Review a schedule tool",
-            "当前变化": "The 2026 Amazon Connect Health launch includes patient access tools."
+            "人的控制点": "The practitioner assesses suitability and discusses risks.",
+            "任务": "Evaluate the patient and discuss treatment options.",
+            "工作方向": "Assessment",
+            "当前变化": "A chart summary may flag unanswered questions."
           },
           {
-            "人的控制点": "Check what the specific clinic has approved and who may use it.",
-            "任务": "Collect required documents and route unresolved cases to the responsible credential review team.",
-            "工作方向": "Set documentation access",
-            "当前变化": "AWS publishes product and service availability details."
+            "人的控制点": "The practitioner verifies the treatment site and responds to changes.",
+            "任务": "Provide acupuncture and monitor the patient’s response.",
+            "工作方向": "Treatment",
+            "当前变化": "A tool can flag missing details in a procedure note."
           },
           {
-            "人的控制点": "Ask the organization's privacy owner which provider, review and signing roles may use it.",
-            "任务": "Work within a different occupation and the rules governing that professional title.",
-            "工作方向": "Coordinate access to draft documentation",
-            "当前变化": "AWS describes an administrative and note drafting service."
+            "人的控制点": "Verify changes before revising the plan.",
+            "任务": "Compare symptoms across visits.",
+            "工作方向": "Follow-up",
+            "当前变化": "A draft can place successive patient reports side by side."
           }
         ],
-        "transition": "Use only permitted services. The assigned clinician confirms the facts in the record."
+        "transition": "Compare a draft with what the patient reported and what the practitioner actually did during the visit."
       },
       "breadcrumb": {
         "label": {
@@ -10305,7 +10305,7 @@
       "text": "How to Become an Acupuncturist: U.S. License and Pay"
     }
   },
-  "source_content_sha256": "ae86a0da0958773eb5ba55da96ac12e7175fca7ec41d9af87d72c7ecc6f11b40",
+  "source_content_sha256": "e50bcdb2c1adf6a70a766001b41de4c735651a7c8b2e8c2980c5b6f61a013c13",
   "subject": {
     "canonical_slug": "acupuncturists",
     "name": "Acupuncturists",

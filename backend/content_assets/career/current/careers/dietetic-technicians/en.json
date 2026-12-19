@@ -17171,7 +17171,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Check the review owner and disposition."
+              "Compare planned tray counts with individual meal tickets and the actual food served."
             ]
           },
           "id": "actors.ai-impact.ai-impact-table.2",
@@ -17188,7 +17188,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Check the review owner and disposition."
+              "Staff confirm the assigned meal and verify substitutions before service."
             ]
           },
           "id": "actors.ai-impact.ai-impact-table.4",
@@ -17229,7 +17229,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Check the review owner and disposition."
+              "A count comparison may reveal missing trays. Staff check each meal ticket against the approved menu and actual food."
             ]
           },
           "id": "actors.display.ai_impact_table.answer",
@@ -21630,28 +21630,28 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "Confirm which tray counts is current.",
+            "人的控制点": "Verify actual trays and intended recipients.",
             "任务": "tray counts",
             "工作方向": "Intake",
-            "当前变化": "Organize matching fields."
+            "当前变化": "Total trays by meal service."
           },
           {
             "人的控制点": "Review dates in the menu roster.",
             "任务": "menu roster",
             "工作方向": "Draft",
-            "当前变化": "Group unfinished entries."
+            "当前变化": "Group selections by menu version."
           },
           {
             "人的控制点": "Check each ticket against the approved list and hand off exceptions.",
             "任务": "meal ticket",
             "工作方向": "Review",
-            "当前变化": "Mark mismatched rows."
+            "当前变化": "Flag mismatches with assigned meals."
           },
           {
             "人的控制点": "Record unresolved entries in the production log.",
             "任务": "production log",
             "工作方向": "Handoff",
-            "当前变化": "Format an exception list."
+            "当前变化": "Compare planned and prepared counts."
           }
         ],
         "transition": {
@@ -24536,7 +24536,7 @@
       "text": "Where Dietetic Technicians Fit in Foodservice and Care"
     }
   },
-  "source_content_sha256": "95db6cc2c56983740df80493d0cadea5cd0816e1eca3428bf05460cf886cba55",
+  "source_content_sha256": "b59b15db7ac95849be11cd07a987e9fd45554c09f603fa5ead4ec05896d18ac6",
   "subject": {
     "canonical_slug": "dietetic-technicians",
     "name": "Dietetic Technicians",

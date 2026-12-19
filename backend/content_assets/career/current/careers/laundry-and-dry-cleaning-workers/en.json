@@ -7642,7 +7642,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Task trial | Only organize the AC simulated item counts and groups, verifying a total of 6, a draft excess of 1 and C1 pending verification; do not recommend real chemical ratios, temperatures or equipment programs."
+              "A tool could group item counts by care requirements and flag duplicates. Check garment labels before sorting."
             ]
           },
           "id": "laundry-and-dry-cleaning-workers.ai-impact.ai-impact-table.7",
@@ -7659,7 +7659,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Physical control | Actual item condition and safety require real inspection; model suggestions do not prove washing occurred. For unknown labels or spills, pause and refer to the employer's trained, authorized personnel for verification."
+              "Verify labels on actual items."
             ]
           },
           "id": "laundry-and-dry-cleaning-workers.ai-impact.ai-impact-table.8",
@@ -9529,9 +9529,9 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "Check original records and failure modes.",
-            "任务": "Verify AC counts and pending checks",
-            "工作方向": "Simulated order records",
+            "人的控制点": "Check each item against the order.",
+            "任务": "Count garments and record outstanding questions",
+            "工作方向": "Intake",
             "当前变化": {
               "$item": "laundry-and-dry-cleaning-workers.ai-impact.ai-impact-table.7",
               "block": "ai-impact",
@@ -9546,21 +9546,21 @@
               "copy_key": "career.item.ai-impact-table",
               "type": "prose"
             },
-            "任务": "Perform core tasks",
-            "工作方向": "Batching and tracking",
-            "当前变化": "Assist information consolidation"
+            "任务": "Trace garments to cleaning batches",
+            "工作方向": "Tracking",
+            "当前变化": "Match tags to batch records."
           },
           {
-            "人的控制点": "Verify real labels, process authorization and quality inspections separately.",
-            "任务": "Key judgments",
-            "工作方向": "Quality and inspection",
-            "当前变化": "No automatic authorization"
+            "人的控制点": "Confirm condition before release.",
+            "任务": "Inspect garments after cleaning",
+            "工作方向": "Quality",
+            "当前变化": "Group outstanding stain reports."
           },
           {
-            "人的控制点": "The responsible person confirms conclusions.",
-            "任务": "Create review records",
-            "工作方向": "Chemicals and safety",
-            "当前变化": "May assist organization"
+            "人的控制点": "Verify requirements under approved procedures without deriving formulas or equipment settings from drafts.",
+            "任务": "Report unresolved care instructions",
+            "工作方向": "Care requirements",
+            "当前变化": "List items with unclear labels."
           }
         ],
         "transition": {
@@ -11703,7 +11703,7 @@
       "text": "Laundry and Dry-Cleaning Worker: Sorting, Batches and Returns"
     }
   },
-  "source_content_sha256": "4314dcc2c39f9994ddab0601a5ec665967c6f63c90c92e2ed7c3e94e59c970a1",
+  "source_content_sha256": "4c4c6dad1ec814fceb8ed1f2aa560e47b86e9080c3feb7216a1db1be25161534",
   "subject": {
     "canonical_slug": "laundry-and-dry-cleaning-workers",
     "name": "Laundry and Dry-Cleaning Worker",

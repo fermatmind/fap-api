@@ -8910,28 +8910,28 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "Confirm which exam worklist is current.",
+            "人的控制点": "Confirm patient identity and requested exam.",
             "任务": "exam worklist",
             "工作方向": "Intake",
-            "当前变化": "Organize matching fields."
+            "当前变化": "Group requests by exam type."
           },
           {
             "人的控制点": "Review dates in the study identifiers.",
             "任务": "study identifiers",
             "工作方向": "Draft",
-            "当前变化": "Group unfinished entries."
+            "当前变化": "Find duplicate study numbers."
           },
           {
             "人的控制点": "Leave study interpretation and clinical decisions with the interpreting team.",
             "任务": "image labels",
             "工作方向": "Review",
-            "当前变化": "Mark mismatched rows."
+            "当前变化": "Compare laterality tags with orders."
           },
           {
             "人的控制点": "Record unresolved entries in the technical notes.",
             "任务": "technical notes",
             "工作方向": "Handoff",
-            "当前变化": "Format an exception list."
+            "当前变化": "Index observations by image series."
           }
         ],
         "transition": {
@@ -10257,7 +10257,7 @@
       "text": "Diagnostic Sonography: Imaging Work, Credentials, and Pay"
     }
   },
-  "source_content_sha256": "9d846041f4f633e4902a2927d9bb491fd2067236206ff24dabbcb869967d01f1",
+  "source_content_sha256": "033d0678162946af8c671b0272c92316f171bb78fd00105ceb3763dc197b2df6",
   "subject": {
     "canonical_slug": "diagnostic-medical-sonographers",
     "name": "Diagnostic Medical Sonographers",

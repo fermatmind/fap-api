@@ -7591,7 +7591,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Differences | Use Y to compare human and tool errors and time checking 18/2, 43, and 20/20/3; standardized text enables trial design, but unmeasured results cannot establish acceleration, and research does not establish that physical handling can never be automated."
+              "With mock freight lists, compare the time and errors involved in checking totals and loads per trip. The exercise does not establish physical handling ability or efficiency gains."
             ]
           },
           "id": "laborers-and-freight-stock-and-material-movers-hand.ai-impact.ai-impact-table.4",
@@ -7625,7 +7625,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Tool use | Complete Y manually first, then use approved tools to draft undispatched records and compare errors and time; without measurements, do not claim changed efficiency. Check site safety, item condition, and operating authority against actual systems."
+              "Count the mock load independently, then compare quantities and omissions in the draft. Keep practice records unsent and separate from dispatch."
             ]
           },
           "id": "laborers-and-freight-stock-and-material-movers-hand.ai-impact.ai-impact-table.6",
@@ -7643,7 +7643,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Assistance trial | Use Y to organize card numbers, quantities, formulas, and undispatched drafts, retaining original materials and revisions; routes and safety conditions need actual confirmation, while software mentions do not establish autonomous dispatching or equipment adoption."
+              "Show the calculation for each trip and flag unconfirmed counts alongside the original list and revisions."
             ]
           },
           "id": "laborers-and-freight-stock-and-material-movers-hand.ai-impact.ai-impact-table.7",
@@ -9119,15 +9119,15 @@
         "action_rows": [
           {
             "人群": "New entrants",
-            "应对重点": "Practice reviewable work samples."
+            "应对重点": "Recheck trip counts on a mock freight order."
           },
           {
             "人群": "Current workers",
-            "应对重点": "Retain process and failure records."
+            "应对重点": "Flag shortages, damage and unconfirmed quantities at handoff."
           },
           {
             "人群": "Managers",
-            "应对重点": "First define authority and stopping conditions."
+            "应对重点": "Identify who can change routes or dispatch equipment."
           }
         ],
         "answer": {
@@ -9200,13 +9200,13 @@
         },
         "difference_rows": [
           {
-            "AI主要改变": "May organize approved inputs with field-by-field checking; occupational efficiency gains not measured",
-            "仍由人负责": "Responsibility and authorization",
+            "AI主要改变": "Total quantities by trip from freight lists.",
+            "仍由人负责": "Recount the load and check totals against the original order.",
             "方向": "Dispatching and checking assistance"
           },
           {
-            "AI主要改变": "May assist research and review drafts, requiring original-record review; adoption rates not verified",
-            "仍由人负责": "Original-record checking",
+            "AI主要改变": "Retrieve exception reports.",
+            "仍由人负责": "Verify routes and equipment on site and report issues within assigned authority.",
             "方向": "Site safety and operations"
           }
         ],
@@ -9377,25 +9377,25 @@
         ],
         "risk_rows": [
           {
-            "为什么重要": "Will amplify incorrect conclusions.",
-            "控制方式": "Check original materials.",
+            "为什么重要": "A correct total can conceal items assigned to the wrong load.",
+            "控制方式": "Match labels to each trip list.",
             "风险": "Incorrect inputs"
           },
           {
             "为什么重要": "Will change responsibility boundaries.",
-            "控制方式": "Handle through the authorization chain.",
+            "控制方式": "Keep unapproved drafts separate from dispatch instructions.",
             "风险": "Exceeding authority"
           },
           {
             "为什么重要": "May miss exceptions.",
-            "控制方式": "Retain human judgment.",
+            "控制方式": "Inspect goods and access routes in person.",
             "风险": "Automation misinterpretation"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "Check original records and failure modes.",
-            "任务": "Organize fictional records and trip formulas",
+            "人的控制点": "Recheck totals, route and site conditions. A software listing does not demonstrate autonomous dispatch.",
+            "任务": "Group load counts by trip",
             "工作方向": "Dispatching and routes",
             "当前变化": {
               "$item": "laborers-and-freight-stock-and-material-movers-hand.ai-impact.ai-impact-table.7",
@@ -9411,21 +9411,21 @@
               "copy_key": "career.item.ai-impact-table",
               "type": "prose"
             },
-            "任务": "Organize quantity-checking information",
+            "任务": "Check item counts against freight documents",
             "工作方向": "Quantities and documents",
-            "当前变化": "Assist information aggregation"
+            "当前变化": "Total units by shipment."
           },
           {
-            "人的控制点": "Escalate through statutory authority and the chain of command.",
-            "任务": "Key judgments",
+            "人的控制点": "Verify site conditions and escalate hazards.",
+            "任务": "Report hazards along the handling route",
             "工作方向": "Site and safety",
-            "当前变化": "No automatic authorization"
+            "当前变化": "Group reported access issues."
           },
           {
-            "人的控制点": "The responsible person confirms conclusions.",
-            "任务": "Create review records",
+            "人的控制点": "Confirm physical condition and follow-up with the recipient.",
+            "任务": "Hand over shortage and damage reports",
             "工作方向": "Handover and anomalies",
-            "当前变化": "May assist organization"
+            "当前变化": "Index outstanding discrepancies."
           }
         ],
         "transition": {
@@ -11631,7 +11631,7 @@
       "text": "Hand Freight and Material Mover: Loading and Receiving"
     }
   },
-  "source_content_sha256": "bf6f5adddc3f91b5a4c03975bc132b8ca018c52989cca4c8ea213dccb8150ef1",
+  "source_content_sha256": "a7e768c957e3f3801e85e0ad45cface4f2103c304961dfb3b6e0283074166246",
   "subject": {
     "canonical_slug": "laborers-and-freight-stock-and-material-movers-hand",
     "name": "Hand Freight and Material Mover",

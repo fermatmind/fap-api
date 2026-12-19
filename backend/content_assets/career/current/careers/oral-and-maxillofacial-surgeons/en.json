@@ -14100,7 +14100,7 @@
             }
           }
         ],
-        "answer": "No verified quantitative AI estimate is available for this occupation; the former 33% has been withdrawn. The WHO health-AI governance overview provides general ethics and human-rights context, not evidence of occupational clinical effects, adoption or job loss. The complete fictional K01/L01 records below can support a field-comparison trial, without diagnosis, selection of surgery or anesthesia, or evidence of clinical competence.",
+        "answer": "A history summary or imaging index can help a surgeon locate the original record. Conflicting sites or sides need clinical review. WHO guidance on health AI provides no occupation-specific performance or replacement rate. The previous estimate was withdrawn.",
         "authority_links": [
           {
             "来源": "Occupational tasks",
@@ -14145,21 +14145,21 @@
             "链接": "https://www.onetonline.org/link/details/29-1022.00"
           }
         ],
-        "difference_intro": "These are tool-trial ideas using the fictional K01/L01-v1 text only. They evaluate no images, patients, surgery or anesthesia, and measure no speed, accuracy or clinical effect.",
+        "difference_intro": "A document comparison can highlight discrepancies. The team reviews the examination, original images and patient history.",
         "difference_rows": [
           {
-            "AI主要改变": "Trial listing the source records",
-            "仍由人负责": "Use only the supplied text; add no patient or clinical details",
+            "AI主要改变": "A tool could index reports by exam date.",
+            "仍由人负责": "Verify the patient and anatomical site against the history and original imaging.",
             "方向": "History and imaging"
           },
           {
-            "AI主要改变": "Trial flagging K01’s conflict",
-            "仍由人负责": "Retain left/right values; do not decide the correct side",
+            "AI主要改变": "A comparison could flag conflicting references to the affected side.",
+            "仍由人负责": "The surgeon investigates the discrepancy against the examination and records.",
             "方向": "Diagnostic assessment"
           },
           {
-            "AI主要改变": "Trial identifying unspecified information",
-            "仍由人负责": "Keep unspecified fields unknown, not completed or absent",
+            "AI主要改变": "A checklist could highlight gaps between the plan and the documentation.",
+            "仍由人负责": "The clinical team confirms the intended procedure and resolves open questions.",
             "方向": "Preoperative planning"
           }
         ],
@@ -14313,46 +14313,46 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "Use only the supplied text; add no patient or clinical details",
-            "任务": "Check K01/L01 identifiers and v1",
-            "工作方向": "Identify inputs",
-            "当前变化": "Trial listing the source records"
+            "人的控制点": "Confirm the history with the patient.",
+            "任务": "Review oral and facial symptoms and medical history.",
+            "工作方向": "History",
+            "当前变化": "A draft could order symptoms by date."
           },
           {
-            "人的控制点": "Retain left/right values; do not decide the correct side",
-            "任务": "Compare plan, imaging label and consent",
-            "工作方向": "Compare sides",
-            "当前变化": "Trial flagging K01’s conflict"
+            "人的控制点": "Verify patient identity, site and side.",
+            "任务": "Review imaging alongside examination findings.",
+            "工作方向": "Examination",
+            "当前变化": "A tool could index imaging reports."
           },
           {
-            "人的控制点": "Keep unspecified fields unknown, not completed or absent",
-            "任务": "Check K01 assessment and signature fields",
-            "工作方向": "Identify unknowns",
-            "当前变化": "Trial identifying unspecified information"
+            "人的控制点": "The surgeon interprets findings and makes the diagnosis.",
+            "任务": "Interpret clinical findings.",
+            "工作方向": "Diagnosis",
+            "当前变化": "A tool could flag missing reports."
           },
           {
-            "人的控制点": "Generate no assessment, signature or authorization",
-            "任务": "Check L01 assessment and signature fields",
-            "工作方向": "Identify blanks",
-            "当前变化": "Trial distinguishing blank from unspecified"
+            "人的控制点": "Explain individual risks and check understanding.",
+            "任务": "Discuss surgical options and risks.",
+            "工作方向": "Consultation",
+            "当前变化": "A draft could outline discussion points."
           },
           {
-            "人的控制点": "Agreement proves neither clinical safety nor readiness for surgery",
-            "任务": "Check what matching sides establish",
-            "工作方向": "Review inferences",
-            "当前变化": "Trial finding overstrong conclusions"
+            "人的控制点": "The surgeon directs operative care and decisions.",
+            "任务": "Perform oral and maxillofacial procedures.",
+            "工作方向": "Surgery",
+            "当前变化": "A tool could organize preoperative documentation."
           },
           {
-            "人的控制点": "Separate personal annotations from originals; do not overwrite sources",
-            "任务": "Use the reference while retaining originals and annotations",
-            "工作方向": "Document corrections",
-            "当前变化": "Trial drafting a comparison table"
+            "人的控制点": "Verify the procedure details before signing.",
+            "任务": "Record operative findings and follow-up plans.",
+            "工作方向": "Documentation",
+            "当前变化": "A draft could group notes by chart section."
           },
           {
-            "人的控制点": "No professional feedback is supplied; claim no review or clearance",
-            "任务": "List matters requiring a qualified team’s verification",
-            "工作方向": "Organize questions",
-            "当前变化": "Trial organizing a question list"
+            "人的控制点": "The surgeon evaluates changes and determines further care.",
+            "任务": "Review recovery at return visits.",
+            "工作方向": "Follow-up",
+            "当前变化": "A summary could compare visit notes."
           }
         ],
         "transition": "Moving to an adjacent position requires training and qualifications for the target occupation."
@@ -16050,7 +16050,7 @@
       "text": "Oral and maxillofacial surgeon: work, wages, and entry paths"
     }
   },
-  "source_content_sha256": "d53f6d66ca5b04b07fe986d905d4249f4f51a9c1e49c8527e4889a75312f7fb8",
+  "source_content_sha256": "6803b43c06d10600635e38f086a5521ec7715c1219907489fa6242e2d887c681",
   "subject": {
     "canonical_slug": "oral-and-maxillofacial-surgeons",
     "name": "Oral and maxillofacial surgeon",

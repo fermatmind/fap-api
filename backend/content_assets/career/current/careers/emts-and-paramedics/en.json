@@ -14535,28 +14535,28 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "Confirm the approved input.",
-            "任务": "NREMT certification and a state EMS license or certification serve different purposes. BLS…",
-            "工作方向": "Input",
-            "当前变化": "Group material by type."
-          },
-          {
-            "人的控制点": "Do not infer missing details.",
-            "任务": "Record preparation",
-            "工作方向": "Draft",
-            "当前变化": "Flag blank fields."
-          },
-          {
-            "人的控制点": "Route exceptions to the responsible reviewer.",
-            "任务": "Version checks",
-            "工作方向": "Review",
-            "当前变化": "Display conflicting entries."
-          },
-          {
-            "人的控制点": "Record who has authority to close the item.",
-            "任务": "Decision record",
+            "人的控制点": "Verify patient identity",
+            "任务": "Review the patient care report for handoff.",
             "工作方向": "Handoff",
-            "当前变化": "Summarize open items."
+            "当前变化": "Index call details"
+          },
+          {
+            "人的控制点": "Confirm event sequence",
+            "任务": "Record arrival and transfer",
+            "工作方向": "Timeline",
+            "当前变化": "Flag inconsistent times"
+          },
+          {
+            "人的控制点": "Check original measurements",
+            "任务": "Review documented findings",
+            "工作方向": "Observations",
+            "当前变化": "Group readings by time"
+          },
+          {
+            "人的控制点": "Confirm receipt directly",
+            "任务": "Communicate pending concerns",
+            "工作方向": "Transfer",
+            "当前变化": "Draft a handoff outline"
           }
         ],
         "transition": "Review data access and accountability before using an automated workflow."
@@ -16475,7 +16475,7 @@
       "text": "EMTs and Paramedics: U.S. Licenses, Scope and Pay"
     }
   },
-  "source_content_sha256": "77502bf1315e43045e7dfeb9a4a4272315b780ea647557908af243bdafac60df",
+  "source_content_sha256": "556cc742ec263fd3b03c94d8115f886e179e111429897490e1d9533c580c764b",
   "subject": {
     "canonical_slug": "emts-and-paramedics",
     "name": "EMTs and Paramedics",

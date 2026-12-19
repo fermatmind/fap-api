@@ -87,12 +87,12 @@ final class CareerPublicGovernanceResolver
      * Key format: "{canonical_slug}|{public_locale}|{contract_version}|{source_content_sha256}"
      * Value: 'clean' | 'anomaly' | 'hint' | 'excluded'
      *
-     * @var array<string, string>
+     * @var array<string, string>|null
      */
-    private array $verificationLedger;
+    private ?array $verificationLedger;
 
-    /** @param array<string, string> $verificationLedger */
-    public function __construct(array $verificationLedger = [])
+    /** @param array<string, string>|null $verificationLedger */
+    public function __construct(?array $verificationLedger = null)
     {
         $this->verificationLedger = $verificationLedger;
     }
@@ -352,10 +352,31 @@ final class CareerPublicGovernanceResolver
         if (! in_array($version, [CareerPageProjector::VERSION, CareerPageProjector::LIGHTWEIGHT_VERSION], true)) {
             return false;
         }
+        if ($ledger === null) {
+            return self::approvedAssessmentLink($slug, $publicLocale, $version, $sourceHash);
+        }
+
         $bindingKey = "{$slug}|{$publicLocale}|{$version}|{$sourceHash}";
         $verdict = $ledger[$bindingKey] ?? null;
 
         return $verdict === 'clean';
+    }
+
+    // Frozen owner approval for the public self-assessment link only. Never derive
+    // approvals from the current content manifest. An explicit empty ledger denies all.
+    private static function approvedAssessmentLink(string $slug, string $locale, string $version, string $hash): bool
+    {
+        static $approvals = null;
+        if ($approvals === null) {
+            $path = dirname(__DIR__, 4).'/resources/career/ai-link-approvals.v1.json';
+            $bytes = @file_get_contents($path);
+            $approvals = is_string($bytes) && hash('sha256', $bytes) === '3afd590cd7052c2e57bc38bdfff4712d91e08a487116104a8c35c9d4859f0592'
+                ? json_decode($bytes, true)
+                : [];
+        }
+
+        return in_array($version, $approvals['contracts'] ?? [], true)
+            && ($approvals['approved'][$slug.'|'.$locale] ?? null) === $hash;
     }
 
     /**
@@ -389,15 +410,17 @@ final class CareerPublicGovernanceResolver
     ): array {
         $publishStatus = $this->resolvePublishStatus($projection, $publication, $localeFileAvailable);
         $verifiedLocales = $this->resolveVerifiedLocales($slug, $content, $publication);
-        $aiLinkEligible = $this->evaluateAiLinkEligible(
-            $slug,
-            $apiLocale,
-            $publishStatus,
-            $indexable,
-            $page,
-            $verificationLedgerOverride,
-        );
         $publicLocale = self::toPublicLocale($apiLocale) ?? $apiLocale;
+        $aiLinkEligible = in_array($publicLocale, $verifiedLocales, true)
+            && ($page['contract_version'] ?? null) === $contentVersion
+            && $this->evaluateAiLinkEligible(
+                $slug,
+                $apiLocale,
+                $publishStatus,
+                $indexable,
+                $page,
+                $verificationLedgerOverride,
+            );
 
         return [
             'publish_status' => $publishStatus,

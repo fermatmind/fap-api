@@ -7545,7 +7545,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "编辑试用候选：资料整理、比较或草拟，未取得本职业采用和效果实测。"
+              "可将实测值与规格限值并列，量具和实物仍须核实。"
             ]
           },
           "id": "inspectors-testers-sorters-samplers-and-weighers.ai-impact.ai-impact-table.7",
@@ -8930,7 +8930,7 @@
         "task_rows": [
           {
             "人的控制点": "核对原始记录与失败模式。",
-            "任务": "整理记录",
+            "任务": "对照规格测量样品",
             "工作方向": "检验与测量",
             "当前变化": {
               "$item": "inspectors-testers-sorters-samplers-and-weighers.ai-impact.ai-impact-table.7",
@@ -8946,21 +8946,21 @@
               "copy_key": "career.item.ai-impact-table",
               "type": "prose"
             },
-            "任务": "执行核心任务",
+            "任务": "按批号核对检验单",
             "工作方向": "记录与追溯",
-            "当前变化": "编辑试用候选：资料整理、比较或草拟，未取得本职业采用和效果实测。"
+            "当前变化": "可按批号关联检验单与样品记录，提示缺项。"
           },
           {
             "人的控制点": "核机构实际决定、批准与执行职责，遇例外交责任人；不套用军事指挥链。",
-            "任务": "关键判断",
+            "任务": "登记不合格项目并提交处置",
             "工作方向": "不合格品处置",
-            "当前变化": "编辑试用候选：资料整理、比较或草拟，未取得本职业采用和效果实测。"
+            "当前变化": "可列出偏离标准的项目，由授权人员决定处置。"
           },
           {
             "人的控制点": "由责任人确认结论。",
-            "任务": "形成复盘记录",
+            "任务": "复查重复缺陷",
             "工作方向": "复核与改进",
-            "当前变化": "编辑试用候选：资料整理、比较或草拟，未取得本职业采用和效果实测。"
+            "当前变化": "可汇总重复缺陷，改进效果须通过复检确认。"
           }
         ],
         "transition": {
@@ -10545,7 +10545,7 @@
       "text": "质量检验员工作与工资｜抽样、量具和不合格品交接"
     }
   },
-  "source_content_sha256": "4d6561d96c5fa64fc7c05b2a0232df6bca6651cb614c7180ebd2614908fcc989",
+  "source_content_sha256": "a60bfc8b69d7b38cb1a9d87ba3789a72a8ee5dacbef4c543040573cd3fe0c28b",
   "subject": {
     "canonical_slug": "inspectors-testers-sorters-samplers-and-weighers",
     "name": "质量检验员",

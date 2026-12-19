@@ -14607,28 +14607,28 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "Confirm the approved input.",
-            "任务": "Combine GNSS and RTK observations with total stations or LiDAR as appropriate. Record…",
-            "工作方向": "Input",
-            "当前变化": "Group material by type."
+            "人的控制点": "Verify reference frame",
+            "任务": "Compare GNSS and RTK observations with total station measurements.",
+            "工作方向": "Control",
+            "当前变化": "Compare coordinates"
           },
           {
-            "人的控制点": "Do not infer missing details.",
-            "任务": "Record preparation",
-            "工作方向": "Draft",
-            "当前变化": "Flag blank fields."
+            "人的控制点": "Confirm station identity",
+            "任务": "Review station logs",
+            "工作方向": "Fieldwork",
+            "当前变化": "Flag duplicate point IDs"
           },
           {
-            "人的控制点": "Route exceptions to the responsible reviewer.",
-            "任务": "Version checks",
-            "工作方向": "Review",
-            "当前变化": "Display conflicting entries."
+            "人的控制点": "Check measurement quality",
+            "任务": "Examine residuals",
+            "工作方向": "Adjustment",
+            "当前变化": "Rank discrepancies"
           },
           {
-            "人的控制点": "Record who has authority to close the item.",
-            "任务": "Decision record",
-            "工作方向": "Handoff",
-            "当前变化": "Summarize open items."
+            "人的控制点": "Approve coordinates and limitations",
+            "任务": "Document survey results",
+            "工作方向": "Delivery",
+            "当前变化": "Index control points"
           }
         ],
         "transition": "Review data access and accountability before using an automated workflow."
@@ -16468,7 +16468,7 @@
       "text": "Geodetic Surveyors: GNSS Fieldwork, Licensure and Pay"
     }
   },
-  "source_content_sha256": "0dd7b174a519075b1bb3ed1de1ce2d66a9abf9e1605d9d67b06bcc73b050ecb5",
+  "source_content_sha256": "3eae60dc382683390c86611388ebfc9b06c3bb3944359bbac1f5d85152d5405a",
   "subject": {
     "canonical_slug": "geodetic-surveyors",
     "name": "Geodetic Surveyors",

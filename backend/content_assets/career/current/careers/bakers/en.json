@@ -16315,7 +16315,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Check the review owner and disposition."
+              "Recheck the batch ticket and ingredient labels whenever a recipe changes."
             ]
           },
           "id": "bakers.ai-impact.ai-impact-table.122",
@@ -20630,28 +20630,28 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "Confirm which tray counts is current.",
+            "人的控制点": "Count trays and confirm batch identity.",
             "任务": "tray counts",
             "工作方向": "Intake",
-            "当前变化": "Organize matching fields."
+            "当前变化": "Total trays by product."
           },
           {
             "人的控制点": "Review dates in the batch ticket.",
             "任务": "batch ticket",
             "工作方向": "Draft",
-            "当前变化": "Group unfinished entries."
+            "当前变化": "Group orders by batch."
           },
           {
             "人的控制点": "Have the designated lead compare the label with the actual recipe.",
             "任务": "ingredient record",
             "工作方向": "Review",
-            "当前变化": "Mark mismatched rows."
+            "当前变化": "Compare recorded quantities with the recipe."
           },
           {
             "人的控制点": "Record unresolved entries in the allergen label.",
             "任务": "allergen label",
             "工作方向": "Handoff",
-            "当前变化": "Format an exception list."
+            "当前变化": "Highlight differences from the ingredient list."
           }
         ],
         "transition": {
@@ -23331,7 +23331,7 @@
       "text": "Bakery Work: Scaling Recipes, Production, and Food Safety"
     }
   },
-  "source_content_sha256": "b8239963e137cd1c82039acb45a6cb6428d459fad5f86727cf2175c1b2a35bd1",
+  "source_content_sha256": "fafce382cef59572eea85ab4662bc2341baeb2a2c5d0c38ee8ef870a1b2e4be5",
   "subject": {
     "canonical_slug": "bakers",
     "name": "Bakers",

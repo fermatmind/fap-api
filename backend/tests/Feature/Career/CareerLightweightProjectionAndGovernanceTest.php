@@ -95,7 +95,8 @@ final class CareerLightweightProjectionAndGovernanceTest extends TestCase
 
                 // Governance fields exist on both v1 and v2 with identical semantics.
                 self::assertSame('published', $v2['publish_status']);
-                self::assertFalse($v2['ai_link_eligible']);
+                self::assertTrue($v1['ai_link_eligible']);
+                self::assertTrue($v2['ai_link_eligible']);
                 self::assertIsBool($v2['ai_link_eligible']);
                 self::assertSame(['en', 'zh', 'zh-TW'], $v2['verified_locales']);
                 self::assertSame($slug, $v2['qualification_binding']['entity_id']);
@@ -210,7 +211,11 @@ final class CareerLightweightProjectionAndGovernanceTest extends TestCase
         $version = $cleanPage['contract_version'];
         $hash = $cleanPage['source_content_sha256'];
         self::assertSame([], CareerPublicGovernanceResolver::detectAiTaskDefects($cleanPage));
-        self::assertFalse($resolver->evaluateAiLinkEligible('acupuncturists', 'zh-TW', 'published', true, $cleanPage));
+        self::assertTrue($resolver->evaluateAiLinkEligible('acupuncturists', 'zh-TW', 'published', true, $cleanPage));
+        self::assertFalse((new CareerPublicGovernanceResolver([]))->evaluateAiLinkEligible('acupuncturists', 'zh-TW', 'published', true, $cleanPage));
+        $changed = $cleanPage;
+        $changed['source_content_sha256'] = str_repeat('0', 64);
+        self::assertFalse($resolver->evaluateAiLinkEligible('acupuncturists', 'zh-TW', 'published', true, $changed));
         self::assertFalse($resolver->evaluateAiLinkEligible('acupuncturists', 'zh-TW', 'published', true, $cleanPage, [
             "acupuncturists|zh-TW|{$hash}" => 'clean',
             "acupuncturists|zh-TW|stale|{$hash}" => 'clean',
@@ -236,18 +241,22 @@ final class CareerLightweightProjectionAndGovernanceTest extends TestCase
             "acupuncturists|zh-TW|{$version}|{$hash}" => 'hint',
         ]));
 
-        // 2. Known sample-leak and structure-corruption pages from WorkBuddy batch-01 MUST be caught deterministically
-        // EVEN IF a stale/erroneous clean ledger verdict were supplied!
+        // Recreate defects on copies of the repaired pages. Even a matching grant must fail.
         foreach ([
-            ['agricultural-sciences-teachers-postsecondary', 'en'],
-            ['agricultural-sciences-teachers-postsecondary', 'zh-CN'],
-            ['kindergarten-and-elementary-school-teachers', 'en'],
-            ['landscaping-and-groundskeeping-workers', 'en'],
-            ['oral-and-maxillofacial-surgeons', 'en'],
-            ['gambling-dealers', 'zh-TW'],
-            ['gaming-services-occupations', 'zh-TW'],
-        ] as [$badSlug, $badLocale]) {
+            ['agricultural-sciences-teachers-postsecondary', 'en', 'G01'],
+            ['agricultural-sciences-teachers-postsecondary', 'zh-CN', '编辑G01试验'],
+            ['kindergarten-and-elementary-school-teachers', 'en', 'V lesson plan'],
+            ['landscaping-and-groundskeeping-workers', 'en', 'three fictional observations'],
+            ['oral-and-maxillofacial-surgeons', 'en', 'another occupation'],
+            ['gambling-dealers', 'zh-TW', '虛構材料'],
+            ['gaming-services-occupations', 'zh-TW', 'AT26-V1'],
+        ] as [$badSlug, $badLocale, $leak]) {
             $badPage = $projector->read($badSlug, $badLocale);
+            self::assertSame([], CareerPublicGovernanceResolver::detectAiTaskDefects($badPage));
+            $duplicate = $badPage;
+            $duplicate['display']['components']['ai_impact_table']['task_rows'][1] = $duplicate['display']['components']['ai_impact_table']['task_rows'][0];
+            self::assertContains('duplicate_task_row', CareerPublicGovernanceResolver::detectAiTaskDefects($duplicate));
+            $badPage['display']['components']['ai_impact_table']['task_rows'][0]['任务'] = $leak;
             $defects = CareerPublicGovernanceResolver::detectAiTaskDefects($badPage);
             self::assertNotEmpty($defects, "Expected defect detection on {$badSlug}|{$badLocale}");
             $pubLoc = CareerPublicGovernanceResolver::toPublicLocale($badLocale);

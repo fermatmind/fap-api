@@ -10503,7 +10503,7 @@
         "answer": "系统能提醒未签交接单；人员权限、患者情况和临床决策仍由相应岗位确认。",
         "authority_links": [
           {
-            "来源": "ILO Working Paper — Generative AI and Jobs: A Refined Global Index of…",
+            "来源": "ILO Generative AI and Jobs: A Refined Global Index of Occupational Exposure",
             "类型": "来源纪录",
             "适用范围": "未查得此职称的工具采用率。",
             "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
@@ -10538,7 +10538,7 @@
         "evidence_rows": [
           {
             "使用限制": "未查得此职称的工具采用率。",
-            "来源": "ILO Working Paper — Generative AI and Jobs: A Refined Global Index of…",
+            "来源": "ILO Generative AI and Jobs: A Refined Global Index of Occupational Exposure",
             "研究对象": "麻醉专科护士",
             "结论": "职务或主管机关背景",
             "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
@@ -10592,10 +10592,10 @@
             "问题": "工具能代替签核吗？"
           },
           {
-            "回答": "分开比较草稿与已确认的纪录。",
+            "回答": "应核对执行记录和责任人确认。",
             "来源": "编辑整理",
             "链接": null,
-            "问题": "要怎么比对结果？"
+            "问题": "清单打勾代表操作已执行吗？"
           }
         ],
         "responsibility_intro": "系统能提醒未签交接单；人员权限、患者情况和临床决策仍由相应岗位确认。",
@@ -10636,28 +10636,28 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "核对采用的输入版本。",
-            "任务": "核 护士执业注册 和单位岗位培训；按 麻醉医师 主导的方案参与…",
-            "工作方向": "输入",
-            "当前变化": "依资料类型整理。"
+            "人的控制点": "按分工核实实物和方案版本。",
+            "任务": "按麻醉医师主导的方案核对用物清单与护理交接记录。",
+            "工作方向": "麻醉护理准备",
+            "当前变化": "可提示清单漏项。"
           },
           {
-            "人的控制点": "缺资料则留待核对。",
-            "任务": "准备纪录",
-            "工作方向": "草稿",
-            "当前变化": "提示空白栏位。"
+            "人的控制点": "交接人员核实患者身份和实际情况。",
+            "任务": "比对交班单与护理记录",
+            "工作方向": "交班核对",
+            "当前变化": "可标出时间差异。"
           },
           {
-            "人的控制点": "把例外交给负责复核的人。",
-            "任务": "比对版本",
-            "工作方向": "复核",
-            "当前变化": "把不一致的项目并列。"
+            "人的控制点": "由执行者复核，不能据计划推定完成。",
+            "任务": "整理观察时间及已执行事项",
+            "工作方向": "护理记录",
+            "当前变化": "可列出缺少签名的记录。"
           },
           {
-            "人的控制点": "标明有权结案的人。",
-            "任务": "处理纪录",
-            "工作方向": "交接",
-            "当前变化": "汇整待处理事项。"
+            "人的控制点": "由有权医护人员确认临床决定和交接状态。",
+            "任务": "汇总接收人员待确认的问题",
+            "工作方向": "转运衔接",
+            "当前变化": "可索引相关记录。"
           }
         ],
         "transition": "转向相邻岗位时先比较可迁移能力（围手术期护理、监测判读、团队沟通、核对与记录），再补齐目标方向特有的执照、专科认证或重症训练。"
@@ -11978,7 +11978,7 @@
       "text": "麻醉专科护士：工作内容、薪资与入行"
     }
   },
-  "source_content_sha256": "29286b0c2d5849091b472283fb1242b6c7c93f60dfcf11fbd6c458356f2321a8",
+  "source_content_sha256": "c9b00f29ea38cd71a22709d7a9e7cf6afc6e7bfd53a8ad79e773584c0c47b0a5",
   "subject": {
     "canonical_slug": "nurse-anesthetists",
     "name": "麻醉专科护士",

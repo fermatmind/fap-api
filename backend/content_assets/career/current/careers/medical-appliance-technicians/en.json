@@ -7380,7 +7380,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Check the source and review status."
+              "Software can trace materials to work orders. Technicians check the finished device against specifications and record inspection results."
             ]
           },
           "id": "medical-appliance-technicians.ai-impact.ai-impact-table.2",
@@ -7436,7 +7436,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "sample trials must check D2 endpoints, original 39 / 41 / 42, and material / G4 states. Real production tool uses separately require checks of performance, quality systems, privacy, and job authority."
+              "Check measurement endpoints, dimensions and material records against the original work order before accepting a comparison."
             ]
           },
           "id": "medical-appliance-technicians.ai-impact.ai-impact-table.6",
@@ -8689,28 +8689,28 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "Confirm which work order is current.",
+            "人的控制点": "Confirm device specifications and drawing revision.",
             "任务": "work order",
             "工作方向": "Intake",
-            "当前变化": "Organize matching fields."
+            "当前变化": "Link fabrication instructions to drawings."
           },
           {
             "人的控制点": "Review dates in the device identifier.",
             "任务": "device identifier",
             "工作方向": "Draft",
-            "当前变化": "Group unfinished entries."
+            "当前变化": "Flag inconsistent device numbers."
           },
           {
             "人的控制点": "Separate bench documentation from fitting and clinical judgment.",
             "任务": "material lot",
             "工作方向": "Review",
-            "当前变化": "Mark mismatched rows."
+            "当前变化": "Trace components to supply batches."
           },
           {
             "人的控制点": "Record unresolved entries in the inspection record.",
             "任务": "inspection record",
             "工作方向": "Handoff",
-            "当前变化": "Format an exception list."
+            "当前变化": "List unresolved measurements."
           }
         ],
         "transition": {
@@ -10081,7 +10081,7 @@
       "text": "Medical Appliance Technician Work: Fabrication and Checks"
     }
   },
-  "source_content_sha256": "6c401c138a7fbc12cf197b2a1e6615a3928e58a2ac096b71dd0ca6d026c33190",
+  "source_content_sha256": "016f5a4439611e0211e92c32c481b4933d87ac79ecd01ea76ffeafb554c4b281",
   "subject": {
     "canonical_slug": "medical-appliance-technicians",
     "name": "Medical Appliance Technicians",
