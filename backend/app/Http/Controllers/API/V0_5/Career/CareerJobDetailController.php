@@ -5,10 +5,13 @@ declare(strict_types=1);
 namespace App\Http\Controllers\API\V0_5\Career;
 
 use App\Domain\Career\Display\CareerContentV3CanonicalReader;
+use App\Domain\Career\Display\CareerCurrentAuthorityPackageFailure;
 use App\Domain\Career\Display\CareerCurrentIdentity;
 use App\Domain\Career\Display\CareerPageProjector;
 use App\Http\Controllers\Concerns\RespondsWithNotFound;
 use App\Http\Controllers\Controller;
+use App\Services\Career\CareerFilePageReader;
+use App\Support\Career\CareerVerifyOnlyRequestAuthorizer;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Log;
@@ -64,15 +67,15 @@ final class CareerJobDetailController extends Controller
         $slug = app(CareerCurrentIdentity::class)->canonicalSlug($slug);
         $publicLocale = is_string($request->query('locale')) ? (string) $request->query('locale') : 'zh-CN';
         try {
-            $payload = app(\App\Services\Career\CareerFilePageReader::class)->read(
+            $payload = app(CareerFilePageReader::class)->read(
                 $slug,
                 $publicLocale,
-                ! app(\App\Support\Career\CareerVerifyOnlyRequestAuthorizer::class)->isAuthorized($request),
+                ! app(CareerVerifyOnlyRequestAuthorizer::class)->isAuthorized($request),
                 $request->query('projection_contract') === 'career.detail.presence.v1',
                 $request->query('include_alternate_index') === '1',
                 $request->query('projection_contract') === CareerPageProjector::LIGHTWEIGHT_VERSION,
             );
-        } catch (\App\Domain\Career\Display\CareerCurrentAuthorityPackageFailure $error) {
+        } catch (CareerCurrentAuthorityPackageFailure $error) {
             if ($readAt !== null) {
                 $readAt = hrtime(true);
             }

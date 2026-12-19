@@ -11,10 +11,12 @@ use App\Domain\Career\Display\CareerCurrentAuthorityPackage;
 use App\Domain\Career\Display\CareerJobDetailCanonicalCacheReader;
 use App\Domain\Career\Display\CareerPageProjector;
 use App\Domain\Career\Display\CareerPublicGovernanceResolver;
+use App\Domain\Career\Publish\CareerRuntimePublishProjectionVisibility;
 use App\Services\Career\CareerFilePageReader;
 use App\Support\PublicProjectionCache;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\File;
+use Tests\Fixtures\Career\CareerRuntimePublishProjectionVisibilityFixture;
 use Tests\TestCase;
 
 final class CareerLightweightProjectionAndGovernanceTest extends TestCase
@@ -24,8 +26,8 @@ final class CareerLightweightProjectionAndGovernanceTest extends TestCase
     private function publication(bool $published, array $items = []): void
     {
         $this->app->instance(
-            \App\Domain\Career\Publish\CareerRuntimePublishProjectionVisibility::class,
-            new \Tests\Fixtures\Career\CareerRuntimePublishProjectionVisibilityFixture(
+            CareerRuntimePublishProjectionVisibility::class,
+            new CareerRuntimePublishProjectionVisibilityFixture(
                 defaultItemPublished: $published,
                 items: $items,
             ),
