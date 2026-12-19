@@ -370,7 +370,7 @@ final class CareerPublicGovernanceResolver
         if ($approvals === null) {
             $path = dirname(__DIR__, 4).'/resources/career/ai-link-approvals.v1.json';
             $bytes = @file_get_contents($path);
-            $approvals = is_string($bytes) && hash('sha256', $bytes) === '3afd590cd7052c2e57bc38bdfff4712d91e08a487116104a8c35c9d4859f0592'
+            $approvals = is_string($bytes) && hash('sha256', $bytes) === '993ea04f2fabed1df74cf167447b690857b17f4f0400a45e1aac491e967c60c2'
                 ? json_decode($bytes, true)
                 : [];
         }

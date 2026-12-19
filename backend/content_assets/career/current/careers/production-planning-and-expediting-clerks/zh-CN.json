@@ -42,7 +42,7 @@
         "status": "pending_mapping"
       },
       "item:production-planning-and-expediting-clerks.profile.responsibilities-block.1": {
-        "status": "mapped"
+        "status": "pending_mapping"
       },
       "item:production-planning-and-expediting-clerks.profile.wave3-render-quick-1": {
         "status": "pending_mapping"
@@ -9836,14 +9836,17 @@
             "entries": [
               "提交生产计划、优先序和交件截止清单",
               "留缺件、实际到货承诺及齐套计算",
-              "登记订单承诺、生产节点和延期影响"
+              "登记订单承诺、生产节点和延期影响",
+              "美国 O*NET 职责对照｜核对生产计划和工单，列出每道工序所需物料、可用库存和交期。",
+              "美国 O*NET 职责对照｜遇到缺料或进度延误时，调整排程并通知受影响的部门。"
             ]
           },
           "id": "production-planning-and-expediting-clerks.profile.responsibilities-block.1",
           "source_refs": [
             "greenway-planning-pmc-2027",
             "shandong-century-prod-training-2027",
-            "miit-2026-industrial-quality"
+            "miit-2026-industrial-quality",
+            "wave3-render-onet-basis"
           ],
           "type": "list"
         },
@@ -12177,7 +12180,7 @@
       "text": "生产计划员如何催单？先算齐套，再答交期"
     }
   },
-  "source_content_sha256": "9c615e6cb6bed64a224c943ca81367e85ac4d152bf4d41b342384c383e48bf11",
+  "source_content_sha256": "24346af4e7079c6aaf15869bd9288f25281f7ff58f60e58ecaacf8b39cfb9547",
   "subject": {
     "canonical_slug": "production-planning-and-expediting-clerks",
     "name": "生产计划与催单文员",
