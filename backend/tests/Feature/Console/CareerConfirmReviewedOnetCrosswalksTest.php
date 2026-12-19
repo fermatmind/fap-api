@@ -131,19 +131,20 @@ final class CareerConfirmReviewedOnetCrosswalksTest extends TestCase
         }
     }
 
+    private const RECHECK = 'data/career_onet_crosswalk_review_batch51_recheck_20261219.json';
+
     public function test_batch_five_dry_run_binds_unchanged_evidence_and_is_idempotent(): void
     {
-        $originalPath = database_path('data/career_onet_crosswalk_review_batch51_20261111.json');
-        $report = json_decode(file_get_contents($originalPath), true, flags: JSON_THROW_ON_ERROR);
-        $this->bindHistoricalManifest($report['career_manifest_sha256']);
-        $entries = app(CareerContentV3CanonicalReader::class)->authority()['entries'];
+        $report = json_decode(file_get_contents(database_path(self::RECHECK)), true, flags: JSON_THROW_ON_ERROR);
+        $reader = app(CareerContentV3CanonicalReader::class);
+        $authority = $reader->authority();
+        $sameRelease = $report['career_manifest_sha256'] === $authority['manifest']['aggregate_sha256'];
+        $this->assertCount(8, $report['rows']);
         $eligible = [];
         $stale = [];
         foreach ($report['rows'] as &$row) {
             $crosswalk = $this->occupation($row['slug'], $row['onet']);
-            $entry = $entries[$row['slug']];
-            if ($row['body_fingerprints']['en'] === $entry['en']['source_content_sha256']
-                && $row['body_fingerprints']['zh-CN'] === $entry['zh-CN']['source_content_sha256']) {
+            if ($this->matchesBodies($row, $authority['entries'])) {
                 $eligible[] = $crosswalk;
             } else {
                 $row['status'] = 'hold';
@@ -151,21 +152,33 @@ final class CareerConfirmReviewedOnetCrosswalksTest extends TestCase
             }
         }
         unset($row);
-        $this->assertNotEmpty($eligible);
-        if ($stale !== []) {
-            $this->assertSame(1, Artisan::call('career:confirm-reviewed-onet-crosswalks', [
-                '--report' => $originalPath,
-                '--sha256' => hash_file('sha256', $originalPath),
-                '--apply' => true,
+        if ($sameRelease) {
+            $this->assertSame([], $stale);
+            $original = database_path(self::RECHECK);
+            $this->assertSame(0, Artisan::call('career:confirm-reviewed-onet-crosswalks', [
+                '--report' => $original,
+                '--sha256' => hash_file('sha256', $original),
             ]));
-            $this->assertStringContainsString('Invalid mapping evidence', Artisan::output());
+            $this->assertSame(8, json_decode(Artisan::output(), true, flags: JSON_THROW_ON_ERROR)['selected']);
         }
+
+        // Only the temporary test copy follows future releases. Never refresh row fingerprints.
+        $report['career_manifest_sha256'] = $authority['manifest']['aggregate_sha256'];
         $report['review_pass'] = count($eligible);
 
         $path = tempnam(sys_get_temp_dir(), 'career-batch-five-');
         try {
             file_put_contents($path, json_encode($report, JSON_THROW_ON_ERROR));
             $args = ['--report' => $path, '--sha256' => hash_file('sha256', $path)];
+            if ($eligible === []) {
+                $this->assertSame(1, Artisan::call('career:confirm-reviewed-onet-crosswalks', $args + ['--apply' => true]));
+                $this->assertStringContainsString('Reviewed selection count does not match.', Artisan::output());
+                foreach ($stale as $item) {
+                    $this->assertSame('directory_candidate', $item->fresh()->mapping_type);
+                }
+
+                return;
+            }
             $this->assertSame(0, Artisan::call('career:confirm-reviewed-onet-crosswalks', $args));
             $receipt = json_decode(Artisan::output(), true, flags: JSON_THROW_ON_ERROR);
             $this->assertSame(count($eligible), $receipt['selected']);
@@ -186,6 +199,11 @@ final class CareerConfirmReviewedOnetCrosswalksTest extends TestCase
                 '--apply' => true,
             ]));
 
+            $this->assertSame('Invalid mapping evidence for '.$report['rows'][$index]['slug'].'.', trim(Artisan::output()));
+            foreach ($eligible as $item) {
+                $this->assertSame('directory_candidate', $item->fresh()->mapping_type);
+            }
+
             file_put_contents($path, json_encode($report, JSON_THROW_ON_ERROR));
             $this->assertSame(0, Artisan::call('career:confirm-reviewed-onet-crosswalks', $args + ['--apply' => true]));
             foreach ($eligible as $item) {
@@ -204,19 +222,44 @@ final class CareerConfirmReviewedOnetCrosswalksTest extends TestCase
         }
     }
 
-    public function test_second_batch_five_requires_fresh_evidence_for_updated_pages(): void
+    private function matchesBodies(array $row, array $entries): bool
     {
-        $path = database_path('data/career_onet_crosswalk_review_batch51_wave2_20261111.json');
+        foreach (['en', 'zh-CN'] as $locale) {
+            if ($row['body_fingerprints'][$locale] !== $entries[$row['slug']][$locale]['source_content_sha256']) {
+                return false;
+            }
+        }
+
+        return true;
+    }
+
+    public static function historicalBatches(): array
+    {
+        return [['batch51'], ['batch51_wave2']];
+    }
+
+    #[\PHPUnit\Framework\Attributes\DataProvider('historicalBatches')]
+    public function test_batch_five_rejects_stale_evidence_before_any_write(string $batch): void
+    {
+        $path = database_path("data/career_onet_crosswalk_review_{$batch}_20261111.json");
         $report = json_decode(file_get_contents($path), true, flags: JSON_THROW_ON_ERROR);
         $this->bindHistoricalManifest($report['career_manifest_sha256']);
-        $selected = array_map(fn (array $row) => $this->occupation($row['slug'], $row['onet']), $report['rows']);
-
+        $entries = app(CareerContentV3CanonicalReader::class)->authority()['entries'];
+        $selected = [];
+        $firstStale = null;
+        foreach ($report['rows'] as $row) {
+            $selected[] = $this->occupation($row['slug'], $row['onet']);
+            if ($row['status'] === 'review_pass' && ! $this->matchesBodies($row, $entries)) {
+                $firstStale ??= $row['slug'];
+            }
+        }
+        $this->assertNotNull($firstStale, 'Historical rejection sample must include stale evidence.');
         $this->assertSame(1, Artisan::call('career:confirm-reviewed-onet-crosswalks', [
             '--report' => $path,
             '--sha256' => hash_file('sha256', $path),
             '--apply' => true,
         ]));
-        $this->assertStringContainsString('Invalid mapping evidence for motion-picture-projectionists.', Artisan::output());
+        $this->assertSame("Invalid mapping evidence for {$firstStale}.", trim(Artisan::output()));
         foreach ($selected as $item) {
             $this->assertSame('directory_candidate', $item->fresh()->mapping_type);
         }
