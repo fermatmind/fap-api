@@ -9,6 +9,8 @@ final class CareerPageProjector
 {
     public const VERSION = 'career.detail.page.v1';
 
+    public const LIGHTWEIGHT_VERSION = 'career.detail.page.v2';
+
     public function __construct(
         private readonly CareerContentV3CanonicalReader $reader,
         private readonly CareerContentV3AuthorityPackage $package,
@@ -115,7 +117,7 @@ final class CareerPageProjector
         }
         foreach ($page['content']['blocks'] ?? [] as $b => $block) {
             foreach ($block['items'] as $i => $item) {
-                if ($item['type'] !== 'links' || ! isset($changes[$item['copy_key']])) {
+                if ($item['type'] !== 'links' || ! isset($changes[$item['copy_key']]) || ! is_array($item['data']['entries'] ?? null)) {
                     continue;
                 }
                 foreach ($item['data']['entries'] as $e => $entry) {
@@ -125,6 +127,73 @@ final class CareerPageProjector
         }
 
         return $page;
+    }
+
+    /**
+     * Build the lightweight public display projection (career.detail.page.v2) from a
+     * validated full page projection. Removes only proven-duplicate prose/list/link
+     * payloads already expanded inside display.components while preserving 100% of
+     * visible content, display components, hero, seo, fact_register, sources, faq,
+     * native_items, missing item markers, and source_content_sha256.
+     *
+     * @param  array<string, mixed>  $page
+     * @return array<string, mixed>
+     */
+    public function projectLightweight(array $page): array
+    {
+        $lightweight = $page;
+        $lightweight['contract_version'] = self::LIGHTWEIGHT_VERSION;
+
+        // Top-level hero and seo are already projected; remove duplicate copies inside content.
+        if (isset($lightweight['content']) && is_array($lightweight['content'])) {
+            unset($lightweight['content']['hero'], $lightweight['content']['seo']);
+        }
+
+        // Only compact duplicate block items when display.components carries the resolved copy.
+        if (! isset($lightweight['display']) || ! is_array($lightweight['display'])
+            || ! isset($lightweight['display']['components']) || ! is_array($lightweight['display']['components'])
+            || ! isset($lightweight['content']['blocks']) || ! is_array($lightweight['content']['blocks'])) {
+            return $lightweight;
+        }
+
+        $nativeIds = [];
+        foreach ($lightweight['display']['native_items'] ?? [] as $native) {
+            if (is_array($native) && is_string($native['id'] ?? null)) {
+                $nativeIds[$native['id']] = true;
+            }
+        }
+
+        foreach ($lightweight['content']['blocks'] as $blockIndex => $block) {
+            if (! is_array($block) || ! isset($block['items']) || ! is_array($block['items'])) {
+                continue;
+            }
+            foreach ($block['items'] as $itemIndex => $item) {
+                if (! is_array($item)) {
+                    continue;
+                }
+                $itemId = (string) ($item['id'] ?? '');
+                $itemType = (string) ($item['type'] ?? '');
+                $availability = (string) ($item['availability'] ?? '');
+                // Preserve missing markers, sources, FAQ entries, and all display native_items verbatim.
+                if ($availability !== 'available'
+                    || $itemType === 'sources'
+                    || $itemType === 'faq'
+                    || isset($nativeIds[$itemId])) {
+                    continue;
+                }
+                $lightweight['content']['blocks'][$blockIndex]['items'][$itemIndex] = [
+                    'id' => $item['id'],
+                    'copy_key' => $item['copy_key'],
+                    'type' => $item['type'],
+                    'availability' => $item['availability'],
+                    'data' => ['_projected_in_display' => true],
+                    'fact_refs' => [],
+                    'source_refs' => [],
+                ];
+            }
+        }
+
+        return $lightweight;
     }
 
     public static function assertFields(array $content): void
