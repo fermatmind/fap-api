@@ -6,6 +6,7 @@ namespace App\Http\Controllers\API\V0_5\Career;
 
 use App\Domain\Career\Display\CareerContentV3CanonicalReader;
 use App\Domain\Career\Display\CareerCurrentIdentity;
+use App\Domain\Career\Display\CareerPageProjector;
 use App\Http\Controllers\Concerns\RespondsWithNotFound;
 use App\Http\Controllers\Controller;
 use Illuminate\Http\JsonResponse;
@@ -69,6 +70,7 @@ final class CareerJobDetailController extends Controller
                 ! app(\App\Support\Career\CareerVerifyOnlyRequestAuthorizer::class)->isAuthorized($request),
                 $request->query('projection_contract') === 'career.detail.presence.v1',
                 $request->query('include_alternate_index') === '1',
+                $request->query('projection_contract') === CareerPageProjector::LIGHTWEIGHT_VERSION,
             );
         } catch (\App\Domain\Career\Display\CareerCurrentAuthorityPackageFailure $error) {
             if ($readAt !== null) {

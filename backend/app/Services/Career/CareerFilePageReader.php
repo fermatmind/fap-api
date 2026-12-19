@@ -9,6 +9,7 @@ use App\Domain\Career\Display\CareerCurrentAuthorityPackageFailure;
 use App\Domain\Career\Display\CareerJobDetailCanonicalCacheReader;
 use App\Domain\Career\Display\CareerPageOccupationCrosswalks;
 use App\Domain\Career\Display\CareerPageProjector;
+use App\Domain\Career\Display\CareerPublicGovernanceResolver;
 use App\Models\Occupation;
 use App\Models\OccupationAlias;
 use App\Models\OccupationCrosswalk;
@@ -23,10 +24,17 @@ final class CareerFilePageReader
         private readonly PublicCareerAuthorityResponseCache $publication,
         private readonly CareerContentV3CanonicalReader $content,
         private readonly CareerJobDetailCanonicalCacheReader $codec,
+        private readonly ?CareerPublicGovernanceResolver $governance = null,
     ) {}
 
-    public function read(string $slug, string $locale, bool $cacheWrite = true, bool $presenceOnly = false, bool $includeAlternate = false): ?array
-    {
+    public function read(
+        string $slug,
+        string $locale,
+        bool $cacheWrite = true,
+        bool $presenceOnly = false,
+        bool $includeAlternate = false,
+        bool $lightweight = false,
+    ): ?array {
         $locale = match (strtolower($locale)) {
             'zh', 'zh-cn' => 'zh-CN',
             'zh-tw' => 'zh-TW',
@@ -56,17 +64,32 @@ final class CareerFilePageReader
             ];
         }
         $sourceHash = (string) $entry['source_content_sha256'];
-        $key = self::cacheKeyFromIdentity($slug, $locale, $sourceHash);
+        $contractVersion = $lightweight ? CareerPageProjector::LIGHTWEIGHT_VERSION : CareerPageProjector::VERSION;
+        $key = self::cacheKeyFromIdentity($slug, $locale, $sourceHash, $contractVersion);
         try {
             $cached = $this->codec->decode(PublicProjectionCache::get($key));
         } catch (\Throwable) {
             $cached = null;
         }
-        if ($this->validCachedPage($cached, $slug, $locale, $sourceHash)) {
+        if ($this->validCachedPage($cached, $slug, $locale, $sourceHash, $contractVersion)) {
             $page = $cached;
         } else {
             // No pointer or legacy HTML can shadow the installed file contract.
-            $page = $this->pages->read($slug, $locale);
+            $basePage = null;
+            if ($lightweight) {
+                try {
+                    $cachedV1 = $this->codec->decode(PublicProjectionCache::get(
+                        self::cacheKeyFromIdentity($slug, $locale, $sourceHash, CareerPageProjector::VERSION),
+                    ));
+                    if ($this->validCachedPage($cachedV1, $slug, $locale, $sourceHash, CareerPageProjector::VERSION)) {
+                        $basePage = $cachedV1;
+                    }
+                } catch (\Throwable) {
+                    $basePage = null;
+                }
+            }
+            $basePage ??= $this->pages->read($slug, $locale);
+            $page = $lightweight ? $this->pages->projectLightweight($basePage) : $basePage;
             if ($cacheWrite) {
                 // The cache key is content-addressed by source_content_sha256;
                 // a new body produces a new key, so the old immutable value
@@ -112,8 +135,13 @@ final class CareerFilePageReader
                 ));
             }
         }
-        [$occupation, $aliases, $compatibilityCrosswalks] = $this->occupationReferences($slug);
-        $currentCrosswalks = CareerPageOccupationCrosswalks::resolve($page['content']);
+        [$occupation, $aliases, $compatibilityCrosswalks] = $this->occupationReferences($slug, ! $lightweight);
+        // The lightweight response keeps the classification badges only in the top-level hero.
+        $classificationContent = $page['content'];
+        if ($lightweight) {
+            $classificationContent['hero'] = $page['hero'];
+        }
+        $currentCrosswalks = CareerPageOccupationCrosswalks::resolve($classificationContent);
         $crosswalks = $currentCrosswalks === null ? $compatibilityCrosswalks : [
             ...array_filter($compatibilityCrosswalks, static fn (array $row): bool => ! in_array($row['source_system'], ['us_soc', 'onet_soc_2019'], true)),
             ...$currentCrosswalks,
@@ -125,15 +153,34 @@ final class CareerFilePageReader
         };
         $path = '/'.$segment.'/career/jobs/'.$slug;
         $indexable = $this->content->hasPublicBody($slug, $locale);
-        $business = $traditional ? [] : $this->publication->filePageBusiness($slug, $locale);
+        $business = ($traditional || $lightweight) ? [] : $this->publication->filePageBusiness($slug, $locale);
 
-        $alternate = $includeAlternate && ! $traditional
-            ? ['alternate_index_v1' => $indexable && $this->hasIndexableAlternate($slug, $locale)]
-            : [];
+        $governanceResolver = $this->governance ?? new CareerPublicGovernanceResolver;
+        $governance = $governanceResolver->resolveForCareerPage(
+            $slug,
+            $locale,
+            $contractVersion,
+            $page,
+            $projection,
+            $indexable,
+            ! $traditional || $hasTraditionalFile,
+            $this->content,
+            $this->publication,
+        );
 
-        return array_merge($business, $alternate, [
+        $alternate = [];
+        if ($includeAlternate && ! $traditional) {
+            if ($lightweight) {
+                $alternatePublicLocale = $locale === 'en' ? 'zh' : 'en';
+                $alternate = ['alternate_index_v1' => $indexable && in_array($alternatePublicLocale, $governance['verified_locales'], true)];
+            } else {
+                $alternate = ['alternate_index_v1' => $indexable && $this->hasIndexableAlternate($slug, $locale)];
+            }
+        }
+
+        return array_merge($business, $alternate, $governance, [
             'bundle_kind' => 'career_job_detail',
-            'bundle_version' => CareerPageProjector::VERSION,
+            'bundle_version' => $contractVersion,
             'identity' => [
                 'occupation_uuid' => $occupation?->id ?? $projection['occupation_uuid'] ?? null,
                 'canonical_slug' => $slug,
@@ -155,7 +202,7 @@ final class CareerFilePageReader
     }
 
     /** Fetch the compatibility data in one round trip without joining the two one-to-many relations. */
-    private function occupationReferences(string $slug): array
+    private function occupationReferences(string $slug, bool $includeAliases = true): array
     {
         $query = Occupation::query()->where('canonical_slug', $slug);
         $aggregate = match ($query->getModel()->getConnection()->getDriverName()) {
@@ -164,13 +211,13 @@ final class CareerFilePageReader
             default => null,
         };
         if ($aggregate === null) {
-            $occupation = $query->with(['aliases', 'crosswalks'])->first();
+            $occupation = $query->with($includeAliases ? ['aliases', 'crosswalks'] : ['crosswalks'])->first();
 
             return [
                 $occupation,
-                $occupation?->aliases?->map(static fn ($alias): array => [
+                $includeAliases ? ($occupation?->aliases?->map(static fn ($alias): array => [
                     'alias' => $alias->alias, 'normalized' => $alias->normalized, 'lang' => $alias->lang,
-                ])->all() ?? [],
+                ])->all() ?? []) : [],
                 $occupation?->crosswalks?->map(static fn ($crosswalk): array => [
                     'source_system' => $crosswalk->source_system, 'source_code' => $crosswalk->source_code,
                     'source_title' => $crosswalk->source_title, 'mapping_type' => $crosswalk->mapping_type,
@@ -179,16 +226,22 @@ final class CareerFilePageReader
             ];
         }
 
+        $selects = [
+            'detail_crosswalks' => OccupationCrosswalk::query()
+                ->whereColumn('occupation_id', 'occupations.id')
+                ->selectRaw("$aggregate(JSON_OBJECT('source_system', source_system, 'source_code', source_code, 'source_title', source_title, 'mapping_type', mapping_type, 'confidence_score', confidence_score))"),
+        ];
+        $casts = ['detail_crosswalks' => 'array'];
+        if ($includeAliases) {
+            $selects['detail_aliases'] = OccupationAlias::query()
+                ->whereColumn('occupation_id', 'occupations.id')
+                ->selectRaw("$aggregate(JSON_OBJECT('alias', alias, 'normalized', normalized, 'lang', lang))");
+            $casts['detail_aliases'] = 'array';
+        }
+
         $occupation = $query->select(['id', 'family_id', 'entity_level', 'parent_id'])
-            ->addSelect([
-                'detail_aliases' => OccupationAlias::query()
-                    ->whereColumn('occupation_id', 'occupations.id')
-                    ->selectRaw("$aggregate(JSON_OBJECT('alias', alias, 'normalized', normalized, 'lang', lang))"),
-                'detail_crosswalks' => OccupationCrosswalk::query()
-                    ->whereColumn('occupation_id', 'occupations.id')
-                    ->selectRaw("$aggregate(JSON_OBJECT('source_system', source_system, 'source_code', source_code, 'source_title', source_title, 'mapping_type', mapping_type, 'confidence_score', confidence_score))"),
-            ])
-            ->withCasts(['detail_aliases' => 'array', 'detail_crosswalks' => 'array'])
+            ->addSelect($selects)
+            ->withCasts($casts)
             ->first();
         $crosswalks = $occupation?->detail_crosswalks ?? [];
         // Match the existing model cast regardless of how the driver encodes decimal columns.
@@ -199,7 +252,7 @@ final class CareerFilePageReader
         }
         unset($crosswalk);
 
-        return [$occupation, $occupation?->detail_aliases ?? [], $crosswalks];
+        return [$occupation, $includeAliases ? ($occupation?->detail_aliases ?? []) : [], $crosswalks];
     }
 
     private function checkedEntry(string $slug, string $locale): array
@@ -253,18 +306,28 @@ final class CareerFilePageReader
             (string) $page['subject']['canonical_slug'],
             (string) $page['locale'],
             (string) $page['source_content_sha256'],
+            (string) ($page['contract_version'] ?? CareerPageProjector::VERSION),
         );
     }
 
-    private static function cacheKeyFromIdentity(string $slug, string $locale, string $sourceHash): string
-    {
-        return 'career:page:'.CareerPageProjector::VERSION.":{$slug}:{$locale}:{$sourceHash}";
+    private static function cacheKeyFromIdentity(
+        string $slug,
+        string $locale,
+        string $sourceHash,
+        string $contractVersion = CareerPageProjector::VERSION,
+    ): string {
+        return 'career:page:'.$contractVersion.":{$slug}:{$locale}:{$sourceHash}";
     }
 
-    private function validCachedPage(mixed $page, string $slug, string $locale, string $sourceHash): bool
-    {
+    private function validCachedPage(
+        mixed $page,
+        string $slug,
+        string $locale,
+        string $sourceHash,
+        string $contractVersion = CareerPageProjector::VERSION,
+    ): bool {
         return is_array($page)
-            && ($page['contract_version'] ?? null) === CareerPageProjector::VERSION
+            && ($page['contract_version'] ?? null) === $contractVersion
             && ($page['locale'] ?? null) === $locale
             && data_get($page, 'subject.canonical_slug') === $slug
             && ($page['source_content_sha256'] ?? null) === $sourceHash
