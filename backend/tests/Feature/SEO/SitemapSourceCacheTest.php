@@ -5,14 +5,19 @@ declare(strict_types=1);
 namespace Tests\Feature\SEO;
 
 use App\Console\Commands\CareerPublicResolutionTypeMatrix;
+use App\Console\Commands\WarmSitemapSourceCacheCommand;
+use App\Domain\Career\Publish\CareerRuntimePublishProjectionLookup;
 use App\Domain\Career\Publish\CareerRuntimePublishProjectionService;
 use App\Http\Controllers\API\V0_5\SEO\SitemapSourceController;
+use App\Models\Article;
+use App\Models\ArticleTranslationRevision;
 use App\Models\CareerJobDisplayAsset;
 use App\Models\Occupation;
 use App\Models\OccupationFamily;
 use App\Services\Career\PublicCareerAuthorityResponseCache;
 use App\Services\Career\PublicProjectionMigration;
 use App\Services\SEO\SitemapGenerator;
+use App\Support\PublicProjectionCache;
 use App\Support\PublicProjectionCache as Projection;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Carbon;
@@ -36,14 +41,14 @@ class SitemapSourceCacheTest extends TestCase
         // Read the actual Current descriptors; legacy DB fixture mode must not hide this boundary.
         $urls = (new \ReflectionMethod($generator, 'getCurrentMbtiUrls'))->invoke($generator);
         self::assertNotEmpty($urls);
-        $controller = app(\App\Http\Controllers\API\V0_5\SEO\SitemapSourceController::class);
-        $projection = app(\App\Domain\Career\Publish\CareerRuntimePublishProjectionLookup::class);
+        $controller = app(SitemapSourceController::class);
+        $projection = app(CareerRuntimePublishProjectionLookup::class);
         $payload = $controller->buildPayloadFromAuthorityUrls($urls, $projection);
         foreach ($payload['items'] as $item) {
             self::assertSame('staging.fermatmind.com', parse_url($item['loc'], PHP_URL_HOST));
         }
         $controller->storeCache($payload);
-        self::assertSame($payload, \App\Support\PublicProjectionCache::get($controller::CACHE_KEY_FRESH));
+        self::assertSame($payload, PublicProjectionCache::get($controller::CACHE_KEY_FRESH));
 
         $foreign = $controller->buildPayloadFromAuthorityUrls([
             ['loc' => 'https://foreign.example/zh/personality/intj', 'lastmod' => '2026-10-05T00:00:00Z'],
@@ -54,7 +59,7 @@ class SitemapSourceCacheTest extends TestCase
 
     public function test_old_scheduler_writes_cannot_replace_the_current_sitemap_candidate(): void
     {
-        $controller = app(\App\Http\Controllers\API\V0_5\SEO\SitemapSourceController::class);
+        $controller = app(SitemapSourceController::class);
         $candidate = ['ok' => true, 'source' => 'backend_sitemap_generator', 'count' => 1,
             'items' => [['loc' => 'https://fermatmind.com/zh/career/jobs/nurse-practitioners',
                 'lastmod' => '2026-10-05T00:00:00Z']]];
@@ -67,10 +72,10 @@ class SitemapSourceCacheTest extends TestCase
         $this->getJson('/api/v0.5/seo/sitemap-source')->assertOk()
             ->assertJsonPath('count', 1)
             ->assertJsonPath('items.0.loc', $candidate['items'][0]['loc']);
-        $this->assertTrue(\App\Support\PublicProjectionCache::selected($controller::CACHE_KEY_FRESH));
-        $this->assertTrue(\App\Support\PublicProjectionCache::selected($controller::CACHE_KEY_STALE));
-        $fingerprintKey = \App\Console\Commands\WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY;
-        $this->assertTrue(\App\Support\PublicProjectionCache::selected($fingerprintKey));
+        $this->assertTrue(PublicProjectionCache::selected($controller::CACHE_KEY_FRESH));
+        $this->assertTrue(PublicProjectionCache::selected($controller::CACHE_KEY_STALE));
+        $fingerprintKey = WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY;
+        $this->assertTrue(PublicProjectionCache::selected($fingerprintKey));
         $this->assertNull(Cache::get($fingerprintKey));
     }
 
@@ -144,7 +149,7 @@ class SitemapSourceCacheTest extends TestCase
     public function test_invalid_nonempty_lastmod_cannot_replace_a_valid_cache(): void
     {
         config(['app.frontend_url' => 'https://fermatmind.com']);
-        $controller = app(\App\Http\Controllers\API\V0_5\SEO\SitemapSourceController::class);
+        $controller = app(SitemapSourceController::class);
         $valid = ['ok' => true, 'source' => 'backend_sitemap_generator', 'count' => 1,
             'items' => [['loc' => 'https://fermatmind.com/en/career', 'lastmod' => '']]];
         $controller->storeCache($valid);
@@ -305,7 +310,7 @@ class SitemapSourceCacheTest extends TestCase
         $this->runRefreshIfChanged('rebuilt');
         Sleep::assertSleptTimes(1);
         self::assertSame('https://fermatmind.com/zh/tests', Cache::get(Projection::physicalKey('seo:sitemap-source:v2:fresh'))['items'][0]['loc']);
-        self::assertIsArray(Cache::get(Projection::physicalKey(\App\Console\Commands\WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY)));
+        self::assertIsArray(Cache::get(Projection::physicalKey(WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY)));
         $next = Cache::lock(Projection::physicalKey('seo:sitemap-source:v2:lock'), 120);
         self::assertTrue($next->get());
         self::assertTrue($next->release());
@@ -333,7 +338,7 @@ class SitemapSourceCacheTest extends TestCase
 
         Sleep::assertSleptTimes(1);
         self::assertSame($after, Projection::get(SitemapSourceController::CACHE_KEY_FRESH)['items']);
-        self::assertMatchesRegularExpression('/^[a-f0-9]{64}$/', Projection::get(\App\Console\Commands\WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY)['fingerprint_sha256']);
+        self::assertMatchesRegularExpression('/^[a-f0-9]{64}$/', Projection::get(WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY)['fingerprint_sha256']);
     }
 
     public function test_persistent_host_memory_pressure_fails_closed_with_a_specific_reason(): void
@@ -354,7 +359,7 @@ class SitemapSourceCacheTest extends TestCase
             ->expectsOutputToContain('"error":"HOST_MEMORY_HEADROOM"')->assertFailed();
         Sleep::assertSleptTimes(6);
         self::assertSame($original, Projection::get(SitemapSourceController::CACHE_KEY_FRESH));
-        self::assertNull(Projection::get(\App\Console\Commands\WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY));
+        self::assertNull(Projection::get(WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY));
     }
 
     public function test_scheduler_busy_and_deployment_wait_timeout_preserve_the_live_owner_and_previous_payload(): void
@@ -376,7 +381,7 @@ class SitemapSourceCacheTest extends TestCase
         Sleep::assertSleptTimes(1);
         self::assertSame($original, Cache::get(Projection::physicalKey('seo:sitemap-source:v2:fresh')));
         self::assertTrue($owner->isOwnedByCurrentProcess());
-        self::assertNull(Cache::get(Projection::physicalKey(\App\Console\Commands\WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY)));
+        self::assertNull(Cache::get(Projection::physicalKey(WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY)));
         self::assertTrue($owner->release());
     }
 
@@ -396,7 +401,7 @@ class SitemapSourceCacheTest extends TestCase
         $this->artisan('seo:warm-sitemap-source-cache --refresh-if-changed --json')
             ->expectsOutputToContain('"status":"failed"')->assertFailed();
         self::assertSame($original, Cache::get(Projection::physicalKey('seo:sitemap-source:v2:fresh')));
-        self::assertNull(Cache::get(Projection::physicalKey(\App\Console\Commands\WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY)));
+        self::assertNull(Cache::get(Projection::physicalKey(WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY)));
         self::assertTrue($successor->isOwnedByCurrentProcess());
         self::assertTrue($successor->release());
     }
@@ -461,7 +466,7 @@ class SitemapSourceCacheTest extends TestCase
 
     public function test_isolated_projection_warm_coordinates_through_the_default_mutex_without_accepting_legacy_payload(): void
     {
-        $statePath = \App\Support\PublicProjectionCache::statePath();
+        $statePath = PublicProjectionCache::statePath();
         $originalState = is_file($statePath) ? file_get_contents($statePath) : null;
         config(['cache.stores.public_projection' => ['driver' => 'array', 'serialize' => false]]);
         app('cache')->forgetDriver('public_projection');
@@ -475,13 +480,13 @@ class SitemapSourceCacheTest extends TestCase
             self::assertTrue($owner->release());
         });
         try {
-            \App\Support\PublicProjectionCache::writeState(['version' => 1, 'mode' => 'isolated']);
+            PublicProjectionCache::writeState(['version' => 1, 'mode' => 'isolated']);
             $this->runRefreshIfChanged('rebuilt');
             Sleep::assertSleptTimes(1);
             self::assertSame($legacy, Cache::get(Projection::physicalKey('seo:sitemap-source:v2:fresh')));
-            self::assertSame('https://fermatmind.com/zh/tests', \App\Support\PublicProjectionCache::get(Projection::physicalKey('seo:sitemap-source:v2:fresh'))['items'][0]['loc']);
-            self::assertNull(Cache::get(Projection::physicalKey(\App\Console\Commands\WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY)));
-            self::assertIsArray(\App\Support\PublicProjectionCache::get(Projection::physicalKey(\App\Console\Commands\WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY)));
+            self::assertSame('https://fermatmind.com/zh/tests', PublicProjectionCache::get(Projection::physicalKey('seo:sitemap-source:v2:fresh'))['items'][0]['loc']);
+            self::assertNull(Cache::get(Projection::physicalKey(WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY)));
+            self::assertIsArray(PublicProjectionCache::get(Projection::physicalKey(WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY)));
             $next = Cache::lock(Projection::physicalKey('seo:sitemap-source:v2:lock'), 120);
             self::assertTrue($next->get());
             self::assertTrue($next->release());
@@ -504,7 +509,7 @@ class SitemapSourceCacheTest extends TestCase
 
         $this->runRefreshIfChanged('rebuilt');
 
-        $receipt = Cache::get(Projection::physicalKey(\App\Console\Commands\WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY));
+        $receipt = Cache::get(Projection::physicalKey(WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY));
         $fresh = Cache::get(Projection::physicalKey('seo:sitemap-source:v2:fresh'));
         $this->assertIsArray($receipt);
         $this->assertIsArray($fresh);
@@ -514,7 +519,7 @@ class SitemapSourceCacheTest extends TestCase
 
         $this->assertSame(
             $receipt,
-            Cache::get(Projection::physicalKey(\App\Console\Commands\WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY)),
+            Cache::get(Projection::physicalKey(WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY)),
         );
         $this->assertSame($fresh, Cache::get(Projection::physicalKey('seo:sitemap-source:v2:fresh')));
     }
@@ -525,24 +530,24 @@ class SitemapSourceCacheTest extends TestCase
         $attributes = ['org_id' => 0, 'locale' => 'en', 'title' => 'Authority test', 'content_md' => 'Published fixture',
             'status' => 'published', 'is_public' => true, 'is_indexable' => true, 'sitemap_eligible' => true,
             'published_at' => now()->subMinute()];
-        $createPublishedArticle = static function (string $slug) use ($attributes): \App\Models\Article {
-            $article = \App\Models\Article::query()->create([...$attributes, 'slug' => $slug]);
-            $revision = \App\Models\ArticleTranslationRevision::query()->create([
+        $createPublishedArticle = static function (string $slug) use ($attributes): Article {
+            $article = Article::query()->create([...$attributes, 'slug' => $slug]);
+            $revision = ArticleTranslationRevision::query()->create([
                 'org_id' => 0, 'article_id' => $article->id, 'source_article_id' => $article->id,
                 'translation_group_id' => $article->translation_group_id,
                 'locale' => 'en', 'source_locale' => 'en', 'revision_number' => 1,
-                'revision_status' => \App\Models\ArticleTranslationRevision::STATUS_PUBLISHED,
+                'revision_status' => ArticleTranslationRevision::STATUS_PUBLISHED,
                 'title' => $article->title, 'content_md' => $article->content_md,
                 'source_version_hash' => $article->source_version_hash, 'published_at' => now()->subMinute(),
             ]);
             $article->forceFill(['published_revision_id' => $revision->id])->saveQuietly();
-            self::assertTrue(\App\Models\Article::query()->withoutGlobalScopes()->whereKey($article->id)->publiclySitemapEligible()->exists());
+            self::assertTrue(Article::query()->withoutGlobalScopes()->whereKey($article->id)->publiclySitemapEligible()->exists());
 
             return $article;
         };
         $beforeArticle = $createPublishedArticle('mutex-authority-before');
         $this->runRefreshIfChanged('rebuilt');
-        $before = Cache::get(Projection::physicalKey(\App\Console\Commands\WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY));
+        $before = Cache::get(Projection::physicalKey(WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY));
         self::assertContains('https://fermatmind.com/en/articles/mutex-authority-before', array_column(Cache::get(Projection::physicalKey('seo:sitemap-source:v2:fresh'))['items'], 'loc'));
 
         $owner = Cache::lock(Projection::physicalKey('seo:sitemap-source:v2:lock'), 120);
@@ -556,7 +561,7 @@ class SitemapSourceCacheTest extends TestCase
         });
         $this->runRefreshIfChanged('rebuilt');
         Sleep::assertSleptTimes(1);
-        $after = Cache::get(Projection::physicalKey(\App\Console\Commands\WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY));
+        $after = Cache::get(Projection::physicalKey(WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY));
         $fresh = Cache::get(Projection::physicalKey('seo:sitemap-source:v2:fresh'));
         self::assertNotSame($before['fingerprint_sha256'], $after['fingerprint_sha256']);
         self::assertSame('backend_sitemap_generator', $fresh['source']);
@@ -572,14 +577,14 @@ class SitemapSourceCacheTest extends TestCase
 
         $this->runRefreshIfChanged('rebuilt');
 
-        Cache::forever(Projection::physicalKey(\App\Console\Commands\WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY), 'corrupt');
+        Cache::forever(Projection::physicalKey(WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY), 'corrupt');
         $this->runRefreshIfChanged('rebuilt');
 
         foreach (['cache_schema_version', 'code_fingerprint_sha256'] as $field) {
-            $receipt = Cache::get(Projection::physicalKey(\App\Console\Commands\WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY));
+            $receipt = Cache::get(Projection::physicalKey(WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY));
             $this->assertIsArray($receipt);
             $receipt[$field] = str_repeat('0', 64);
-            Cache::forever(Projection::physicalKey(\App\Console\Commands\WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY), $receipt);
+            Cache::forever(Projection::physicalKey(WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY), $receipt);
 
             $this->runRefreshIfChanged('rebuilt');
         }
