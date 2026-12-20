@@ -316,6 +316,11 @@ final class CareerFilePageReader
         string $sourceHash,
         string $contractVersion = CareerPageProjector::VERSION,
     ): string {
+        // Earlier forever-cached v2 pages compacted recruitment signals into stubs.
+        if ($contractVersion === CareerPageProjector::LIGHTWEIGHT_VERSION) {
+            $contractVersion .= ':r2';
+        }
+
         return 'career:page:'.$contractVersion.":{$slug}:{$locale}:{$sourceHash}";
     }
 

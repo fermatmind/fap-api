@@ -34,6 +34,25 @@ final class CareerLightweightProjectionAndGovernanceTest extends TestCase
         );
     }
 
+    public function test_recruitment_signals_survive_compaction_and_old_v2_entries_are_bypassed(): void
+    {
+        $this->publication(true);
+
+        foreach (['en', 'zh-CN', 'zh-TW'] as $locale) {
+            $path = "/api/v0.5/career/jobs/paperhangers?locale={$locale}&projection_contract=career.detail.page.";
+            $v1 = $this->getJson($path.'v1')->assertOk()->json('career_page');
+            $v2 = $this->getJson($path.'v2')->assertOk()->json('career_page');
+            $suffix = "paperhangers:{$locale}:".$v1['source_content_sha256'];
+            self::assertSame('career:page:career.detail.page.v1:'.$suffix, CareerFilePageReader::cacheKey($v1));
+            self::assertNotSame('career:page:career.detail.page.v2:'.$suffix, CareerFilePageReader::cacheKey($v2));
+
+            $signals = static fn (array $page): array => collect($page['content']['blocks'])
+                ->pluck('items')->flatten(1)->where('copy_key', 'career.item.recruitment-signals')->values()->all();
+            self::assertNotEmpty($signals($v1));
+            self::assertSame($signals($v1), $signals($v2));
+        }
+    }
+
     public function test_lightweight_v2_projection_preserves_display_sources_faq_native_items_and_reduces_bytes(): void
     {
         $this->publication(true);
@@ -81,6 +100,7 @@ final class CareerLightweightProjectionAndGovernanceTest extends TestCase
                         if (
                             $v1Item['availability'] !== 'available'
                             || in_array($v1Item['type'], ['sources', 'faq'], true)
+                            || ($v1Item['copy_key'] ?? null) === 'career.item.recruitment-signals'
                             || isset($nativeIds[$v1Item['id']])
                         ) {
                             self::assertSame($v1Item, $v2ById[$v1Item['id']] ?? null, "{$slug}|{$locale}|{$v1Item['id']}");

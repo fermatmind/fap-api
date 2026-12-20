@@ -180,6 +180,8 @@ final class CareerPageProjector
                 if ($availability !== 'available'
                     || $itemType === 'sources'
                     || $itemType === 'faq'
+                    // CareerDossierEntryDecisions reads these signals directly from the block.
+                    || ($item['copy_key'] ?? null) === 'career.item.recruitment-signals'
                     || isset($nativeIds[$itemId])) {
                     $compactedItems[] = $item;
 
