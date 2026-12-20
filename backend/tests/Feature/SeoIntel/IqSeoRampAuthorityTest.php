@@ -38,13 +38,18 @@ final class IqSeoRampAuthorityTest extends TestCase
         $this->assertSame('iq.seo_ramp_authority.v1', (string) ($enAuthority['schema'] ?? ''));
         $this->assertSame('backend_cms_landing_surface', (string) ($enAuthority['authority_source'] ?? ''));
         $this->assertSame('iq-test-intelligence-quotient-assessment', (string) ($enAuthority['test_slug'] ?? ''));
-        $this->assertSame('IQ_OWNER_ORIGINAL_30', (string) ($enAuthority['form_code'] ?? ''));
+        $this->assertSame('IQ_MIXED_52', (string) ($enAuthority['form_code'] ?? ''));
         $this->assertSame('/en/tests/iq-test-intelligence-quotient-assessment', (string) ($enAuthority['canonical_path'] ?? ''));
         $this->assertSame('/zh/tests/iq-test-intelligence-quotient-assessment', (string) data_get($enAuthority, 'localized_paths.zh'));
         $this->assertSame('index,follow', (string) ($enAuthority['robots'] ?? ''));
         $this->assertTrue((bool) ($enAuthority['is_indexable'] ?? false));
         $this->assertTrue((bool) ($enAuthority['sitemap_eligible'] ?? false));
         $this->assertTrue((bool) ($enAuthority['llms_eligible'] ?? false));
+        foreach ([$enAuthority, $zhAuthority] as $authority) {
+            $this->assertTrue($authority['llms_full_eligible']);
+            $this->assertSame(52, $authority['structured_data']['question_count']);
+            $this->assertSame(30, $authority['structured_data']['time_required_minutes']);
+        }
         $this->assertTrue((bool) ($enAuthority['jsonld_eligible'] ?? false));
 
         $this->assertSame('/zh/tests/iq-test-intelligence-quotient-assessment', (string) ($zhAuthority['canonical_path'] ?? ''));
@@ -71,5 +76,39 @@ final class IqSeoRampAuthorityTest extends TestCase
         ] as $blockedClaim) {
             $this->assertStringNotContainsString($blockedClaim, $json);
         }
+    }
+
+    public function test_iq52_only_replaces_the_legacy_authority_and_preserves_later_opt_outs(): void
+    {
+        $this->artisan('landing-surfaces:import-local-baseline', ['--upsert' => true])->assertSuccessful();
+        $legacy = json_decode(file_get_contents(base_path('tests/Fixtures/iq/legacy-taiwan-authority.json')), true, 32, JSON_THROW_ON_ERROR);
+        $surface = LandingSurface::withoutGlobalScopes()->create([
+            'surface_key' => 'tests', 'locale' => 'zh-TW', 'org_id' => 0,
+            'title' => '測驗', 'schema_version' => 'tests.v1', 'status' => 'published',
+            'is_public' => true, 'is_indexable' => true,
+            'payload_json' => ['seo' => ['iq_ramp_authority' => $legacy], 'hero' => ['title' => '保留原文']],
+        ]);
+        $command = 'landing-surfaces:import-local-baseline --iq52-only ';
+        $this->artisan($command.'--dry-run')->expectsOutput('dry_run=1 iq52_changes=1')->assertSuccessful();
+        $this->assertEquals($legacy, $surface->fresh()->payload_json['seo']['iq_ramp_authority']);
+        $migration = require database_path('migrations/2026_12_20_163600_sync_iq52_public_search_authority.php');
+        $migration->up();
+        $migration->up();
+        $this->artisan($command.'--upsert')->assertSuccessful();
+        $this->artisan($command.'--upsert')->expectsOutput('dry_run=0 iq52_changes=0')->assertSuccessful();
+        $payload = $surface->fresh()->payload_json;
+        $this->assertSame('保留原文', $payload['hero']['title']);
+        $a = $payload['seo']['iq_ramp_authority'];
+        $this->assertSame('zh-TW', $a['locale']);
+        $this->assertSame('/zh-TW/tests/iq-test-intelligence-quotient-assessment', $a['canonical_path']);
+        $this->assertSame('IQ_MIXED_52', $a['form_code']);
+        $this->assertTrue($a['llms_full_eligible']);
+        $this->assertTrue($a['claim_policy']['paid_report_claims_require_backend_entitlement']);
+        $this->assertFalse($a['claim_policy']['public_copy_percentile_claims_enabled']);
+        $this->assertFalse($a['claim_policy']['public_copy_iq_estimate_claims_enabled']);
+        $payload['seo']['iq_ramp_authority']['llms_full_eligible'] = false;
+        $surface->update(['payload_json' => $payload]);
+        $this->artisan($command.'--upsert')->assertFailed();
+        $this->assertFalse($surface->fresh()->payload_json['seo']['iq_ramp_authority']['llms_full_eligible']);
     }
 }

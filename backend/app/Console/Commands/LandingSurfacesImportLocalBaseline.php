@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Console\Commands;
 
 use App\Models\LandingSurface;
+use App\Services\Iq52AuthorityTransition;
 use Illuminate\Console\Command;
 use Illuminate\Support\Facades\DB;
 use RuntimeException;
@@ -12,6 +13,7 @@ use RuntimeException;
 final class LandingSurfacesImportLocalBaseline extends Command
 {
     protected $signature = 'landing-surfaces:import-local-baseline
+        {--iq52-only : Replace only the reviewed IQ SEO field of existing public tests surfaces}
         {--dry-run : Validate and diff without writing to the database}
         {--upsert : Update existing records instead of create-missing only}
         {--status=published : Force imported records to draft or published}
@@ -35,6 +37,13 @@ final class LandingSurfacesImportLocalBaseline extends Command
             }
 
             $sourceDir = $this->resolveSourceDir((string) ($this->option('source-dir') ?? ''));
+            if ($this->option('iq52-only')) {
+                if ($this->option('source-dir') || $status !== LandingSurface::STATUS_PUBLISHED || (! $dryRun && ! $upsert)) {
+                    throw new RuntimeException('IQ52 requires committed baselines, published status and --dry-run or --upsert.');
+                }
+
+                return $this->syncIqAuthority($sourceDir, $dryRun);
+            }
             $files = glob($sourceDir.'/*.json') ?: [];
             sort($files);
 
@@ -112,6 +121,20 @@ final class LandingSurfacesImportLocalBaseline extends Command
 
             return 1;
         }
+    }
+
+    private function syncIqAuthority(string $sourceDir, bool $dryRun): int
+    {
+        $targets = [];
+        foreach (['en', 'zh-CN', 'zh-TW'] as $locale) {
+            $file = $locale === 'zh-TW' ? dirname($sourceDir).'/iq52-authority.zh-TW.json' : $sourceDir."/tests.$locale.json";
+            $record = json_decode(file_get_contents($file), true, 64, JSON_THROW_ON_ERROR);
+            $targets[$locale] = $locale === 'zh-TW' ? $record : $record['payload_json']['seo']['iq_ramp_authority'];
+        }
+        $changes = Iq52AuthorityTransition::run($targets, $dryRun);
+        $this->line('dry_run='.(int) $dryRun.' iq52_changes='.$changes);
+
+        return self::SUCCESS;
     }
 
     private function assertWriteAuthorization(bool $dryRun): void

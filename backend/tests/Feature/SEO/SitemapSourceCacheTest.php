@@ -81,6 +81,7 @@ class SitemapSourceCacheTest extends TestCase
             'https://fermatmind.com/zh/career/jobs/actors',
             'https://fermatmind.com/en',
             'https://www.fermatmind.com/en/career/jobs/actors',
+            'https://fermatmind.com/zh-TW/career/jobs/actors',
         ]);
         $cacheKey = SitemapSourceController::CACHE_KEY_FRESH;
         $payload = ['ok' => true, 'source' => 'backend_sitemap_generator', 'count' => count($items), 'items' => $items];
@@ -93,6 +94,9 @@ class SitemapSourceCacheTest extends TestCase
             ->assertJsonMissingPath('items')
             ->assertJsonMissingPath('career_current_identity');
         $this->getJson('/api/v0.5/seo/sitemap-source')->assertOk()->assertJsonPath('items', $items);
+
+        $this->getJson($url.'&include_traditional=1')->assertOk()
+            ->assertJsonPath('paths', ['/en/career/jobs/actors', '/zh-TW/career/jobs/actors', '/zh/career/jobs/actors']);
 
         $payload['items'][0]['loc'] = 'https://fermatmind.com/zh/career/jobs/actors?unexpected=1';
         Projection::put($cacheKey, $payload, 600);

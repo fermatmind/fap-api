@@ -64,7 +64,7 @@ class SitemapSourceController extends Controller
     {
         $fresh = Cache::get(self::CACHE_KEY_FRESH);
         if ($request->query('projection_contract') === 'career.navigation.links.v1') {
-            return $this->careerNavigationLinks($fresh);
+            return $this->careerNavigationLinks($fresh, $request->query('include_traditional') === '1');
         }
         if (is_array($fresh)) {
             return $this->cachedResponse($fresh, 'hit');
@@ -76,7 +76,7 @@ class SitemapSourceController extends Controller
         return $this->cachedResponse($this->fallbackPayload(), 'fallback');
     }
 
-    private function careerNavigationLinks(mixed $fresh): JsonResponse
+    private function careerNavigationLinks(mixed $fresh, bool $traditional): JsonResponse
     {
         $paths = [];
         if (is_array($fresh) && ($fresh['ok'] ?? null) === true
@@ -87,7 +87,8 @@ class SitemapSourceController extends Controller
             foreach ($fresh['items'] as $item) {
                 $url = parse_url((string) ($item['loc'] ?? ''));
                 $path = is_array($url) ? ($url['path'] ?? '') : '';
-                if (preg_match('#^/(?:en|zh)/career/jobs/([a-z0-9-]+)$#D', $path, $matches) !== 1) {
+                if (preg_match('#^/(?:en|zh|zh-TW)/career/jobs/([a-z0-9-]+)$#D', $path, $matches) !== 1
+                    || (! $traditional && str_starts_with($path, '/zh-TW/'))) {
                     continue;
                 }
                 if (($url['scheme'] ?? null) !== 'https'

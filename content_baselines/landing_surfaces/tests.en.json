@@ -17,22 +17,23 @@
         "locale": "en",
         "test_slug": "iq-test-intelligence-quotient-assessment",
         "scale_code": "IQ_INTELLIGENCE_QUOTIENT",
-        "form_code": "IQ_OWNER_ORIGINAL_30",
+        "form_code": "IQ_MIXED_52",
         "canonical_path": "/en/tests/iq-test-intelligence-quotient-assessment",
         "localized_paths": {
           "en": "/en/tests/iq-test-intelligence-quotient-assessment",
-          "zh": "/zh/tests/iq-test-intelligence-quotient-assessment"
+          "zh": "/zh/tests/iq-test-intelligence-quotient-assessment",
+          "zh-TW": "/zh-TW/tests/iq-test-intelligence-quotient-assessment"
         },
         "robots": "index,follow",
         "is_indexable": true,
         "sitemap_eligible": true,
         "llms_eligible": true,
-        "llms_full_eligible": false,
+        "llms_full_eligible": true,
         "jsonld_eligible": true,
-        "meta_title": "IQ Reasoning Practice | 30 Original Reasoning Items",
-        "meta_description": "Practice original visual-spatial, pattern, and numeric reasoning items with raw score, dimension reference, and explicit method boundaries.",
-        "og_title": "IQ Reasoning Practice",
-        "og_description": "Original 30-item reasoning practice; public copy stays limited to score context and method boundaries.",
+        "meta_title": "IQ Test · 52 Questions",
+        "meta_description": "Allow about 30 minutes. No account required. See your number of correct answers and accuracy for free. The full report is an optional one-time purchase.",
+        "og_title": "IQ Test · 52 Questions",
+        "og_description": "Allow about 30 minutes. No account required. See your number of correct answers and accuracy for free. The full report is an optional one-time purchase.",
         "media": {
           "card_asset_key": "iq-owner-original-30-card",
           "og_asset_key": "iq-owner-original-30-og",
@@ -48,15 +49,15 @@
           "public_copy_percentile_claims_enabled": false,
           "result_context_iq_estimate_requires_backend_report": true,
           "paid_report_claims_require_backend_entitlement": true,
-          "copy_boundary": "raw score, dimension reference, original reasoning practice, and method boundary only"
+          "copy_boundary": "Report the number correct, accuracy, task performance and method limits only."
         },
         "structured_data": {
           "@type": "Quiz",
           "assessment_mode": "original_reasoning_practice",
           "result_scope": "raw_score_dimension_reference_paid_report_gated",
           "is_free": true,
-          "question_count": 30,
-          "time_required_minutes": 20,
+          "question_count": 52,
+          "time_required_minutes": 30,
           "not_for": "medical, employment, or certification decisions"
         }
       }
