@@ -1,0 +1,152 @@
+{
+  "en": {
+    "schema": "iq.seo_ramp_authority.v1",
+    "authority_source": "backend_cms_landing_surface",
+    "locale": "en",
+    "test_slug": "iq-test-intelligence-quotient-assessment",
+    "scale_code": "IQ_INTELLIGENCE_QUOTIENT",
+    "form_code": "IQ_MIXED_52",
+    "canonical_path": "/en/tests/iq-test-intelligence-quotient-assessment",
+    "localized_paths": {
+      "en": "/en/tests/iq-test-intelligence-quotient-assessment",
+      "zh": "/zh/tests/iq-test-intelligence-quotient-assessment",
+      "zh-TW": "/zh-TW/tests/iq-test-intelligence-quotient-assessment"
+    },
+    "robots": "index,follow",
+    "is_indexable": true,
+    "sitemap_eligible": true,
+    "llms_eligible": true,
+    "llms_full_eligible": true,
+    "jsonld_eligible": true,
+    "meta_title": "IQ Test · 52 Questions",
+    "meta_description": "Allow about 30 minutes. No account required. See your number of correct answers and accuracy for free. The full report is an optional one-time purchase.",
+    "og_title": "IQ Test · 52 Questions",
+    "og_description": "Allow about 30 minutes. No account required. See your number of correct answers and accuracy for free. The full report is an optional one-time purchase.",
+    "media": {
+      "card_asset_key": "iq-owner-original-30-card",
+      "og_asset_key": "iq-owner-original-30-og",
+      "report_cover_asset_key": "iq-full-report-cover",
+      "source": "media_library_required",
+      "authority": "backend_cms_media_library",
+      "fallback_allowed": false
+    },
+    "claim_policy": {
+      "norm_authority_required": true,
+      "norm_authority_pr": "IQ-NORM-03",
+      "public_copy_iq_estimate_claims_enabled": false,
+      "public_copy_percentile_claims_enabled": false,
+      "result_context_iq_estimate_requires_backend_report": true,
+      "paid_report_claims_require_backend_entitlement": true,
+      "copy_boundary": "Report the number correct, accuracy, task performance and method limits only."
+    },
+    "structured_data": {
+      "@type": "Quiz",
+      "assessment_mode": "original_reasoning_practice",
+      "result_scope": "raw_score_dimension_reference_paid_report_gated",
+      "is_free": true,
+      "question_count": 52,
+      "time_required_minutes": 30,
+      "not_for": "medical, employment, or certification decisions"
+    }
+  },
+  "zh-CN": {
+    "schema": "iq.seo_ramp_authority.v1",
+    "authority_source": "backend_cms_landing_surface",
+    "locale": "zh-CN",
+    "test_slug": "iq-test-intelligence-quotient-assessment",
+    "scale_code": "IQ_INTELLIGENCE_QUOTIENT",
+    "form_code": "IQ_MIXED_52",
+    "canonical_path": "/zh/tests/iq-test-intelligence-quotient-assessment",
+    "localized_paths": {
+      "en": "/en/tests/iq-test-intelligence-quotient-assessment",
+      "zh": "/zh/tests/iq-test-intelligence-quotient-assessment",
+      "zh-TW": "/zh-TW/tests/iq-test-intelligence-quotient-assessment"
+    },
+    "robots": "index,follow",
+    "is_indexable": true,
+    "sitemap_eligible": true,
+    "llms_eligible": true,
+    "llms_full_eligible": true,
+    "jsonld_eligible": true,
+    "meta_title": "智商测试（IQ）52 题",
+    "meta_description": "约 30 分钟，免注册。交卷免费查看答对题数和正确率，完整报告可另行购买。",
+    "og_title": "智商测试（IQ）52 题",
+    "og_description": "约 30 分钟，免注册。交卷免费查看答对题数和正确率，完整报告可另行购买。",
+    "media": {
+      "card_asset_key": "iq-owner-original-30-card",
+      "og_asset_key": "iq-owner-original-30-og",
+      "report_cover_asset_key": "iq-full-report-cover",
+      "source": "media_library_required",
+      "authority": "backend_cms_media_library",
+      "fallback_allowed": false
+    },
+    "claim_policy": {
+      "norm_authority_required": true,
+      "norm_authority_pr": "IQ-NORM-03",
+      "public_copy_iq_estimate_claims_enabled": false,
+      "public_copy_percentile_claims_enabled": false,
+      "result_context_iq_estimate_requires_backend_report": true,
+      "paid_report_claims_require_backend_entitlement": true,
+      "copy_boundary": "仅说明本次答对题数、正确率、任务表现与方法限制。"
+    },
+    "structured_data": {
+      "@type": "Quiz",
+      "assessment_mode": "original_reasoning_practice",
+      "result_scope": "raw_score_dimension_reference_paid_report_gated",
+      "is_free": true,
+      "question_count": 52,
+      "time_required_minutes": 30,
+      "not_for": "医疗、雇佣或认证决策"
+    }
+  },
+  "zh-TW": {
+    "schema": "iq.seo_ramp_authority.v1",
+    "authority_source": "backend_cms_landing_surface",
+    "locale": "zh-TW",
+    "test_slug": "iq-test-intelligence-quotient-assessment",
+    "scale_code": "IQ_INTELLIGENCE_QUOTIENT",
+    "form_code": "IQ_MIXED_52",
+    "canonical_path": "/zh-TW/tests/iq-test-intelligence-quotient-assessment",
+    "localized_paths": {
+      "en": "/en/tests/iq-test-intelligence-quotient-assessment",
+      "zh": "/zh/tests/iq-test-intelligence-quotient-assessment",
+      "zh-TW": "/zh-TW/tests/iq-test-intelligence-quotient-assessment"
+    },
+    "robots": "index,follow",
+    "is_indexable": true,
+    "sitemap_eligible": true,
+    "llms_eligible": true,
+    "llms_full_eligible": true,
+    "jsonld_eligible": true,
+    "meta_title": "智力測驗（IQ）52 題",
+    "meta_description": "約 30 分鐘，免註冊。交卷免費查看答對題數與答對率，完整報告可另行購買。",
+    "og_title": "智力測驗（IQ）52 題",
+    "og_description": "約 30 分鐘，免註冊。交卷免費查看答對題數與答對率，完整報告可另行購買。",
+    "media": {
+      "card_asset_key": "iq-owner-original-30-card",
+      "og_asset_key": "iq-owner-original-30-og",
+      "report_cover_asset_key": "iq-full-report-cover",
+      "source": "media_library_required",
+      "authority": "backend_cms_media_library",
+      "fallback_allowed": false
+    },
+    "claim_policy": {
+      "norm_authority_required": true,
+      "norm_authority_pr": "IQ-NORM-03",
+      "public_copy_iq_estimate_claims_enabled": false,
+      "public_copy_percentile_claims_enabled": false,
+      "result_context_iq_estimate_requires_backend_report": true,
+      "paid_report_claims_require_backend_entitlement": true,
+      "copy_boundary": "僅說明本次答對題數、答對率、任務表現與方法限制。"
+    },
+    "structured_data": {
+      "@type": "Quiz",
+      "assessment_mode": "original_reasoning_practice",
+      "result_scope": "raw_score_dimension_reference_paid_report_gated",
+      "is_free": true,
+      "question_count": 52,
+      "time_required_minutes": 30,
+      "not_for": "不適用於醫療、聘用或資格認證決策"
+    }
+  }
+}
