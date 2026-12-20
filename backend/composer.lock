@@ -9200,16 +9200,16 @@
         },
         {
             "name": "yansongda/pay",
-            "version": "v3.7.21",
+            "version": "v3.7.22",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yansongda/pay.git",
-                "reference": "d4943ef23dd7988ce988e867e6aacd59bd0bdbfc"
+                "reference": "4aa21ba26c042ecfae468835142884a547af23f9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yansongda/pay/zipball/d4943ef23dd7988ce988e867e6aacd59bd0bdbfc",
-                "reference": "d4943ef23dd7988ce988e867e6aacd59bd0bdbfc",
+                "url": "https://api.github.com/repos/yansongda/pay/zipball/4aa21ba26c042ecfae468835142884a547af23f9",
+                "reference": "4aa21ba26c042ecfae468835142884a547af23f9",
                 "shasum": ""
             },
             "require": {
@@ -9227,17 +9227,17 @@
             },
             "require-dev": {
                 "friendsofphp/php-cs-fixer": "^3.44",
-                "guzzlehttp/guzzle": "^7.0",
+                "guzzlehttp/guzzle": "^7.0 || ^8.0",
                 "hyperf/pimple": "^2.2",
                 "jetbrains/phpstorm-attributes": "^1.1",
-                "mockery/mockery": "^1.4",
-                "monolog/monolog": "^2.2",
-                "phpstan/phpstan": "^1.0.0 || ^2.0.0",
-                "phpunit/phpunit": "^9.0",
-                "symfony/event-dispatcher": "^5.2.0",
-                "symfony/http-foundation": "^5.2.0",
-                "symfony/psr-http-message-bridge": "^2.1",
-                "symfony/var-dumper": "^5.1"
+                "mockery/mockery": "^1.6",
+                "monolog/monolog": "^3.0",
+                "phpstan/phpstan": "^2.0",
+                "phpunit/phpunit": "^10.5",
+                "symfony/event-dispatcher": "^6.4",
+                "symfony/http-foundation": "^6.4",
+                "symfony/psr-http-message-bridge": "^6.4",
+                "symfony/var-dumper": "^6.4"
             },
             "type": "library",
             "autoload": {
@@ -9269,7 +9269,7 @@
                 "issues": "https://github.com/yansongda/pay/issues",
                 "source": "https://github.com/yansongda/pay"
             },
-            "time": "2026-11-29T16:25:01+00:00"
+            "time": "2026-12-17T16:16:44+00:00"
         },
         {
             "name": "yansongda/supports",
