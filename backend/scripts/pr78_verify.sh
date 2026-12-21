@@ -35,45 +35,80 @@ fail() {
   exit 1
 }
 
-audit_json_is_valid() {
-  [[ -s "${AUDIT_JSON}" ]] || return 1
-
-  AUDIT_JSON_PATH="${AUDIT_JSON}" php <<'PHP'
-<?php
-declare(strict_types=1);
-
-$payload = json_decode((string) file_get_contents((string) getenv('AUDIT_JSON_PATH')), true);
-exit(is_array($payload) ? 0 : 1);
-PHP
+# Report locked and installed findings separately. Either can block verification,
+# as can drift between the lock and the installed inventory.
+run_audit() {
+  local scope="$1" output="$2" stderr="$3" rc=0
+  shift 3
+  composer audit --no-interaction --no-ansi --format=json "$@" >"$output" 2>"$stderr" || rc=$?
+  # Composer can return a nonzero status for valid advisory reports.
+  if ! php -r '
+    $report = json_decode(file_get_contents($argv[1]), true);
+    if (!is_array($report["advisories"] ?? null) || !empty($report["errors"])) {
+        exit(1);
+    }
+    foreach ($report["advisories"] as $group) {
+        if (!is_array($group) || !$group) {
+            exit(1);
+        }
+        foreach (array_is_list($report["advisories"]) ? [$group] : $group as $item) {
+            if (!is_array($item) || empty($item["advisoryId"])) {
+                exit(1);
+            }
+        }
+    }
+    $rc = (int) $argv[2];
+    $findings = $report["advisories"] || !empty($report["abandoned"]);
+    exit($rc === 0 || ($rc <= 3 && $findings) ? 0 : 1);
+  ' "$output" "$rc"; then
+    fail "$scope audit incomplete (exit $rc); inspect $stderr"
+  fi
+  AUDIT_EXIT=$rc
 }
 
-echo "[PR78][VERIFY] start"
 echo "[PR78][VERIFY] run_ts=${RUN_TS} week=${WEEK_TAG}"
+INSTALLED_JSON="${RUN_DIR}/installed_audit.json"
+run_audit locked "$AUDIT_JSON" "$AUDIT_STDERR" --locked
+LOCK_EXIT=$AUDIT_EXIT
+run_audit installed "$INSTALLED_JSON" "${RUN_DIR}/installed_audit.stderr.log"
+AUDIT_EXIT=$LOCK_EXIT
 
-AUDIT_EXIT=0
-for attempt in 1 2 3; do
-  set +e
-  composer audit --no-interaction --no-ansi --format=json >"${AUDIT_JSON}" 2>"${AUDIT_STDERR}"
-  AUDIT_EXIT=$?
-  set -e
-
-  if audit_json_is_valid; then
-    break
-  fi
-
-  if [[ "${attempt}" -lt 3 ]]; then
-    echo "[PR78][VERIFY] composer audit produced invalid JSON (attempt ${attempt}/3), retrying in 5s..."
-    sleep 5
-  fi
-done
-
-if ! audit_json_is_valid; then
-  echo "[PR78][VERIFY] composer audit stdout head:"
-  head -n 20 "${AUDIT_JSON}" || true
-  echo "[PR78][VERIFY] composer audit stderr head:"
-  head -n 20 "${AUDIT_STDERR}" || true
-  fail "composer audit did not produce valid JSON output after retries"
-fi
+INVENTORY_STATUS=$(INSTALLED_AUDIT="$INSTALLED_JSON" php <<'PHP'
+<?php
+declare(strict_types=1);
+function inventory(array $packages): array
+{
+    $versions = [];
+    foreach ($packages as $package) {
+        $versions[$package['name']] = [$package['version'], $package['source']['reference'] ?? $package['dist']['reference'] ?? null];
+    }
+    ksort($versions);
+    return $versions;
+}
+$lock = json_decode(file_get_contents('composer.lock'), true, 512, JSON_THROW_ON_ERROR);
+$installed = json_decode(file_get_contents('vendor/composer/installed.json'), true, 512, JSON_THROW_ON_ERROR);
+$expected = inventory(array_merge($lock['packages'], $installed['dev'] ? $lock['packages-dev'] : []));
+$actual = inventory($installed['packages']);
+$drift = 0;
+foreach (array_unique(array_merge(array_keys($expected), array_keys($actual))) as $name) {
+    if (($expected[$name] ?? null) !== ($actual[$name] ?? null)) {
+        $drift++;
+        fprintf(STDERR, "[PR78][DRIFT] %s locked=%s installed=%s\n", $name, $expected[$name][0] ?? 'absent', $actual[$name][0] ?? 'absent');
+    }
+}
+$report = json_decode(file_get_contents(getenv('INSTALLED_AUDIT')), true, 512, JSON_THROW_ON_ERROR);
+$high = 0;
+foreach ($report['advisories'] as $rows) {
+    foreach (isset($rows['advisoryId']) ? [$rows] : $rows as $row) {
+        if (in_array(strtolower($row['severity'] ?? ''), ['high', 'critical'], true)) {
+            $high++;
+        }
+    }
+}
+fprintf(STDERR, "[PR78][INSTALLED] high_or_critical=%d drift=%d\n", $high, $drift);
+echo $drift || $high ? 'blocked' : 'pass';
+PHP
+)
 
 AUDIT_JSON_PATH="${AUDIT_JSON}" NORMALIZED_JSON_PATH="${NORMALIZED_JSON}" SUMMARY_JSON_PATH="${SUMMARY_JSON}" IGNORE_JSON_PATH="${IGNORE_JSON}" LOCK_PATH="${BACKEND_DIR}/composer.lock" php <<'PHP'
 <?php
@@ -478,11 +513,15 @@ RAW_TOTAL_ADVISORIES="$(php -r '$j=json_decode(file_get_contents($argv[1]), true
   echo "artifact_latest_dir=${LATEST_DIR}"
 } > "${SUMMARY_TXT}"
 
-echo "[PR78][VERIFY] total_advisories=${TOTAL_ADVISORIES} high_or_critical=${HIGH_OR_CRITICAL} abandoned=${ABANDONED_COUNT} ignored=${IGNORED_COUNT}"
+echo "[PR78][VERIFY] scope=locked total_advisories=${TOTAL_ADVISORIES} high_or_critical=${HIGH_OR_CRITICAL} abandoned=${ABANDONED_COUNT} ignored=${IGNORED_COUNT}"
 echo "[PR78][VERIFY] artifacts=${RUN_DIR}"
 
 if [[ "${HIGH_OR_CRITICAL}" -gt 0 ]]; then
   fail "high/critical advisories detected; release is blocked"
+fi
+
+if [[ "$INVENTORY_STATUS" != pass ]]; then
+  fail "installed dependencies are stale or vulnerable; sync with composer install and recheck"
 fi
 
 echo "[PR78][VERIFY] pass"

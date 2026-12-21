@@ -191,7 +191,7 @@ jobs:
       - name: Focused dependency audit
         if: needs.classify.outputs.application == 'true' || needs.classify.outputs.payment == 'true' || needs.classify.outputs.infrastructure == 'true'
         working-directory: backend
-        run: composer audit --locked --no-interaction --ignore-unreachable
+        run: composer audit --locked --no-interaction
 
   content-pack-build-validate:
     name: content-pack-build-validate

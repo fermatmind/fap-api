@@ -198,7 +198,7 @@ jobs:
       - working-directory: backend
         run: composer validate --strict
       - working-directory: backend
-        run: composer audit --locked --no-interaction --ignore-unreachable
+        run: composer audit --locked --no-interaction
 
   workflow-contracts:
     name: Workflow, classifier, and secret contracts
