@@ -1,6 +1,14 @@
 <?php
 
-$filamentAvailable = class_exists(\Filament\PanelProvider::class);
+use App\Providers\AppServiceProvider;
+use App\Providers\Filament\AdminPanelProvider;
+use App\Providers\Filament\TenantPanelProvider;
+use App\Providers\SeoAgentEvidenceServiceProvider;
+use App\Providers\SeoCouncilServiceProvider;
+use App\Providers\SpreadsheetExportServiceProvider;
+use Filament\PanelProvider;
+
+$filamentAvailable = class_exists(PanelProvider::class);
 $configCachePath = __DIR__.'/cache/config.php';
 $cachedConfig = is_file($configCachePath) ? require $configCachePath : [];
 $cachedConfig = is_array($cachedConfig) ? $cachedConfig : [];
@@ -16,13 +24,14 @@ $adminPanelEnabled = (bool) ($adminConfig['panel_enabled'] ?? false);
 $tenantPanelEnabled = (bool) ($tenantConfig['panel_enabled'] ?? false);
 
 return array_values(array_filter([
-    App\Providers\AppServiceProvider::class,
-    App\Providers\SeoAgentEvidenceServiceProvider::class,
-    App\Providers\SeoCouncilServiceProvider::class,
+    AppServiceProvider::class,
+    $filamentAvailable ? SpreadsheetExportServiceProvider::class : null,
+    SeoAgentEvidenceServiceProvider::class,
+    SeoCouncilServiceProvider::class,
     ($adminPanelEnabled && $filamentAvailable)
-        ? App\Providers\Filament\AdminPanelProvider::class
+        ? AdminPanelProvider::class
         : null,
     ($tenantPanelEnabled && $filamentAvailable)
-        ? App\Providers\Filament\TenantPanelProvider::class
+        ? TenantPanelProvider::class
         : null,
 ]));
