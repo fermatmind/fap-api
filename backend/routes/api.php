@@ -76,6 +76,7 @@ use App\Http\Controllers\API\V0_5\Cms\CareerGuideController;
 use App\Http\Controllers\API\V0_5\Cms\CareerJobController;
 use App\Http\Controllers\API\V0_5\Cms\CareerRecommendationController;
 use App\Http\Controllers\API\V0_5\Cms\ContentPageController;
+use App\Http\Controllers\API\V0_5\Cms\EncyclopediaEditionController;
 use App\Http\Controllers\API\V0_5\Cms\InterpretationGuideController;
 use App\Http\Controllers\API\V0_5\Cms\LandingSurfaceController;
 use App\Http\Controllers\API\V0_5\Cms\MediaLibraryController;
@@ -828,6 +829,10 @@ Route::prefix('v0.5')->group(function () {
         Route::get('/career-jobs/{slug}', [CareerJobController::class, 'show']);
         Route::get('/career-recommendations/mbti', [CareerRecommendationController::class, 'index']);
         Route::get('/career-recommendations/mbti/{type}', [CareerRecommendationController::class, 'show']);
+        Route::get('/{family}-encyclopedia/{locale}/{edition}', EncyclopediaEditionController::class)
+            ->whereIn('family', ['iq', 'eq', 'disc', 'riasec', 'jung'])
+            ->whereIn('locale', ['zh', 'zh-TW', 'en'])
+            ->where('edition', '(?:iq|eq|disc|riasec|jung)(?:-[a-z0-9]+)*');
         Route::get('/personality-content-assets', [PersonalityPublicContentAssetController::class, 'index']);
         Route::get('/personality-content-assets/{framework}/{entityType}/{code}', [PersonalityPublicContentAssetController::class, 'showByCode'])
             ->whereIn('framework', PersonalityPublicContentAsset::FRAMEWORKS)
