@@ -4,13 +4,19 @@ declare(strict_types=1);
 
 namespace Tests\Feature\Career;
 
+use App\Domain\Career\Compilation\CareerContentV3Projector;
+use App\Domain\Career\Display\CareerContentV3AuthorityPackage;
 use App\Domain\Career\Display\CareerContentV3CanonicalReader;
+use App\Domain\Career\Display\CareerCurrentIdentity;
 use App\Domain\Career\Publish\CareerRuntimePublishProjectionVisibility;
 use App\Models\CareerJobDisplayAsset;
 use App\Models\Occupation;
 use App\Models\OccupationCrosswalk;
 use App\Models\OccupationFamily;
+use App\Services\Career\CareerDirectoryAuthorityService;
 use App\Services\Career\PublicCareerAuthorityResponseCache;
+use App\Services\SeoIntel\Sources\CurrentPublicUrlAuthoritySource;
+use App\Services\SeoIntel\UrlTruth\EffectivePublicUrlEvaluator;
 use App\Support\Career\CareerVerifyOnlyRequestAuthorizer;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Carbon;
@@ -19,6 +25,7 @@ use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Log;
 use Tests\Concerns\UsesCareerDetailCacheFixture;
 use Tests\Fixtures\Career\CareerRuntimePublishProjectionVisibilityFixture;
+use Tests\Support\DynamicCareerContentV3CanonicalReader;
 use Tests\TestCase;
 
 final class CareerDirectoryAuthorityApiTest extends TestCase
@@ -65,14 +72,14 @@ final class CareerDirectoryAuthorityApiTest extends TestCase
         $target = 'preschool-teachers';
         $this->createDirectoryOccupation($target, 'Preschool Teachers', '学前教师', 'education', 'Education');
         $this->publishRuntimeProjection([$target]);
-        $reader = $this->getMockBuilder(\App\Domain\Career\Display\CareerContentV3CanonicalReader::class)
-            ->setConstructorArgs([app(\App\Domain\Career\Display\CareerContentV3AuthorityPackage::class)])
+        $reader = $this->getMockBuilder(CareerContentV3CanonicalReader::class)
+            ->setConstructorArgs([app(CareerContentV3AuthorityPackage::class)])
             ->onlyMethods(['authority'])->getMock();
-        $authority = app(\App\Domain\Career\Display\CareerContentV3CanonicalReader::class)->authority();
+        $authority = app(CareerContentV3CanonicalReader::class)->authority();
         $authority['manifest']['identity_aliases'] = ['old-preschool-teacher-url' => $target];
         $reader->expects(self::atLeastOnce())->method('authority')->willReturn($authority);
-        app()->instance(\App\Domain\Career\Display\CareerCurrentIdentity::class,
-            new \App\Domain\Career\Display\CareerCurrentIdentity($reader));
+        app()->instance(CareerCurrentIdentity::class,
+            new CareerCurrentIdentity($reader));
         $this->getJson('/api/v0.5/career/jobs/old-preschool-teacher-url?locale=zh-CN')
             ->assertOk()->assertJsonPath('identity.canonical_slug', $target);
     }
@@ -124,7 +131,7 @@ final class CareerDirectoryAuthorityApiTest extends TestCase
         }
         $this->publishRuntimeProjection($slugs);
         $this->warmDirectoryAuthority();
-        $reader = app(\App\Domain\Career\Display\CareerContentV3CanonicalReader::class);
+        $reader = app(CareerContentV3CanonicalReader::class);
         foreach ($slugs as $slug) {
             foreach (['en', 'zh-CN'] as $locale) {
                 $title = $reader->subjectName($slug, $locale);
@@ -332,9 +339,9 @@ final class CareerDirectoryAuthorityApiTest extends TestCase
             ->assertJsonPath('items.1.detail_ready', true)
             ->assertJsonPath('items.1.indexable', true);
         self::assertSame(['accountants-and-auditors', 'actors', 'actuaries'], array_column(
-            app(\App\Services\Career\CareerDirectoryAuthorityService::class)->indexableItems('en'), 'slug',
+            app(CareerDirectoryAuthorityService::class)->indexableItems('en'), 'slug',
         ));
-        $traditional = app(\App\Services\Career\CareerDirectoryAuthorityService::class)->indexableItems('zh-TW');
+        $traditional = app(CareerDirectoryAuthorityService::class)->indexableItems('zh-TW');
         self::assertSame(['accountants-and-auditors', 'actors', 'actuaries'], array_column($traditional, 'slug'));
         self::assertSame('/zh-TW/career/jobs/accountants-and-auditors', $traditional[0]['canonical_path']);
         self::assertSame('zh-TW', $traditional[0]['locale']);
@@ -363,27 +370,27 @@ final class CareerDirectoryAuthorityApiTest extends TestCase
 
     public function test_url_truth_accepts_browsable_locale_with_zero_indexable_bodies(): void
     {
-        $reader = $this->getMockBuilder(\Tests\Support\DynamicCareerContentV3CanonicalReader::class)
-            ->setConstructorArgs([app(\App\Domain\Career\Compilation\CareerContentV3Projector::class)])
+        $reader = $this->getMockBuilder(DynamicCareerContentV3CanonicalReader::class)
+            ->setConstructorArgs([app(CareerContentV3Projector::class)])
             ->onlyMethods(['hasPublicBody'])->getMock();
         $reader->method('hasPublicBody')->willReturn(false);
-        app()->instance(\App\Domain\Career\Display\CareerContentV3CanonicalReader::class, $reader);
+        app()->instance(CareerContentV3CanonicalReader::class, $reader);
 
         $this->createDirectoryOccupation('actuaries', 'Actuaries', '精算师', 'business-finance', 'Business and Finance');
         $this->publishRuntimeProjection(['actuaries']);
         $this->warmDirectoryAuthority();
         config(['seo_intel.enabled' => true]);
 
-        $directory = app(\App\Services\Career\CareerDirectoryAuthorityService::class);
+        $directory = app(CareerDirectoryAuthorityService::class);
         $this->assertCount(1, $directory->browseItems('en', false));
         $this->assertSame([], $directory->indexableItems('en', false));
-        $records = app(\App\Services\SeoIntel\Sources\CurrentPublicUrlAuthoritySource::class)->candidates();
+        $records = app(CurrentPublicUrlAuthoritySource::class)->candidates();
         $this->assertNotEmpty($records);
         $this->assertSame([], array_values(array_filter($records, static fn ($record): bool => $record->locale === 'en' && $record->sourceAuthority === 'career_runtime_publish_projection')));
         $manifestRecord = current(array_filter($records, static fn ($record): bool => $record->locale === 'en' && $record->sourceAuthority === 'career_current_manifest'
             && $record->entityIdOrSlug === 'actuaries'));
         $this->assertNotFalse($manifestRecord);
-        $this->assertFalse((new \App\Services\SeoIntel\UrlTruth\EffectivePublicUrlEvaluator)
+        $this->assertFalse((new EffectivePublicUrlEvaluator)
             ->evaluate($manifestRecord)['effective_public']);
     }
 
@@ -397,7 +404,7 @@ final class CareerDirectoryAuthorityApiTest extends TestCase
 
         $this->expectException(\RuntimeException::class);
         $this->expectExceptionMessage('PUBLIC_AUTHORITY_CAREER_UNAVAILABLE');
-        app(\App\Services\SeoIntel\Sources\CurrentPublicUrlAuthoritySource::class)->candidates();
+        app(CurrentPublicUrlAuthoritySource::class)->candidates();
     }
 
     public function test_url_truth_still_rejects_truly_empty_directory_authority(): void
@@ -407,7 +414,7 @@ final class CareerDirectoryAuthorityApiTest extends TestCase
 
         $this->expectException(\RuntimeException::class);
         $this->expectExceptionMessage('PUBLIC_AUTHORITY_CAREER_UNDETERMINED');
-        app(\App\Services\SeoIntel\Sources\CurrentPublicUrlAuthoritySource::class)->candidates();
+        app(CurrentPublicUrlAuthoritySource::class)->candidates();
     }
 
     public function test_signed_verify_only_directory_failure_returns_bounded_503_without_logging(): void

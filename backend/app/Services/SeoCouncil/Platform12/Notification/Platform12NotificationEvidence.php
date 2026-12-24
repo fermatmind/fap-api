@@ -9,6 +9,7 @@ use App\Services\SeoCouncil\Platform12\Platform12FrozenMission;
 use App\Services\SeoCouncil\Platform12\Platform12SourceCheck;
 use App\Services\SeoIntel\GscRunStartTime;
 use Carbon\CarbonImmutable;
+use Illuminate\Database\ConnectionInterface;
 use Illuminate\Support\Facades\DB;
 use Throwable;
 
@@ -256,7 +257,7 @@ final readonly class Platform12NotificationEvidence
                 ? CarbonImmutable::parse($source['read_at']) : null;
     }
 
-    private function connection(): \Illuminate\Database\ConnectionInterface
+    private function connection(): ConnectionInterface
     {
         return DB::connection((string) config('seo_council.connection', 'seo_intel'));
     }

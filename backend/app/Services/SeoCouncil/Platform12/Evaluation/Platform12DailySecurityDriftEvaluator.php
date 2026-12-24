@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\SeoCouncil\Platform12\Evaluation;
 
 use App\Services\SeoAgentGovernance\SeoRegistryHasher;
+use App\Services\SeoCouncil\Platform12\Platform12EvidenceSelection;
 use Throwable;
 
 final readonly class Platform12DailySecurityDriftEvaluator
@@ -147,7 +148,7 @@ final readonly class Platform12DailySecurityDriftEvaluator
             if ($stored !== $total + $superseded
                 || count($exits) !== $superseded || count(array_unique($exits)) !== count($exits)
                 || ! in_array($source['current_reference_state'], ['VALID', 'UNAVAILABLE'], true)
-                || ($source['historical_exit_reason'] ?? null) !== ($superseded === 0 ? 'NONE' : \App\Services\SeoCouncil\Platform12\Platform12EvidenceSelection::EXIT_REASON)
+                || ($source['historical_exit_reason'] ?? null) !== ($superseded === 0 ? 'NONE' : Platform12EvidenceSelection::EXIT_REASON)
                 || ($source['current_reference_state'] === 'UNAVAILABLE' && $superseded !== 0)) {
                 throw new \InvalidArgumentException('EVIDENCE_SELECTION_INVALID');
             }

@@ -7,11 +7,13 @@ namespace App\Services\SeoCouncil\Measurement;
 use App\Services\SeoAgentEvidence\Bundle\SeoEvidenceBundleFactory;
 use App\Services\SeoAgentEvidence\Privacy\SeoPrivateDataScanner;
 use App\Services\SeoIntel\GscDataQualityGate;
+use App\Services\SeoIntel\GscMetricWeights;
 use App\Services\SeoIntel\GscRunCloseoutSummarizer;
 use App\Services\SeoIntel\GscRunStartTime;
 use App\Services\SeoIntel\OpsDashboard\SeoConversionFunnelReadService;
 use App\Services\SeoIntel\OpsDashboard\SeoDashboardApiReadService;
 use App\Services\SeoIntel\PageFamily\PageFamilyPolicyRegistry;
+use App\Support\SchemaBaseline;
 use Carbon\CarbonImmutable;
 use Illuminate\Database\Schema\Builder;
 use Illuminate\Support\Facades\DB;
@@ -260,7 +262,7 @@ final class ReadOnlyMeasurementEvidenceBundleLoader implements MeasurementEviden
         // Legacy read models without collection receipts retain their complete
         // date-set path. Once collection records exist, a failed/stale/invalid
         // latest attempt must not be hidden by a complete older row set.
-        $receiptPresent = \App\Support\SchemaBaseline::tableExists('seo_gsc_sync_runs', $connection)
+        $receiptPresent = SchemaBaseline::tableExists('seo_gsc_sync_runs', $connection)
             && DB::connection($connection)->table('seo_gsc_sync_runs')->exists();
         $windowComplete = ($scopeWindowsComplete && ! $receiptPresent) || $currentSnapshotVerified;
 
@@ -624,11 +626,11 @@ final class ReadOnlyMeasurementEvidenceBundleLoader implements MeasurementEviden
     /** @param list<string> $columns */
     private function schemaHas(Builder $schema, string $table, array $columns): bool
     {
-        if (! \App\Support\SchemaBaseline::tableExists($table, $schema->getConnection()->getName())) {
+        if (! SchemaBaseline::tableExists($table, $schema->getConnection()->getName())) {
             return false;
         }
         foreach ($columns as $column) {
-            if (! \App\Support\SchemaBaseline::columnExists($table, $column, $schema->getConnection()->getName())) {
+            if (! SchemaBaseline::columnExists($table, $column, $schema->getConnection()->getName())) {
                 return false;
             }
         }
@@ -813,7 +815,7 @@ final class ReadOnlyMeasurementEvidenceBundleLoader implements MeasurementEviden
         $clicks = array_sum(array_column($rows, 'clicks'));
         $impressions = array_sum(array_column($rows, 'impressions'));
         $positionWeight = array_sum(array_map(
-            static fn (array $row): int => \App\Services\SeoIntel\GscMetricWeights::fromRow($row)[0],
+            static fn (array $row): int => GscMetricWeights::fromRow($row)[0],
             $rows,
         ));
 
@@ -857,11 +859,11 @@ final class ReadOnlyMeasurementEvidenceBundleLoader implements MeasurementEviden
     private function detectorResults(string $connection, string $pageFamily, ?string $authorityRevision): array
     {
         $schema = Schema::connection($connection);
-        if (! \App\Support\SchemaBaseline::tableExists('seo_issue_queue', $schema->getConnection()->getName()) || ! \App\Support\SchemaBaseline::columnExists('seo_issue_queue', 'page_family', $schema->getConnection()->getName())) {
+        if (! SchemaBaseline::tableExists('seo_issue_queue', $schema->getConnection()->getName()) || ! SchemaBaseline::columnExists('seo_issue_queue', 'page_family', $schema->getConnection()->getName())) {
             return [];
         }
         $query = DB::connection($connection)->table('seo_issue_queue')->where('page_family', $pageFamily);
-        if ($authorityRevision !== null && \App\Support\SchemaBaseline::columnExists('seo_issue_queue', 'authority_revision', $schema->getConnection()->getName())) {
+        if ($authorityRevision !== null && SchemaBaseline::columnExists('seo_issue_queue', 'authority_revision', $schema->getConnection()->getName())) {
             $query->where('authority_revision', $authorityRevision);
         }
 

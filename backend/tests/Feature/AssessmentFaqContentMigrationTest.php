@@ -2,6 +2,9 @@
 
 namespace Tests\Feature;
 
+use App\Models\ScaleRegistry;
+use App\Services\Scale\ScaleRegistryWriter;
+use Database\Seeders\ScaleRegistrySeeder;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Schema;
@@ -165,15 +168,15 @@ class AssessmentFaqContentMigrationTest extends TestCase
 
     public function test_seeder_uses_composed_reviewed_faq_for_new_rows_and_preserves_published_edits(): void
     {
-        $writer = \Mockery::mock(\App\Services\Scale\ScaleRegistryWriter::class);
+        $writer = \Mockery::mock(ScaleRegistryWriter::class);
         $writer->shouldReceive('upsertScale')->andReturnUsing(function (array $attributes) {
             foreach (['scales_registry', 'scales_registry_v2'] as $table) {
                 DB::table($table)->updateOrInsert(['org_id' => 0, 'code' => $attributes['code']], ['content_i18n_json' => json_encode($attributes['content_i18n_json'])]);
             }
 
-            return new \App\Models\ScaleRegistry;
+            return new ScaleRegistry;
         });
-        $seeder = new \Database\Seeders\ScaleRegistrySeeder;
+        $seeder = new ScaleRegistrySeeder;
         $method = new \ReflectionMethod($seeder, 'upsertAssessmentPreservingFaq');
         foreach ($this->package() as $code => $entry) {
             $attributes = ['code' => $code, 'content_i18n_json' => ['zh' => ['landing_copy' => 'Default']]];

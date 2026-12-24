@@ -11,13 +11,18 @@ use App\Domain\Career\Display\CareerContentV3FactResolver;
 use App\Domain\Career\Display\CareerCurrentAuthorityPackage;
 use App\Domain\Career\Display\CareerJobDetailCanonicalCacheReader;
 use App\Domain\Career\Display\CareerPageProjector;
+use App\Domain\Career\Publish\CareerRuntimePublishProjectionVisibility;
 use App\Models\Occupation;
 use App\Models\OccupationFamily;
 use App\Services\Career\CareerFilePageReader;
 use App\Support\PublicProjectionCache;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\File;
+use Illuminate\Support\Facades\Queue;
+use Illuminate\Testing\TestResponse;
+use Tests\Fixtures\Career\CareerRuntimePublishProjectionVisibilityFixture;
 use Tests\TestCase;
 
 final class CareerFilePageReaderTest extends TestCase
@@ -27,8 +32,8 @@ final class CareerFilePageReaderTest extends TestCase
     private function publication(bool $published): void
     {
         $this->app->instance(
-            \App\Domain\Career\Publish\CareerRuntimePublishProjectionVisibility::class,
-            new \Tests\Fixtures\Career\CareerRuntimePublishProjectionVisibilityFixture(defaultItemPublished: $published),
+            CareerRuntimePublishProjectionVisibility::class,
+            new CareerRuntimePublishProjectionVisibilityFixture(defaultItemPublished: $published),
         );
     }
 
@@ -66,8 +71,8 @@ final class CareerFilePageReaderTest extends TestCase
         $this->getJson($path.'&include_alternate_index=1')->assertOk()->assertJsonPath('alternate_index_v1', true);
 
         $this->app->instance(
-            \App\Domain\Career\Publish\CareerRuntimePublishProjectionVisibility::class,
-            new \Tests\Fixtures\Career\CareerRuntimePublishProjectionVisibilityFixture(
+            CareerRuntimePublishProjectionVisibility::class,
+            new CareerRuntimePublishProjectionVisibilityFixture(
                 defaultItemPublished: true,
                 items: ['actors|zh' => ['runtime_publish_state' => 'held']],
             ),
@@ -443,8 +448,8 @@ final class CareerFilePageReaderTest extends TestCase
                 'identity' => ['canonical_slug' => 'actors'],
             ]);
             self::assertLessThan(200, strlen($response->getContent()));
-            $page = app(\App\Domain\Career\Display\CareerPageProjector::class)->read('actors', $locale);
-            self::assertNull(\App\Support\PublicProjectionCache::get(CareerFilePageReader::cacheKey($page)));
+            $page = app(CareerPageProjector::class)->read('actors', $locale);
+            self::assertNull(PublicProjectionCache::get(CareerFilePageReader::cacheKey($page)));
         }
         foreach (DB::getQueryLog() as $query) {
             self::assertStringNotContainsString('occupations', $query['query']);
@@ -469,10 +474,10 @@ final class CareerFilePageReaderTest extends TestCase
     public function test_http_cache_loss_and_poison_cannot_replace_the_file_or_dispatch_a_warm_job(): void
     {
         $this->publication(true);
-        \Illuminate\Support\Facades\Queue::fake();
-        $page = app(\App\Domain\Career\Display\CareerPageProjector::class)->read('actors', 'zh-CN');
+        Queue::fake();
+        $page = app(CareerPageProjector::class)->read('actors', 'zh-CN');
         $key = CareerFilePageReader::cacheKey($page);
-        \App\Support\PublicProjectionCache::put($key, ['poison' => 'old database prose'], 60);
+        PublicProjectionCache::put($key, ['poison' => 'old database prose'], 60);
         $times = [];
         for ($i = 0; $i < 10; $i++) {
             $start = microtime(true);
@@ -484,16 +489,16 @@ final class CareerFilePageReaderTest extends TestCase
         }
         sort($times);
         self::assertLessThan(400, $times[8]);
-        \Illuminate\Support\Facades\Queue::assertNothingPushed();
+        Queue::assertNothingPushed();
     }
 
     public function test_file_read_survives_optional_cache_write_failure(): void
     {
         $this->publication(true);
-        $repository = \Illuminate\Support\Facades\Cache::store();
+        $repository = Cache::store();
         $store = \Mockery::mock($repository)->makePartial();
         $store->shouldReceive('forever')->andThrow(new \RuntimeException('OOM cache write'));
-        \Illuminate\Support\Facades\Cache::swap($store);
+        Cache::swap($store);
         $response = $this->getJson('/api/v0.5/career/jobs/actors?locale=zh-CN');
         $response->assertOk()->assertJsonPath('career_page.subject.canonical_slug', 'actors');
         self::assertNotEmpty($response->json('career_page.content.blocks'));
@@ -505,11 +510,11 @@ final class CareerFilePageReaderTest extends TestCase
         $uri = '/api/v0.5/career/jobs/actors?locale=zh-CN';
         $timestamp = (string) time();
         $signature = hash_hmac('sha256', "GET\n{$uri}\n{$timestamp}", config('app.key'));
-        $page = app(\App\Domain\Career\Display\CareerPageProjector::class)->read('actors', 'zh-CN');
+        $page = app(CareerPageProjector::class)->read('actors', 'zh-CN');
         $key = CareerFilePageReader::cacheKey($page);
         $this->withHeaders(['X-Fermat-Career-Verify-Only' => '1', 'X-Fermat-Career-Verify-Timestamp' => $timestamp, 'X-Fermat-Career-Verify-Signature' => $signature])
             ->getJson($uri)->assertOk();
-        self::assertNull(\App\Support\PublicProjectionCache::get($key));
+        self::assertNull(PublicProjectionCache::get($key));
     }
 
     public function test_file_detail_and_seo_publication_decisions_are_never_http_cached(): void
@@ -526,7 +531,7 @@ final class CareerFilePageReaderTest extends TestCase
         $this->assertNoStore($this->getJson('/api/v0.5/career-jobs/actors/seo?locale=invalid')->assertStatus(422));
     }
 
-    private function assertNoStore(\Illuminate\Testing\TestResponse $response): void
+    private function assertNoStore(TestResponse $response): void
     {
         $cacheControl = (string) $response->headers->get('Cache-Control');
         self::assertStringContainsString('no-store', $cacheControl);

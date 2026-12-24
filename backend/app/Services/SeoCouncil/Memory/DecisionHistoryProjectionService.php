@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\SeoCouncil\Memory;
 
 use App\Services\SeoAgentGovernance\SeoRegistryHasher;
+use App\Support\SchemaBaseline;
 use Illuminate\Support\Facades\DB;
 
 final class DecisionHistoryProjectionService
@@ -31,7 +32,7 @@ final class DecisionHistoryProjectionService
             $states[] = [
                 'source' => $source,
                 'table_hash' => hash('sha256', $table),
-                'available' => \App\Support\SchemaBaseline::tableExists($table, $connection),
+                'available' => SchemaBaseline::tableExists($table, $connection),
             ];
         }
         $available = array_filter($states, static fn (array $state): bool => $state['available']);

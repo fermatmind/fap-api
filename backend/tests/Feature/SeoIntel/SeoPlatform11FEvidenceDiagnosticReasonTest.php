@@ -6,6 +6,7 @@ namespace Tests\Feature\SeoIntel;
 
 use App\Services\SeoCouncil\Measurement\MeasurementEvidenceHoldReasonResolver;
 use App\Services\SeoCouncil\Measurement\MeasurementEvidenceLoadResult;
+use App\Services\SeoCouncil\Measurement\ReadOnlyMeasurementEvidenceBundleLoader;
 use Tests\TestCase;
 
 final class SeoPlatform11FEvidenceDiagnosticReasonTest extends TestCase
@@ -69,7 +70,7 @@ final class SeoPlatform11FEvidenceDiagnosticReasonTest extends TestCase
         foreach ([1045 => 'permission', 2003 => 'transport', 1054 => 'schema', 1213 => 'storage', 9999 => 'unexpected'] as $driver => $expected) {
             $exception = new \PDOException('secret host SQL token');
             $exception->errorInfo = ['HY000', $driver, 'private SQL and credentials'];
-            $category = \App\Services\SeoCouncil\Measurement\ReadOnlyMeasurementEvidenceBundleLoader::failureCategory($exception);
+            $category = ReadOnlyMeasurementEvidenceBundleLoader::failureCategory($exception);
             $this->assertSame($expected, $category);
             $diagnostic = MeasurementEvidenceLoadResult::make('search_measurement', [], 'unavailable', 'unknown', 'GSC_READMODEL_UNHEALTHY', null, $category)->diagnostic();
             $this->assertSame('GSC_READMODEL_UNHEALTHY', $diagnostic['hold_reason']);

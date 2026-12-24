@@ -6,6 +6,7 @@ namespace App\Services\SeoCouncil\Platform12\Notification;
 
 use App\Services\SeoCouncil\Platform12\Platform12FrozenMission;
 use App\Services\SeoCouncil\Platform12\Platform12RuntimeControl;
+use Illuminate\Support\Facades\DB;
 
 final readonly class Platform12DailyNotifications
 {
@@ -88,7 +89,7 @@ final readonly class Platform12DailyNotifications
 
     private function failures(array $context, ?string $type): \Generator
     {
-        $query = \Illuminate\Support\Facades\DB::connection((string) config('seo_council.connection', 'seo_intel'))
+        $query = DB::connection((string) config('seo_council.connection', 'seo_intel'))
             ->table('seo_council_notification_outbox')->where('incident_state', 'failed');
         if ($type !== null) {
             $query->where('event_type', $type);

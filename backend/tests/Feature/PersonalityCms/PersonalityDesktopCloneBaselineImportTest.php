@@ -15,6 +15,7 @@ use App\Services\Cms\MbtiZhResultContentReleaseService;
 use App\Support\Idempotency\IdempotencyKey;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Event;
 use Tests\TestCase;
 
 final class PersonalityDesktopCloneBaselineImportTest extends TestCase
@@ -116,7 +117,7 @@ final class PersonalityDesktopCloneBaselineImportTest extends TestCase
         $revisionCount = PersonalityProfileVariantRevision::query()->count();
         $updates = 0;
         $event = 'eloquent.updated: '.PersonalityProfileVariantCloneContent::class;
-        \Illuminate\Support\Facades\Event::listen($event, static function () use (&$updates): void {
+        Event::listen($event, static function () use (&$updates): void {
             if (++$updates === 3) {
                 throw new \RuntimeException('Injected publication failure');
             }
@@ -127,7 +128,7 @@ final class PersonalityDesktopCloneBaselineImportTest extends TestCase
         } catch (\RuntimeException $exception) {
             $this->assertSame('Injected publication failure', $exception->getMessage());
         } finally {
-            \Illuminate\Support\Facades\Event::forget($event);
+            Event::forget($event);
         }
         $this->assertSame(3, $updates);
         $this->assertSame($before, PersonalityProfileVariantCloneContent::query()->orderBy('id')->get()->toArray());

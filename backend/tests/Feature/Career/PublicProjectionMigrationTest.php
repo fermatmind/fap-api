@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Tests\Feature\Career;
 
+use App\Console\Commands\WarmSitemapSourceCacheCommand;
+use App\Http\Controllers\API\V0_5\SEO\SitemapSourceController;
 use App\Services\Career\PublicProjectionMigration;
 use App\Support\PublicProjectionCache as Projection;
 use Illuminate\Support\Facades\Cache;
@@ -122,9 +124,9 @@ final class PublicProjectionMigrationTest extends TestCase
     public function test_sitemap_release_identities_remain_isolated_in_the_serving_store(): void
     {
         Projection::mutation(fn () => Projection::writeState(['version' => 1, 'mode' => 'isolated']));
-        $controller = \App\Http\Controllers\API\V0_5\SEO\SitemapSourceController::class;
+        $controller = SitemapSourceController::class;
         $keys = [$controller::CACHE_KEY_FRESH, $controller::CACHE_KEY_STALE,
-            \App\Console\Commands\WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY];
+            WarmSitemapSourceCacheCommand::FINGERPRINT_CACHE_KEY];
         foreach ($keys as $key) {
             Projection::put($key, ['candidate' => true], 600);
             $this->assertSame(['candidate' => true], Cache::store('public_projection')->get(Projection::physicalKey($key)));

@@ -32,6 +32,7 @@ use App\Services\SeoCouncil\Routing\DeterministicMissionRouter;
 use App\Services\SeoCouncil\TechnicalDiagnosis\TechnicalDiagnosisModeRegistry;
 use App\Services\SeoCouncil\TechnicalDiagnosis\TechnicalDiagnosisRunner;
 use App\Services\SeoCouncil\TechnicalDiagnosis\TechnicalDiagnosisRuntimeGate;
+use Carbon\CarbonImmutable;
 
 final class SeoCouncilOrchestrator
 {
@@ -212,7 +213,7 @@ final class SeoCouncilOrchestrator
             } elseif ($envelope['catalog_hash'] !== $catalog['catalog_hash']
                 || $envelope['version_vector'] !== $runtime['version_vector']) {
                 $stopReason = 'daily_version_drift';
-            } elseif (\Carbon\CarbonImmutable::parse($envelope['evidence']['expires_at'])->lte(now('UTC'))) {
+            } elseif (CarbonImmutable::parse($envelope['evidence']['expires_at'])->lte(now('UTC'))) {
                 $stopReason = 'daily_evidence_expired';
             } else {
                 $output = $this->dailyEvaluator->evaluate($scheduled);

@@ -11,7 +11,10 @@ use App\Services\SeoCouncil\Persistence\CouncilRunRepository;
 use App\Services\SeoCouncil\Platform12\Notification\Platform12DailyNotifications;
 use App\Services\SeoCouncil\SeoCouncilOrchestrator;
 use Carbon\CarbonImmutable;
+use Illuminate\Database\Query\Builder;
+use Illuminate\Process\Exceptions\ProcessTimedOutException;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Process;
 use Throwable;
 
 final readonly class Platform12DailyScheduler
@@ -190,7 +193,7 @@ final readonly class Platform12DailyScheduler
         try {
             // Same application principal, fixed command and bounded acquisition.
             // Leave half of the existing 120-second entrypoint budget for evaluation.
-            $result = \Illuminate\Support\Facades\Process::timeout(60)->run([
+            $result = Process::timeout(60)->run([
                 PHP_BINARY, base_path('artisan'), 'seo:competitive-evidence-ingest', '--refresh-if-due', '--json',
             ]);
             $payload = strlen($result->output()) <= 131072 ? json_decode(trim($result->output()), true) : null;
@@ -199,7 +202,7 @@ final readonly class Platform12DailyScheduler
                 $failure = 'REFRESH_PROCESS_FAILED';
             }
         } catch (Throwable $error) {
-            $failure = $error instanceof \Illuminate\Process\Exceptions\ProcessTimedOutException
+            $failure = $error instanceof ProcessTimedOutException
                 ? 'REFRESH_TIMEOUT' : 'REFRESH_PROCESS_FAILED';
         }
         if ($failure !== null) {
@@ -275,7 +278,7 @@ final readonly class Platform12DailyScheduler
             'evidence_hash' => $this->hasher->hash([$vector, $mission->request->evidenceHash])];
     }
 
-    private function deliveries(): \Illuminate\Database\Query\Builder
+    private function deliveries(): Builder
     {
         return DB::connection((string) config('seo_council.connection', 'seo_intel'))->table('seo_council_schedule_deliveries');
     }
