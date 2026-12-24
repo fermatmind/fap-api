@@ -1,0 +1,935 @@
+{
+  "title": "关系管理是什么？怎样表达边界、处理冲突与修复信任 · 费马测试",
+  "lead": "用一次署名变动，练习在意见不合时听清影响、提出请求、纠正失误，并判断双方是否达成了约定。",
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "关系管理是什么？怎样表达边界、处理冲突与修复信任 · 费马测试",
+    "inLanguage": "zh-CN"
+  },
+  "stats": null,
+  "banner": null,
+  "opening": null,
+  "resources": [
+    [
+      "a rail",
+      {
+        "rel": "noopener",
+        "href": "/zh/learn/eq"
+      },
+      "情商总览",
+      [
+        "span",
+        {
+          "aria-hidden": "true"
+        },
+        "↗"
+      ]
+    ],
+    [
+      "a rail",
+      {
+        "rel": "noopener",
+        "href": "/zh/learn/eq/empathy"
+      },
+      "共情理解",
+      [
+        "span",
+        {
+          "aria-hidden": "true"
+        },
+        "↗"
+      ]
+    ],
+    [
+      "a rail",
+      {
+        "rel": "noopener",
+        "href": "/zh/learn/eq#compare"
+      },
+      "情商与相近概念",
+      [
+        "span",
+        {
+          "aria-hidden": "true"
+        },
+        "↗"
+      ]
+    ],
+    [
+      "a rail",
+      {
+        "rel": "noopener",
+        "href": "/zh/tests/eq-test-emotional-intelligence-assessment"
+      },
+      "了解情商测试",
+      [
+        "span",
+        {
+          "aria-hidden": "true"
+        },
+        "↗"
+      ]
+    ]
+  ],
+  "quiz": {
+    "prompts": [
+      "第二轮 · 他又问起旧文件，接着说“我现在不想谈，今晚别误了交稿。”",
+      "第二轮 · 他已经下载了旧版。“我现在不想谈，今晚别误了交稿。”",
+      "第二轮 · 他指出原稿位置。“我现在不想谈，今晚别误了交稿。”"
+    ],
+    "comments": [
+      "解释原因后又等待谅解，旧版仍在流转。先发停用提醒，再查谁已拿到文件。",
+      "你把重点从修改动机转回了交稿。补一句你未经确认改动了署名，群里的人才知道该替换哪份。",
+      "两次都替他判断了什么重要。翻出原约定，看看它具体允许你改哪些地方。",
+      "停用通知已经发出。即使他暂时不回，你仍可以把原来确认过的版本找出来。",
+      "你发出了通知和新链接，仍需核实旧版是否还在使用。再把新文件名发给下载过旧版的人，核实最终交稿记录。",
+      "你处理了误发，也提出了新的权限要求。后者需要另约时间商量。",
+      "你两次都在等他行动。原稿位置已知，先由你核对链接并标明错误版本。",
+      "你接回了查找和更正的工作。提交后把回执发给他，他可以自己核对。",
+      "他提供了文件位置。你可以据此找回原稿，但以后谁作决定仍未谈过。"
+    ],
+    "label": "回看这两次回应　"
+  },
+  "intro": [
+    [
+      "nav mb-5 text-sm text-[var(--fm-text-muted)]",
+      {
+        "aria-label": "Breadcrumb"
+      },
+      [
+        "ol m-0 flex flex-wrap items-center gap-2 p-0",
+        null,
+        [
+          "li",
+          null,
+          [
+            "a",
+            {
+              "href": "/zh"
+            },
+            "首页"
+          ]
+        ],
+        [
+          "li",
+          null,
+          "/　",
+          [
+            "a",
+            {
+              "href": "/zh/learn/eq"
+            },
+            "情商"
+          ]
+        ],
+        [
+          "li",
+          null,
+          "/　关系管理"
+        ]
+      ]
+    ],
+    [
+      "div space-y-7",
+      null,
+      [
+        "div space-y-4",
+        null,
+        [
+          "h1 m-0 max-w-4xl break-words text-4xl font-semibold leading-tight tracking-normal text-[var(--fm-text)] md:text-6xl",
+          null,
+          "关系管理",
+          [
+            "br",
+            null
+          ],
+          "说完对不起，然后呢？"
+        ],
+        [
+          "p m-0 max-w-3xl text-lg leading-8 text-[var(--fm-text-muted)] md:text-xl",
+          null,
+          "你把两个人完成的作品发到群里，调整了署名顺序。搭档发来消息说，“我们明明说好按原来的顺序，怎么没问过我？”离截稿只剩两个小时。"
+        ]
+      ],
+      [
+        "div flex flex-wrap gap-3",
+        null,
+        [
+          "a inline-flex items-center justify-center gap-2 rounded-full font-semibold shadow-[var(--fm-shadow-sm)] transition duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fm-focus)] active:translate-y-[1px] disabled:pointer-events-none disabled:opacity-50 border border-transparent bg-[var(--fm-cta-orange)] text-white hover:bg-[var(--fm-cta-orange-strong)] h-[52px] min-h-[52px] px-[var(--fm-pad-btn-lg-x)] py-[var(--fm-pad-btn-lg-y)] text-base",
+          {
+            "href": "#practice"
+          },
+          "试着回应搭档 ",
+          [
+            "svg lucide lucide-arrow-right h-4 w-4",
+            {
+              "xmlns": "http://www.w3.org/2000/svg",
+              "width": "24",
+              "height": "24",
+              "viewBox": "0 0 24 24",
+              "fill": "none",
+              "stroke": "currentColor",
+              "strokeWidth": "2",
+              "strokeLinecap": "round",
+              "strokeLinejoin": "round",
+              "aria-hidden": "true"
+            },
+            [
+              "path",
+              {
+                "d": "M5 12h14"
+              }
+            ],
+            [
+              "path",
+              {
+                "d": "m12 5 7 7-7 7"
+              }
+            ]
+          ]
+        ],
+        [
+          "a inline-flex items-center gap-2 text-sm font-semibold",
+          {
+            "href": "/zh/learn/eq#types"
+          },
+          "看四种能力 →"
+        ]
+      ]
+    ]
+  ],
+  "sections": [
+    {
+      "id": "meaning",
+      "title": "情商里的关系管理是什么意思？",
+      "content": [
+        [
+          "div fm-content-page-prose",
+          null,
+          [
+            "p",
+            null,
+            "关系管理指在互动中运用对情绪的理解，表达需要、协调行动、处理分歧。比如搭档质疑署名，你听出他很生气，也发现自己急着解释。此时若只顾着证明自己没有恶意，错误版本还在群里流传。"
+          ],
+          [
+            "p",
+            null,
+            "在",
+            [
+              "a",
+              {
+                "href": "https://online.hbs.edu/blog/post/emotional-intelligence-skills"
+              },
+              "职场情绪智力框架"
+            ],
+            "中，这个概念也涉及合作、影响和处理冲突。日常可以从更小的地方观察。谈完以后，双方各自以为要做什么？把答案放在一起，差异往往就出来了。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "impact",
+      "title": "发生冲突时，先解释原因还是先纠正？",
+      "content": [
+        [
+          "div fm-content-page-prose",
+          null,
+          [
+            "p",
+            null,
+            "先看有哪些影响还在扩大。群里有人准备把文件转给主办方，你可以立刻提醒大家暂停转发，再核对最后一份双方都认可的文件。如果不清楚约定，先找原记录，别凭记忆再改一次。"
+          ],
+          [
+            "table compare",
+            null,
+            [
+              "thead",
+              null,
+              [
+                "tr",
+                null,
+                [
+                  "th",
+                  {
+                    "scope": "col"
+                  },
+                  "现在的情况"
+                ],
+                [
+                  "th",
+                  {
+                    "scope": "col"
+                  },
+                  "你能先做什么"
+                ],
+                [
+                  "th",
+                  {
+                    "scope": "col"
+                  },
+                  "还需要确认什么"
+                ]
+              ]
+            ],
+            [
+              "tbody",
+              null,
+              [
+                "tr",
+                null,
+                [
+                  "th",
+                  {
+                    "scope": "row"
+                  },
+                  "只发到了群里"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "你能先做什么"
+                  },
+                  "标明误发版本，请大家停用。"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "还需要确认什么"
+                  },
+                  "有没有人已经下载或转发？"
+                ]
+              ],
+              [
+                "tr",
+                null,
+                [
+                  "th",
+                  {
+                    "scope": "row"
+                  },
+                  "已经交稿"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "你能先做什么"
+                  },
+                  "查更正流程，向主办方申请替换。"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "还需要确认什么"
+                  },
+                  "是否受理、何时生效？"
+                ]
+              ],
+              [
+                "tr",
+                null,
+                [
+                  "th",
+                  {
+                    "scope": "row"
+                  },
+                  "顺序仍有争议"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "你能先做什么"
+                  },
+                  "列出两人分别确认过的内容。"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "还需要确认什么"
+                  },
+                  "谁有权决定，能否延后提交？"
+                ]
+              ]
+            ]
+          ],
+          [
+            "p",
+            null,
+            "说明导出时用错模板，可能帮助找到错误来源。把这句话放在实际处理进度之后，对方更容易判断是否还需要自己去追。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "listen",
+      "title": "怎样让对方知道你听懂了？",
+      "content": [
+        [
+          "div fm-content-page-prose",
+          null,
+          [
+            "p",
+            null,
+            "“你是怕别人以为你做得少吗？”搭档回答，“我最介意的是，大家手里有两个版本，以后评审到底看哪个？”听到这里，可以把注意力转回文件去向。"
+          ],
+          [
+            "p",
+            null,
+            "试着用自己的话复述，再留出纠正的机会。“你想先弄清评审收到的是哪份，我理解得对吗？”如果他还在讲，等他说完。可以参考",
+            [
+              "a",
+              {
+                "href": "https://ggia.berkeley.edu/practice/Active_listening"
+              },
+              "主动倾听练习"
+            ],
+            "，或去",
+            [
+              "a",
+              {
+                "href": "/zh/learn/eq/empathy#practice"
+              },
+              "共情理解"
+            ],
+            "练习听见不同的需要。"
+          ],
+          [
+            "div duo",
+            null,
+            [
+              "div",
+              null,
+              [
+                "h3",
+                null,
+                "听懂了什么"
+              ],
+              [
+                "p",
+                null,
+                "他想知道评审手里的版本。你能查发送记录，也可以联系收件人。"
+              ]
+            ],
+            [
+              "div",
+              null,
+              [
+                "h3",
+                null,
+                "还有什么没谈完"
+              ],
+              [
+                "p",
+                null,
+                "他对以后谁能改署名有什么要求？这要等他愿意谈时再确认。"
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "擅自改了署名，怎么向搭档道歉？",
+      "content": [
+        [
+          "div fm-content-page-prose",
+          null,
+          [
+            "p",
+            null,
+            "现在是晚上七点，九点截稿。群里那份文件还没提交，原顺序已经得到双方书面确认。试着选两次，留意哪些事你能自己纠正，哪些需要对方参与。"
+          ],
+          [
+            "div",
+            {
+              "data-case": ""
+            },
+            [
+              "p",
+              null,
+              [
+                "strong",
+                null,
+                "第一轮 · 搭档问“为什么没跟我商量？”"
+              ]
+            ],
+            [
+              "details group py-5",
+              null,
+              [
+                "summary cursor-pointer text-base font-semibold",
+                null,
+                "“我排版时顺手改的，又没少写你的名字。”"
+              ],
+              [
+                "p",
+                null,
+                "他发来原来的约定。“你还是没说，群里那份怎么办？”你说明了经过，文件仍可能被转发。"
+              ]
+            ],
+            [
+              "details group py-5",
+              null,
+              [
+                "summary cursor-pointer text-base font-semibold",
+                null,
+                "“我没问就改了，对不起。我先提醒群里停用这份。”"
+              ],
+              [
+                "p",
+                null,
+                "他回复“我已经下载了”。你发现删除群消息也未必能让旧文件消失。"
+              ]
+            ],
+            [
+              "details group py-5",
+              null,
+              [
+                "summary cursor-pointer text-base font-semibold",
+                null,
+                "“你把正确的再发一遍吧。”"
+              ],
+              [
+                "p",
+                null,
+                "他提醒你，确认过的那份就在共享文件夹。请他重新发一遍，会把查找和澄清的工作留给他。"
+              ]
+            ]
+          ],
+          [
+            "div",
+            {
+              "data-case": ""
+            },
+            [
+              "p",
+              null,
+              [
+                "strong",
+                null,
+                "第二轮 · “我现在不想谈，今晚别误了交稿。”你怎么做？"
+              ]
+            ],
+            [
+              "details group py-5",
+              null,
+              [
+                "summary cursor-pointer text-base font-semibold",
+                null,
+                "“等你说没事了我再处理。”"
+              ],
+              [
+                "p",
+                null,
+                "他可能只想暂停争论。把更正和原谅绑在一起，交稿时间也会越来越紧。"
+              ]
+            ],
+            [
+              "details group py-5",
+              null,
+              [
+                "summary cursor-pointer text-base font-semibold",
+                null,
+                "“我先恢复确认过的顺序，把新链接和更正说明发到群里。”"
+              ],
+              [
+                "p",
+                null,
+                "更正后可以请负责提交的人回传文件名。再打开提交的文件核对署名，文件名本身无法证明顺序正确。"
+              ]
+            ],
+            [
+              "details group py-5",
+              null,
+              [
+                "summary cursor-pointer text-base font-semibold",
+                null,
+                "“那以后就都由我决定了。”"
+              ],
+              [
+                "p",
+                null,
+                "他同意按时交稿，没同意把以后的决定权交给你。先按原约定处理这一次。"
+              ]
+            ]
+          ],
+          [
+            "p reading-note",
+            {
+              "data-feedback": "",
+              "aria-live": "polite",
+              "hidden": true
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "boundary",
+      "title": "表达边界和要求别人服从有什么区别？",
+      "content": [
+        [
+          "div fm-content-page-prose",
+          null,
+          [
+            "p",
+            null,
+            "请求说明希望对方做什么，边界说明自己能接受什么、接下来会怎么做。两者可以同时出现。搭档可以拒绝今晚开会，你也可以拒绝用自己的名字提交未经核对的内容。"
+          ],
+          [
+            "div duo",
+            null,
+            [
+              "div",
+              null,
+              [
+                "h3",
+                null,
+                "提出请求"
+              ],
+              [
+                "p",
+                null,
+                "“下次动署名之前，能把改动发给我确认吗？”留出讨论渠道和时间的余地。"
+              ]
+            ],
+            [
+              "div",
+              null,
+              [
+                "h3",
+                null,
+                "说明边界"
+              ],
+              [
+                "p",
+                null,
+                "“如果还没看到最终稿，我会先保留自己的确认意见。”提前说明自己的选择，让对方有时间安排。"
+              ]
+            ]
+          ],
+          [
+            "p",
+            null,
+            "如果对方掌握考核权，公开拒绝可能有额外代价。可以先保留版本和时间记录，按所在机构的规则寻求支持。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "agreement",
+      "title": "怎样把“下次注意”变成双方认可的约定？",
+      "content": [
+        [
+          "div fm-content-page-prose",
+          null,
+          [
+            "p",
+            null,
+            "把下次最容易出错的时刻说具体。假如八点五十有人提出换顺序，另一人暂时联系不上，提交人该用哪份？两个人各自回答一次，比只问“都明白了吧”更能发现分歧。"
+          ],
+          [
+            "table compare",
+            null,
+            [
+              "thead",
+              null,
+              [
+                "tr",
+                null,
+                [
+                  "th",
+                  {
+                    "scope": "col"
+                  },
+                  "需要说清的事"
+                ],
+                [
+                  "th",
+                  {
+                    "scope": "col"
+                  },
+                  "一个可讨论的提议"
+                ],
+                [
+                  "th",
+                  {
+                    "scope": "col"
+                  },
+                  "确认方式"
+                ]
+              ]
+            ],
+            [
+              "tbody",
+              null,
+              [
+                "tr",
+                null,
+                [
+                  "th",
+                  {
+                    "scope": "row"
+                  },
+                  "改动范围"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "一个可讨论的提议"
+                  },
+                  "错别字可直接修，署名要双方确认。"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "确认方式"
+                  },
+                  "各举一个例外。"
+                ]
+              ],
+              [
+                "tr",
+                null,
+                [
+                  "th",
+                  {
+                    "scope": "row"
+                  },
+                  "最终版本"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "一个可讨论的提议"
+                  },
+                  "由当天的提交人发唯一链接。"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "确认方式"
+                  },
+                  "双方核对版本号。"
+                ]
+              ],
+              [
+                "tr",
+                null,
+                [
+                  "th",
+                  {
+                    "scope": "row"
+                  },
+                  "临时失联"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "一个可讨论的提议"
+                  },
+                  "已有授权时沿用最后确认稿。"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "确认方式"
+                  },
+                  "没有授权就联系负责人说明。"
+                ]
+              ]
+            ]
+          ],
+          [
+            "p",
+            null,
+            "把讨论结果发给对方，听听他要改哪里。对方只回“收到了”，最多说明消息送达。等他说清同意哪几项，再把它记成约定。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "道歉以后，怎样判断信任有没有恢复？",
+      "content": [
+        [
+          "div fm-content-page-prose",
+          null,
+          [
+            "p",
+            null,
+            "搭档愿意按时交稿，可能只是想保护共同成果。他仍然可以要求每次自己检查署名。你能观察的是下一次修改时，自己有没有在发送前让他看到差异。"
+          ],
+          [
+            "p",
+            null,
+            "假如下次他指出一处错误，你能不能先停下提交、核实再回复？比起不断问“你还生气吗”，兑现一次约定更能让他判断今后愿意怎样合作。是否继续合作，由双方各自决定。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "friends",
+      "title": "朋友总是临时改约，怎么表达不满？",
+      "content": [
+        [
+          "div fm-content-page-prose",
+          null,
+          [
+            "p",
+            null,
+            "先把真实损失和以后的安排分开。“我今天已经到影院了，票也退不了。你愿意和我分担这次的票钱吗？”对方可以说明原因，也可以拒绝分担。"
+          ],
+          [
+            "p",
+            null,
+            "下一次你可以选择在见面后才买票。如果他更喜欢提前锁定座位，可以各自购票。你们仍能一起看电影，也都知道临时改约时各自要承担什么。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "work",
+      "title": "带团队时，怎样知道沉默意味着什么？",
+      "content": [
+        [
+          "div fm-content-page-prose",
+          null,
+          [
+            "p",
+            null,
+            "你问能否周五交稿，全场都没出声。有人可能同意，有人还在等数据，也有人担心当场反对会影响评价。先让每个人单独写下自己能承诺的部分和依赖条件。"
+          ],
+          [
+            "p",
+            null,
+            "收到“周四前要拿到原图”后，问谁能提供、最迟何时确认。如果没人能承诺，就调整范围或时间。私下收集意见前，说清楚谁能看到原话，避免许下做不到的保密承诺。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review",
+      "title": "复盘一次分歧，哪些变化值得看？",
+      "content": [
+        [
+          "div fm-content-page-prose",
+          null,
+          [
+            "p",
+            null,
+            "把当时的请求、对方的原话和最后的行动并排写下来。你说“今晚改好”，他理解成“今晚提交”。两人都很客气，也可能第二天才发现漏交。"
+          ],
+          [
+            "p",
+            null,
+            "下次结束前，让负责提交的人说一遍要用的文件和时间。再遇到变化，看大家能否找到原来的约定、及时提出异议。若谈到一半已经很难听清对方，可以先看",
+            [
+              "a",
+              {
+                "href": "/zh/learn/eq/regulation#return"
+              },
+              "如何暂停并回来继续谈"
+            ],
+            "。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "关系管理常见问题",
+      "content": [
+        [
+          "details group py-5",
+          {
+            "open": true
+          },
+          [
+            "summary cursor-pointer list-none text-base font-semibold",
+            null,
+            "关系管理和社交能力有什么不同？"
+          ],
+          [
+            "p mt-3",
+            null,
+            "社交技巧可以帮你打开话题、介绍彼此。关系管理还涉及意见冲突后怎么办、承诺能否落实。一个人不擅长寒暄，却能在发现分工不公时主动调整任务，也在运用关系管理能力。"
+          ]
+        ],
+        [
+          "details group py-5",
+          {
+            "open": true
+          },
+          [
+            "summary cursor-pointer list-none text-base font-semibold",
+            null,
+            "不喜欢冲突，能做好关系管理吗？"
+          ],
+          [
+            "p mt-3",
+            null,
+            "可以先从风险较小的分歧练起。例如朋友想早出发，你希望晚一小时，先说明自己能到的时间，问他最晚几点要到目的地。双方能说出限制，就有机会找到都能接受的安排。"
+          ]
+        ],
+        [
+          "details group py-5",
+          null,
+          [
+            "summary cursor-pointer list-none text-base font-semibold",
+            null,
+            "拒绝别人一定要给出理由吗？"
+          ],
+          [
+            "p mt-3",
+            null,
+            "日常请求可以简短回答，尤其当理由涉及隐私时。若之前已经答应过，对方据此做了安排，就尽早说明变化和受影响的部分。能提供替代方案时，也要先确认自己确实做得到。"
+          ]
+        ],
+        [
+          "details group py-5",
+          null,
+          [
+            "summary cursor-pointer list-none text-base font-semibold",
+            null,
+            "对方一直不回复，还需要继续道歉吗？"
+          ],
+          [
+            "p mt-3",
+            null,
+            "如果已经清楚说明自己的责任和补救行动，先给对方空间。出现新的重要进展，例如误发的文件已经更正，可以简短告知。反复要求对方表态，可能让他又多了一项安慰你的任务。"
+          ]
+        ],
+        [
+          "details group py-5",
+          null,
+          [
+            "summary cursor-pointer list-none text-base font-semibold",
+            null,
+            "提出边界后对方生气，说明我说错了吗？"
+          ],
+          [
+            "p mt-3",
+            null,
+            "生气可能来自失望，也可能与你说话的方式有关。回看你是否用了羞辱或威胁性的表达，是否临时改变了承诺。需要时可以为表达方式道歉，同时保留自己合理的时间和精力限制。"
+          ]
+        ],
+        [
+          "details group py-5",
+          null,
+          [
+            "summary cursor-pointer list-none text-base font-semibold",
+            null,
+            "两个人无法达成一致怎么办？"
+          ],
+          [
+            "p mt-3",
+            null,
+            "先找出仍能共同确认的部分，再写下分歧会影响谁、何时必须决定。工作中可按约定请负责人裁定，私人关系里可以暂缓共同计划。如果持续出现威胁或强迫，优先考虑安全和可靠的支持。"
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,935 @@
+{
+  "title": "人際關係管理是什麼？怎樣表達界線、處理衝突與修復信任 · 費馬測試",
+  "lead": "用一次署名變動，練習在意見不合時聽清影響、提出請求、糾正失誤，並判斷雙方是否達成了約定。",
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "人際關係管理是什麼？怎樣表達界線、處理衝突與修復信任 · 費馬測試",
+    "inLanguage": "zh-TW"
+  },
+  "stats": null,
+  "banner": null,
+  "opening": null,
+  "resources": [
+    [
+      "a rail",
+      {
+        "rel": "noopener",
+        "href": "/zh-TW/learn/eq"
+      },
+      "情商總覽",
+      [
+        "span",
+        {
+          "aria-hidden": "true"
+        },
+        "↗"
+      ]
+    ],
+    [
+      "a rail",
+      {
+        "rel": "noopener",
+        "href": "/zh-TW/learn/eq/empathy"
+      },
+      "同理心",
+      [
+        "span",
+        {
+          "aria-hidden": "true"
+        },
+        "↗"
+      ]
+    ],
+    [
+      "a rail",
+      {
+        "rel": "noopener",
+        "href": "/zh-TW/learn/eq#compare"
+      },
+      "情商與相近概念",
+      [
+        "span",
+        {
+          "aria-hidden": "true"
+        },
+        "↗"
+      ]
+    ],
+    [
+      "a rail",
+      {
+        "rel": "noopener",
+        "href": "/zh-TW/tests/eq-test-emotional-intelligence-assessment"
+      },
+      "了解 EQ 測驗",
+      [
+        "span",
+        {
+          "aria-hidden": "true"
+        },
+        "↗"
+      ]
+    ]
+  ],
+  "quiz": {
+    "prompts": [
+      "第二輪 · 他又問起舊檔案，接著說「我現在不想談，今晚別誤了交稿。」",
+      "第二輪 · 他已經下載了舊版。「我現在不想談，今晚別誤了交稿。」",
+      "第二輪 · 他指出原稿位置。「我現在不想談，今晚別誤了交稿。」"
+    ],
+    "comments": [
+      "解釋原因後又等待諒解，舊版仍在流轉。先發停用提醒，再查誰已拿到檔案。",
+      "你把重點從修改動機轉回了交稿。補一句你未經確認改動了署名，群組裡的人才知道該替換哪份。",
+      "兩次都替他判斷了什麼重要。翻出原約定，看看它具體允許你改哪些地方。",
+      "停用通知已經發出。即使他暫時不回，你仍可以把原來確認過的版本找出來。",
+      "你發出了通知和新連結，仍需確認舊版是否還在使用。再把新檔名發給下載過舊版的人，確認最終交稿記錄。",
+      "你處理了誤發，也提出了新的許可權要求。後者需要另約時間商量。",
+      "你兩次都在等他行動。原稿位置已知，先由你核對連結並標明錯誤版本。",
+      "你接回了查詢和更正的工作。提交後把收據發給他，他可以自己核對。",
+      "他提供了檔案位置。你可以據此找回原稿，但以後誰作決定仍未談過。"
+    ],
+    "label": "回看這兩次回應　"
+  },
+  "intro": [
+    [
+      "nav mb-5 text-sm text-[var(--fm-text-muted)]",
+      {
+        "aria-label": "Breadcrumb"
+      },
+      [
+        "ol m-0 flex flex-wrap items-center gap-2 p-0",
+        null,
+        [
+          "li",
+          null,
+          [
+            "a",
+            {
+              "href": "/zh-TW"
+            },
+            "首頁"
+          ]
+        ],
+        [
+          "li",
+          null,
+          "/　",
+          [
+            "a",
+            {
+              "href": "/zh-TW/learn/eq"
+            },
+            "情商"
+          ]
+        ],
+        [
+          "li",
+          null,
+          "/　關係管理"
+        ]
+      ]
+    ],
+    [
+      "div space-y-7",
+      null,
+      [
+        "div space-y-4",
+        null,
+        [
+          "h1 m-0 max-w-4xl break-words text-4xl font-semibold leading-tight tracking-normal text-[var(--fm-text)] md:text-6xl",
+          null,
+          "關係管理",
+          [
+            "br",
+            null
+          ],
+          "說完對不起，然後呢？"
+        ],
+        [
+          "p m-0 max-w-3xl text-lg leading-8 text-[var(--fm-text-muted)] md:text-xl",
+          null,
+          "你把兩個人完成的作品發到群組裡，調整了署名順序。夥伴傳來訊息說，「我們明明說好按原來的順序，怎麼沒問過我？」離截稿只剩兩個小時。"
+        ]
+      ],
+      [
+        "div flex flex-wrap gap-3",
+        null,
+        [
+          "a inline-flex items-center justify-center gap-2 rounded-full font-semibold shadow-[var(--fm-shadow-sm)] transition duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fm-focus)] active:translate-y-[1px] disabled:pointer-events-none disabled:opacity-50 border border-transparent bg-[var(--fm-cta-orange)] text-white hover:bg-[var(--fm-cta-orange-strong)] h-[52px] min-h-[52px] px-[var(--fm-pad-btn-lg-x)] py-[var(--fm-pad-btn-lg-y)] text-base",
+          {
+            "href": "#practice"
+          },
+          "試著回應夥伴 ",
+          [
+            "svg lucide lucide-arrow-right h-4 w-4",
+            {
+              "xmlns": "http://www.w3.org/2000/svg",
+              "width": "24",
+              "height": "24",
+              "viewBox": "0 0 24 24",
+              "fill": "none",
+              "stroke": "currentColor",
+              "strokeWidth": "2",
+              "strokeLinecap": "round",
+              "strokeLinejoin": "round",
+              "aria-hidden": "true"
+            },
+            [
+              "path",
+              {
+                "d": "M5 12h14"
+              }
+            ],
+            [
+              "path",
+              {
+                "d": "m12 5 7 7-7 7"
+              }
+            ]
+          ]
+        ],
+        [
+          "a inline-flex items-center gap-2 text-sm font-semibold",
+          {
+            "href": "/zh-TW/learn/eq#types"
+          },
+          "看四種能力 →"
+        ]
+      ]
+    ]
+  ],
+  "sections": [
+    {
+      "id": "meaning",
+      "title": "情商裡的關係管理是什麼意思？",
+      "content": [
+        [
+          "div fm-content-page-prose",
+          null,
+          [
+            "p",
+            null,
+            "關係管理指在互動中運用對情緒的理解，表達需要、協調行動、處理分歧。比如夥伴質疑署名，你聽出他很生氣，也發現自己急著解釋。此時若只顧著證明自己沒有惡意，錯誤版本還在群組裡流傳。"
+          ],
+          [
+            "p",
+            null,
+            "在",
+            [
+              "a",
+              {
+                "href": "https://online.hbs.edu/blog/post/emotional-intelligence-skills"
+              },
+              "職場情緒智力框架"
+            ],
+            "中，這個概念也涉及合作、影響和處理衝突。日常可以從更小的地方觀察。談完以後，雙方各自以為要做什麼？把答案放在一起，差異往往就出來了。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "impact",
+      "title": "發生衝突時，先解釋原因還是先糾正？",
+      "content": [
+        [
+          "div fm-content-page-prose",
+          null,
+          [
+            "p",
+            null,
+            "先看有哪些影響還在擴大。群組裡有人準備把檔案轉給主辦方，你可以立刻提醒大家暫停轉發，再核對最後一份雙方都認可的檔案。如果不清楚約定，先找原記錄，別憑記憶再改一次。"
+          ],
+          [
+            "table compare",
+            null,
+            [
+              "thead",
+              null,
+              [
+                "tr",
+                null,
+                [
+                  "th",
+                  {
+                    "scope": "col"
+                  },
+                  "現在的情況"
+                ],
+                [
+                  "th",
+                  {
+                    "scope": "col"
+                  },
+                  "你能先做什麼"
+                ],
+                [
+                  "th",
+                  {
+                    "scope": "col"
+                  },
+                  "還需要確認什麼"
+                ]
+              ]
+            ],
+            [
+              "tbody",
+              null,
+              [
+                "tr",
+                null,
+                [
+                  "th",
+                  {
+                    "scope": "row"
+                  },
+                  "只發到了群組裡"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "你能先做什么"
+                  },
+                  "標明誤發版本，請大家停用。"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "还需要确认什么"
+                  },
+                  "有沒有人已經下載或轉發？"
+                ]
+              ],
+              [
+                "tr",
+                null,
+                [
+                  "th",
+                  {
+                    "scope": "row"
+                  },
+                  "已經交稿"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "你能先做什么"
+                  },
+                  "查更正流程，向主辦方申請替換。"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "还需要确认什么"
+                  },
+                  "是否受理、何時生效？"
+                ]
+              ],
+              [
+                "tr",
+                null,
+                [
+                  "th",
+                  {
+                    "scope": "row"
+                  },
+                  "順序仍有爭議"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "你能先做什么"
+                  },
+                  "列出兩人分別確認過的內容。"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "还需要确认什么"
+                  },
+                  "誰有權決定，能否延後提交？"
+                ]
+              ]
+            ]
+          ],
+          [
+            "p",
+            null,
+            "說明匯出時用錯模板，可能幫助找到錯誤來源。把這句話放在實際處理進度之後，對方更容易判斷是否還需要自己去追。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "listen",
+      "title": "怎樣讓對方知道你聽懂了？",
+      "content": [
+        [
+          "div fm-content-page-prose",
+          null,
+          [
+            "p",
+            null,
+            "「你是怕別人以為你做得少嗎？」夥伴回答，「我最介意的是，大家手裡有兩個版本，以後評審到底看哪個？」聽到這裡，可以把注意力轉回檔案去向。"
+          ],
+          [
+            "p",
+            null,
+            "試著用自己的話重述，再留出糾正的機會。「你想先弄清評審收到的是哪份，我理解得對嗎？」如果他還在講，等他說完。可以參考",
+            [
+              "a",
+              {
+                "href": "https://ggia.berkeley.edu/practice/Active_listening"
+              },
+              "主動傾聽練習"
+            ],
+            "，或去",
+            [
+              "a",
+              {
+                "href": "/zh-TW/learn/eq/empathy#practice"
+              },
+              "同理心"
+            ],
+            "練習聽見不同的需要。"
+          ],
+          [
+            "div duo",
+            null,
+            [
+              "div",
+              null,
+              [
+                "h3",
+                null,
+                "聽懂了什麼"
+              ],
+              [
+                "p",
+                null,
+                "他想知道評審手裡的版本。你能查傳送記錄，也可以聯絡收件人。"
+              ]
+            ],
+            [
+              "div",
+              null,
+              [
+                "h3",
+                null,
+                "還有什麼沒談完"
+              ],
+              [
+                "p",
+                null,
+                "他對以後誰能改署名有什麼要求？這要等他願意談時再確認。"
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "擅自改了署名，怎麼向夥伴道歉？",
+      "content": [
+        [
+          "div fm-content-page-prose",
+          null,
+          [
+            "p",
+            null,
+            "現在是晚上七點，九點截稿。群組裡那份檔案還沒提交，原順序已經得到雙方書面確認。試著選兩次，留意哪些事你能自己糾正，哪些需要對方參與。"
+          ],
+          [
+            "div",
+            {
+              "data-case": ""
+            },
+            [
+              "p",
+              null,
+              [
+                "strong",
+                null,
+                "第一輪 · 夥伴問「為什麼沒跟我商量？」"
+              ]
+            ],
+            [
+              "details group py-5",
+              null,
+              [
+                "summary cursor-pointer text-base font-semibold",
+                null,
+                "「我排版時順手改的，又沒少寫你的名字。」"
+              ],
+              [
+                "p",
+                null,
+                "他傳來原來的約定。「你還是沒說，群組裡那份怎麼辦？」你說明了經過，檔案仍可能被轉發。"
+              ]
+            ],
+            [
+              "details group py-5",
+              null,
+              [
+                "summary cursor-pointer text-base font-semibold",
+                null,
+                "「我沒問就改了，對不起。我先提醒群組裡停用這份。」"
+              ],
+              [
+                "p",
+                null,
+                "他回覆「我已經下載了」。你發現刪除群組訊息也未必能讓舊檔案消失。"
+              ]
+            ],
+            [
+              "details group py-5",
+              null,
+              [
+                "summary cursor-pointer text-base font-semibold",
+                null,
+                "「你把正確的再發一遍吧。」"
+              ],
+              [
+                "p",
+                null,
+                "他提醒你，確認過的那份就在共享資料夾。請他重新發一遍，會把查詢和澄清的工作留給他。"
+              ]
+            ]
+          ],
+          [
+            "div",
+            {
+              "data-case": ""
+            },
+            [
+              "p",
+              null,
+              [
+                "strong",
+                null,
+                "第二輪 · 「我現在不想談，今晚別誤了交稿。」你怎麼做？"
+              ]
+            ],
+            [
+              "details group py-5",
+              null,
+              [
+                "summary cursor-pointer text-base font-semibold",
+                null,
+                "「等你說沒事了我再處理。」"
+              ],
+              [
+                "p",
+                null,
+                "他可能只想暫停爭論。把更正和原諒綁在一起，交稿時間也會越來越緊。"
+              ]
+            ],
+            [
+              "details group py-5",
+              null,
+              [
+                "summary cursor-pointer text-base font-semibold",
+                null,
+                "「我先恢復確認過的順序，把新連結和更正說明發到群組裡。」"
+              ],
+              [
+                "p",
+                null,
+                "更正後可以請負責提交的人回傳檔名。再開啟提交的檔案核對署名，檔名本身無法證明順序正確。"
+              ]
+            ],
+            [
+              "details group py-5",
+              null,
+              [
+                "summary cursor-pointer text-base font-semibold",
+                null,
+                "「那以後就都由我決定了。」"
+              ],
+              [
+                "p",
+                null,
+                "他同意按時交稿，沒同意把以後的決定權交給你。先按原約定處理這一次。"
+              ]
+            ]
+          ],
+          [
+            "p reading-note",
+            {
+              "data-feedback": "",
+              "aria-live": "polite",
+              "hidden": true
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "boundary",
+      "title": "表達界線和要求別人服從有什麼區別？",
+      "content": [
+        [
+          "div fm-content-page-prose",
+          null,
+          [
+            "p",
+            null,
+            "請求說明希望對方做什麼，界線說明自己能接受什麼、接下來會怎麼做。兩者可以同時出現。夥伴可以拒絕今晚開會，你也可以拒絕用自己的名字提交未經核對的內容。"
+          ],
+          [
+            "div duo",
+            null,
+            [
+              "div",
+              null,
+              [
+                "h3",
+                null,
+                "提出請求"
+              ],
+              [
+                "p",
+                null,
+                "「下次動署名之前，能把改動發給我確認嗎？」留出討論渠道和時間的餘地。"
+              ]
+            ],
+            [
+              "div",
+              null,
+              [
+                "h3",
+                null,
+                "說明界線"
+              ],
+              [
+                "p",
+                null,
+                "「如果還沒看到最終稿，我會先保留自己的確認意見。」提前說明自己的選擇，讓對方有時間安排。"
+              ]
+            ]
+          ],
+          [
+            "p",
+            null,
+            "如果對方掌握考核權，公開拒絕可能有額外代價。可以先保留版本和時間記錄，按所在機構的規則尋求支援。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "agreement",
+      "title": "怎樣把「下次注意」變成雙方認可的約定？",
+      "content": [
+        [
+          "div fm-content-page-prose",
+          null,
+          [
+            "p",
+            null,
+            "把下次最容易出錯的時刻說具體。假如八點五十有人提出換順序，另一人暫時聯絡不上，提交人該用哪份？兩個人各自回答一次，比只問「都明白了吧」更能發現分歧。"
+          ],
+          [
+            "table compare",
+            null,
+            [
+              "thead",
+              null,
+              [
+                "tr",
+                null,
+                [
+                  "th",
+                  {
+                    "scope": "col"
+                  },
+                  "需要說清的事"
+                ],
+                [
+                  "th",
+                  {
+                    "scope": "col"
+                  },
+                  "一個可討論的提議"
+                ],
+                [
+                  "th",
+                  {
+                    "scope": "col"
+                  },
+                  "確認方式"
+                ]
+              ]
+            ],
+            [
+              "tbody",
+              null,
+              [
+                "tr",
+                null,
+                [
+                  "th",
+                  {
+                    "scope": "row"
+                  },
+                  "改動範圍"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "一个可讨论的提议"
+                  },
+                  "錯別字可直接修，署名要雙方確認。"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "确认方式"
+                  },
+                  "各舉一個例外。"
+                ]
+              ],
+              [
+                "tr",
+                null,
+                [
+                  "th",
+                  {
+                    "scope": "row"
+                  },
+                  "最終版本"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "一个可讨论的提议"
+                  },
+                  "由當天的提交人發唯一連結。"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "确认方式"
+                  },
+                  "雙方核對版本號。"
+                ]
+              ],
+              [
+                "tr",
+                null,
+                [
+                  "th",
+                  {
+                    "scope": "row"
+                  },
+                  "臨時失聯"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "一个可讨论的提议"
+                  },
+                  "已有授權時沿用最後確認稿。"
+                ],
+                [
+                  "td",
+                  {
+                    "data-label": "确认方式"
+                  },
+                  "沒有授權就聯絡負責人說明。"
+                ]
+              ]
+            ]
+          ],
+          [
+            "p",
+            null,
+            "把討論結果發給對方，聽聽他要改哪裡。對方只回「收到了」，最多說明訊息送達。等他說清同意哪幾項，再把它記成約定。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "道歉以後，怎樣判斷信任有沒有恢復？",
+      "content": [
+        [
+          "div fm-content-page-prose",
+          null,
+          [
+            "p",
+            null,
+            "夥伴願意按時交稿，可能只是想保護共同成果。他仍然可以要求每次自己檢查署名。你能觀察的是下一次修改時，自己有沒有在傳送前讓他看到差異。"
+          ],
+          [
+            "p",
+            null,
+            "假如下次他指出一處錯誤，你能不能先停下提交、確認再回覆？比起不斷問「你還生氣嗎」，兌現一次約定更能讓他判斷今後願意怎樣合作。是否繼續合作，由雙方各自決定。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "friends",
+      "title": "朋友總是臨時改約，怎麼表達不滿？",
+      "content": [
+        [
+          "div fm-content-page-prose",
+          null,
+          [
+            "p",
+            null,
+            "先把真實損失和以後的安排分開。「我今天已經到電影院了，票也退不了。你願意和我分擔這次的票錢嗎？」對方可以說明原因，也可以拒絕分擔。"
+          ],
+          [
+            "p",
+            null,
+            "下一次你可以選擇在見面後才買票。如果他更喜歡提前鎖定座位，可以各自購票。你們仍能一起看電影，也都知道臨時改約時各自要承擔什麼。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "work",
+      "title": "帶領團隊時，怎樣知道沉默意味著什麼？",
+      "content": [
+        [
+          "div fm-content-page-prose",
+          null,
+          [
+            "p",
+            null,
+            "你問能否週五交稿，全場都沒出聲。有人可能同意，有人還在等資料，也有人擔心當場反對會影響評價。先讓每個人單獨寫下自己能承諾的部分和依賴條件。"
+          ],
+          [
+            "p",
+            null,
+            "收到「週四前要拿到原圖」後，問誰能提供、最遲何時確認。如果沒人能承諾，就調整範圍或時間。私下收集意見前，說清楚誰能看到原話，避免許下做不到的保密承諾。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review",
+      "title": "回顧一次分歧，哪些變化值得看？",
+      "content": [
+        [
+          "div fm-content-page-prose",
+          null,
+          [
+            "p",
+            null,
+            "把當時的請求、對方的原話和最後的行動並排寫下來。你說「今晚改好」，他理解成「今晚提交」。兩人都很客氣，也可能第二天才發現漏交。"
+          ],
+          [
+            "p",
+            null,
+            "下次結束前，讓負責提交的人說一遍要用的檔案和時間。再遇到變化，看大家能否找到原來的約定、及時提出異議。若談到一半已經很難聽清對方，可以先看",
+            [
+              "a",
+              {
+                "href": "/zh-TW/learn/eq/regulation#return"
+              },
+              "如何暫停並回來繼續談"
+            ],
+            "。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "關係管理常見問題",
+      "content": [
+        [
+          "details group py-5",
+          {
+            "open": true
+          },
+          [
+            "summary cursor-pointer list-none text-base font-semibold",
+            null,
+            "關係管理和社交能力有什麼不同？"
+          ],
+          [
+            "p mt-3",
+            null,
+            "社交技巧可以幫你開啟話題、介紹彼此。關係管理還涉及意見衝突後怎麼辦、承諾能否落實。一個人不擅長寒暄，卻能在發現分工不公時主動調整任務，也在運用關係管理能力。"
+          ]
+        ],
+        [
+          "details group py-5",
+          {
+            "open": true
+          },
+          [
+            "summary cursor-pointer list-none text-base font-semibold",
+            null,
+            "不喜歡衝突，能做好關係管理嗎？"
+          ],
+          [
+            "p mt-3",
+            null,
+            "可以先從風險較小的分歧練起。例如朋友想早出發，你希望晚一小時，先說明自己能到的時間，問他最晚幾點要到目的地。雙方能說出限制，就有機會找到都能接受的安排。"
+          ]
+        ],
+        [
+          "details group py-5",
+          null,
+          [
+            "summary cursor-pointer list-none text-base font-semibold",
+            null,
+            "拒絕別人一定要給出理由嗎？"
+          ],
+          [
+            "p mt-3",
+            null,
+            "日常請求可以簡短回答，尤其當理由涉及隱私時。若之前已經答應過，對方據此做了安排，就儘早說明變化和受影響的部分。能提供替代方案時，也要先確認自己確實做得到。"
+          ]
+        ],
+        [
+          "details group py-5",
+          null,
+          [
+            "summary cursor-pointer list-none text-base font-semibold",
+            null,
+            "對方一直不回覆，還需要繼續道歉嗎？"
+          ],
+          [
+            "p mt-3",
+            null,
+            "如果已經清楚說明自己的責任和補救行動，先給對方空間。出現新的重要進展，例如誤發的檔案已經更正，可以簡短告知。反覆要求對方表態，可能讓他又多了一項安慰你的任務。"
+          ]
+        ],
+        [
+          "details group py-5",
+          null,
+          [
+            "summary cursor-pointer list-none text-base font-semibold",
+            null,
+            "提出界線後對方生氣，說明我說錯了嗎？"
+          ],
+          [
+            "p mt-3",
+            null,
+            "生氣可能來自失望，也可能與你說話的方式有關。回看你是否用了羞辱或威脅性的表達，是否臨時改變了承諾。需要時可以為表達方式道歉，同時保留自己合理的時間和精力限制。"
+          ]
+        ],
+        [
+          "details group py-5",
+          null,
+          [
+            "summary cursor-pointer list-none text-base font-semibold",
+            null,
+            "兩個人無法達成一致怎麼辦？"
+          ],
+          [
+            "p mt-3",
+            null,
+            "先找出仍能共同確認的部分，再寫下分歧會影響誰、何時必須決定。工作中可按約定請負責人裁定，私人關係裡可以暫緩共同計劃。如果持續出現威脅或強迫，優先考慮安全和可靠的支援。"
+          ]
+        ]
+      ]
+    }
+  ]
+}
