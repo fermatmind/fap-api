@@ -10,6 +10,7 @@ use App\Services\SeoCouncil\Platform12\Platform12RuntimeControl;
 use Carbon\CarbonImmutable;
 use Illuminate\Database\ConnectionInterface;
 use Illuminate\Http\Client\ConnectionException;
+use Illuminate\Http\Client\RequestException;
 use Illuminate\Support\Facades\DB;
 use InvalidArgumentException;
 use Throwable;
@@ -291,7 +292,7 @@ final readonly class Platform12NotificationOutbox
                 $updated === 1 ? 'DELIVERED' : 'DELIVERY_STATE_LOST',
                 $missionVerdict,
             );
-        } catch (Platform12DeliveryAcknowledgementUnknown|ConnectionException|\Illuminate\Http\Client\RequestException) {
+        } catch (Platform12DeliveryAcknowledgementUnknown|ConnectionException|RequestException) {
             $connection->table('seo_council_notification_outbox')
                 ->where('notification_id', $notificationId)->where('lease_token_hash', $dispatchHash)
                 ->update(['status' => 'failed', 'last_error_code' => 'DELIVERY_ACK_UNKNOWN',
