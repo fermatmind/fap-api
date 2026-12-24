@@ -28,6 +28,7 @@ use App\Services\Career\Bundles\CareerJobDetailDegradedShellBuilder;
 use App\Services\Career\Bundles\CareerJobListBundleBuilder;
 use App\Services\Career\Dataset\CareerPublicDatasetContractBuilder;
 use App\Support\PublicProjectionCache as Cache;
+use Illuminate\Database\QueryException;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Str;
@@ -629,7 +630,7 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
 
             try {
                 WarmCareerJobDetailProjection::dispatch($slug, $publicLocale);
-            } catch (\Throwable $throwable) {
+            } catch (Throwable $throwable) {
                 Cache::forget($dispatchKey);
                 Log::warning('career_job_detail_warm_dispatch_failed', [
                     'slug' => $slug,
@@ -637,7 +638,7 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
                     'error_class' => $throwable::class,
                 ]);
             }
-        } catch (\Throwable $throwable) {
+        } catch (Throwable $throwable) {
             Log::warning('career_job_detail_warm_dispatch_guard_failed', [
                 'slug' => $slug,
                 'locale' => $publicLocale,
@@ -807,7 +808,7 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
                 $snapshotBackedProjectionItem,
                 $conversionClosure,
             );
-        } catch (\Throwable $throwable) {
+        } catch (Throwable $throwable) {
             return $this->offlineBootstrapFailure(
                 'build_detail_payload',
                 $this->offlineBootstrapBuildErrorCategory($throwable),
@@ -838,7 +839,7 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
                 $payload,
                 $snapshotBackedProjectionItem,
             );
-        } catch (\Throwable) {
+        } catch (Throwable) {
             return $this->offlineBootstrapFailure(
                 'publish_cache_payload',
                 'cache_publish_failed',
@@ -1133,7 +1134,7 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
                 array_keys($entries),
                 fn (): array => $this->activateStagedJobDetailReadModels(array_values($entries)),
             );
-        } catch (\Throwable $throwable) {
+        } catch (Throwable $throwable) {
             return [
                 'status' => 'blocked',
                 'entries' => [],
@@ -1399,7 +1400,7 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
                 Cache::forget($this->jobDetailNegativeKey($slug, $locale));
                 Cache::forget($this->jobDetailCacheKey($slug, $locale));
             }
-        } catch (\Throwable $throwable) {
+        } catch (Throwable $throwable) {
             foreach (array_reverse($attempted) as $key) {
                 [$slug, $locale] = explode('|', $key, 2);
                 $snapshot = $snapshots[$key];
@@ -1603,7 +1604,7 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
                         $this->directoryLastRebuildDurationKey($locale),
                         round((hrtime(true) - $started) / 1_000_000, 3),
                     );
-                } catch (\Throwable) {
+                } catch (Throwable) {
                     // A telemetry write must not mask the activation failure.
                     continue;
                 }
@@ -1753,7 +1754,7 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
             }
 
             return $versions;
-        } catch (\Throwable $throwable) {
+        } catch (Throwable $throwable) {
             foreach ($jobIndexSnapshots as $locale => $snapshot) {
                 $this->restoreJobIndexPointerSnapshot($locale, false, $snapshot);
             }
@@ -1825,7 +1826,7 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
                 }
                 Cache::forever($this->jobIndexActivatedAtKey($locale, $includeNonIndexable), now()->timestamp);
             }
-        } catch (\Throwable $throwable) {
+        } catch (Throwable $throwable) {
             foreach (array_reverse($attempted) as $locale) {
                 $this->restoreJobIndexPointerSnapshot(
                     $locale,
@@ -2055,7 +2056,7 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
             $started = hrtime(true);
             try {
                 return $rebuild();
-            } catch (\Throwable $throwable) {
+            } catch (Throwable $throwable) {
                 $this->logDirectoryCacheState($normalizedLocale, 'stale', is_string($currentVersion) ? $currentVersion : null, [
                     'rebuild' => 'failed',
                     'error_class' => $throwable::class,
@@ -2185,7 +2186,7 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
                     $preserveActiveAsLkg ? $snapshots[$locale]['active']['value'] : null,
                 );
             }
-        } catch (\Throwable $throwable) {
+        } catch (Throwable $throwable) {
             foreach (array_reverse($attempted) as $locale) {
                 $this->restoreDirectoryPointerSnapshot($locale, $snapshots[$locale]);
             }
@@ -2204,7 +2205,7 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
     {
         try {
             Cache::forget($this->directoryReadModelCacheKey($locale));
-        } catch (\Throwable $throwable) {
+        } catch (Throwable $throwable) {
             Log::warning('career_directory_legacy_cache_cleanup_failed', [
                 'locale' => $locale,
                 'error_class' => $throwable::class,
@@ -2403,12 +2404,12 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
         return round((hrtime(true) - $started) / 1_000_000, 3);
     }
 
-    private function offlineBootstrapBuildErrorCategory(\Throwable $throwable): string
+    private function offlineBootstrapBuildErrorCategory(Throwable $throwable): string
     {
-        for ($candidate = $throwable; $candidate instanceof \Throwable; $candidate = $candidate->getPrevious()) {
+        for ($candidate = $throwable; $candidate instanceof Throwable; $candidate = $candidate->getPrevious()) {
             $sqlState = (string) $candidate->getCode();
             $driverCode = null;
-            if ($candidate instanceof \Illuminate\Database\QueryException) {
+            if ($candidate instanceof QueryException) {
                 $sqlState = (string) ($candidate->errorInfo[0] ?? $sqlState);
                 $driverCode = $candidate->errorInfo[1] ?? null;
             } elseif ($candidate instanceof \PDOException) {
@@ -2422,7 +2423,7 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
             ) {
                 return 'database_transient_read';
             }
-            if ($candidate instanceof \Illuminate\Database\QueryException || $candidate instanceof \PDOException) {
+            if ($candidate instanceof QueryException || $candidate instanceof \PDOException) {
                 return 'database_permanent_read';
             }
         }
@@ -2888,7 +2889,7 @@ final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposur
     {
         try {
             Cache::forget($this->jobIndexCacheKey($locale, $includeNonIndexable));
-        } catch (\Throwable $throwable) {
+        } catch (Throwable $throwable) {
             Log::warning('career_job_index_legacy_cache_cleanup_failed', [
                 'locale' => $locale,
                 'error_class' => $throwable::class,
