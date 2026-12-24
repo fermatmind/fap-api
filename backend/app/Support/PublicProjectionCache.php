@@ -4,7 +4,12 @@ declare(strict_types=1);
 
 namespace App\Support;
 
+use App\Services\Career\PublicProjectionMigration;
+use App\Services\Ops\CacheLifecycleAlerts;
+use Illuminate\Cache\RedisStore;
+use Illuminate\Contracts\Cache\Repository;
 use Illuminate\Support\Facades\Cache;
+use Illuminate\Support\Facades\File;
 
 /** Routes only declared public projections; queue, locks and unknown keys stay put. */
 final class PublicProjectionCache
@@ -70,7 +75,7 @@ final class PublicProjectionCache
     public static function writeState(array $state): void
     {
         $path = self::statePath();
-        \Illuminate\Support\Facades\File::ensureDirectoryExists(dirname($path), 0770);
+        File::ensureDirectoryExists(dirname($path), 0770);
         $temporary = $path.'.tmp';
         if (file_put_contents($temporary, json_encode($state, JSON_THROW_ON_ERROR), LOCK_EX) === false) {
             throw new \RuntimeException('Public projection state write failed.');
@@ -84,7 +89,7 @@ final class PublicProjectionCache
         }
     }
 
-    public static function store(?string $name = null): \Illuminate\Contracts\Cache\Repository
+    public static function store(?string $name = null): Repository
     {
         if ($name !== null) {
             return Cache::store($name);
@@ -150,7 +155,7 @@ final class PublicProjectionCache
         $expiring = [];
         foreach ($repositories as $repository) {
             $store = $repository->getStore();
-            if (! $store instanceof \Illuminate\Cache\RedisStore) {
+            if (! $store instanceof RedisStore) {
                 continue; // Local array/file stores are not deployed Redis projections.
             }
             $ttls = $store->connection()->pipeline(function ($pipeline) use ($store, $keys): void {
@@ -180,7 +185,7 @@ final class PublicProjectionCache
             return $operation();
         }
         $path = dirname(self::statePath()).'/public_projection.lock';
-        \Illuminate\Support\Facades\File::ensureDirectoryExists(dirname($path), 0770);
+        File::ensureDirectoryExists(dirname($path), 0770);
         $lease = fopen($path, 'c');
         if ($lease === false) {
             throw new \RuntimeException('Public projection mutation lock unavailable.');
@@ -235,16 +240,16 @@ final class PublicProjectionCache
                 $store = self::store();
                 $value = $store->$method(...$arguments);
                 if ($method === 'get' && $value === null && preg_match('/^career:public-authority:job-index:v3:(en|zh-CN):public:active$/D', $key)) {
-                    app(\App\Services\Ops\CacheLifecycleAlerts::class)->observe('projection_integrity', false, true);
+                    app(CacheLifecycleAlerts::class)->observe('projection_integrity', false, true);
                 }
                 if ($method === 'get' && $value === null && preg_match('/^(career:public-authority:.*):versions:([^:]+)$/D', $key, $version)
                     && ($store->get($version[1].':active') === $version[2] || $store->get($version[1].':lkg') === $version[2])) {
-                    app(\App\Services\Ops\CacheLifecycleAlerts::class)->observe('projection_integrity', false, true);
+                    app(CacheLifecycleAlerts::class)->observe('projection_integrity', false, true);
                 }
 
                 return $value;
             } catch (\Throwable $error) {
-                app(\App\Services\Ops\CacheLifecycleAlerts::class)->observe('projection_integrity', false, true);
+                app(CacheLifecycleAlerts::class)->observe('projection_integrity', false, true);
                 throw $error;
             }
         }
@@ -259,7 +264,7 @@ final class PublicProjectionCache
                 return Cache::$method(...$arguments);
             }
             if ($method !== 'forget') {
-                \App\Services\Career\PublicProjectionMigration::headroom();
+                PublicProjectionMigration::headroom();
             }
             if ($mode === 'isolated') {
                 return self::store()->$method(...$arguments);
@@ -295,7 +300,7 @@ final class PublicProjectionCache
                 return $result;
             } catch (\Throwable $error) {
                 self::changed(true);
-                app(\App\Services\Ops\CacheLifecycleAlerts::class)->observe('redis_capacity', false, true);
+                app(CacheLifecycleAlerts::class)->observe('redis_capacity', false, true);
                 throw $error;
             }
         });
