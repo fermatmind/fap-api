@@ -38,9 +38,9 @@ use Throwable;
  */
 final class PublicCareerAuthorityResponseCache implements CareerJobDetailExposureReadiness, CareerJobDetailExposureReadinessBatch
 {
-    public const DATASET_HUB_CACHE_KEY = 'career:public-authority:dataset-hub:v3';
+    public const DATASET_HUB_CACHE_KEY = 'career:public-authority:dataset-hub:v4';
 
-    public const DATASET_METHOD_CACHE_KEY = 'career:public-authority:dataset-method:v3';
+    public const DATASET_METHOD_CACHE_KEY = 'career:public-authority:dataset-method:v4';
 
     public const LAUNCH_GOVERNANCE_CLOSURE_CACHE_KEY = 'career:public-authority:launch-governance-closure:v1';
 
