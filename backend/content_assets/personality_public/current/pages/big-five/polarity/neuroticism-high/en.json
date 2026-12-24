@@ -23,12 +23,16 @@
       "evidence_notes": [],
       "faq": [
         {
+          "answer": "Recall the moment before opening the page. What information did you need? If you knew there would be no update today, what would still be on your mind? Both motives can coexist.",
+          "question": "Am I looking for news or feeling worried?"
+        },
+        {
           "answer": "No. A personality range cannot establish or rule out an anxiety disorder. Clinical assessment considers symptoms, their impact, and relevant circumstances using different evidence.",
           "question": "Does a high result mean I have an anxiety disorder?"
         },
         {
-          "answer": "No. Worry shows that something has your attention. Accuracy requires checking the relevant facts and outcomes. Emotional intensity is not an accuracy score.",
-          "question": "Does worrying more mean I notice risks more accurately?"
+          "answer": "Offer to update them yourself. “I appreciate you asking. I’ll tell everyone as soon as I hear. Can we talk about something else tonight?”",
+          "question": "How can I ask family to stop checking in about a result?"
         },
         {
           "answer": "Yes, those descriptions can coexist. Performance depends on the task and other factors, and completing it does not show that you felt little distress. Assess experience and performance separately.",
@@ -37,14 +41,6 @@
         {
           "answer": "That cannot be inferred from a high domain label. Read individual facets only if your report actually provides their scores under the relevant measure.",
           "question": "Are all my Neuroticism facets high?"
-        },
-        {
-          "answer": "Start with the difficulty you want to address, such as repeated checking that interrupts work or distress after a disagreement. A concrete change in daily life is easier to evaluate than pursuing a range label. The practical attempt on this page does not promise a score change.",
-          "question": "Should lowering the score be my main goal?"
-        },
-        {
-          "answer": "No. Observation is optional. You can seek qualified support whenever distress, effects on daily life, or safety concerns make it useful; you do not need another test or a completed diary.",
-          "question": "Do I need to finish observing myself before asking for help?"
         }
       ],
       "framework": "big_five",
@@ -95,15 +91,15 @@
       "schema_runtime_eligible": true,
       "sections": [
         {
-          "body": "Neuroticism concerns differences in the tendency to experience negative emotions. A high position can point toward reporting more worry, irritation, discouragement, embarrassment, or feelings of being overwhelmed within the content covered by the measure. It does not require every feeling to be present or every situation to be difficult. The [official IPIP facet items](https://ipip.ori.org/newNEOFacetsKey.htm) illustrate these different experiences in the NEO-related approach; they do not define your report's high cutoff.\n\nThe useful question is which experiences recur and where. You can feel anxious while completing a task competently. You can also feel unsettled after a practical problem has been resolved. Neither outward composure nor task completion tells us exactly what you felt.\n\nThis is not a test of whether your concerns are correct. A strong feeling can prompt a useful question, but evidence and relevant knowledge are needed to evaluate the answer. More worry does not establish better judgment, empathy, or preparation.",
-          "heading": "What the high end describes",
+          "body": "Two friends each check an application portal three times in half an hour.\n\nOne keeps picturing the filename of the attachment. Even with a receipt, the thought of uploading the wrong file makes it hard to concentrate.\n\nThe other needs a reference number to book an appointment and feels calm while waiting.",
+          "heading": "Three status checks. What were you waiting for?",
           "key": "section-01-a5e8f45849",
           "kind": "markdown"
         },
         {
-          "body": "To interpret high, check the questionnaire version, scoring direction, and the rule used to name the range. A score can describe a location on a scale or a comparison with a defined reference group. Those meanings should not be assumed interchangeable.\n\nA score out of 100 is not automatically a percentile. A percentile requires a reference population and a specified conversion; language, sample, and version matter. This guide cannot supply missing cutoffs, a personal percentile, or an uncertainty interval.\n\nIf your result is near a boundary, read the neighboring description as another set of possibilities. A small numerical difference does not establish a separate personality type. Before comparing results over time, check whether the measure and instructions stayed the same and consider the circumstances you had in mind when answering.",
-          "heading": "Read the label in the context of its measure",
-          "key": "section-02-6670741065",
+          "body": "| Range | What you might notice |\n| --- | --- |\n| [Lower](/en/personality/big-five/neuroticism-low) | Unpleasant feelings may be milder or less frequent |\n| [Middle](/en/personality/big-five/neuroticism-mid) | Reactions may differ markedly across pressures |\n| **Higher** | Unpleasant feelings may be stronger or more frequent |\n\nOne person may recognize examples in several rows. The instrument’s scoring guide determines how it assigns a range.",
+          "heading": "How the three ranges of Neuroticism compare",
+          "key": "range",
           "kind": "markdown"
         },
         {
@@ -119,12 +115,6 @@
           "kind": "markdown"
         },
         {
-          "body": "A working hypothesis could be: after a routine revision is accepted and no new issue has appeared, I often worry about its meaning and reopen the feedback while trying to do another task. Keep that same target when looking for an exception.\n\nA naturally occurring comparable occasion would be another accepted revision where, without imposing a new checking rule, you report little lingering worry and do not repeatedly reopen the message. If you stay away from the message but still feel highly worried, only the checking behavior is absent. If there was no feedback, or the revision remains unresolved, you did not have the relevant opportunity.\n\nRecord comparable opportunities with the behavior absent as well as present. Repeated occurrences can justify keeping the limited interpretation for now. If the pattern appears mainly with one relationship or unclear requests, narrow it to that context. If you lack comparable occasions or did not note your feelings, suspend the conclusion. One exception does not erase an often pattern, and failing to find one does not prove it universal.",
-          "heading": "Check a narrow interpretation against ordinary exceptions",
-          "key": "section-05-4e2c66fcce",
-          "kind": "markdown"
-        },
-        {
           "body": "For a low-stakes revision that has genuinely been accepted, you could write down what was requested, what you completed, and whether any action remains. Choose a reasonable time to revisit the message if needed, while remaining responsive to new information or real deadlines.\n\nMark this as a deliberate change in conditions. Record whether unnecessary reopening decreases, whether the next task is less interrupted, and how you actually feel. Reduced checking with unchanged worry is a different outcome from feeling less worried. Neither outcome establishes a change in personality.\n\nKeep the arrangement if it helps the concrete task without neglecting an obligation. Revise or stop it if it increases distress, misses necessary information, or does not help. It is an optional organizational attempt, not a treatment or an instruction to dismiss every concern.",
           "heading": "Try a practical change and evaluate its actual effect",
           "key": "section-06-9cd8e6b14c",
@@ -137,9 +127,15 @@
           "kind": "markdown"
         },
         {
-          "body": "Read the [Neuroticism overview](/en/personality/big-five/neuroticism) for the broader dimension. The [mid-range guide](/en/personality/big-five/neuroticism-mid) explains why a central position does not imply ideal emotional balance, while the [low-range guide](/en/personality/big-five/neuroticism-low) separates less negative emotion from care and reliable action.\n\nUse the [facet guide](/en/personality/big-five/facets) when different kinds of discomfort need distinguishing. Its vocabulary helps frame questions; it does not add measurements to your report.",
-          "heading": "Choose the next explanation you need",
-          "key": "section-08-ee12c53349",
+          "body": "It may help to ask for company, a fact check or a plan. Each gives the listener a different way to respond.\n\n> “I know the result isn’t due yet. I feel on edge. Could you listen for a few minutes?”\n\nA friend can ask whether you want to keep talking or do something together. There is no need to reach a verdict straight away.",
+          "heading": "Tell someone what kind of support would help",
+          "key": "conversation",
+          "kind": "markdown"
+        },
+        {
+          "body": "When an important plan changes, these six questions help distinguish different experiences within Neuroticism.\n\n| Facet | A question to consider |\n| --- | --- |\n| [Anxiety](/en/personality/big-five/facets/anxiety) | How readily do you worry while the news is uncertain? |\n| [Anger](/en/personality/big-five/facets/anger) | How irritated do you feel about the cancellation? |\n| [Depression](/en/personality/big-five/facets/depression) | How easily do you feel discouraged when plans fall through? |\n| [Self-Consciousness](/en/personality/big-five/facets/self-consciousness) | How much do you fear embarrassment when explaining the change in public? |\n| [Impulsiveness](/en/personality/big-five/facets/impulsiveness) | How hard is it to resist an urge for immediate relief? |\n| [Vulnerability](/en/personality/big-five/facets/vulnerability) | How easily do you feel overwhelmed by several urgent demands? |\n\nThe facet names follow the NEO framework. See the [corresponding IPIP items](https://ipip.ori.org/newNEOFacetsKey.htm). These examples are for reflection. A domain score alone cannot tell you the six facet scores.",
+          "heading": "Six facets of Neuroticism in everyday life",
+          "key": "facets",
           "kind": "markdown"
         }
       ],
@@ -151,7 +147,7 @@
       "slug": "big-five/neuroticism-high",
       "source_hash": "bbd35b7d7e114e34c7d6ab2e529349dd2281a6300154be56a2a5cb593dbbc34c",
       "source_package": "big-five-local-content-candidate-20261008",
-      "summary": "High Neuroticism in the Big Five points toward more negative emotional experience on a particular measure. It does not establish poor coping, accurate threat detection, or a mental-health diagnosis.",
+      "summary": "Higher Neuroticism can involve more frequent or intense worry, frustration or low mood under strain. The most noticeable feeling varies from person to person.",
       "title": "High Neuroticism in the Big Five: Worry and Negative Feelings"
     },
     "personality_public_content_asset_v2": {
@@ -168,5 +164,5 @@
     }
   },
   "payload_contract": "personality_public_asset.v2",
-  "source_content_sha256": "f5d86b671f2a0da5bd280776d30fd0ef2df9a16bec6e214634338346b424d27a"
+  "source_content_sha256": "6f0fcf945c513b6af8026d34b519f11b0f945f4ee916681d0e154021e981d264"
 }
