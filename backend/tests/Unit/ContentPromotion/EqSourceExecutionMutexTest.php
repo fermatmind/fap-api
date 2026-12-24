@@ -20,7 +20,7 @@ final class EqSourceExecutionMutexTest extends TestCase
         $script = <<<'SCRIPT'
 require $argv[1].'/vendor/autoload.php';
 $lock = App\Services\ContentPromotion\EqSourceExecutionMutex::acquire($argv[2], $argv[3]);
-$child = proc_open([PHP_BINARY, '-r', 'usleep(600000);file_put_contents($argv[1], "done");', $argv[2].'/done'], [0=>['file','/dev/null','r'],1=>['file','/dev/null','w'],2=>['file','/dev/null','w'],3=>$lock], $pipes);
+$child = proc_open([PHP_BINARY, '-r', 'usleep(600000);file_put_contents($argv[1].".tmp", "done");rename($argv[1].".tmp", $argv[1]);', $argv[2].'/done'], [0=>['file','/dev/null','r'],1=>['file','/dev/null','w'],2=>['file','/dev/null','w'],3=>$lock], $pipes);
 echo "phase_started"; flush();
 usleep(3000000);
 proc_close($child);

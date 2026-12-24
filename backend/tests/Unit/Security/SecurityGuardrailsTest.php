@@ -6,8 +6,10 @@ namespace Tests\Unit\Security;
 
 use App\Http\Controllers\API\V0_3\AccountController;
 use App\Http\Controllers\API\V0_3\AttemptReadController;
+use App\Http\Controllers\API\V0_3\AuthGuestController;
 use App\Http\Controllers\API\V0_3\CommerceController;
 use App\Http\Controllers\API\V0_3\MbtiAttributionEventController;
+use App\Http\Middleware\ResolveAnonId;
 use Illuminate\Routing\Route;
 use RecursiveDirectoryIterator;
 use RecursiveIteratorIterator;
@@ -654,17 +656,11 @@ final class SecurityGuardrailsTest extends TestCase
 
     public function test_v03_auth_guest_route_wiring_and_middleware_contract(): void
     {
-        $source = file_get_contents(base_path('routes/api.php'));
-        $this->assertIsString($source);
-
-        $this->assertMatchesRegularExpression(
-            '/Route::middleware\(\s*[\'"]throttle:api_auth[\'"]\s*\)\s*->\s*group\s*\(\s*function\s*\(\s*\)\s*\{/s',
-            $source
-        );
-        $this->assertMatchesRegularExpression(
-            '/Route::post\(\s*[\'"]\/auth\/guest[\'"]\s*,\s*AuthGuestV03Controller::class\s*\)\s*->\s*middleware\(\s*\\\\App\\\\Http\\\\Middleware\\\\ResolveAnonId::class\s*\)\s*;/s',
-            $source
-        );
+        $route = app('router')->getRoutes()->match(request()->create('/api/v0.3/auth/guest', 'POST'));
+        $this->assertSame(['POST'], $route->methods());
+        $this->assertSame(AuthGuestController::class, $route->getActionName());
+        $this->assertContains('throttle:api_auth', $route->gatherMiddleware());
+        $this->assertContains(ResolveAnonId::class, $route->gatherMiddleware());
     }
 
     public function test_public_account_bootstrap_routes_keep_exact_controller_and_auth_throttle(): void
