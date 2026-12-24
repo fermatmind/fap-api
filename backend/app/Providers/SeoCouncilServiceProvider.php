@@ -25,7 +25,10 @@ use App\Services\SeoCouncil\Platform12\Model\FakeSeoCouncilModelClient;
 use App\Services\SeoCouncil\Platform12\Model\HttpSeoCouncilModelClient;
 use App\Services\SeoCouncil\Platform12\Model\SeoCouncilModelClient;
 use App\Services\SeoCouncil\Platform12\Notification\OpsAlertNotificationTransport;
+use App\Services\SeoCouncil\Platform12\Notification\Platform12MailNotificationTransport;
 use App\Services\SeoCouncil\Platform12\Notification\Platform12NotificationTransport;
+use App\Services\SeoCouncil\Platform12\Platform12EvidenceReader;
+use App\Services\SeoCouncil\Platform12\Platform12ProductionEvidenceReader;
 use App\Services\SeoCouncil\Policy\CouncilAdmissionGateway;
 use App\Services\SeoCouncil\Policy\PolicyGatewayCouncilAdmissionGateway;
 use App\Services\SeoCouncil\TechnicalDiagnosis\DenyOnlyTechnicalDiagnosisRuntimeGate;
@@ -42,8 +45,8 @@ final class SeoCouncilServiceProvider extends ServiceProvider
 {
     public function register(): void
     {
-        $this->app->bind(\App\Services\SeoCouncil\Platform12\Platform12EvidenceReader::class,
-            \App\Services\SeoCouncil\Platform12\Platform12ProductionEvidenceReader::class);
+        $this->app->bind(Platform12EvidenceReader::class,
+            Platform12ProductionEvidenceReader::class);
         $this->app->bind(CouncilAdmissionGateway::class, PolicyGatewayCouncilAdmissionGateway::class);
         $this->app->bind(CompetitiveRunner::class, CompetitiveCoordinator::class);
         $this->app->bind(CompetitiveRuntimeGate::class, DenyOnlyCompetitiveRuntimeGate::class);
@@ -71,7 +74,7 @@ final class SeoCouncilServiceProvider extends ServiceProvider
         $this->app->singleton(FakeSeoCouncilModelClient::class);
         $this->app->bind(Platform12NotificationTransport::class, static fn ($app) => match (config('seo_council_mail.channel', 'webhook')) {
             'webhook' => $app->make(OpsAlertNotificationTransport::class),
-            'email' => $app->make(\App\Services\SeoCouncil\Platform12\Notification\Platform12MailNotificationTransport::class),
+            'email' => $app->make(Platform12MailNotificationTransport::class),
             default => throw new \RuntimeException('NOTIFICATION_CHANNEL_INVALID'),
         });
         $this->app->singleton(

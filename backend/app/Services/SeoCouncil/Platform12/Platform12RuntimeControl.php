@@ -6,6 +6,7 @@ namespace App\Services\SeoCouncil\Platform12;
 
 use App\Services\SeoAgentPolicyGateway\PolicyGatewayRegistry;
 use App\Services\SeoCouncil\Governance\RuntimeCapabilitySnapshotBuilder;
+use Illuminate\Contracts\Cache\Repository;
 use Illuminate\Support\Facades\Cache;
 use Throwable;
 
@@ -228,7 +229,7 @@ final class Platform12RuntimeControl
             && $this->policy->dependencyStatus() === 'READY';
     }
 
-    private function store(): \Illuminate\Contracts\Cache\Repository
+    private function store(): Repository
     {
         $name = (string) config('seo_council.runtime_cache_store', config('cache.default'));
         $driver = config('cache.stores.'.$name.'.driver');

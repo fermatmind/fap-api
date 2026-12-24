@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace App\Services\SeoCouncil\Platform12\Operations;
 
+use App\Services\SeoAgentGovernance\SeoRegistryHasher;
+use App\Support\SchemaBaseline;
 use Carbon\CarbonImmutable;
 use Illuminate\Support\Facades\DB;
 use Throwable;
@@ -28,7 +30,7 @@ final readonly class Platform12TraceDrilldownReadService
         $page = max(1, min($page, (int) ceil(self::MAX_QUERY_ROWS / self::PER_PAGE)));
         try {
             $connection = (string) config('seo_council.connection', 'seo_intel');
-            if (! \App\Support\SchemaBaseline::tableExists('seo_council_runs', $connection)) {
+            if (! SchemaBaseline::tableExists('seo_council_runs', $connection)) {
                 return $this->envelope('unavailable', [], $page, null);
             }
             $query = DB::connection($connection)->table('seo_council_runs')
@@ -97,7 +99,7 @@ final readonly class Platform12TraceDrilldownReadService
 
     private function sourceChecks(?array $scheduled, array $receipt, string $hash): array
     {
-        if ($scheduled === null || ! hash_equals(app(\App\Services\SeoAgentGovernance\SeoRegistryHasher::class)->hashWithout($receipt, 'receipt_hash'), $hash)) {
+        if ($scheduled === null || ! hash_equals(app(SeoRegistryHasher::class)->hashWithout($receipt, 'receipt_hash'), $hash)) {
             return [];
         }
         $allowed = ['gsc_scheduled_receipt', 'scheduled_runtime_probe', 'public_api_health',

@@ -8,13 +8,17 @@ use App\Services\SeoAgentEvidence\Competitive\CompetitiveEvidenceBoundaryGuard;
 use App\Services\SeoAgentEvidence\Competitive\CompetitivePageProjector;
 use App\Services\SeoAgentEvidence\Competitive\CompetitivePolicySemanticReviewer;
 use App\Services\SeoAgentEvidence\Competitive\CompetitiveSourceRegistry;
+use App\Services\SeoAgentEvidence\Contracts\SeoEvidenceCanonicalHasher;
 use App\Services\SeoAgentEvidence\External\ExternalContentGateway;
 use App\Services\SeoAgentEvidence\External\ExternalContentGatewayException;
 use App\Services\SeoAgentEvidence\External\ExternalContentTransport;
 use App\Services\SeoAgentEvidence\External\ExternalDnsResolver;
+use App\Services\SeoAgentEvidence\External\ExternalInjectionScanner;
 use App\Services\SeoAgentEvidence\External\NativeExternalDnsResolver;
 use App\Services\SeoAgentEvidence\External\PinnedTlsExternalContentTransport;
 use App\Services\SeoAgentEvidence\External\RobotsPolicyEvaluator;
+use App\Services\SeoAgentEvidence\Privacy\SeoPrivateDataScanner;
+use App\Services\SeoAgentEvidence\Privacy\SeoQueryHmac;
 use InvalidArgumentException;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\TestCase;
@@ -124,7 +128,7 @@ final class SeoPlatform11G2GatewayAdapterTest extends TestCase
     #[DataProvider('competitivePolicyResponseBudgets')]
     public function test_competitive_gateway_retries_timeout_once_and_auto_reviews_safe_policy_drift(int $policyBytes, int $reviewedBudget, int $expectedBudget, bool $ready): void
     {
-        $hasher = app(\App\Services\SeoAgentEvidence\Contracts\SeoEvidenceCanonicalHasher::class);
+        $hasher = app(SeoEvidenceCanonicalHasher::class);
         $transport = new class($policyBytes) implements ExternalContentTransport
         {
             public function __construct(private readonly int $policyBytes) {}
@@ -224,10 +228,10 @@ final class SeoPlatform11G2GatewayAdapterTest extends TestCase
         $gateway = new ExternalContentGateway(
             $dns,
             $transport,
-            app(\App\Services\SeoAgentEvidence\External\ExternalInjectionScanner::class),
-            app(\App\Services\SeoAgentEvidence\Privacy\SeoPrivateDataScanner::class),
+            app(ExternalInjectionScanner::class),
+            app(SeoPrivateDataScanner::class),
             $hasher,
-            app(\App\Services\SeoAgentEvidence\Privacy\SeoQueryHmac::class),
+            app(SeoQueryHmac::class),
             new RobotsPolicyEvaluator,
             app(CompetitivePageProjector::class),
         );

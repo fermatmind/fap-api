@@ -19,6 +19,7 @@ use App\Services\Career\CareerRecommendationCompiler;
 use App\Services\Career\PublicCareerAuthorityResponseCache;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\DB;
+use Tests\Concerns\UsesCareerDetailCacheFixture;
 use Tests\Fixtures\Career\CareerFoundationFixture;
 use Tests\Fixtures\Career\CareerRuntimePublishProjectionVisibilityFixture;
 use Tests\TestCase;
@@ -26,7 +27,7 @@ use Tests\TestCase;
 final class CareerJobListApiTest extends TestCase
 {
     use RefreshDatabase;
-    use \Tests\Concerns\UsesCareerDetailCacheFixture;
+    use UsesCareerDetailCacheFixture;
 
     private const DISPLAY_COMPONENT_ORDER = CareerDisplayAssetComponentContract::SUPPORTED_COMPONENTS;
 

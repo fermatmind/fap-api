@@ -11,6 +11,7 @@ use App\Services\SeoCouncil\Competitive\CompetitiveModeRegistry;
 use App\Services\SeoCouncil\Competitive\CompetitiveRunner;
 use App\Services\SeoCouncil\Competitive\CompetitiveRuntimeGate;
 use App\Services\SeoCouncil\Competitive\ReadOnlyCompetitiveEvidenceBundleLoader;
+use App\Services\SeoCouncil\Contracts\CouncilContractValidator;
 use App\Services\SeoCouncil\Contracts\MissionRequestData;
 use App\Services\SeoCouncil\Entrypoints\LocalSkillMissionAdapter;
 use App\Services\SeoCouncil\Governance\RoleCapabilityBindingRegistry;
@@ -184,7 +185,7 @@ final class SeoPlatform11G4CompetitiveCouncilTest extends TestCase
         return MissionRequestData::fromInput(
             $this->mission($suffix, $includeMeasurement),
             'cli',
-            app(\App\Services\SeoCouncil\Contracts\CouncilContractValidator::class),
+            app(CouncilContractValidator::class),
             app(SeoRegistryHasher::class),
         );
     }

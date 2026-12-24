@@ -6,6 +6,7 @@ namespace App\Services\SeoCouncil\Persistence;
 
 use App\Services\SeoCouncil\Platform12\Platform12FrozenMission;
 use App\Services\SeoCouncil\Platform12\Platform12RuntimeControl;
+use App\Support\SchemaBaseline;
 use Illuminate\Database\ConnectionInterface;
 use Illuminate\Support\Facades\DB;
 use Throwable;
@@ -248,8 +249,8 @@ final class CouncilRunRepository
     private function storageReady(): bool
     {
         try {
-            return \App\Support\SchemaBaseline::tableExists('seo_council_runs', $this->connectionName())
-                && \App\Support\SchemaBaseline::tableExists('seo_council_run_receipts', $this->connectionName());
+            return SchemaBaseline::tableExists('seo_council_runs', $this->connectionName())
+                && SchemaBaseline::tableExists('seo_council_run_receipts', $this->connectionName());
         } catch (Throwable) {
             return false;
         }

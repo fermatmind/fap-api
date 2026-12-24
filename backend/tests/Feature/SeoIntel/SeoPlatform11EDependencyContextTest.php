@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Tests\Feature\SeoIntel;
 
 use App\Services\SeoAgentEvidence\Bundle\SeoEvidenceBundleFactory;
+use App\Services\SeoAgentGovernance\SeoRegistryHasher;
 use App\Services\SeoCouncil\TechnicalDiagnosis\TechnicalDiagnosisContractValidator;
 use App\Services\SeoCouncil\TechnicalDiagnosis\TechnicalDiagnosisDependencySnapshotBuilder;
 use App\Services\SeoCouncil\TechnicalDiagnosis\TechnicalDiagnosisEvidenceContextBuilder;
@@ -43,7 +44,7 @@ final class SeoPlatform11EDependencyContextTest extends TestCase
         $tampered = $ready;
         $tampered['authority_revision'] = 'authority:tampered';
         unset($tampered['snapshot_hash'], $tampered['snapshot_seal']);
-        $tampered['snapshot_hash'] = app(\App\Services\SeoAgentGovernance\SeoRegistryHasher::class)->hash($tampered);
+        $tampered['snapshot_hash'] = app(SeoRegistryHasher::class)->hash($tampered);
         $tampered['snapshot_seal'] = hash('sha256', $tampered['snapshot_hash']);
         $this->assertFalse($builder->verify($tampered, self::SHA, 'ci_candidate'));
     }

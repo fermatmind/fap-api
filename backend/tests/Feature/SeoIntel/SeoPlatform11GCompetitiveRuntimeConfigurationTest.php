@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Feature\SeoIntel;
 
+use App\Console\Commands\SeoCompetitiveEvidenceIngest;
 use Illuminate\Support\Facades\File;
 use Symfony\Component\Process\Process;
 use Tests\TestCase;
@@ -65,7 +66,7 @@ PHP;
     {
         $this->assertFalse(config('seo_agent_evidence.competitive.external_read_enabled'));
         $this->assertFalse(config('seo_agent_evidence.competitive.evidence_write_enabled'));
-        $command = app(\App\Console\Commands\SeoCompetitiveEvidenceIngest::class);
+        $command = app(SeoCompetitiveEvidenceIngest::class);
         $this->assertFalse((new \ReflectionMethod($command, 'writeBoundaryAllowed'))->invoke($command));
         $this->assertFalse(config('seo_agent_evidence.competitive.m3_refresh.external_read_enabled'));
         $this->assertFalse(config('seo_agent_evidence.competitive.m3_refresh.evidence_write_enabled'));

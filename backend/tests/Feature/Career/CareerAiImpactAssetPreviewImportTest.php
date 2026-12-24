@@ -11,6 +11,7 @@ use App\Models\OccupationFamily;
 use App\Services\Career\AiImpactAssets\CareerAiImpactAssetImportService;
 use App\Services\Career\AiImpactAssets\CareerAiImpactAssetImportStateMachine;
 use App\Services\Career\AiImpactAssets\CareerAiImpactAssetPreviewService;
+use App\Services\Career\AiImpactAssets\CareerAiImpactPreviewDetailShellBuilder;
 use App\Services\Career\PublicCareerAuthorityResponseCache;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Artisan;
@@ -1170,7 +1171,7 @@ final class CareerAiImpactAssetPreviewImportTest extends TestCase
         $this->seedCareerJobBundleAuthority('emergency-medicine-physicians');
 
         $this->assertNotNull(
-            app(\App\Services\Career\AiImpactAssets\CareerAiImpactPreviewDetailShellBuilder::class)
+            app(CareerAiImpactPreviewDetailShellBuilder::class)
                 ->build('emergency-medicine-physicians', 'en')
         );
 
@@ -1378,8 +1379,8 @@ final class CareerAiImpactAssetPreviewImportTest extends TestCase
 
             app(PublicCareerAuthorityResponseCache::class)->forgetJobDetailPayload($slug, 'zh-CN');
             app(PublicCareerAuthorityResponseCache::class)->forgetJobDetailPayload($slug, 'en');
-            app(PublicCareerAuthorityResponseCache::class)->publishJobDetailReadModel($slug, 'zh-CN', app(\App\Services\Career\AiImpactAssets\CareerAiImpactPreviewDetailShellBuilder::class)->build($slug, 'zh-CN') ?? $this->detailCacheFixture(['identity' => ['canonical_slug' => $slug]], $slug, 'zh-CN'));
-            app(PublicCareerAuthorityResponseCache::class)->publishJobDetailReadModel($slug, 'en', app(\App\Services\Career\AiImpactAssets\CareerAiImpactPreviewDetailShellBuilder::class)->build($slug, 'en') ?? $this->detailCacheFixture(['identity' => ['canonical_slug' => $slug]], $slug, 'en'));
+            app(PublicCareerAuthorityResponseCache::class)->publishJobDetailReadModel($slug, 'zh-CN', app(CareerAiImpactPreviewDetailShellBuilder::class)->build($slug, 'zh-CN') ?? $this->detailCacheFixture(['identity' => ['canonical_slug' => $slug]], $slug, 'zh-CN'));
+            app(PublicCareerAuthorityResponseCache::class)->publishJobDetailReadModel($slug, 'en', app(CareerAiImpactPreviewDetailShellBuilder::class)->build($slug, 'en') ?? $this->detailCacheFixture(['identity' => ['canonical_slug' => $slug]], $slug, 'en'));
         }
 
         $this->app->forgetInstance(CareerAiImpactAssetImportService::class);

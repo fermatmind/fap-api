@@ -5,6 +5,8 @@ declare(strict_types=1);
 namespace App\Services\SeoIntel\OpsDashboard;
 
 use App\Support\SchemaBaseline;
+use Carbon\CarbonImmutable;
+use Illuminate\Database\Query\Builder;
 use Illuminate\Support\Facades\DB;
 
 final class SeoConversionFunnelReadService
@@ -203,8 +205,8 @@ final class SeoConversionFunnelReadService
     {
         try {
             $receipt = json_decode((string) ($run->receipt_json ?? ''), true, 32, JSON_THROW_ON_ERROR);
-            $from = \Carbon\CarbonImmutable::parse((string) ($receipt['from'] ?? ''), 'UTC')->startOfDay();
-            $to = \Carbon\CarbonImmutable::parse((string) ($receipt['to'] ?? ''), 'UTC')->startOfDay();
+            $from = CarbonImmutable::parse((string) ($receipt['from'] ?? ''), 'UTC')->startOfDay();
+            $to = CarbonImmutable::parse((string) ($receipt['to'] ?? ''), 'UTC')->startOfDay();
         } catch (\Throwable) {
             return null;
         }
@@ -218,8 +220,8 @@ final class SeoConversionFunnelReadService
             $withoutHash = $receipt;
             unset($withoutHash['receipt_hash']);
             try {
-                $snapshotFrom = \Carbon\CarbonImmutable::parse((string) ($snapshot['from'] ?? ''), 'UTC')->startOfDay();
-                $snapshotTo = \Carbon\CarbonImmutable::parse((string) ($snapshot['to'] ?? ''), 'UTC')->startOfDay();
+                $snapshotFrom = CarbonImmutable::parse((string) ($snapshot['from'] ?? ''), 'UTC')->startOfDay();
+                $snapshotTo = CarbonImmutable::parse((string) ($snapshot['to'] ?? ''), 'UTC')->startOfDay();
             } catch (\Throwable) {
                 return null;
             }
@@ -268,7 +270,7 @@ final class SeoConversionFunnelReadService
     }
 
     /** @param list<string> $metrics @return array<string, int> */
-    private function metricsForRange(\Carbon\CarbonImmutable $from, \Carbon\CarbonImmutable $to, int $orgId, array $metrics): array
+    private function metricsForRange(CarbonImmutable $from, CarbonImmutable $to, int $orgId, array $metrics): array
     {
         $allowed = [...self::METRICS, 'result_ready_count'];
         if ($metrics === [] || array_diff($metrics, $allowed) !== []) {
@@ -407,7 +409,7 @@ final class SeoConversionFunnelReadService
         };
     }
 
-    private function applyFilters(\Illuminate\Database\Query\Builder $query, array $filters): void
+    private function applyFilters(Builder $query, array $filters): void
     {
         foreach ([
             'lang',
@@ -425,7 +427,7 @@ final class SeoConversionFunnelReadService
         foreach (['url', 'source_url', 'target_test'] as $field) {
             $value = $this->normalizePublicPathFilter($filters[$field] ?? null);
             if ($value !== '') {
-                $query->where(function (\Illuminate\Database\Query\Builder $nested) use ($field, $value): void {
+                $query->where(function (Builder $nested) use ($field, $value): void {
                     $nested->where($field, $value)
                         ->orWhere($field, 'like', '%'.$value);
                 });

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Services\SeoIntel;
 
+use App\Support\SchemaBaseline;
 use Carbon\CarbonImmutable;
 use Illuminate\Support\Facades\DB;
 use Throwable;
@@ -103,7 +104,7 @@ final class SearchToResultFunnelReadModel
         $connection = (string) config('seo_intel.connection', 'seo_intel');
         foreach ([self::GSC_TABLE, self::FUNNEL_TABLE, self::URL_TRUTH_TABLE] as $table) {
             try {
-                if (! \App\Support\SchemaBaseline::tableExists($table, $connection)) {
+                if (! SchemaBaseline::tableExists($table, $connection)) {
                     $issues[] = $table.'_missing';
                 }
             } catch (Throwable) {
@@ -394,7 +395,7 @@ final class SearchToResultFunnelReadModel
     private function urlTruthByHash(string $connection, array $hashes): array
     {
         $truth = [];
-        $familyColumn = \App\Support\SchemaBaseline::columnExists(self::URL_TRUTH_TABLE, 'page_family', $connection)
+        $familyColumn = SchemaBaseline::columnExists(self::URL_TRUTH_TABLE, 'page_family', $connection)
             ? 'page_family'
             : 'page_entity_type';
 

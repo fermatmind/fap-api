@@ -12,7 +12,9 @@ use App\Services\SeoAgentEvidence\Competitive\CompetitiveSourcePolicyRegistry;
 use App\Services\SeoAgentEvidence\Contracts\SeoEvidenceCanonicalHasher;
 use App\Services\SeoCouncil\Competitive\CompetitiveCloseoutBuilder;
 use Carbon\CarbonImmutable;
+use Illuminate\Database\ConnectionInterface;
 use Illuminate\Support\Collection;
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\DB;
 use Throwable;
 
@@ -222,7 +224,7 @@ final readonly class Platform12EvidenceSelection
     /** Bounded historical verification. Invalid or unproven history is never excluded. */
     public function auditHistory(?string $sha = null): array
     {
-        $store = \Illuminate\Support\Facades\Cache::store(config('seo_council.runtime_cache_store', config('cache.default')));
+        $store = Cache::store(config('seo_council.runtime_cache_store', config('cache.default')));
         $reference = null;
         try {
             $sha ??= trim((string) file_get_contents(config('seo_council.release_revision_path')));
@@ -271,7 +273,7 @@ final readonly class Platform12EvidenceSelection
 
     private function auditState(?array $reference): array
     {
-        $store = \Illuminate\Support\Facades\Cache::store(config('seo_council.runtime_cache_store', config('cache.default')));
+        $store = Cache::store(config('seo_council.runtime_cache_store', config('cache.default')));
         $progress = (array) $store->get('seo:evidence:history:progress', []);
         $complete = ($progress['key'] ?? null) === $this->auditKey($reference)
             && ($progress['state'] ?? null) === 'HISTORY_COMPLETE'
@@ -282,7 +284,7 @@ final readonly class Platform12EvidenceSelection
             'fault_count' => count((array) $store->get('seo:evidence:history:faults', []))];
     }
 
-    private function connection(): \Illuminate\Database\ConnectionInterface
+    private function connection(): ConnectionInterface
     {
         return DB::connection((string) config('seo_intel.connection', 'seo_intel'));
     }

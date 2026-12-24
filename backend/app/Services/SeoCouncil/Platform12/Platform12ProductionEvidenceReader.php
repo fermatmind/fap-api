@@ -12,10 +12,15 @@ use App\Services\SeoAgentEvidence\Privacy\SeoQueryHmac;
 use App\Services\SeoAgentGovernance\SeoRegistryHasher;
 use App\Services\SeoCouncil\Governance\RuntimeCapabilitySnapshotBuilder;
 use App\Services\SeoCouncil\TechnicalDiagnosis\TechnicalPrivateNegativeSetEvaluator;
+use App\Services\SeoIntel\GscReadModelSyncService;
+use App\Services\SeoIntel\GscRunStartTime;
 use App\Services\SeoIntel\Runtime\ScheduledRuntimeProbeReceiptService;
+use App\Services\SeoIntel\Runtime\UnifiedRuntimeProbeEvaluator;
 use App\Services\SeoIntel\UrlTruth\UrlTruthReconciliationRuntimeService;
 use App\Support\PublicProjectionCache as Cache;
 use Carbon\CarbonImmutable;
+use Illuminate\Database\ConnectionInterface;
+use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
 use Throwable;
 
@@ -197,7 +202,7 @@ final readonly class Platform12ProductionEvidenceReader implements Platform12Evi
     {
         // Read the latest scheduled attempt, including a failure; never hide it
         // by falling back to an older successful run.
-        $row = \App\Services\SeoIntel\GscRunStartTime::latest(
+        $row = GscRunStartTime::latest(
             $this->connection()->table('seo_gsc_sync_runs')->where('trigger_mode', 'scheduled'),
             ['status', 'finished_at', 'receipt_json', 'rows_seen', 'failure_code'],
             $now,
@@ -252,7 +257,7 @@ final readonly class Platform12ProductionEvidenceReader implements Platform12Evi
         if ($timezone !== 'America/Los_Angeles'
             || ! in_array($receipt['fetch_mode'] ?? null, ['full_window', 'incremental'], true)
             || ! is_array($receipt['search_types'] ?? null) || ($receipt['search_types'] ?? []) === []
-            || array_diff($receipt['search_types'], \App\Services\SeoIntel\GscReadModelSyncService::SEARCH_TYPES) !== [] || ! in_array($days, [7, 28, 90], true)
+            || array_diff($receipt['search_types'], GscReadModelSyncService::SEARCH_TYPES) !== [] || ! in_array($days, [7, 28, 90], true)
             || ! is_int($lag) || $lag < 0 || $lag > 30) {
             return 'GSC_WINDOW_MISMATCH';
         }
@@ -308,7 +313,7 @@ final readonly class Platform12ProductionEvidenceReader implements Platform12Evi
             && CarbonImmutable::parse($window['receipts'][0]['completed_at'])
                 ->gte($at->subMinutes(ScheduledRuntimeProbeReceiptService::SLOT_MINUTES * 2));
         if (! $window['fresh']) {
-            $window['state'] = \App\Services\SeoIntel\Runtime\UnifiedRuntimeProbeEvaluator::MEASUREMENT_HOLD;
+            $window['state'] = UnifiedRuntimeProbeEvaluator::MEASUREMENT_HOLD;
         }
 
         return $window;
@@ -429,7 +434,7 @@ final readonly class Platform12ProductionEvidenceReader implements Platform12Evi
         return ['availability' => 'AVAILABLE', 'observation_count' => $count];
     }
 
-    private function evidenceSafety(CarbonImmutable $at, ?\Illuminate\Support\Collection $selected = null): array
+    private function evidenceSafety(CarbonImmutable $at, ?Collection $selected = null): array
     {
         // Scan only the minimized Evidence authority, not raw GSC or user tables.
         // A bounded complete active set is required; overflow is an explicit HOLD.
@@ -513,7 +518,7 @@ final readonly class Platform12ProductionEvidenceReader implements Platform12Evi
         return ['requested_count' => $requested, 'authorized_count' => 0];
     }
 
-    private function connection(): \Illuminate\Database\ConnectionInterface
+    private function connection(): ConnectionInterface
     {
         return DB::connection((string) config('seo_intel.connection', 'seo_intel'));
     }

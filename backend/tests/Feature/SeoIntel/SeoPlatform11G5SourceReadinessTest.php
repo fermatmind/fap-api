@@ -9,7 +9,10 @@ use App\Services\SeoAgentEvidence\Competitive\CompetitiveEvidenceIngestionServic
 use App\Services\SeoAgentEvidence\Competitive\CompetitiveGatewayReader;
 use App\Services\SeoAgentEvidence\Competitive\CompetitiveMeasurementReadiness;
 use App\Services\SeoAgentEvidence\Competitive\CompetitivePolicyObservationSet;
+use App\Services\SeoAgentEvidence\Competitive\CompetitiveReleaseIdentity;
 use App\Services\SeoAgentEvidence\Competitive\CompetitiveSourcePolicyRegistry;
+use App\Services\SeoAgentEvidence\Competitive\CompetitiveSourceRegistry;
+use App\Services\SeoAgentEvidence\Contracts\SeoEvidenceCanonicalHasher;
 use App\Services\SeoAgentEvidence\Privacy\SeoPrivateDataScanner;
 use App\Services\SeoAgentGovernance\SeoRegistryHasher;
 use App\Services\SeoCouncil\Competitive\CompetitiveCloseoutBuilder;
@@ -18,6 +21,7 @@ use App\Services\SeoCouncil\Competitive\CompetitiveReleasePrepareEnvelope;
 use App\Services\SeoCouncil\Contracts\CouncilContractValidator;
 use App\Services\SeoCouncil\Contracts\MissionRequestData;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Http;
 use Tests\Feature\SeoIntel\Concerns\BuildsCompetitiveEvidenceBundle;
 use Tests\TestCase;
 
@@ -35,14 +39,14 @@ final class SeoPlatform11G5SourceReadinessTest extends TestCase
 
     public function test_same_sha_real_cycles_have_distinct_identity_and_closeout_preserves_collection_identity(): void
     {
-        $identity = app(\App\Services\SeoAgentEvidence\Competitive\CompetitiveReleaseIdentity::class);
+        $identity = app(CompetitiveReleaseIdentity::class);
         $sha = str_repeat('a', 40);
         $one = $identity->reference('production', $sha, '2026-10-06');
         $two = $identity->reference('production', $sha, '2026-10-07');
         $this->assertNotSame($one, $two);
         $this->assertSame($one, $identity->reference('production', $sha, '2026-10-06'));
         $this->assertSame('pass', app(SeoPrivateDataScanner::class)->scan($one)['decision']);
-        $hasher = app(\App\Services\SeoAgentEvidence\Contracts\SeoEvidenceCanonicalHasher::class);
+        $hasher = app(SeoEvidenceCanonicalHasher::class);
         $diagnostics = $this->readyPolicyDiagnostics('production', $sha);
         foreach ($diagnostics['policy_observations'] as &$observation) {
             $observation['release_ref'] = $two;
@@ -66,11 +70,11 @@ final class SeoPlatform11G5SourceReadinessTest extends TestCase
 
     public function test_natural_refresh_is_not_authorized_by_a_command_invocation_or_staging_environment(): void
     {
-        \Illuminate\Support\Facades\Http::preventStrayRequests();
+        Http::preventStrayRequests();
         $this->artisan('seo:competitive-evidence-ingest', ['--refresh-if-due' => true, '--json' => true])
             ->expectsOutputToContain('REFRESH_NOT_AUTHORIZED')->assertSuccessful();
         $this->assertSame(0, DB::connection('seo_intel')->table('seo_evidence_bundles')->count());
-        \Illuminate\Support\Facades\Http::assertNothingSent();
+        Http::assertNothingSent();
     }
 
     public function test_live_cohort_holds_before_external_read_or_write(): void
@@ -100,7 +104,7 @@ final class SeoPlatform11G5SourceReadinessTest extends TestCase
         $this->assertSame([], config('seo_agent_evidence.allowed_sources'));
 
         $competitorDomains = [];
-        foreach ($registry->sourcesFor((array) app(\App\Services\SeoAgentEvidence\Competitive\CompetitiveSourceRegistry::class)->cohort('competitive.big-five.live.v2')) as $source) {
+        foreach ($registry->sourcesFor((array) app(CompetitiveSourceRegistry::class)->cohort('competitive.big-five.live.v2')) as $source) {
             if ($source['source_class'] === 'competitor_public') {
                 $host = (string) parse_url($source['url'], PHP_URL_HOST);
                 $competitorDomains[] = implode('.', array_slice(explode('.', $host), -2));
@@ -159,7 +163,7 @@ final class SeoPlatform11G5SourceReadinessTest extends TestCase
         $stagingIngestion['dependency_ingestion'] = $this->readyPolicyDiagnostics('staging', $sha) + [
             'external_reads' => 12,
             'bundle_hash' => str_repeat('d', 64),
-            'release_ref' => app(\App\Services\SeoAgentEvidence\Competitive\CompetitiveReleaseIdentity::class)->reference('staging', $sha),
+            'release_ref' => app(CompetitiveReleaseIdentity::class)->reference('staging', $sha),
         ];
         $staging = $builder->buildRuntime($stagingIngestion, $sha, 'staging');
         $this->assertSame('HOLD', $staging['SEO-PLATFORM-11G']);
@@ -173,7 +177,7 @@ final class SeoPlatform11G5SourceReadinessTest extends TestCase
         $productionIngestion['dependency_ingestion'] = $this->readyPolicyDiagnostics('production', $sha) + [
             'external_reads' => 12,
             'bundle_hash' => str_repeat('d', 64),
-            'release_ref' => app(\App\Services\SeoAgentEvidence\Competitive\CompetitiveReleaseIdentity::class)->reference('production', $sha),
+            'release_ref' => app(CompetitiveReleaseIdentity::class)->reference('production', $sha),
         ];
         $preactivation = $builder->buildRuntime($productionIngestion, $sha, 'production');
         $this->assertSame('HOLD', $preactivation['closeout_state']);
@@ -295,7 +299,7 @@ final class SeoPlatform11G5SourceReadinessTest extends TestCase
             'pass',
             app(SeoPrivateDataScanner::class)->scan('competitive:'.$token.':search_measurement')['decision'],
         );
-        $releaseRef = app(\App\Services\SeoAgentEvidence\Competitive\CompetitiveReleaseIdentity::class)->reference('staging', $releaseSha);
+        $releaseRef = app(CompetitiveReleaseIdentity::class)->reference('staging', $releaseSha);
         $this->assertMatchesRegularExpression('/^release_[a-p]{64}$/D', $releaseRef);
         $this->assertSame('pass', app(SeoPrivateDataScanner::class)->scan($releaseRef)['decision']);
     }
@@ -325,8 +329,8 @@ final class SeoPlatform11G5SourceReadinessTest extends TestCase
     /** @return array<string, mixed> */
     private function readyPolicyDiagnostics(string $environment, string $sha): array
     {
-        $hasher = app(\App\Services\SeoAgentEvidence\Contracts\SeoEvidenceCanonicalHasher::class);
-        $releaseRef = app(\App\Services\SeoAgentEvidence\Competitive\CompetitiveReleaseIdentity::class)->reference($environment, $sha);
+        $hasher = app(SeoEvidenceCanonicalHasher::class);
+        $releaseRef = app(CompetitiveReleaseIdentity::class)->reference($environment, $sha);
         $observations = [];
         foreach (app(CompetitiveSourcePolicyRegistry::class)->policies() as $sourceId => $policy) {
             foreach (['terms', 'license', 'robots'] as $kind) {

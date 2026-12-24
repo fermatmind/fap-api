@@ -4,9 +4,12 @@ declare(strict_types=1);
 
 namespace App\Services\SeoCouncil\Platform12\Notification;
 
+use App\Services\SeoAgentGovernance\SeoRegistryHasher;
 use App\Services\SeoAgentPolicyGateway\PolicyGatewayPrivacyGuard;
+use App\Services\SeoCouncil\Platform12\Platform12RuntimeControl;
 use Carbon\CarbonImmutable;
 use Illuminate\Database\ConnectionInterface;
+use Illuminate\Http\Client\ConnectionException;
 use Illuminate\Support\Facades\DB;
 use InvalidArgumentException;
 use Throwable;
@@ -109,7 +112,7 @@ final readonly class Platform12NotificationOutbox
     /** @return array<string, mixed> */
     public function claim(string $workerToken, ?int $leaseSeconds = null): array
     {
-        $runtime = app(\App\Services\SeoCouncil\Platform12\Platform12RuntimeControl::class)->status();
+        $runtime = app(Platform12RuntimeControl::class)->status();
         if (! $runtime['computation_enabled']) {
             return ['status' => 'PAUSED', 'claim' => null];
         }
@@ -246,8 +249,8 @@ final readonly class Platform12NotificationOutbox
         $dispatchHash = hash('sha256', $claimHash.'|dispatch');
         $now = $this->databaseNow($connection);
         $stored = $connection->table('seo_council_notification_outbox')->where('notification_id', $notificationId)->value('payload_json');
-        if (! is_string($stored) || app(\App\Services\SeoAgentGovernance\SeoRegistryHasher::class)->hash(json_decode($stored, true))
-                !== app(\App\Services\SeoAgentGovernance\SeoRegistryHasher::class)->hash($payload)) {
+        if (! is_string($stored) || app(SeoRegistryHasher::class)->hash(json_decode($stored, true))
+                !== app(SeoRegistryHasher::class)->hash($payload)) {
             return $this->dispatchResult('DISABLED', 'NOTIFICATION_PAYLOAD_HOLD', $missionVerdict);
         }
         $claimed = $connection->table('seo_council_notification_outbox')
@@ -262,7 +265,7 @@ final readonly class Platform12NotificationOutbox
 
         $acknowledged = false;
         try {
-            $runtime = app(\App\Services\SeoCouncil\Platform12\Platform12RuntimeControl::class);
+            $runtime = app(Platform12RuntimeControl::class);
             $runtime->withControlLock(function () use ($notificationId, $payload, $claim): void {
                 if (! $this->payloadAllowed($payload, $claim['generation'])) {
                     throw new \RuntimeException('MISSION_NOT_AUTHORIZED');
@@ -288,7 +291,7 @@ final readonly class Platform12NotificationOutbox
                 $updated === 1 ? 'DELIVERED' : 'DELIVERY_STATE_LOST',
                 $missionVerdict,
             );
-        } catch (Platform12DeliveryAcknowledgementUnknown|\Illuminate\Http\Client\ConnectionException|\Illuminate\Http\Client\RequestException) {
+        } catch (Platform12DeliveryAcknowledgementUnknown|ConnectionException|\Illuminate\Http\Client\RequestException) {
             $connection->table('seo_council_notification_outbox')
                 ->where('notification_id', $notificationId)->where('lease_token_hash', $dispatchHash)
                 ->update(['status' => 'failed', 'last_error_code' => 'DELIVERY_ACK_UNKNOWN',
@@ -357,8 +360,8 @@ final readonly class Platform12NotificationOutbox
 
         return is_array($receipt) && ($scheduled['mission_id'] ?? null) === $row->mission_id
             && in_array($scheduled['trigger_mode'] ?? null, ['scheduled', 'catch_up', 'missed'], true)
-            && hash_equals($hashes[0], app(\App\Services\SeoAgentGovernance\SeoRegistryHasher::class)->hashWithout($receipt, 'receipt_hash'))
-            && app(\App\Services\SeoCouncil\Platform12\Platform12RuntimeControl::class)->allowsMission($row->mission_id, $generation);
+            && hash_equals($hashes[0], app(SeoRegistryHasher::class)->hashWithout($receipt, 'receipt_hash'))
+            && app(Platform12RuntimeControl::class)->allowsMission($row->mission_id, $generation);
     }
 
     /** @return array<string, mixed> */

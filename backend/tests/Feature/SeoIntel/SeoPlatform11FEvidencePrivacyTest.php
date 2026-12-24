@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Feature\SeoIntel;
 
+use App\Services\SeoAgentEvidence\Bundle\SeoEvidenceBundleFactory;
 use App\Services\SeoAgentEvidence\Bundle\SeoEvidenceBundleVerifier;
 use App\Services\SeoAgentEvidence\Contracts\SeoEvidenceCanonicalHasher;
 use App\Services\SeoAgentEvidence\Privacy\SeoPrivateDataScanner;
@@ -52,7 +53,7 @@ final class SeoPlatform11FEvidencePrivacyTest extends TestCase
     public function test_available_and_unavailable_bundle_conflict_is_unverified_and_never_ready(): void
     {
         [$available, $request] = $this->measurementBundleAndRequest();
-        $held = app(\App\Services\SeoAgentEvidence\Bundle\SeoEvidenceBundleFactory::class)->create([
+        $held = app(SeoEvidenceBundleFactory::class)->create([
             'bundle_id' => 'bundle:measurement-held', 'bundle_version' => 2,
             'mission_id' => $available['mission_id'], 'source_type' => 'gsc_aggregate',
             'source_ref' => str_repeat('c', 64), 'authority_type' => 'measurement_readmodel',

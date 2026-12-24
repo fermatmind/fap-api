@@ -4,14 +4,19 @@ declare(strict_types=1);
 
 namespace Tests\Feature\SeoIntel;
 
+use App\Console\Commands\SeoCompetitiveReleasePrepareCommand;
 use App\Services\SeoAgentEvidence\Bundle\SeoEvidenceBundleVerifier;
 use App\Services\SeoAgentEvidence\Competitive\MeasurementSnapshotVerifier;
 use App\Services\SeoCouncil\Measurement\ReadOnlyMeasurementEvidenceBundleLoader;
 use App\Services\SeoIntel\GscRunCloseoutSummarizer;
+use App\Services\SeoIntel\OpsDashboard\SeoDashboardApiReadService;
+use App\Support\SchemaBaseline;
 use Carbon\CarbonImmutable;
 use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Schema;
+use Symfony\Component\Process\Process;
 use Tests\TestCase;
 
 final class SeoPlatform11FEvidenceSourceTest extends TestCase
@@ -31,7 +36,7 @@ final class SeoPlatform11FEvidenceSourceTest extends TestCase
         foreach (['analytics_seo_conversion_refresh_runs', 'analytics_seo_conversion_daily', 'seo_event_funnel_daily', 'seo_gsc_sync_runs', 'seo_gsc_daily', 'seo_urls'] as $table) {
             Schema::dropIfExists($table);
         }
-        \App\Support\SchemaBaseline::clearCache();
+        SchemaBaseline::clearCache();
         $this->createReadModels();
         $this->seedReadModels();
     }
@@ -110,11 +115,11 @@ final class SeoPlatform11FEvidenceSourceTest extends TestCase
             app()->detectEnvironment(fn () => 'staging');
             config(['seo_intel.write_enabled' => true]);
             DB::connection()->enableQueryLog();
-            $code = \Illuminate\Support\Facades\Artisan::call('seo:competitive-release-prepare', [
+            $code = Artisan::call('seo:competitive-release-prepare', [
                 '--candidate-sha' => $sha, '--measurement-only' => true,
                 '--gsc-env' => $directory.'/measurement.env', '--writer-env' => $directory.'/competitive-writer.env', '--json' => true,
             ]);
-            $payload = json_decode(trim(\Illuminate\Support\Facades\Artisan::output()), true, flags: JSON_THROW_ON_ERROR);
+            $payload = json_decode(trim(Artisan::output()), true, flags: JSON_THROW_ON_ERROR);
             $this->assertSame(0, $code, json_encode($payload));
             $this->assertSame('staging', $payload['environment']);
             $this->assertSame(['gsc' => 'reused', 'cro' => 'reused'], $payload['measurement_actions']);
@@ -151,14 +156,14 @@ final class SeoPlatform11FEvidenceSourceTest extends TestCase
 
     public function test_refresh_processes_execute_serially_and_reject_empty_success_output(): void
     {
-        $command = app(\App\Console\Commands\SeoCompetitiveReleasePrepareCommand::class);
+        $command = app(SeoCompetitiveReleasePrepareCommand::class);
         $method = new \ReflectionMethod($command, 'runRefreshes');
         $result = $method->invoke($command, [
-            'gsc' => new \Symfony\Component\Process\Process(['php', '-r', 'echo json_encode(["status"=>"success","window_days"=>90,"search_types"=>["web"]]);']),
-            'cro' => new \Symfony\Component\Process\Process(['php', '-r', 'echo json_encode(["status"=>"success","readback_receipt"=>["status"=>"pass"]]);']),
+            'gsc' => new Process(['php', '-r', 'echo json_encode(["status"=>"success","window_days"=>90,"search_types"=>["web"]]);']),
+            'cro' => new Process(['php', '-r', 'echo json_encode(["status"=>"success","readback_receipt"=>["status"=>"pass"]]);']),
         ]);
         $this->assertNull($result);
-        $this->assertSame('GSC_REFRESH_FAILED', $method->invoke($command, ['gsc' => new \Symfony\Component\Process\Process(['php', '-r', 'exit(0);'])]));
+        $this->assertSame('GSC_REFRESH_FAILED', $method->invoke($command, ['gsc' => new Process(['php', '-r', 'exit(0);'])]));
     }
 
     public function test_reporting_lag_stale_source_stays_held_and_enters_existing_refresh_plan(): void
@@ -179,7 +184,7 @@ final class SeoPlatform11FEvidenceSourceTest extends TestCase
         $this->assertSame('HOLD', $snapshot['status']);
         $this->assertSame('GSC_STALE', $snapshot['search_measurement']['hold_reason']);
         $this->assertTrue($snapshot['search_measurement']['refresh_eligible']);
-        $command = app(\App\Console\Commands\SeoCompetitiveReleasePrepareCommand::class);
+        $command = app(SeoCompetitiveReleasePrepareCommand::class);
         $plan = (new \ReflectionMethod($command, 'refreshPlan'))->invoke($command, $snapshot, $verifier, 'production');
         $this->assertNull($plan['hold_reason']);
         $this->assertSame('full_refresh', $plan['actions']['gsc']);
@@ -196,8 +201,8 @@ final class SeoPlatform11FEvidenceSourceTest extends TestCase
         ]);
         DB::table('seo_gsc_daily')->where('report_date', now('UTC')->subDays(3)->toDateString())->delete();
         $this->app->instance(
-            \App\Services\SeoIntel\OpsDashboard\SeoDashboardApiReadService::class,
-            new \App\Services\SeoIntel\OpsDashboard\SeoDashboardApiReadService('measurement_dashboard_failure'),
+            SeoDashboardApiReadService::class,
+            new SeoDashboardApiReadService('measurement_dashboard_failure'),
         );
 
         try {
@@ -206,7 +211,7 @@ final class SeoPlatform11FEvidenceSourceTest extends TestCase
             $this->assertSame('HOLD', $snapshot['status']);
             $this->assertSame('GSC_READMODEL_UNHEALTHY', $snapshot['search_measurement']['hold_reason']);
             $this->assertFalse($snapshot['search_measurement']['refresh_eligible']);
-            $command = app(\App\Console\Commands\SeoCompetitiveReleasePrepareCommand::class);
+            $command = app(SeoCompetitiveReleasePrepareCommand::class);
             $plan = (new \ReflectionMethod($command, 'refreshPlan'))->invoke($command, $snapshot, $verifier, 'production');
             $this->assertSame('GSC_READMODEL_UNHEALTHY', $plan['hold_reason']);
             $this->assertSame('not_run', $plan['actions']['gsc']);
@@ -465,7 +470,7 @@ final class SeoPlatform11FEvidenceSourceTest extends TestCase
     public function test_cro_diagnostics_distinguish_schema_readmodel_stale_and_mapping_failures(): void
     {
         Schema::drop('analytics_seo_conversion_daily');
-        \App\Support\SchemaBaseline::clearCache();
+        SchemaBaseline::clearCache();
         $this->assertSame('CRO_SCHEMA_UNAVAILABLE', app(ReadOnlyMeasurementEvidenceBundleLoader::class)->diagnoseForScope('mission:cro-schema', 'commercial_funnel_cro', 'tests', 'en', 'staging_runtime')->diagnostic()['hold_reason']);
 
         $this->setUpReadModels();
@@ -620,7 +625,7 @@ final class SeoPlatform11FEvidenceSourceTest extends TestCase
         foreach (['analytics_seo_conversion_refresh_runs', 'analytics_seo_conversion_daily', 'seo_event_funnel_daily', 'seo_gsc_sync_runs', 'seo_gsc_daily', 'seo_urls'] as $table) {
             Schema::dropIfExists($table);
         }
-        \App\Support\SchemaBaseline::clearCache();
+        SchemaBaseline::clearCache();
         $this->createReadModels();
         $this->seedReadModels();
         $this->app->forgetInstance(ReadOnlyMeasurementEvidenceBundleLoader::class);
