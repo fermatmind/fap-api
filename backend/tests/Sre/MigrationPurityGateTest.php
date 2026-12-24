@@ -4,11 +4,28 @@ declare(strict_types=1);
 
 namespace Tests\Sre;
 
+use PhpParser\Error;
+use PhpParser\Node\Expr\Assign;
+use PhpParser\Node\Expr\ClassConstFetch;
+use PhpParser\Node\Expr\MethodCall;
+use PhpParser\Node\Expr\StaticCall;
+use PhpParser\Node\Expr\Variable;
+use PhpParser\Node\Identifier;
+use PhpParser\Node\Name;
+use PhpParser\Node\Scalar\String_;
+use PhpParser\Node\Stmt\Expression;
+use PhpParser\ParserFactory;
 use PHPUnit\Framework\Attributes\Test;
 use Tests\TestCase;
 
 final class MigrationPurityGateTest extends TestCase
 {
+    // Only the reviewed, already shipped bytes covered by HistoricalAuthorityMigrationTest.
+    private const REVIEWED_DATA_MIGRATIONS = [
+        '2026_12_11_210000_grant_scoped_article_publication.php' => '69faec52fd24e20d291ce4a5d52047f456f40a7c157e769e86054a50a8c0ff3f',
+        '2026_12_20_163600_sync_iq52_public_search_authority.php' => '882a5cb2378325b3b2390b3f3a6fa6b05598f15369c8aae93ed023c567ab4524',
+    ];
+
     /**
      * @var list<string>
      */
@@ -124,7 +141,17 @@ final class MigrationPurityGateTest extends TestCase
         $violations = [];
         $seen = [];
 
+        $reviewed = self::REVIEWED_DATA_MIGRATIONS;
         foreach ($this->migrationFiles() as $filePath) {
+            $name = basename($filePath);
+            if (isset($reviewed[$name])) {
+                $this->assertFalse(is_link($filePath), $name);
+                $this->assertSame($reviewed[$name], hash_file('sha256', $filePath), $name);
+                unset($reviewed[$name]);
+
+                continue;
+            }
+
             if (basename($filePath) < self::BASELINE_CUTOFF_MIGRATION) {
                 continue;
             }
@@ -153,6 +180,7 @@ final class MigrationPurityGateTest extends TestCase
             );
         }
 
+        $this->assertSame([], $reviewed, 'Missing reviewed migration');
         $this->assertSame(
             [],
             $violations,
@@ -292,43 +320,43 @@ final class MigrationPurityGateTest extends TestCase
     private function isReadOnlyDuplicatePrecondition(string $snippet): bool
     {
         try {
-            $nodes = (new \PhpParser\ParserFactory)->createForNewestSupportedVersion()->parse('<?php '.$snippet);
-        } catch (\PhpParser\Error) {
+            $nodes = (new ParserFactory)->createForNewestSupportedVersion()->parse('<?php '.$snippet);
+        } catch (Error) {
             return false;
         }
-        if (count($nodes ?? []) !== 1 || ! $nodes[0] instanceof \PhpParser\Node\Stmt\Expression
-            || ! $nodes[0]->expr instanceof \PhpParser\Node\Expr\Assign
-            || ! $nodes[0]->expr->var instanceof \PhpParser\Node\Expr\Variable
+        if (count($nodes ?? []) !== 1 || ! $nodes[0] instanceof Expression
+            || ! $nodes[0]->expr instanceof Assign
+            || ! $nodes[0]->expr->var instanceof Variable
             || ! is_string($nodes[0]->expr->var->name)) {
             return false;
         }
         $call = $nodes[0]->expr->expr;
         $arguments = [];
         foreach (['first', 'havingRaw', 'groupByRaw', 'selectRaw'] as $method) {
-            if (! $call instanceof \PhpParser\Node\Expr\MethodCall
-                || ! $call->name instanceof \PhpParser\Node\Identifier || $call->name->toString() !== $method
+            if (! $call instanceof MethodCall
+                || ! $call->name instanceof Identifier || $call->name->toString() !== $method
                 || count($call->args) !== ($method === 'first' ? 0 : 1)) {
                 return false;
             }
             if ($method !== 'first') {
-                if (! $call->args[0]->value instanceof \PhpParser\Node\Scalar\String_) {
+                if (! $call->args[0]->value instanceof String_) {
                     return false;
                 }
                 $arguments[$method] = preg_replace('/\s+/', ' ', trim($call->args[0]->value->value));
             }
             $call = $call->var;
         }
-        if (! $call instanceof \PhpParser\Node\Expr\StaticCall
-            || ! $call->class instanceof \PhpParser\Node\Name || $call->class->toString() !== 'DB'
-            || ! $call->name instanceof \PhpParser\Node\Identifier || $call->name->toString() !== 'table'
+        if (! $call instanceof StaticCall
+            || ! $call->class instanceof Name || $call->class->toString() !== 'DB'
+            || ! $call->name instanceof Identifier || $call->name->toString() !== 'table'
             || count($call->args) !== 1) {
             return false;
         }
         $table = $call->args[0]->value;
-        if (! $table instanceof \PhpParser\Node\Scalar\String_
-            && ! ($table instanceof \PhpParser\Node\Expr\ClassConstFetch
-                && $table->class instanceof \PhpParser\Node\Name && $table->class->toString() === 'self'
-                && $table->name instanceof \PhpParser\Node\Identifier)) {
+        if (! $table instanceof String_
+            && ! ($table instanceof ClassConstFetch
+                && $table->class instanceof Name && $table->class->toString() === 'self'
+                && $table->name instanceof Identifier)) {
             return false;
         }
         // Accept only a bounded duplicate-existence aggregate, never arbitrary raw SQL or callbacks.
