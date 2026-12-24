@@ -73,7 +73,7 @@ final class CareerDatasetStructuredDataBuilder
         }
 
         $breadcrumbNodes = [
-            ['name' => 'Datasets', 'path' => '/datasets/occupations'],
+            ['name' => 'Datasets', 'path' => 'https://fermatmind.com/en/datasets'],
             ['name' => $name, 'path' => $url],
         ];
 
@@ -112,7 +112,7 @@ final class CareerDatasetStructuredDataBuilder
         ];
 
         $breadcrumbNodes = [
-            ['name' => 'Datasets', 'path' => '/datasets/occupations'],
+            ['name' => 'Occupations dataset', 'path' => 'https://fermatmind.com/en/datasets/occupations'],
             ['name' => 'Method', 'path' => $url],
         ];
 

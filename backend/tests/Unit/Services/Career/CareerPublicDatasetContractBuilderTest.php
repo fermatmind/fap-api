@@ -33,11 +33,11 @@ final class CareerPublicDatasetContractBuilderTest extends TestCase
         $this->assertSame('FermatMind', data_get($contract, 'publication.publisher.name'));
         $this->assertSame('Proprietary Dataset License', data_get($contract, 'publication.license.name'));
         $this->assertSame(
-            'https://www.fermatmind.com/datasets/occupations/download',
+            null,
             data_get($contract, 'publication.distribution.download_url')
         );
         $this->assertSame(
-            'https://www.fermatmind.com/datasets/occupations/method',
+            'https://fermatmind.com/en/datasets/occupations/method',
             data_get($contract, 'method_url')
         );
         $memberCount = (int) data_get($contract, 'collection_summary.member_count');
@@ -68,8 +68,8 @@ final class CareerPublicDatasetContractBuilderTest extends TestCase
         $this->assertSame('career.dataset_public_method.v1', $contract['contract_version']);
         $this->assertSame('career_all_342_occupations_dataset', $contract['dataset_key']);
         $this->assertSame('career_all_342', $contract['dataset_scope']);
-        $this->assertSame('https://www.fermatmind.com/datasets/occupations/method', $contract['method_url']);
-        $this->assertSame('https://www.fermatmind.com/datasets/occupations', $contract['hub_url']);
+        $this->assertSame('https://fermatmind.com/en/datasets/occupations/method', $contract['method_url']);
+        $this->assertSame('https://fermatmind.com/en/datasets/occupations', $contract['hub_url']);
         $this->assertNotEmpty($contract['included']);
         $this->assertNotEmpty($contract['excluded']);
         $this->assertNotEmpty($contract['boundary_notes']);

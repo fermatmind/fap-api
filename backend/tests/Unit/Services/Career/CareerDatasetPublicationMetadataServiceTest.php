@@ -18,27 +18,27 @@ final class CareerDatasetPublicationMetadataServiceTest extends TestCase
         $this->assertSame('career_all_342_occupations_dataset', $payload['dataset_key']);
         $this->assertSame('career_all_342', $payload['dataset_scope']);
         $this->assertSame('FermatMind', data_get($payload, 'publisher.name'));
-        $this->assertSame('https://www.fermatmind.com', data_get($payload, 'publisher.url'));
+        $this->assertSame('https://fermatmind.com', data_get($payload, 'publisher.url'));
         $this->assertSame('Proprietary Dataset License', data_get($payload, 'license.name'));
         $this->assertSame(
-            'https://www.fermatmind.com/datasets/occupations/license',
+            'https://fermatmind.com/en/datasets/occupations#license',
             data_get($payload, 'license.url')
         );
         $this->assertTrue((bool) data_get($payload, 'usage.allowed_for_public_display'));
-        $this->assertTrue((bool) data_get($payload, 'usage.allowed_for_download'));
-        $this->assertSame('landing_page_and_download', data_get($payload, 'distribution.access_mode'));
+        $this->assertFalse((bool) data_get($payload, 'usage.allowed_for_download'));
+        $this->assertSame('landing_page_only', data_get($payload, 'distribution.access_mode'));
         $this->assertSame(
-            'https://www.fermatmind.com/datasets/occupations/download',
+            null,
             data_get($payload, 'distribution.download_url')
         );
         $this->assertSame(
-            'https://www.fermatmind.com/datasets/occupations/method',
+            'https://fermatmind.com/en/datasets/occupations/method',
             data_get($payload, 'distribution.methodology_url')
         );
         $this->assertSame(
-            'https://www.fermatmind.com/datasets/occupations',
+            'https://fermatmind.com/en/datasets/occupations',
             data_get($payload, 'distribution.documentation_url')
         );
-        $this->assertSame(['json', 'csv'], data_get($payload, 'distribution.format'));
+        $this->assertSame([], data_get($payload, 'distribution.format'));
     }
 }

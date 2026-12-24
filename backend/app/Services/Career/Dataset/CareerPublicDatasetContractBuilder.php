@@ -91,7 +91,7 @@ final class CareerPublicDatasetContractBuilder
                 'index_posture' => true,
                 'included_excluded' => true,
             ],
-            methodUrl: (string) data_get($publication, 'distribution.methodology_url', 'https://www.fermatmind.com/datasets/occupations/method'),
+            methodUrl: (string) data_get($publication, 'distribution.methodology_url', 'https://fermatmind.com/en/datasets/occupations/method'),
             members: array_values(array_filter(
                 (array) data_get($authority, 'members', []),
                 static fn (mixed $member): bool => is_array($member)
@@ -108,8 +108,8 @@ final class CareerPublicDatasetContractBuilder
         return new CareerPublicDatasetMethodContract(
             datasetKey: (string) data_get($authority, 'dataset_key', CareerDatasetPublicationMetadataService::DATASET_KEY),
             datasetScope: (string) data_get($authority, 'dataset_scope', CareerDatasetPublicationMetadataService::DATASET_SCOPE),
-            methodUrl: (string) data_get($publication, 'distribution.methodology_url', 'https://www.fermatmind.com/datasets/occupations/method'),
-            hubUrl: (string) data_get($publication, 'distribution.documentation_url', 'https://www.fermatmind.com/datasets/occupations'),
+            methodUrl: (string) data_get($publication, 'distribution.methodology_url', 'https://fermatmind.com/en/datasets/occupations/method'),
+            hubUrl: (string) data_get($publication, 'distribution.documentation_url', 'https://fermatmind.com/en/datasets/occupations'),
             title: 'Occupations dataset method',
             summary: 'This dataset is compiled from backend-owned career authorities with explicit public scope boundaries.',
             sourceSummary: 'Members are derived from career_tracked_occupation scope and reconciled with release ledger, strong-index eligibility, directory-draft, and publication metadata authorities.',

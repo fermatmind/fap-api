@@ -12,7 +12,7 @@ final class CareerDatasetPublicationMetadata
      * @param  array{summary:string,allowed_for_public_display:bool,allowed_for_download:bool}  $usage
      * @param  array{
      *   access_mode:string,
-     *   download_url:string,
+     *   download_url:string|null,
      *   format:list<string>,
      *   methodology_url:string,
      *   documentation_url:string
