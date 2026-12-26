@@ -39,7 +39,7 @@ return new class extends Migration
                         throw new RuntimeException('Partial registry');
                     }
 
-return [];
+                    return [];
                 }
                 $query = DB::table($table)->where('org_id', 0)->where('code', 'MBTI');
                 $rows = $query->lockForUpdate()->get();
@@ -51,7 +51,7 @@ return [];
                         throw new RuntimeException('Partial registry');
                     }
 
-return [];
+                    return [];
                 }
                 $row = $rows->sole();
                 $updates = [];
