@@ -60,6 +60,36 @@ final class ContentPackLintTest extends TestCase
         ], array_map('realpath', $compiledDirs));
     }
 
+    public function test_quick_form_owns_only_questions_and_scoring_and_reuses_the_governed_report(): void
+    {
+        $root = dirname(base_path()).'/content_packages/default/CN_MAINLAND/zh-CN/MBTI-CN-v0.3';
+        $dir = $root.'-form-36';
+        $manifest = json_decode(file_get_contents($dir.'/manifest.json'), true, flags: JSON_THROW_ON_ERROR);
+        $authority = json_decode(file_get_contents($root.'/manifest.json'), true, flags: JSON_THROW_ON_ERROR);
+
+        self::assertSame($authority['pack_id'], $manifest['pack_id']);
+        self::assertSame($authority['pack_id'], $manifest['fallback'][0]);
+        self::assertSame('v0.3-form-36', $manifest['content_package_version']);
+        self::assertSame(['questions' => true, 'rules' => true], $manifest['capabilities']);
+        self::assertSame(['questions', 'rules'], array_keys($manifest['assets']));
+        $files = array_merge(...array_values($manifest['assets']));
+        self::assertEqualsCanonicalizing([
+            'questions.json', 'questions_i18n.en.json', 'norms.json', 'quality_checks.json', 'scoring_spec.json', 'version.json',
+        ], $files);
+        foreach ($files as $file) {
+            self::assertFileExists($dir.'/'.$file);
+            self::assertJson(file_get_contents($dir.'/'.$file));
+        }
+        $pack = [
+            'base_dir' => $dir,
+            'pack_id' => $manifest['pack_id'],
+            'version' => $manifest['content_package_version'],
+            'manifest' => $manifest,
+        ];
+        $lint = $this->app->make(ContentLintService::class)->lintPack($pack);
+        self::assertTrue($lint['ok'], json_encode($lint['errors'], JSON_THROW_ON_ERROR));
+    }
+
     public static function packRootForms(): array
     {
         return ['relative root' => [true], 'absolute root' => [false]];
