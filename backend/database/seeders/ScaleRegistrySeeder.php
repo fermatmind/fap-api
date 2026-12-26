@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Database\Seeders;
 
+use App\Models\ScaleRegistry;
 use App\Services\Scale\ScaleRegistryWriter;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
@@ -827,7 +828,7 @@ final class ScaleRegistrySeeder extends Seeder
         }
     }
 
-    private function upsertAssessmentPreservingFaq(ScaleRegistryWriter $writer, array $attributes): \App\Models\ScaleRegistry
+    private function upsertAssessmentPreservingFaq(ScaleRegistryWriter $writer, array $attributes): ScaleRegistry
     {
         $package = json_decode(file_get_contents(database_path('data/assessment_faq_zh_20260906.json')), true, 512, JSON_THROW_ON_ERROR);
         $entry = $package['scales'][$attributes['code']];
@@ -922,7 +923,7 @@ final class ScaleRegistrySeeder extends Seeder
         });
     }
 
-    private function upsertMbtiPreservingPublishedContent(ScaleRegistryWriter $writer, array $attributes): \App\Models\ScaleRegistry
+    private function upsertMbtiPreservingPublishedContent(ScaleRegistryWriter $writer, array $attributes): ScaleRegistry
     {
         $methods = json_decode(file_get_contents(database_path('data/assessment_methods_zh_20260906.json')), true, 512, JSON_THROW_ON_ERROR);
         $base = json_decode(file_get_contents(database_path('data/mbti_landing_zh_20260905.json')), true, 512, JSON_THROW_ON_ERROR);
