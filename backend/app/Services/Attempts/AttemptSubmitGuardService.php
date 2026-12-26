@@ -52,6 +52,7 @@ class AttemptSubmitGuardService
             }
         }
 
+        app(AttemptReleaseService::class)->pinned($attempt);
         $this->core->assertDemoScaleAllowed($scaleCode, $attemptId);
 
         $this->core->enforceConsentOnSubmit($scaleCode, $attempt, $dto);

@@ -85,6 +85,7 @@ class StartAttemptRequest extends FormRequest
             'client_version' => ['nullable', 'string', 'max:32'],
             'channel' => ['nullable', 'string', 'max:32'],
             'referrer' => ['nullable', 'string', 'max:255'],
+            'release' => ['sometimes', 'required', 'string', 'max:96'],
             'form_code' => ['nullable', 'string', 'max:64'],
             'resume_token' => ['nullable', 'string', 'max:128'],
             'meta' => ['sometimes', 'array'],

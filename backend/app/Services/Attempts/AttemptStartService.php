@@ -375,7 +375,20 @@ class AttemptStartService
         // Server-owned enrollment: historical free reports retain their existing access.
         unset($answersMeta['riasec60_commerce'], $answersMeta['riasec60_guest_owner']);
         $riasecPurchase = $scaleCode === 'RIASEC' && $questionCount === 60;
-        $webPurchase = MainstreamReportPurchase::supportsForm($scaleCode, $resolvedFormCode, $questionCount);
+        if ($dto->release !== null && $resolvedFormCode === IqOwnerOriginal30BankService::MIXED52_FORM_CODE) {
+            $resolvedScoringSpecVersion = IqOwnerOriginal30BankService::MIXED52_SCORING_VERSION;
+        }
+        $pin = app(AttemptReleaseService::class)->resolve([
+            'scale_code' => $scaleCode,
+            'locale' => $locale,
+            'form_code' => $resolvedFormCode,
+            'pack_id' => $packId,
+            'dir_version' => $dirVersion,
+            'content_package_version' => $contentPackageVersion !== '' ? $contentPackageVersion : null,
+            'scoring_spec_version' => $resolvedScoringSpecVersion !== '' ? $resolvedScoringSpecVersion : null,
+            'norm_version' => $resolvedNormVersion !== '' ? $resolvedNormVersion : null,
+        ], $dto->release);
+        $webPurchase = $pin === null && MainstreamReportPurchase::supportsForm($scaleCode, $resolvedFormCode, $questionCount);
         if ($scaleCode === 'JUNG_COGNITIVE_FUNCTIONS') {
             abort_unless($resolvedFormCode === 'jung_cognitive_functions_64' && $questionCount === 64, 422, 'Invalid cognitive form.');
         }
@@ -425,6 +438,9 @@ class AttemptStartService
                 'meta' => $answersSummaryMeta,
             ],
         ];
+        if ($pin !== null) {
+            $attemptPayload['answers_summary_json']['assessment_release'] = $pin;
+        }
         if ($this->runtimePolicy()->shouldWriteScaleIdentityColumns()) {
             $attemptPayload['scale_code_v2'] = $scaleCodeV2;
             $attemptPayload['scale_uid'] = $scaleUid;
@@ -577,6 +593,10 @@ class AttemptStartService
                     dirVersion: $dirVersion,
                     contentPackageVersion: $contentPackageVersion,
                     resolvedFormCode: $resolvedFormCode,
+                    release: $attemptPayload['answers_summary_json']['assessment_release'] ?? null,
+                    locale: $attemptPayload['locale'],
+                    scoringVersion: $attemptPayload['scoring_spec_version'],
+                    normVersion: $attemptPayload['norm_version'],
                     writeConnectionName: $writeConnectionName
                 );
                 if ($reused !== null) {
@@ -653,6 +673,10 @@ class AttemptStartService
         string $dirVersion,
         string $contentPackageVersion,
         ?string $resolvedFormCode,
+        ?array $release,
+        string $locale,
+        ?string $scoringVersion,
+        ?string $normVersion,
         ?string $writeConnectionName,
     ): ?array {
         $hasActorSessionProof = $actorUserId !== null || $hasAnonSessionProof;
@@ -664,6 +688,9 @@ class AttemptStartService
         $query = Attempt::on($writeConnectionName)
             ->where('org_id', $orgId)
             ->where('scale_code', $scaleCode)
+            ->where('locale', $locale)
+            ->where('scoring_spec_version', $scoringVersion)
+            ->where('norm_version', $normVersion)
             ->where('pack_id', $packId)
             ->where('dir_version', $dirVersion)
             ->whereNull('submitted_at')
@@ -692,8 +719,12 @@ class AttemptStartService
         }
 
         /** @var Collection<int,Attempt> $candidates */
-        $candidates = $query->get()->filter(function (Attempt $attempt) use ($resolvedFormCode): bool {
-            return $this->normalizeFormCode(data_get($attempt->answers_summary_json, 'meta.form_code'))
+        $candidates = $query->get()->filter(function (Attempt $attempt) use ($resolvedFormCode, $release): bool {
+            $stored = data_get($attempt->answers_summary_json, 'assessment_release');
+
+            return ($stored['id'] ?? null) === ($release['id'] ?? null)
+                && ($stored['digest'] ?? null) === ($release['digest'] ?? null)
+                && $this->normalizeFormCode(data_get($attempt->answers_summary_json, 'meta.form_code'))
                 === $this->normalizeFormCode($resolvedFormCode);
         })->values();
         foreach ($candidates as $attempt) {
@@ -784,6 +815,7 @@ class AttemptStartService
         string $requestedScaleCode,
         ?string $resolvedFormCode,
     ): array {
+        $pin = data_get($attempt->answers_summary_json, 'assessment_release');
         $resumeExpiresAt = $draft['expires_at'] ?? null;
         if ($resumeExpiresAt instanceof \DateTimeInterface) {
             $resumeExpiresAt = $resumeExpiresAt->format(\DateTimeInterface::ATOM);
@@ -814,6 +846,7 @@ class AttemptStartService
             'question_count' => (int) ($attempt->question_count ?? 0),
             'resume_token' => (string) ($draft['token'] ?? ''),
             'resume_expires_at' => $resumeExpiresAt,
+            ...($pin !== null ? ['release' => $pin['id']] : []),
         ];
 
         foreach ([
