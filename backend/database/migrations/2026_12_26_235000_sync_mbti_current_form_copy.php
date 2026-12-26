@@ -74,6 +74,12 @@ return new class extends Migration
             if (! Schema::hasTable('landing_surfaces')) {
                 throw new RuntimeException('Missing landing_surfaces');
             } else {
+                // Fresh databases can have seeded registries before public surfaces exist.
+                if (! $strict && ! LandingSurface::withoutGlobalScopes()->where('org_id', 0)
+                    ->whereIn('surface_key', ['tests', 'tests_category_personality', 'tests_category_career'])
+                    ->publishedPublic()->exists()) {
+                    return $changes;
+                }
                 foreach ($data as $key => $diff) {
                     [$surface, $locale] = explode('|', $key);
                     $rows = LandingSurface::withoutGlobalScopes()->where('org_id', 0)->where('surface_key', $surface)
