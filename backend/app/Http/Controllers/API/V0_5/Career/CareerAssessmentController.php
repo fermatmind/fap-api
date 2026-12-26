@@ -8,6 +8,7 @@ use App\Http\Requests\PurchaseRequestActor;
 use App\Models\Attempt;
 use App\Models\Order;
 use App\Services\Assessment\CareerAssessmentDeepReport;
+use App\Services\Assessment\LocalizedForm;
 use App\Services\Assessment\Scorers\CareerAssessmentScorer;
 use App\Services\Commerce\CareerAssessmentPurchase;
 use App\Services\Commerce\ComplimentaryReportAccess;
@@ -68,6 +69,17 @@ final class CareerAssessmentController
             return $this->respond(['error_code' => 'ASSESSMENT_NOT_FOUND'], 404);
         }
 
+        $saved = data_get($attempt->answers_summary_json, 'meta.localized_form');
+        if ($saved !== null) {
+            abort_unless(is_array($saved) && $request->query('locale', $attempt->locale) === $attempt->locale, 409);
+            $pin = LocalizedForm::pin(CareerAssessmentPurchase::SCALE, $attempt->locale, $attempt->scale_version,
+                $request->query('release', $saved['id'] ?? null), $saved);
+
+            return $this->respond(['attempt_id' => $attempt->id, 'locale' => $attempt->locale,
+                'release' => $pin['id'], 'result_revision' => $pin['result'], 'unlocked' => false, 'access_level' => 'free',
+                'result' => $this->freeResult($attempt->result_json)]);
+        }
+
         $actor = PurchaseRequestActor::from($request);
 
         $locale = match (data_get($attempt->answers_summary_json, 'meta.result_copy_version') === TaiwanResultCopy::VERSION ? $request->query('locale') : null) {
@@ -93,6 +105,16 @@ final class CareerAssessmentController
         }
 
         $formVersion = $payload['form_version'] ?? null;
+        if ($persist && ($payload['draft_only'] ?? null) === true) {
+            $owner = $this->ownerId($request);
+            abort_unless($owner !== null, 403);
+            $id = $payload['submission_id'] ?? null;
+            abort_unless(is_string($id) && Str::isUuid($id) && $formVersion === $scorer->questionnaire()['form_version'] &&
+                is_string($payload['locale'] ?? null) && ! isset($payload['answers']), 422);
+            $binding = LocalizedForm::draft(CareerAssessmentPurchase::SCALE, $owner.'|'.strtolower($id), $payload['locale'], $formVersion, $payload['release'] ?? null, true);
+
+            return $this->respond(['draft_only' => true, 'release' => $binding['id']]);
+        }
         $answers = $payload['answers'] ?? null;
         $items = array_column($scorer->questionnaire()['items'], null, 'id');
         if (! is_string($formVersion) || ! is_array($answers) || array_diff_key($items, $answers) !== []) {
@@ -105,13 +127,16 @@ final class CareerAssessmentController
             return $this->respond(['error_code' => 'INVALID_ASSESSMENT'], 422);
         }
 
-        $locale = match ($payload['locale'] ?? null) {
-            'en' => 'en',
-            'zh-TW' => 'zh-TW',
-            default => 'zh-CN',
-        };
+        $locale = $payload['locale'] ?? 'zh-CN';
+        abort_unless(is_string($locale), 422);
+        $locale = $locale === 'zh' ? 'zh-CN' : $locale;
         if ($persist) {
             return $this->persist($request, $payload, $answers, $scores, $locale);
+        }
+        $pin = LocalizedForm::pin(CareerAssessmentPurchase::SCALE, $locale, $formVersion, $payload['release'] ?? null);
+        if ($pin !== null) {
+            return $this->respond($this->freeResult($scores) + ['locale' => $locale,
+                'release' => $pin['id'], 'result_revision' => $pin['result']]);
         }
 
         if (($payload['include_report'] ?? false) === true) {
@@ -133,6 +158,12 @@ final class CareerAssessmentController
         return $this->respond($scores);
     }
 
+    private function freeResult(array $scores): array
+    {
+        return ['form_version' => $scores['form_version'], 'model_version' => $scores['model_version'],
+            'axes' => ['interest' => $scores['axes']['interest']], 'interest_shape' => $scores['interest_shape']];
+    }
+
     private function persist(Request $request, array $payload, array $answers, array $scores, string $locale): JsonResponse
     {
         $userId = $this->ownerId($request);
@@ -148,14 +179,18 @@ final class CareerAssessmentController
 
         ksort($answers);
         $digest = hash('sha256', json_encode($answers, JSON_THROW_ON_ERROR));
-        $attempt = Attempt::withoutGlobalScopes()->firstOrCreate(['id' => strtolower($id)], [
+        $existing = Attempt::withoutGlobalScopes()->find(strtolower($id));
+        $pin = $existing === null ? LocalizedForm::draft(CareerAssessmentPurchase::SCALE, $userId.'|'.strtolower($id), $locale, $scores['form_version'], $payload['release'] ?? null, false)
+            : LocalizedForm::pin(CareerAssessmentPurchase::SCALE, $locale, $scores['form_version'], $payload['release'] ?? null,
+                data_get($existing?->answers_summary_json, 'meta.localized_form'));
+        $attempt = $existing ?? Attempt::withoutGlobalScopes()->firstOrCreate(['id' => strtolower($id)], [
             'org_id' => 0,
             'user_id' => str_starts_with($userId, 'guest:') ? null : $userId,
             'anon_id' => str_starts_with($userId, 'guest:') ? substr($userId, 6) : (string) Str::uuid(),
             'scale_code' => CareerAssessmentPurchase::SCALE,
             'scale_version' => $scores['form_version'],
             'question_count' => 94,
-            'answers_summary_json' => ['meta' => ['result_copy_version' => TaiwanResultCopy::VERSION]],
+            'answers_summary_json' => ['meta' => $pin === null ? ['result_copy_version' => TaiwanResultCopy::VERSION] : ['localized_form' => $pin]],
             'answers_digest' => $digest,
             'client_platform' => 'web',
             'region' => $market,
@@ -166,6 +201,8 @@ final class CareerAssessmentController
         ]);
         if (! CareerAssessmentPurchase::owns($attempt, $userId) || (int) $attempt->org_id !== 0
             || $attempt->scale_code !== CareerAssessmentPurchase::SCALE
+            || data_get($attempt->answers_summary_json, 'meta.localized_form.id') !== ($pin['id'] ?? null)
+            || ($pin !== null && $locale !== $attempt->locale)
             || $attempt->answers_digest !== $digest || $attempt->region !== $market) {
             return $this->respond(['error_code' => 'SUBMISSION_CONFLICT'], 409);
         }

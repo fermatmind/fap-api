@@ -196,9 +196,6 @@ class AttemptSubmitTxService
                 $attemptFill['scale_uid'] = $scaleUid;
             }
             $locked->fill($attemptFill);
-            if ($release !== null) {
-                app(AttemptReleaseService::class)->pinned($locked);
-            }
 
             if ($scaleCode === 'BIG5_OCEAN') {
                 $snapshot = $locked->calculation_snapshot_json;
@@ -392,6 +389,9 @@ class AttemptSubmitTxService
                 $irtReference = $irtScorer->reference($shadow);
             }
 
+            if ($release !== null) {
+                app(AttemptReleaseService::class)->pinned($locked);
+            }
             $locked->save();
 
             $this->core->answerPersistence()->persist($locked, $mergedAnswers, $durationMs, $scoringSpecVersion);

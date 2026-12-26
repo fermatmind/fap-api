@@ -17,6 +17,7 @@ use App\Repositories\Report\ReportSubjectRepository;
 use App\Services\Access\AttemptUnlockProjectionRepairService;
 use App\Services\Analytics\EventRecorder;
 use App\Services\Analytics\ResultVisibilityObservation;
+use App\Services\Assessment\LocalizedForm;
 use App\Services\Attempts\AttemptSubmissionService;
 use App\Services\Attempts\InviteUnlock\InviteUnlockDiagnostics;
 use App\Services\Attempts\ResultProcessingTimingService;
@@ -207,6 +208,9 @@ class AttemptReadController extends Controller
             return $this->privateNoStoreJson(TaiwanResultCopy::attach($attempt, app(RiasecReportPurchase::class)->present($request, $attempt)));
         }
         $this->enforceEmailBindingForRead($request, $orgId, $attempt, $scaleCode);
+        if ($attempt instanceof Attempt && $this->localizedAttempt($attempt)) {
+            return $this->privateNoStoreJson(LocalizedForm::freeResult($request, $attempt));
+        }
         $attemptId = $this->resolveAttemptId($result, $attempt, $id);
         $emailTokenActor = $this->resultEmailReadAccess()->tokenActorForRequest($request, $orgId, $attemptId);
         $readUserId = $emailTokenActor['user_id'] ?? $this->resolveUserId($request);
@@ -1690,6 +1694,22 @@ class AttemptReadController extends Controller
         }
     }
 
+    private function localizedAttempt(Attempt $attempt): bool
+    {
+        return data_get($attempt->answers_summary_json, 'assessment_release') !== null
+            || (in_array($attempt->scale_code, ['CAREER94', 'DISC_BEHAVIOR'], true)
+                && data_get($attempt->answers_summary_json, 'meta.localized_form') !== null);
+    }
+
+    private function requireReportScope(Attempt $attempt): Attempt
+    {
+        if ($this->localizedAttempt($attempt)) {
+            throw new ApiProblemException(404, 'RESOURCE_NOT_FOUND', 'Report unavailable.');
+        }
+
+        return $attempt;
+    }
+
     private function resolveAttemptForReportRead(
         Request $request,
         string $attemptId,
@@ -1698,14 +1718,14 @@ class AttemptReadController extends Controller
         if ($this->isPublicReportScale($scaleCode)) {
             $tokenAttempt = $this->resolveAttemptForResultAccessToken($request, $this->currentOrgContext()->orgId(), $attemptId);
             if ($tokenAttempt instanceof Attempt) {
-                return $tokenAttempt;
+                return $this->requireReportScope($tokenAttempt);
             }
 
             $actor = $this->reportActor($request);
             $attempt = $this->reportSubjects->findAttemptForCurrentContext($attemptId, $actor);
 
             if ($attempt instanceof Attempt) {
-                return $attempt;
+                return $this->requireReportScope($attempt);
             }
 
             throw new ApiProblemException(404, 'ATTEMPT_NOT_FOUND', 'attempt not found.');
@@ -1713,7 +1733,7 @@ class AttemptReadController extends Controller
 
         $attempt = $this->ownedAttemptQuery($request, $attemptId)->first();
         if ($attempt instanceof Attempt) {
-            return $attempt;
+            return $this->requireReportScope($attempt);
         }
 
         throw new ApiProblemException(404, 'RESOURCE_NOT_FOUND', 'attempt not found.');
@@ -1723,7 +1743,7 @@ class AttemptReadController extends Controller
     {
         $tokenAttempt = $this->resolveAttemptForResultAccessToken($request, $orgId, $attemptId);
         if ($tokenAttempt instanceof Attempt) {
-            return $tokenAttempt;
+            return $this->requireReportScope($tokenAttempt);
         }
 
         $result = Result::query()->where('org_id', $orgId)->where('attempt_id', $attemptId)->first();
@@ -1736,12 +1756,12 @@ class AttemptReadController extends Controller
 
         $attempt = $this->reportSubjects->findAttemptForCurrentContext($attemptId, $this->reportActor($request));
         if ($attempt instanceof Attempt) {
-            return $attempt;
+            return $this->requireReportScope($attempt);
         }
 
         $attempt = $this->ownedAttemptQuery($request, $attemptId)->first();
         if ($attempt instanceof Attempt) {
-            return $attempt;
+            return $this->requireReportScope($attempt);
         }
 
         throw new ApiProblemException(404, 'RESOURCE_NOT_FOUND', 'attempt not found.');

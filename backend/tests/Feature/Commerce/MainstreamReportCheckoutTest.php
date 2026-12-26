@@ -396,7 +396,7 @@ final class MainstreamReportCheckoutTest extends TestCase
         foreach ($forms as $scale => $versions) {
             foreach ($versions as $form => $count) {
                 $id = $this->withToken($token)->postJson('/api/v0.3/attempts/start', ['scale_code' => $scale, 'form_code' => $form, 'locale' => 'en',
-                    'meta' => ['web_report_commerce' => 'off', 'web_report_guest_owner' => 'attacker-value']])->assertOk()->json('attempt_id');
+                    'meta' => [...($form === 'mbti_93' ? ['mbti_legacy_answered_count' => 1] : []), 'web_report_commerce' => 'off', 'web_report_guest_owner' => 'attacker-value']])->assertOk()->json('attempt_id');
                 $attempt = Attempt::withoutGlobalScopes()->findOrFail($id);
                 $this->assertSame($count, $attempt->question_count);
                 $this->assertTrue(app(MainstreamReportPurchase::class)->managed($attempt), $scale.' '.$form.' '.json_encode($attempt->only(['scale_code', 'org_id', 'question_count', 'answers_summary_json'])));
@@ -498,7 +498,8 @@ final class MainstreamReportCheckoutTest extends TestCase
             'ENNEAGRAM' => ['enneagram_likert_105'], 'EQ_60' => ['eq_60']] as $scale => $forms) {
             foreach ($forms as $form) {
                 $questions = $this->getJson('/api/v0.3/scales/'.$scale.'/questions?locale=en&form='.$form)->assertOk()->json('questions.items');
-                $id = $this->withToken($token)->postJson('/api/v0.3/attempts/start', ['scale_code' => $scale, 'form_code' => $form, 'locale' => 'en'])->assertOk()->json('attempt_id');
+                $id = $this->withToken($token)->postJson('/api/v0.3/attempts/start', ['scale_code' => $scale, 'form_code' => $form, 'locale' => 'en',
+                    ...($form === 'mbti_93' ? ['meta' => ['mbti_legacy_answered_count' => 1]] : [])])->assertOk()->json('attempt_id');
                 $attempt = Attempt::withoutGlobalScopes()->findOrFail($id);
                 $answers = [];
                 foreach ($questions as $index => $item) {

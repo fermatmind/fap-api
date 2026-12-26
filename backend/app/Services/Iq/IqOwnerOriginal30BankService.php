@@ -172,6 +172,7 @@ final class IqOwnerOriginal30BankService
         return [
             'ok' => true,
             'schema_version' => 'fm.iq.question_delivery.v1',
+            ...($version !== null ? ['release' => $release] : []),
             'locale' => $locale,
             'attempt_id' => (string) $attempt->id,
             'scale_code' => self::SCALE_CODE,

@@ -92,19 +92,9 @@ final class Eq60ScorerV1NormedValidity
             $stdClampMax = $stdClampMin + 1.0;
         }
 
-        $bootstrap = is_array($policy['bootstrap_norms'] ?? null) ? $policy['bootstrap_norms'] : [];
-        $bootstrapMu = (float) ($bootstrap['mu_dim'] ?? 53.5);
-        $bootstrapSigma = (float) ($bootstrap['sigma_dim'] ?? 7.5);
-        if ($bootstrapSigma <= 0.0) {
-            $bootstrapSigma = 7.5;
-        }
-
-        $normResolved = $this->resolveNormsContext($ctx, $bootstrap, $bootstrapMu, $bootstrapSigma);
-        $muDim = (float) ($normResolved['mu_dim'] ?? $bootstrapMu);
-        $sigmaDim = (float) ($normResolved['sigma_dim'] ?? $bootstrapSigma);
-        if ($sigmaDim <= 0.0) {
-            $sigmaDim = $bootstrapSigma;
-        }
+        $normResolved = $this->scoringNorms($ctx, $policy);
+        $muDim = $normResolved['mu_dim'];
+        $sigmaDim = $normResolved['sigma_dim'];
 
         $dimensionScores = [];
         $dimensionZ = [];
@@ -376,6 +366,25 @@ final class Eq60ScorerV1NormedValidity
         $timestamp = strtotime($normalized);
 
         return $timestamp === false ? null : $timestamp;
+    }
+
+    public function scoringNorms(array $ctx, array $policy): array
+    {
+        $bootstrap = is_array($policy['bootstrap_norms'] ?? null) ? $policy['bootstrap_norms'] : [];
+        $bootstrapMu = (float) ($bootstrap['mu_dim'] ?? 53.5);
+        $bootstrapSigma = (float) ($bootstrap['sigma_dim'] ?? 7.5);
+        if ($bootstrapSigma <= 0.0) {
+            $bootstrapSigma = 7.5;
+        }
+
+        $normResolved = $this->resolveNormsContext($ctx, $bootstrap, $bootstrapMu, $bootstrapSigma);
+        $muDim = (float) ($normResolved['mu_dim'] ?? $bootstrapMu);
+        $sigmaDim = (float) ($normResolved['sigma_dim'] ?? $bootstrapSigma);
+        if ($sigmaDim <= 0.0) {
+            $sigmaDim = $bootstrapSigma;
+        }
+
+        return ['mu_dim' => $muDim, 'sigma_dim' => $sigmaDim, 'norms' => $normResolved['norms']];
     }
 
     /**
