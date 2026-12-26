@@ -10,6 +10,7 @@ use App\Exceptions\Api\ApiProblemException;
 final class TaiwanQuestionBank
 {
     private const FORMS = [
+        'mbti_36' => 'MBTI',
         'mbti_93' => 'MBTI',
         'mbti_144' => 'MBTI',
         'big5_90' => 'BIG5_OCEAN',
