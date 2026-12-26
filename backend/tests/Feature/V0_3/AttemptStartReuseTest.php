@@ -51,6 +51,9 @@ final class AttemptStartReuseTest extends TestCase
 
         if ($formCode !== null) {
             $payload['form_code'] = $formCode;
+            if ($formCode === 'mbti_93' && ! isset($headers['X-Resume-Token'])) {
+                $payload['meta'] = ['mbti_legacy_answered_count' => 1];
+            }
         }
 
         return $this->withHeaders(array_merge([

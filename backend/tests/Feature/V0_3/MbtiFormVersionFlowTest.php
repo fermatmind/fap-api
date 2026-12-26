@@ -82,6 +82,19 @@ final class MbtiFormVersionFlowTest extends TestCase
         $response->assertJsonPath('error_code', 'INVALID_FORM_CODE');
     }
 
+    public function test_fresh_legacy_starts_are_rejected_without_remapping_to_the_deep_form(): void
+    {
+        $this->seedScales();
+        $anon = 'mbti-retired-form';
+        foreach ([['mbti_93', null], ['standard_93', 0], ['93', 94], ['mbti_93', true]] as [$form, $count]) {
+            $this->withHeaders(['X-Anon-Id' => $anon])->postJson('/api/v0.3/attempts/start', [
+                'scale_code' => 'MBTI', 'anon_id' => $anon, 'form_code' => $form,
+                'meta' => $count === null ? [] : ['mbti_legacy_answered_count' => $count],
+            ])->assertStatus(409)->assertJsonPath('error_code', 'MBTI_FORM_RETIRED');
+        }
+        $this->assertDatabaseMissing('attempts', ['anon_id' => $anon]);
+    }
+
     public function test_mbti_start_persists_93_form_truth_without_schema_changes(): void
     {
         $this->seedScales();
@@ -94,6 +107,7 @@ final class MbtiFormVersionFlowTest extends TestCase
             'anon_id' => $anonId,
             'form_code' => 'mbti_93',
             'meta' => [
+                'mbti_legacy_answered_count' => 1,
                 'entry_surface' => 'mbti_test_landing',
                 'mbti_landing_analytics_consent' => true,
                 'landing_path' => '/zh-TW/tests/mbti-personality-test-16-personality-types',
@@ -234,6 +248,7 @@ final class MbtiFormVersionFlowTest extends TestCase
             'anon_id' => $anonId,
             'form_code' => "mbti_{$size}",
             'meta' => [
+                ...($size === 93 ? ['mbti_legacy_answered_count' => 93] : []),
                 'entry_surface' => 'mbti_test_landing',
                 'landing_path' => '/zh/tests/mbti-personality-test-16-personality-types',
             ],

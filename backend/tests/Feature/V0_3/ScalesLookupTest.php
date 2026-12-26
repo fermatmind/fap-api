@@ -3,6 +3,7 @@
 namespace Tests\Feature\V0_3;
 
 use App\Services\Scale\ScaleRegistryWriter;
+use Illuminate\Database\QueryException;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Config;
@@ -45,7 +46,7 @@ class ScalesLookupTest extends TestCase
         $response->assertJsonPath('forms.0.form_code', 'mbti_144');
         $response->assertJsonPath('forms.0.is_default', true);
         $response->assertJsonPath('forms.0.question_count', 144);
-        $response->assertJsonPath('forms.1.form_code', 'mbti_93');
+        $response->assertJsonPath('forms.1.form_code', 'mbti_36');
     }
 
     public function test_lookup_aliases_resolve_to_canonical_for_all_public_models(): void
@@ -145,7 +146,7 @@ class ScalesLookupTest extends TestCase
         $truth = [
             'mbti-personality-test-16-personality-types' => [
                 ['mbti_144', true, 144, 15],
-                ['mbti_93', false, 93, 10],
+                ['mbti_36', false, 36, 0],
             ],
             'big-five-personality-test-ocean-model' => [
                 ['big5_90', true, 90, 11],
@@ -435,7 +436,7 @@ class ScalesLookupTest extends TestCase
             'updated_at' => now(),
         ]);
 
-        $this->expectException(\Illuminate\Database\QueryException::class);
+        $this->expectException(QueryException::class);
         DB::table('scale_slugs')->insert([
             'org_id' => 0,
             'slug' => 'unique-slug',

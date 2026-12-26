@@ -41,10 +41,11 @@ export async function readMbtiResultCopySample(environment, row, fetcher = fetch
   const guest = await request('/auth/guest',{anon_id:anonId});
   token = [guest.fm_token,guest.token,guest.auth_token,guest.data?.fm_token,guest.data?.token,guest.data?.auth_token].find(x=>typeof x==='string' && /^fm_[A-Za-z0-9._-]+$/.test(x)) ?? '';
   if (!token) throw new Error('MBTI_RESULT_COPY_QA_GUEST_INVALID');
-  const started = await request('/attempts/start',{scale_code:'MBTI',form_code:'mbti_93',anon_id:anonId,locale:'en',region:'CN_MAINLAND',channel:'product_qa'});
+  const answers = questions.map((q,i)=>({question_id:q.question_id,code:'ABCDE'[i%5]}));
+  const started = await request('/attempts/start',{scale_code:'MBTI',form_code:'mbti_93',anon_id:anonId,locale:'en',region:'CN_MAINLAND',channel:'product_qa',meta:{mbti_legacy_answered_count:answers.length}});
   attempt = started.attempt_id;
   if (typeof attempt !== 'string' || !/^[a-f0-9-]{36}$/.test(attempt)) throw new Error('MBTI_RESULT_COPY_QA_ATTEMPT_INVALID');
-  await request('/attempts/submit',{attempt_id:attempt,answers:questions.map((q,i)=>({question_id:q.question_id,code:'ABCDE'[i%5]})),duration_ms:Date.now()-began});
+  await request('/attempts/submit',{attempt_id:attempt,answers,duration_ms:Date.now()-began});
   }
   let projection;
   for (let n=0;n<8;n++) {

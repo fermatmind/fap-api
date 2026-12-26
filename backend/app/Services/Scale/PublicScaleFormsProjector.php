@@ -57,7 +57,7 @@ final class PublicScaleFormsProjector
             $formCodes = array_keys($configuredForms);
         }
 
-        if (in_array($scaleCode, ['BIG5_OCEAN', IqOwnerOriginal30BankService::LEGACY_SCALE_CODE, IqOwnerOriginal30BankService::SCALE_CODE], true)) {
+        if (in_array($scaleCode, ['MBTI', 'BIG5_OCEAN', IqOwnerOriginal30BankService::LEGACY_SCALE_CODE, IqOwnerOriginal30BankService::SCALE_CODE], true)) {
             $formCodes = array_keys($configuredForms);
             $defaultFormCode = $configuredDefault;
         }
