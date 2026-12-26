@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Filament\Ops\Resources\ArticleResource\Pages;
 
+use App\Filament\Ops\Pages\SeoOperationsPage;
 use App\Filament\Ops\Resources\ArticleResource;
 use App\Filament\Ops\Resources\ArticleResource\Support\ArticleSeoMetaWorkspace;
 use App\Filament\Ops\Resources\ArticleResource\Support\ArticleWorkspace;
@@ -16,8 +17,11 @@ use App\Filament\Ops\Support\ArticleManualSourceReviewWorkspace;
 use App\Filament\Ops\Support\ArticlePublishedFaqWorkspace;
 use App\Filament\Ops\Support\ContentAccess;
 use App\Models\Article;
+use App\Models\ArticleTranslationRevision;
 use App\Services\Cms\ArticlePublishedSourceReviewService;
 use App\Services\Cms\ArticleTranslationRevisionWorkspace;
+use App\Services\Cms\PublishedArticleRecheck;
+use App\Support\ArticleSourceTargetSnapshot;
 use Filament\Actions\Action;
 use Filament\Forms\Components\Checkbox;
 use Filament\Forms\Components\Repeater;
@@ -27,6 +31,7 @@ use Filament\Forms\Set;
 use Filament\Notifications\Notification;
 use Filament\Resources\Pages\EditRecord;
 use Illuminate\Contracts\Support\Htmlable;
+use Illuminate\Contracts\View\View;
 use Illuminate\Validation\ValidationException;
 
 class EditArticle extends EditRecord
@@ -56,7 +61,7 @@ class EditArticle extends EditRecord
         return __('ops.resources.articles.edit_subheading');
     }
 
-    public function getHeader(): ?\Illuminate\Contracts\View\View
+    public function getHeader(): ?View
     {
         /** @var Article|null $record */
         $record = $this->getRecord();
@@ -104,7 +109,7 @@ class EditArticle extends EditRecord
                 ->color('gray'),
             Action::make('seoContentWorkspace')
                 ->label(__('ops.custom_pages.seo_operations.article_workspace.title'))
-                ->url(fn (): string => \App\Filament\Ops\Pages\SeoOperationsPage::getUrl(['workspace' => 'content', 'article' => $this->getRecord()->id]))
+                ->url(fn (): string => SeoOperationsPage::getUrl(['workspace' => 'content', 'article' => $this->getRecord()->id]))
                 ->icon('heroicon-o-arrow-uturn-left')
                 ->color('gray'),
             Action::make('previewDraft')
@@ -161,7 +166,7 @@ class EditArticle extends EditRecord
                 ->form([
                     Textarea::make('target_snapshot')
                         ->label(__('ops.resources.articles.controlled_publish.snapshot'))
-                        ->default(fn (): string => \App\Support\ArticleSourceTargetSnapshot::publicationHash($this->getRecord()))
+                        ->default(fn (): string => ArticleSourceTargetSnapshot::publicationHash($this->getRecord()))
                         ->helperText(__('ops.resources.articles.package_import.baseline_helper'))
                         ->readOnly()->dehydrated(false)->rows(2),
                     Textarea::make('package_json')
@@ -214,6 +219,26 @@ class EditArticle extends EditRecord
                     $this->redirect(ArticleResource::getUrl('edit', ['record' => $this->getRecord()]));
                 }),
             // @review-surface article_translation_revision
+            Action::make('publishedRecheck')
+                ->label('复核已发布正文与来源')
+                ->visible(fn (): bool => app(PublishedArticleRecheck::class)->available($this->getRecord()))
+                ->modalDescription('先核对当前公开修订的完整预览及下列逐条引文。此操作只登记本次复核，不补签历史或重新发布。')
+                ->fillForm(fn (): array => app(PublishedArticleRecheck::class)->prepare($this->getRecord()))
+                ->form([
+                    Textarea::make('version')->label('当前版本指纹')->readOnly()->required()->rows(2),
+                    Textarea::make('evidence')->label('公开修订与来源')->readOnly()->dehydrated(false)->rows(16),
+                    Checkbox::make('accepted')->label('我已核对完整预览和每条引文，代表编辑部承担当前版本内容责任，确认复核通过')->accepted(),
+                ])
+                ->action(function (array $data): void {
+                    try {
+                        app(PublishedArticleRecheck::class)->confirm($this->getRecord(), $data);
+                    } catch (ValidationException $e) {
+                        throw ValidationException::withMessages([$this->getMountedActionForm()->getStatePath().'.accepted' => [$e->getMessage()]]);
+                    }
+                    Notification::make()->title('已记录当前修订的发布后复核')->success()->send();
+                    $this->redirect(ArticleResource::getUrl('edit', ['record' => $this->getRecord()]));
+                }),
+            // @review-surface article_translation_revision
             Action::make('confirmPublishedSourceReview')
                 ->label('复核已发布译文与当前源文')
                 ->icon('heroicon-o-language')
@@ -246,7 +271,7 @@ class EditArticle extends EditRecord
                     && $this->getRecord()->status === 'draft' && $this->getRecord()->published_revision_id === null)
                 ->requiresConfirmation()
                 ->modalDescription('创建一个未批准工作副本，完整保留原草稿和历史来源；不发布任何内容。')
-                ->fillForm(fn (): array => ['target_hash' => \App\Support\ArticleSourceTargetSnapshot::publicationHash($this->getRecord())])
+                ->fillForm(fn (): array => ['target_hash' => ArticleSourceTargetSnapshot::publicationHash($this->getRecord())])
                 ->form([Textarea::make('target_hash')->label('当前草稿快照')->readOnly()->required()->rows(2)])
                 ->action(function (array $data): void {
                     app(ArticleTranslationRevisionWorkspace::class)->forkPrivateWorkingRevision($this->getRecord(),
@@ -259,7 +284,7 @@ class EditArticle extends EditRecord
                 ->label('审核独立扩写与已公开源版本')
                 ->visible(fn (): bool => ContentAccess::canWrite() && ! $this->getRecord()->isSourceArticle()
                     && $this->getRecord()->published_revision_id === null
-                    && $this->getRecord()->workingRevision?->revision_status === \App\Models\ArticleTranslationRevision::STATUS_HUMAN_REVIEW)
+                    && $this->getRecord()->workingRevision?->revision_status === ArticleTranslationRevision::STATUS_HUMAN_REVIEW)
                 ->modalDescription('完整阅读明确的已公开源版本及英文候选，记录独立研究差量与来源。此操作不审核源文未发工作稿、不重写历史来源，之后仍需编辑审核和原生发布。')
                 ->fillForm(fn (): array => app(ArticlePublishedSourceReviewService::class)->prepareIndependent($this->getRecord()))
                 ->form([
@@ -284,7 +309,7 @@ class EditArticle extends EditRecord
                 ->label('核对现有译文的公开源版本')
                 ->icon('heroicon-o-language')
                 ->visible(fn (): bool => ContentAccess::canWrite() && ! $this->getRecord()->isSourceArticle()
-                    && $this->getRecord()->workingRevision?->revision_status === \App\Models\ArticleTranslationRevision::STATUS_HUMAN_REVIEW)
+                    && $this->getRecord()->workingRevision?->revision_status === ArticleTranslationRevision::STATUS_HUMAN_REVIEW)
                 ->modalDescription('逐份核对完整认证预览后，将当前待审修订绑定到同组已公开的源版本。此处记录的是源版本复核，后续仍须编辑审核和原生发布校验。')
                 ->fillForm(fn (): array => app(ArticleManualSourceReviewWorkspace::class)->prepare($this->getRecord()))
                 ->form([

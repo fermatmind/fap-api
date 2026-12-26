@@ -158,7 +158,7 @@ final class ArticlePublishedProvenanceBinder
         $plan = $this->bindingPlan($article, [
             'body_sha256' => hash('sha256', (string) $revision->content_md),
             'editorial_review_audit_id' => $auditId,
-            'citations' => $this->inheritedCitations($previous),
+            'citations' => $this->promotionCitations($revision, $previous, true),
             'preview_qa_acknowledged' => true, // The existing Ops promotion requires approval of the exact preview.
         ], lock: true, previous: $previous);
         $this->apply($plan);
@@ -167,6 +167,61 @@ final class ArticlePublishedProvenanceBinder
         if (array_diff($requiredTypes, array_column($jsonld['@graph'] ?? ($jsonld ? [$jsonld] : []), '@type')) !== []) {
             throw new RuntimeException('published_provenance_schema_readback_failed');
         }
+    }
+
+    public function currentCitations(ArticleTranslationRevision $revision, bool $lock): array
+    {
+        $parent = $this->publishedPredecessor($revision, $lock) ?? throw new RuntimeException('published_predecessor_missing');
+        $items = $this->inheritedCitations($parent, $lock);
+        if (! $items || count($items) > 20) {
+            throw new RuntimeException('published_provenance_citations_invalid');
+        }
+        foreach ($items as &$item) {
+            $prefix = $this->citationAuthorityPrefix($item['category']);
+            $url = $item['url'];
+            $quote = $item['body_quote'];
+            if (! $prefix || ! $this->publicCitationUrl($url) || blank($item['label']) || mb_strlen($item['label']) > 1000 || strlen($quote) > 15000
+                || ! str_contains($quote, ']('.$url.')') || ! str_contains($quote, $item['label']) || ! str_contains((string) $revision->content_md, $quote)) {
+                throw new RuntimeException('published_provenance_citation_not_in_body');
+            }
+            $item['source_id'] = hash('sha256', $url);
+            $item['authority_ref'] = $prefix.'article-revision:'.$revision->id.':'.$item['source_id'];
+        }
+
+        return $items;
+    }
+
+    private function itemCountCorrection(ArticleTranslationRevision $revision, ArticleTranslationRevision $previous): bool
+    {
+        if ($revision->locale !== 'en') {
+            return false;
+        }
+        $body = trim((string) $previous->content_md);
+        foreach (['Take the 93- or 144-item MBTI-style test and read the axis percentages, not just four letters →', 'MBTI-style test (93 or 144 items)'] as $text) {
+            $anchor = '['.$text.'](https://fermatmind.com/en/tests/mbti-personality-test-16-personality-types)';
+            if (substr_count($body, $anchor) !== 1) {
+                return false;
+            }
+            $body = str_replace($anchor, str_replace('93', '36', $anchor), $body);
+        }
+
+        return $body === trim((string) $revision->content_md);
+    }
+
+    private function promotionCitations(ArticleTranslationRevision $revision, ArticleTranslationRevision $previous, bool $lock): array
+    {
+        $items = $this->inheritedCitations($previous, $lock);
+        if ($this->itemCountCorrection($revision, $previous)) {
+            foreach ($items as &$item) {
+                if ($item['category'] === 'product_authority' && $item['url'] === 'https://fermatmind.com/en/tests/mbti-personality-test-16-personality-types') {
+                    foreach (['label', 'body_quote'] as $key) {
+                        $item[$key] = str_replace('MBTI-style test (93 or 144 items)', 'MBTI-style test (36 or 144 items)', $item[$key]);
+                    }
+                }
+            }
+        }
+
+        return $items;
     }
 
     private function inheritedCitations(ArticleTranslationRevision $revision, bool $lock = true): array
@@ -227,7 +282,8 @@ final class ArticlePublishedProvenanceBinder
     // exact contextual addition may retain the previous editorial authorship.
     private function importAuthor(Article $article, ArticleTranslationRevision $revision, ArticleTranslationRevision $previous, bool $lock): ?array
     {
-        if ($article->slug !== 'big-five-emotional-stability-stress-recovery-communication'
+        $correction = $article->slug === 'big-five-personality-test-vs-mbti' && $this->itemCountCorrection($revision, $previous);
+        if ((! $correction && $article->slug !== 'big-five-emotional-stability-stress-recovery-communication')
             || (int) $article->org_id !== 0 || $revision->created_by !== null
             || $revision->supersedes_revision_id !== $previous->id
             || ! $previous->created_by || $previous->revision_status !== ArticleTranslationRevision::STATUS_STALE) {
@@ -240,8 +296,8 @@ final class ArticlePublishedProvenanceBinder
             default => null,
         };
         $body = trim((string) $revision->content_md);
-        if (! $paragraph || substr_count($body, "\n\n".$paragraph."\n\n") !== 1
-            || str_replace($paragraph."\n\n", '', $body) !== trim((string) $previous->content_md)) {
+        if (! $correction && (! $paragraph || substr_count($body, "\n\n".$paragraph."\n\n") !== 1
+            || str_replace($paragraph."\n\n", '', $body) !== trim((string) $previous->content_md))) {
             return null;
         }
         $author = data_get($previous->authority_metadata_json, 'visible_provenance.author');
@@ -282,7 +338,7 @@ final class ArticlePublishedProvenanceBinder
             [, , $evidence] = $this->reviewEvidence($article, $revision, $binding['editorial_review_audit_id'] ?? null, false);
             if (($binding['review_target_evidence_id'] ?? null) !== $evidence->id
                 || ($binding['review_attestation_id'] ?? null) !== $evidence->review_attestation_id
-                || ! Hash::sameValue($this->inheritedCitations($previous, false), $this->inheritedCitations($revision, false))) {
+                || ! Hash::sameValue($this->promotionCitations($revision, $previous, false), $this->inheritedCitations($revision, false))) {
                 return null;
             }
         } catch (RuntimeException) {
