@@ -3,8 +3,11 @@
 namespace App\Services\Commerce;
 
 use App\DTO\Commerce\PurchaseActor;
+use App\Exceptions\Api\ApiProblemException;
+use App\Models\Attempt;
 use App\Models\Order;
 use App\Models\PaymentAttempt;
+use App\Services\Assessment\LocalizedForm;
 use App\Services\Email\EmailOutboxService;
 use App\Services\Payments\PaymentProviderRegistry;
 use App\Services\Report\ReportAccess;
@@ -146,6 +149,19 @@ class OrderManager
             $emailCapture,
             $resolvedLedgerContext
         ): array {
+            // The immutable attempt, never a browser language or checkout hint,
+            // determines availability. Existing-order retries do not create a row.
+            $attemptId = $this->trimOrNull($targetAttemptId);
+            if ($attemptId !== null) {
+                $locale = DB::table('attempts')->where('org_id', $orgId)->where('id', $attemptId)
+                    ->whereIn('scale_code', [...array_keys(MainstreamReportPurchase::COUNTS), 'RIASEC', CareerAssessmentPurchase::SCALE])
+                    ->value('locale');
+                $language = strtolower(explode('-', str_replace('_', '-', trim((string) $locale)))[0]);
+                if (in_array($language, LocalizedForm::LOCALES, true)) {
+                    throw new ApiProblemException(403, 'REPORT_PURCHASE_UNAVAILABLE', 'Report purchase unavailable.');
+                }
+            }
+
             $orderNo = 'ord_'.Str::uuid();
             $now = now();
 
@@ -237,7 +253,7 @@ class OrderManager
         }
 
         if ($targetAttemptId !== null) {
-            $target = \App\Models\Attempt::withoutGlobalScopes()->where('org_id', $orgId)->whereKey($targetAttemptId)->first();
+            $target = Attempt::withoutGlobalScopes()->where('org_id', $orgId)->whereKey($targetAttemptId)->first();
             if ($target && (app(RiasecReportPurchase::class)->managed($target) || app(MainstreamReportPurchase::class)->managed($target))) {
                 return $this->badRequest('SKU_NOT_ELIGIBLE', 'This result requires its Holland report product.');
             }
@@ -379,7 +395,7 @@ class OrderManager
         $ownedByUser = $uid !== null && $uid === $this->trimOrNull($order->user_id ?? null);
         $ownedByAnon = $aid !== null && $aid === $this->trimOrNull($order->anon_id ?? null);
         if ($ownedByAnon && in_array($order->sku ?? '', [...CareerAssessmentPurchase::RIASEC_SKUS, ...MainstreamReportPurchase::skus()], true)) {
-            $attempt = \App\Models\Attempt::withoutGlobalScopes()->where('org_id', 0)->whereKey($order->target_attempt_id)->first();
+            $attempt = Attempt::withoutGlobalScopes()->where('org_id', 0)->whereKey($order->target_attempt_id)->first();
             $ownedByAnon = $attempt && (app(MainstreamReportPurchase::class)->managed($attempt)
                 ? app(MainstreamReportPurchase::class)->matchesGuest($purchaseActor?->guestAnonId, $attempt)
                 : app(RiasecReportPurchase::class)->matchesGuest($purchaseActor?->guestAnonId, $attempt));
@@ -458,14 +474,14 @@ class OrderManager
             : $this->paymentRecoveryTokens->issue($order->order_no, 1800, PaymentRecoveryToken::RESUME_PURPOSE);
     }
 
-    public function checkoutResumeOwner(\App\Models\Attempt $attempt, ?string $token): ?string
+    public function checkoutResumeOwner(Attempt $attempt, ?string $token): ?string
     {
         return $this->checkoutReportOrder($attempt, $token) !== null
             ? ($attempt->user_id !== null ? (string) $attempt->user_id : 'guest:'.$attempt->anon_id)
             : null;
     }
 
-    public function checkoutReportOrder(\App\Models\Attempt $attempt, ?string $token): ?string
+    public function checkoutReportOrder(Attempt $attempt, ?string $token): ?string
     {
         if ((int) $attempt->org_id !== 0 || $token === null || strlen($token) > 2048) {
             return null;

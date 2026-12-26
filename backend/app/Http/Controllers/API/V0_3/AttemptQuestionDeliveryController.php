@@ -41,7 +41,7 @@ final class AttemptQuestionDeliveryController extends Controller
             throw new ApiProblemException(404, 'RESOURCE_NOT_FOUND', 'attempt not found.');
         }
 
-        if ($attempt->scale_code === 'MBTI' && ($version = app(AttemptReleaseService::class)->pinned($attempt)) !== null) {
+        if (in_array($attempt->scale_code, ['MBTI', 'BIG5_OCEAN', 'ENNEAGRAM', 'RIASEC', 'EQ_60', 'JUNG_ARCHETYPES', 'JUNG_COGNITIVE_FUNCTIONS'], true) && ($version = app(AttemptReleaseService::class)->pinned($attempt)) !== null) {
             $release = data_get($attempt->answers_summary_json, 'assessment_release.id');
             if ($request->query('locale', $attempt->locale) !== $attempt->locale || $request->query('release', $release) !== $release) {
                 throw new ApiProblemException(409, 'ASSESSMENT_RELEASE_MISMATCH', 'Restore the original assessment.');

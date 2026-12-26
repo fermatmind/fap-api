@@ -106,6 +106,9 @@ class AttemptStartService
 
         ScaleRolloutGate::assertEnabled($scaleCode, $row, $region, $anonId);
 
+        if ($dto->release !== null) {
+            app(AttemptReleaseService::class)->requireCompiledSource($scaleCode);
+        }
         $packId = (string) ($row['default_pack_id'] ?? '');
         $dirVersion = (string) ($row['default_dir_version'] ?? '');
         $registryPackId = $packId;
@@ -165,12 +168,19 @@ class AttemptStartService
             $resolvedQualityVersion = trim((string) ($resolvedForm['quality_version'] ?? ''));
             $resolvedQuestionCount = (int) ($resolvedForm['question_count'] ?? 0);
         } elseif (JungBank::supports($scaleCode)) {
-            $bank = new JungBank($scaleCode);
+            try {
+                $bank = new JungBank($scaleCode);
+            } catch (\RuntimeException|\JsonException|\ErrorException|\InvalidArgumentException $error) {
+                if ($dto->release === null) {
+                    throw $error;
+                }
+                throw new ApiProblemException(409, 'ASSESSMENT_RELEASE_UNAVAILABLE', 'Version source unavailable.');
+            }
             $resolvedFormCode = $bank->data['formCode'];
             if ($dto->formCode !== null && $dto->formCode !== '' && $dto->formCode !== $resolvedFormCode) {
                 throw new ApiProblemException(422, 'INVALID_FORM', 'Invalid Jung form.');
             }
-            if (! in_array($locale, ['zh-CN', 'en'], true)) {
+            if ($dto->release === null && ! in_array($locale, ['zh-CN', 'en'], true)) {
                 throw new ApiProblemException(422, 'INVALID_LOCALE', 'Unsupported Jung locale.');
             }
             $resolvedQuestionCount = count($bank->data['items']);
@@ -312,7 +322,7 @@ class AttemptStartService
             $locale = $normalizedLocale;
         }
 
-        if (strtoupper($scaleCode) === 'BIG5_OCEAN') {
+        if (strtoupper($scaleCode) === 'BIG5_OCEAN' && $dto->release === null) {
             $legalCompiled = $this->bigFivePackLoader->readCompiledJson('legal.compiled.json', $dirVersion);
             $legal = is_array($legalCompiled['legal'] ?? null) ? $legalCompiled['legal'] : [];
             $policyCompiled = $this->bigFivePackLoader->readCompiledJson('policy.compiled.json', $dirVersion);
@@ -374,9 +384,15 @@ class AttemptStartService
         }
         // Server-owned enrollment: historical free reports retain their existing access.
         unset($answersMeta['riasec60_commerce'], $answersMeta['riasec60_guest_owner']);
-        $riasecPurchase = $scaleCode === 'RIASEC' && $questionCount === 60;
         if ($dto->release !== null && $resolvedFormCode === IqOwnerOriginal30BankService::MIXED52_FORM_CODE) {
             $resolvedScoringSpecVersion = IqOwnerOriginal30BankService::MIXED52_SCORING_VERSION;
+        }
+        if ($dto->release !== null && $scaleCode === 'EQ_60') {
+            $resolvedNormVersion = app(AttemptReleaseService::class)->eqNorms($locale, $region, $dirVersion)['norms']['version'];
+        }
+        if ($dto->release !== null && JungBank::supports($scaleCode)) {
+            // Scoring returns the pack directory version. The bank revision is covered by the release digest.
+            $contentPackageVersion = $dirVersion;
         }
         $pin = app(AttemptReleaseService::class)->resolve([
             'scale_code' => $scaleCode,
@@ -387,7 +403,27 @@ class AttemptStartService
             'content_package_version' => $contentPackageVersion !== '' ? $contentPackageVersion : null,
             'scoring_spec_version' => $resolvedScoringSpecVersion !== '' ? $resolvedScoringSpecVersion : null,
             'norm_version' => $resolvedNormVersion !== '' ? $resolvedNormVersion : null,
+            ...($scaleCode === 'EQ_60' && $dto->release !== null ? ['region' => $region] : []),
         ], $dto->release);
+        if ($pin !== null && $scaleCode === 'BIG5_OCEAN') {
+            $catalog = config('content_packs.assessment_releases', []);
+            $notice = $catalog[$scaleCode][$locale][$resolvedFormCode]['versions'][$pin['id']]['disclaimer'] ?? [];
+            $noticeVersion = $notice['version'] ?? null;
+            $text = $notice['text'] ?? null;
+            if (($notice['locale'] ?? null) !== $locale || ! is_string($noticeVersion) || trim($noticeVersion) === '' ||
+                ! is_string($text) || trim($text) === '') {
+                throw new ApiProblemException(409, 'ASSESSMENT_RELEASE_UNAVAILABLE', 'Missing localized notice.');
+            }
+            $hash = hash('sha256', $noticeVersion.'|'.$text);
+            if ($dto->consentAccepted !== true || $dto->consentLocale !== $locale ||
+                $dto->consentVersion !== $noticeVersion || $dto->consentHash !== $hash) {
+                throw new ApiProblemException(409, 'CONSENT_MISMATCH', 'Review the current notice.');
+            }
+            $answersMeta['disclaimer_version_accepted'] = $noticeVersion;
+            $answersMeta['disclaimer_hash'] = $hash;
+            $answersMeta['disclaimer_locale'] = $locale;
+        }
+        $riasecPurchase = $pin === null && $scaleCode === 'RIASEC' && $questionCount === 60;
         $webPurchase = $pin === null && MainstreamReportPurchase::supportsForm($scaleCode, $resolvedFormCode, $questionCount);
         if ($scaleCode === 'JUNG_COGNITIVE_FUNCTIONS') {
             abort_unless($resolvedFormCode === 'jung_cognitive_functions_64' && $questionCount === 64, 422, 'Invalid cognitive form.');
