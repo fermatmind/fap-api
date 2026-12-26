@@ -12,30 +12,46 @@ return new class extends Migration
 {
     public function up(): void
     {
-        $this->transition(false);
+        $this->transition();
     }
 
     public function down(): void
     {
         // Never undo later editorial decisions on application rollback.
-        // A reviewed data reversal can use transition(true, true) before applying.
+        // Recovery requires a separate reviewed forward migration using the actual before/after snapshots.
     }
 
-    public function transition(bool $rollback, bool $preview = false): array
+    public function transition(bool $preview = false): array
     {
         $data = json_decode(file_get_contents(__DIR__.'/../data/mbti36_current_copy.json'), true, 64, JSON_THROW_ON_ERROR);
         $registry = Arr::pull($data, 'registry');
 
-        return DB::transaction(function () use ($registry, $data, $rollback, $preview) {
+        return DB::transaction(function () use ($registry, $data, $preview) {
             $changes = [];
+            $strict = app()->environment('production');
+
             foreach (['scales_registry', 'scales_registry_v2'] as $table) {
                 if (! Schema::hasColumns($table, ['org_id', 'code', 'content_i18n_json', 'capabilities_json'])) {
-                    continue;
+                    if ($strict) {
+                        throw new RuntimeException('Incomplete production MBTI data: '.$table);
+                    }
+                    if ($changes !== []) {
+                        throw new RuntimeException('Partial registry');
+                    }
+
+return [];
                 }
                 $query = DB::table($table)->where('org_id', 0)->where('code', 'MBTI');
                 $rows = $query->lockForUpdate()->get();
                 if ($rows->isEmpty()) {
-                    continue;
+                    if ($strict) {
+                        throw new RuntimeException('Incomplete production MBTI data: '.$table);
+                    }
+                    if ($changes !== []) {
+                        throw new RuntimeException('Partial registry');
+                    }
+
+return [];
                 }
                 $row = $rows->sole();
                 $updates = [];
@@ -43,7 +59,7 @@ return new class extends Migration
                     'forms' => [['mbti_144', 'mbti_93'], ['mbti_144', 'mbti_36']],
                 ]] as $field => $diff) {
                     $before = json_decode($row->{$field} ?? '[]', true, 64, JSON_THROW_ON_ERROR);
-                    $after = $this->patch($before, $diff, $rollback);
+                    $after = $this->patch($before, $diff);
                     if ($before !== $after) {
                         $updates[$field] = json_encode($after, JSON_THROW_ON_ERROR | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
                     }
@@ -55,17 +71,19 @@ return new class extends Migration
                     }
                 }
             }
-            if (Schema::hasTable('landing_surfaces')) {
+            if (! Schema::hasTable('landing_surfaces')) {
+                throw new RuntimeException('Missing landing_surfaces');
+            } else {
                 foreach ($data as $key => $diff) {
                     [$surface, $locale] = explode('|', $key);
                     $rows = LandingSurface::withoutGlobalScopes()->where('org_id', 0)->where('surface_key', $surface)
                         ->where('locale', $locale)->publishedPublic()->lockForUpdate()->get();
                     if ($rows->isEmpty()) {
-                        continue;
+                        throw new RuntimeException('Missing published MBTI card: '.$key);
                     }
                     $item = $rows->sole();
                     $old = $item->payload_json;
-                    $next = $this->patch($old, $diff, $rollback);
+                    $next = $this->patch($old, $diff);
                     if ($old !== $next) {
                         $changes[$key] = $item->id;
                         if (! $preview) {
@@ -80,21 +98,24 @@ return new class extends Migration
         });
     }
 
-    public function patch(array $value, array $diff, bool $rollback): array
+    public function patch(array $value, array $diff): array
     {
         foreach ($diff as $key => [$old, $new]) {
             if (str_ends_with($key, '.questionsLabel') || str_ends_with($key, '.durationLabel')) {
                 $card = Arr::get($value, substr($key, 0, strrpos($key, '.')), []);
                 if (! str_contains((string) ($card['detailsHref'] ?? $card['href'] ?? ''), '/tests/mbti-personality-test-16-personality-types')) {
-                    continue;
+                    throw new RuntimeException('MBTI path drift: '.$key);
                 }
             }
             if (! Arr::has($value, $key)) {
-                continue;
+                throw new RuntimeException('MBTI path drift: '.$key);
             }
             $actual = Arr::get($value, $key);
-            if ($actual === ($rollback ? $new : $old)) {
-                Arr::set($value, $key, $rollback ? $old : $new);
+            if ($actual !== $old && $actual !== $new) {
+                throw new RuntimeException('MBTI value drift: '.$key);
+            }
+            if ($actual === $old) {
+                Arr::set($value, $key, $new);
             }
         }
 
