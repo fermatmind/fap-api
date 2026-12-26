@@ -69,7 +69,10 @@ function fixtures(copy=row.before, mutate=()=>{}, fourCopy=null, nativeCopy=null
     let data;
     if(u.pathname.endsWith('/scales/MBTI/questions'))data={ok:true,form_code:'mbti_93',locale:'en',questions:{items:Array.from({length:93},(_,i)=>({question_id:'Q'+i,options:'ABCDE'.split('').map(code=>({code}))}))}};
     else if(u.pathname.endsWith('/auth/guest'))data={ok:true,fm_token:token};
-    else if(u.pathname.endsWith('/attempts/start'))data={ok:true,attempt_id:attempt};
+    else if(u.pathname.endsWith('/attempts/start')){
+      assert.equal(JSON.parse(options.body).meta.mbti_legacy_answered_count,93);
+      data={ok:true,attempt_id:attempt};
+    }
     else if(u.pathname.endsWith('/attempts/submit')){
       const body=JSON.parse(options.body);assert.equal(body.answers.length,93);assert.equal(body.answers[92].code,'C');data={ok:true};
     }else if(u.pathname.endsWith('/report'))data={ok:true,generating:false,private_answer:'Never return this',mbti_public_projection_v1:{runtime_type_code:'INTJ-T',sections}};

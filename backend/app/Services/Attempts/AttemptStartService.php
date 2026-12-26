@@ -608,6 +608,17 @@ class AttemptStartService
                 }
             }
 
+            // A verified existing attempt was returned above. A first answer can also
+            // be saved locally before the client receives an attempt ID. Its count
+            // only selects the legacy bank and never grants access to an old record.
+            if (strtoupper($scaleCode) === 'MBTI' && $resolvedFormCode === 'mbti_93') {
+                $count = $attemptPayload['answers_summary_json']['meta']['mbti_legacy_answered_count'] ?? null;
+                if (! is_int($count) || $count < 1 || $count > 93) {
+                    throw new ApiProblemException(409, 'MBTI_FORM_RETIRED', 'Start the 36-item quick form or resume your saved draft.');
+                }
+                unset($attemptPayload['answers_summary_json']['meta']['mbti_legacy_answered_count']);
+            }
+
             if (strtoupper($scaleCode) === 'BIG5_OCEAN') {
                 $retakePolicy = $this->resolveBigFiveRetakePolicy($dirVersion);
                 $this->attemptRateLimitService->assertRetakeAllowed(

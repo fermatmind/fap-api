@@ -93,8 +93,6 @@ return [
                 ],
             ],
             'mbti_36' => [
-                // Resolve by explicit code only until the localized public entries switch.
-                'accepts_new_attempts' => false,
                 'dir_version' => 'MBTI-CN-v0.3-form-36',
                 'question_count' => 36,
                 'aliases' => ['36', 'standard_36'],
@@ -104,6 +102,7 @@ return [
                 ],
             ],
             'mbti_93' => [
+                'accepts_new_attempts' => false,
                 'dir_version' => 'MBTI-CN-v0.3-form-93',
                 'question_count' => 93,
                 'aliases' => [

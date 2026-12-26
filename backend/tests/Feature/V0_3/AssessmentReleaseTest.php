@@ -55,6 +55,7 @@ final class AssessmentReleaseTest extends TestCase
         $start = fn (string $lang, ?string $release = null) => $this->postJson('/api/v0.3/attempts/start', [
             'scale_code' => $scale,
             'form_code' => $form,
+            ...($form === 'mbti_93' ? ['meta' => ['mbti_legacy_answered_count' => 1]] : []),
             'locale' => $lang,
             'anon_id' => $anon,
             ...($release === null ? [] : ['release' => $release]),
