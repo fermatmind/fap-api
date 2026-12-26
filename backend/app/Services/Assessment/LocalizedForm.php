@@ -15,7 +15,7 @@ use Illuminate\Support\Facades\Cache;
 /** DISC and Career94 submit completed forms directly, outside the scale start API. */
 final class LocalizedForm
 {
-    public const LOCALES = ['es', 'pt', 'fr', 'de', 'ja', 'ko', 'it', 'nl', 'pl', 'tr', 'id'];
+    public const LOCALES = ['es', 'pt', 'fr', 'de', 'ja', 'ko', 'it', 'nl', 'pl', 'tr', 'id', 'ar', 'fa', 'ur', 'hi', 'bn', 'mr', 'ta', 'ru', 'vi', 'th', 'tl'];
 
     // Direct-submit forms have no attempt row until completion. Keep only the
     // server-validated binding, never answers or a caller-supplied saved pin.

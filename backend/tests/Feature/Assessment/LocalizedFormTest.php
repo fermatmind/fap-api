@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Feature\Assessment;
 
+use App\Exceptions\Api\ApiProblemException;
 use App\Models\Attempt;
 use App\Models\User;
 use App\Services\Assessment\DiscLikertScorer;
@@ -18,6 +19,27 @@ use Tests\TestCase;
 final class LocalizedFormTest extends TestCase
 {
     use RefreshDatabase;
+
+    public function test_added_languages_require_a_matching_published_binding(): void
+    {
+        foreach (['ar', 'fa', 'ur', 'hi', 'bn', 'mr', 'ta', 'ru', 'vi', 'th', 'tl'] as $locale) {
+            $form = 'DISC60';
+            $key = "content_packs.assessment_releases.DISC_BEHAVIOR.$locale.$form";
+            config([$key => ['current' => 'R1', 'versions' => ['R1' => ['locale' => $locale, 'form' => $form, 'questions' => 'q1',
+                'scoring' => DiscLikertScorer::SCORING, 'result' => 'f1', 'newAttempt' => true, 'oldRead' => true]]]]);
+            $pin = LocalizedForm::pin('DISC_BEHAVIOR', $locale, $form, 'R1');
+            $this->assertSame($locale, $pin['locale']);
+            config([$key.'.versions.R1.newAttempt' => false]);
+            try {
+                LocalizedForm::pin('DISC_BEHAVIOR', $locale, $form, 'R1');
+                $this->fail('Withdrawn edition started');
+            } catch (ApiProblemException $error) {
+                $this->assertSame(409, $error->getStatusCode());
+            }
+            ksort($pin);
+            $this->assertSame($pin, LocalizedForm::pin('DISC_BEHAVIOR', $locale, $form, 'R1', $pin));
+        }
+    }
 
     private function owner(): string
     {
