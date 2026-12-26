@@ -69,6 +69,20 @@ final class MbtiCurrentCopyTest extends TestCase
                 self::assertStringContainsString('drift', $e->getMessage());
             }
             self::assertSame(json_encode($input), DB::table('scales_registry')->value('content_i18n_json'));
+            DB::table('scales_registry_v2')->update(['content_i18n_json' => json_encode($input)]);
+            DB::statement('CREATE TABLE landing_surfaces (org_id integer, surface_key text, locale text, status text, is_public integer)');
+            self::assertCount(2, $migration->transition(false));
+            self::assertSame([], $migration->transition(false));
+            $this->app->detectEnvironment(fn () => 'production');
+            try {
+                $migration->transition();
+                self::fail('Expected missing production card');
+            } catch (\RuntimeException $e) {
+                self::assertStringContainsString('Missing published MBTI card', $e->getMessage());
+            } finally {
+                $this->app->detectEnvironment(fn () => 'testing');
+            }
+            DB::table('scales_registry')->update(['content_i18n_json' => json_encode($input)]);
             $migration->down();
             self::assertSame(json_encode($input), DB::table('scales_registry')->value('content_i18n_json'));
             DB::table('scales_registry')->update(['content_i18n_json' => '{"edited":true}']);
