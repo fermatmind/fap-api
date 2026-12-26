@@ -57,7 +57,7 @@ final class ScaleRegistrySeeder extends Seeder
                 'share_templates' => true,
                 'content_graph' => true,
                 'paywall_mode' => 'free_only',
-                'forms' => ['mbti_144', 'mbti_93'],
+                'forms' => ['mbti_144', 'mbti_36'],
                 'default_form_code' => 'mbti_144',
             ],
 
