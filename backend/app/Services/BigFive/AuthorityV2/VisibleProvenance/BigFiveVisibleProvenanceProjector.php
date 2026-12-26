@@ -11,6 +11,7 @@ use App\Models\PersonalityPublicContentAsset;
 use App\Models\TopicProfile;
 use App\Models\TopicProfileRevision;
 use App\Services\Cms\ArticlePublishedProvenanceBinder;
+use App\Services\Cms\PublishedArticleRecheck;
 use Carbon\CarbonImmutable;
 use DateTimeInterface;
 use Throwable;
@@ -99,7 +100,8 @@ final class BigFiveVisibleProvenanceProjector
 
         $sources = $public ? $this->sources(data_get($metadata, 'visible_provenance.sources')) : [];
         if ($public && ! isset($metadata['visible_provenance']) && str_starts_with((string) $article->slug, 'big-five-')) {
-            $rebound = app(ArticlePublishedProvenanceBinder::class)->delegatedReboundProvenance($article, $revision);
+            $rebound = app(ArticlePublishedProvenanceBinder::class)->delegatedReboundProvenance($article, $revision)
+                ?? app(PublishedArticleRecheck::class)->verified($article, $revision);
             if ($rebound !== null) {
                 $author = $this->author($rebound['author']);
                 $reviewer = $this->reviewer($rebound['reviewer']);

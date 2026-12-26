@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Feature\Ops;
 
+use App\Console\Commands\ArticleEnsureSeoMetaBaseline;
 use App\Console\Commands\UpdateArticlePublicReaderMetadata as Updater;
 use App\Http\Controllers\API\V0_5\Cms\ArticleController;
 use App\Models\AdminUser;
@@ -12,18 +13,23 @@ use App\Models\ArticleSeoMeta;
 use App\Models\ArticleTranslationRevision;
 use App\Models\AuditLog;
 use App\Models\Permission;
+use App\Models\ReviewAttestation;
 use App\Models\Role;
 use App\Models\ScaleRegistry;
 use App\Services\Audit\AuditLogger;
 use App\Services\Cms\ArticlePublicListReadCache;
+use App\Services\Cms\ArticlePublishedProvenanceBinder;
 use App\Services\Cms\ArticleSeoService;
 use App\Services\Cms\CmsEditorialReviewAttestationService;
+use App\Services\Cms\PublishedArticleRecheck;
 use App\Support\CanonicalTranslationPayloadHash as Hash;
 use App\Support\Rbac\PermissionNames;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Cache;
+use Illuminate\Validation\ValidationException;
+use PHPUnit\Framework\Attributes\DataProvider;
 use RuntimeException;
 use Tests\TestCase;
 
@@ -234,7 +240,7 @@ final class UpdateArticlePublicReaderMetadataTest extends TestCase
         $this->assertSame(0, AuditLog::withoutGlobalScopes()->count());
     }
 
-    #[\PHPUnit\Framework\Attributes\DataProvider('protectedExistingInventorySizes')]
+    #[DataProvider('protectedExistingInventorySizes')]
     public function test_long_faq_answer_updates_cannot_change_other_reader_authority(int $count): void
     {
         $article = $this->article();
@@ -319,7 +325,7 @@ final class UpdateArticlePublicReaderMetadataTest extends TestCase
             '--json' => true];
         $this->assertSame(0, Artisan::call('articles:ensure-seo-meta-baseline', $locks), Artisan::output());
         $this->assertSame(0, ArticleSeoMeta::withoutGlobalScopes()->count());
-        $baselineHash = Hash::hash(\App\Console\Commands\ArticleEnsureSeoMetaBaseline::nativeState($article->fresh()));
+        $baselineHash = Hash::hash(ArticleEnsureSeoMetaBaseline::nativeState($article->fresh()));
         $this->assertSame(0, Artisan::call('articles:ensure-seo-meta-baseline', [...$locks, '--execute' => true,
             '--admin-user-id' => $this->actor()->id, '--expected-state-sha256' => $baselineHash, '--confirm' => $baselineHash,
             '--no-publish' => true, '--no-schema' => true, '--no-hreflang' => true,
@@ -672,13 +678,63 @@ final class UpdateArticlePublicReaderMetadataTest extends TestCase
     {
         [$article, , $package] = $this->provenanceFixture();
         $audit = AuditLog::withoutGlobalScopes()->findOrFail($package['candidate']['published_provenance']['editorial_review_audit_id']);
-        $attestation = \App\Models\ReviewAttestation::query()->where('scope_identity', 'article:'.$article->id.':workflow:fixture')->firstOrFail();
+        $attestation = ReviewAttestation::query()->where('scope_identity', 'article:'.$article->id.':workflow:fixture')->firstOrFail();
         $audit->update(['meta_json' => [...$audit->meta_json, 'review_attestation_id' => $attestation->id], 'created_at' => $audit->created_at->addSeconds(2)]);
 
         $this->assertSame(0, $this->runPackage($package), Artisan::output());
         $audit->update(['meta_json' => [...$audit->meta_json, 'review_attestation_id' => $attestation->id + 100]]);
         $this->assertNotSame(0, $this->runPackage($package));
         $this->assertSame('published_provenance_exact_review_evidence_missing', json_decode(Artisan::output(), true)['error']);
+    }
+
+    public function test_authenticated_published_recheck_preserves_public_revision_and_rejects_drift(): void
+    {
+        [$a,$actor,$pkg] = $this->provenanceFixture();
+        $this->actingAs($actor, 'admin');
+        session(['ops_admin_totp_verified_user_id' => $actor->id]);
+        $this->assertSame(0, $this->runPackage($pkg, $actor), Artisan::output());
+        $old = $a->fresh()->publishedRevision;
+        $r = $old->replicate();
+        $r->forceFill(['revision_number' => 3, 'supersedes_revision_id' => $old->id, 'created_by' => null, 'reviewed_by' => null, 'approved_at' => null, 'reviewed_at' => null, 'authority_metadata_json' => null, 'published_at' => now()])->saveQuietly();
+        $old->forceFill(['revision_status' => 'stale'])->saveQuietly();
+        $a->forceFill(['working_revision_id' => $r->id, 'published_revision_id' => $r->id, 'content_md' => $r->content_md, 'reviewer_name' => null])->saveQuietly();
+        $a = $a->fresh();
+        $svc = app(PublishedArticleRecheck::class);
+        $this->assertNull($svc->verified($a, $r));
+        $data = $svc->prepare($a);
+        $this->assertTrue($svc->available($a));
+        try {
+            $svc->confirm($a, $data);
+            $this->fail('Missing approval');
+        } catch (ValidationException $e) {
+            $this->assertArrayHasKey('accepted', $e->errors());
+        }
+        $svc->confirm($a, $data + ['accepted' => true]);
+        $this->assertCount(3, $svc->verified($a->fresh(), $r->fresh())['sources']);
+        $graph = app(ArticleSeoService::class)->generateJsonLd($a->fresh(), $r->fresh());
+        $this->assertSame(['Article', 'BreadcrumbList'], array_column($graph['@graph'] ?? [], '@type'));
+        $this->assertCount(3, $graph['@graph'][0]['citation']);
+        $this->assertNull($r->fresh()->reviewed_at);
+        $this->assertFalse($svc->available($a));
+        $a->content_md = $r->content_md .= "\nchanged";
+        $this->assertNull($svc->verified($a, $r));
+    }
+
+    public function test_item_count_correction_requires_both_original_links_and_no_other_change(): void
+    {
+        $method = new \ReflectionMethod(ArticlePublishedProvenanceBinder::class, 'itemCountCorrection');
+        $binder = app(ArticlePublishedProvenanceBinder::class);
+        $old = new ArticleTranslationRevision;
+        $old->locale = 'en';
+        $url = 'https://fermatmind.com/en/tests/mbti-personality-test-16-personality-types';
+        $old->content_md = "[Take the 93- or 144-item MBTI-style test and read the axis percentages, not just four letters →]($url)\n[MBTI-style test (93 or 144 items)]($url)";
+        $new = clone $old;
+        $new->content_md = str_replace('93', '36', $old->content_md);
+        $this->assertTrue($method->invoke($binder, $new, $old));
+        $new->content_md .= ' changed';
+        $this->assertFalse($method->invoke($binder, $new, $old));
+        $new->content_md = str_replace('93-', '36-', $old->content_md);
+        $this->assertFalse($method->invoke($binder, $new, $old));
     }
 
     private function provenanceFixture(string $locale = 'en', ?array $metadata = ['old_metadata' => true]): array
