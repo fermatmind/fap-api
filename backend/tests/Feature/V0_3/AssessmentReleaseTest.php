@@ -43,7 +43,7 @@ final class AssessmentReleaseTest extends TestCase
 
     public static function forms(): array
     {
-        return [['MBTI', 'mbti_144'], ['MBTI', 'mbti_93'], ['IQ_INTELLIGENCE_QUOTIENT', 'IQ_MIXED_52']];
+        return [['MBTI', 'mbti_144'], ['MBTI', 'mbti_36'], ['MBTI', 'mbti_93'], ['IQ_INTELLIGENCE_QUOTIENT', 'IQ_MIXED_52']];
     }
 
     #[DataProvider('forms')]
@@ -86,6 +86,12 @@ final class AssessmentReleaseTest extends TestCase
             'R1' => $version + ['copy' => 'primera'],
             'R2' => array_replace_recursive($version, ['copy' => 'segunda', 'items' => [['title' => 'Pregunta revisada']]]),
         ]]]);
+        if ($form === 'mbti_93') {
+            // Keep existing original-language clients, never publish a new legacy release.
+            $start('es', 'R1')->assertStatus(409)->assertJsonPath('error_code', 'ASSESSMENT_RELEASE_UNAVAILABLE');
+
+            return;
+        }
         $first = $start('es', 'R1')->assertOk()->assertJsonPath('locale', 'es')->assertJsonPath('release', 'R1');
         $one = $first->json('attempt_id');
         $proof = ['X-Resume-Token' => $first->json('resume_token')];

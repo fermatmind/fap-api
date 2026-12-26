@@ -41,7 +41,7 @@ final class AttemptReleaseService
         $actual = $version['binding'] ?? [];
         ksort($actual);
         ksort($binding);
-        $size = ['mbti_144' => 144, 'mbti_93' => 93, Iq::MIXED52_FORM_CODE => 52][$form] ?? null;
+        $size = ['mbti_144' => 144, 'mbti_36' => 36, Iq::MIXED52_FORM_CODE => 52][$form] ?? null;
         if (($version['newAttempt'] ?? false) !== true || ($version['oldRead'] ?? false) !== true
             || $actual !== $binding || count($version['items'] ?? []) !== $size) {
             throw new ApiProblemException(409, 'ASSESSMENT_RELEASE_UNAVAILABLE', 'Assessment version unavailable.');

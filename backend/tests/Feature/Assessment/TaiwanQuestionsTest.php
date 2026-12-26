@@ -18,6 +18,7 @@ final class TaiwanQuestionsTest extends TestCase
 
     public static function forms(): iterable
     {
+        yield ['MBTI', 'mbti_36', 36];
         yield ['MBTI', 'mbti_93', 93];
         yield ['MBTI', 'mbti_144', 144];
         yield ['EQ_60', 'eq_60', 60];
