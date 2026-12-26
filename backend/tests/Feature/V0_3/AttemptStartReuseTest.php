@@ -40,13 +40,13 @@ final class AttemptStartReuseTest extends TestCase
     /**
      * @param  array<string,string>  $headers
      */
-    private function startAttempt(string $anonId, string $scaleCode = 'MBTI', ?string $formCode = null, array $headers = [])
+    private function startAttempt(string $anonId, string $scaleCode = 'MBTI', ?string $formCode = null, array $headers = [], string $locale = 'zh-CN')
     {
         $payload = [
             'scale_code' => $scaleCode,
             'anon_id' => $anonId,
             'region' => 'CN_MAINLAND',
-            'locale' => 'zh-CN',
+            'locale' => $locale,
         ];
 
         if ($formCode !== null) {
@@ -56,6 +56,19 @@ final class AttemptStartReuseTest extends TestCase
         return $this->withHeaders(array_merge([
             'X-Anon-Id' => $anonId,
         ], $headers))->postJson('/api/v0.3/attempts/start', $payload);
+    }
+
+    public function test_switching_language_keeps_the_original_mbti_draft_separate(): void
+    {
+        $this->seedScales();
+        $anon = 'anon-mbti-language';
+        $first = $this->startAttempt($anon, 'MBTI', 'mbti_144')->assertOk();
+        $proof = ['X-Resume-Token' => $first->json('resume_token')];
+        $second = $this->startAttempt($anon, 'MBTI', 'mbti_144', $proof, 'en')->assertOk();
+        $this->assertNotSame($first->json('attempt_id'), $second->json('attempt_id'));
+        $this->startAttempt($anon, 'MBTI', 'mbti_144', $proof)->assertOk()
+            ->assertJsonPath('attempt_id', $first->json('attempt_id'));
+        $this->assertDatabaseCount('attempt_drafts', 2);
     }
 
     public function test_mbti_start_reuses_in_progress_attempt_and_draft_with_resume_token_proof(): void

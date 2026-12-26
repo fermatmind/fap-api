@@ -112,6 +112,7 @@ class AttemptSubmitTxService
                 throw new ApiProblemException(404, 'RESOURCE_NOT_FOUND', 'attempt not found.');
             }
 
+            $release = app(AttemptReleaseService::class)->pinned($locked);
             $existingDigest = trim((string) ($locked->answers_digest ?? ''));
             if ($locked->submitted_at && $existingDigest !== '') {
                 if ($existingDigest === $answersDigest) {
@@ -195,6 +196,9 @@ class AttemptSubmitTxService
                 $attemptFill['scale_uid'] = $scaleUid;
             }
             $locked->fill($attemptFill);
+            if ($release !== null) {
+                app(AttemptReleaseService::class)->pinned($locked);
+            }
 
             if ($scaleCode === 'BIG5_OCEAN') {
                 $snapshot = $locked->calculation_snapshot_json;

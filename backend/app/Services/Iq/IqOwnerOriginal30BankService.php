@@ -7,11 +7,14 @@ namespace App\Services\Iq;
 use App\DTO\Attempts\SubmitAttemptDTO;
 use App\Exceptions\Api\ApiProblemException;
 use App\Models\Attempt;
+use App\Services\Attempts\AttemptReleaseService;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\File;
 
 final class IqOwnerOriginal30BankService
 {
+    public const MIXED52_SCORING_VERSION = 'iq_mixed_52_runtime_scoring_v1';
+
     public const SCALE_CODE = 'IQ_INTELLIGENCE_QUOTIENT';
 
     public const LEGACY_SCALE_CODE = 'IQ_RAVEN';
@@ -141,6 +144,31 @@ final class IqOwnerOriginal30BankService
             throw new ApiProblemException(500, 'IQ_OWNER_BANK_INVALID', 'owner IQ bank item is invalid.');
         }
 
+        $version = app(AttemptReleaseService::class)->pinned($attempt);
+        $public = $this->publicItem($item, $this->publicRequestOrigin(), (string) $attempt->id, $locale);
+        if ($version !== null) {
+            $locale = (string) $attempt->locale;
+            $release = data_get($attempt->answers_summary_json, 'assessment_release.id');
+            if ($request && ($request->query('locale', $locale) !== $locale || $request->query('release', $release) !== $release)) {
+                throw new ApiProblemException(409, 'ASSESSMENT_RELEASE_MISMATCH', 'Restore the original assessment.');
+            }
+            $copy = $version['items'][$index] ?? [];
+            if (($copy['question_id'] ?? null) !== $public['question_id'] || empty($copy['title'])
+                || array_column($copy['options'] ?? [], 'code') !== array_column($public['options'], 'code')) {
+                throw new ApiProblemException(409, 'ASSESSMENT_RELEASE_UNAVAILABLE', 'Question revision unavailable.');
+            }
+            $public['title'] = $copy['title'];
+            $public['stem']['accessibility_label'] = $copy['stem']['accessibility_label'] ?? '';
+            foreach ($public['options'] as $key => $option) {
+                $label = $copy['options'][$key]['label'] ?? '';
+                if (! is_string($label) || trim($label) === '') {
+                    throw new ApiProblemException(409, 'ASSESSMENT_RELEASE_UNAVAILABLE', 'Option revision unavailable.');
+                }
+                $public['options'][$key]['label'] = $label;
+                $public['options'][$key]['accessibility_label'] = $label;
+            }
+        }
+
         return [
             'ok' => true,
             'schema_version' => 'fm.iq.question_delivery.v1',
@@ -163,7 +191,7 @@ final class IqOwnerOriginal30BankService
             ],
             'questions' => [
                 'schema_version' => 'fm.iq.owner_image_bank.items.public.v1',
-                'items' => [$this->publicItem($item, $this->publicRequestOrigin(), (string) $attempt->id, $locale)],
+                'items' => [$public],
             ],
             'meta' => [
                 'source' => 'attempt_bound_owner_bank',
@@ -185,7 +213,7 @@ final class IqOwnerOriginal30BankService
         $scoringSpec = $this->readJson('scoring_spec.json');
         $answerKeyDoc = $this->readJson('answer_key.json');
         $version = match ($this->formCode) {
-            self::MIXED52_FORM_CODE => 'iq_mixed_52_runtime_scoring_v1',
+            self::MIXED52_FORM_CODE => self::MIXED52_SCORING_VERSION,
             self::MERGED_FORM_CODE => 'iq_merged_40_runtime_scoring_v1',
             default => 'iq_owner_original_30_runtime_scoring_v1',
         };

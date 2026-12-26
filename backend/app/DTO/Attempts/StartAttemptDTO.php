@@ -23,6 +23,7 @@ final class StartAttemptDTO
         public readonly ?string $consentVersion,
         public readonly ?string $consentHash,
         public readonly ?string $consentLocale,
+        public readonly ?string $release = null,
     ) {}
 
     /**
@@ -55,6 +56,7 @@ final class StartAttemptDTO
             consentAccepted: array_key_exists('accepted', $consent) ? (bool) $consent['accepted'] : null,
             consentVersion: self::nullableString($consent['version'] ?? null),
             consentHash: self::nullableString($consent['hash'] ?? null),
+            release: self::nullableString($payload['release'] ?? null),
             consentLocale: self::nullableString($consent['locale'] ?? null),
         );
     }

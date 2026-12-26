@@ -7,6 +7,7 @@ namespace App\Http\Controllers\API\V0_3;
 use App\Exceptions\Api\ApiProblemException;
 use App\Http\Controllers\Controller;
 use App\Models\Attempt;
+use App\Services\Attempts\AttemptReleaseService;
 use App\Services\Attempts\AttemptSubmitService;
 use App\Services\Iq\IqOwnerOriginal30BankService;
 use App\Support\OrgContext;
@@ -38,6 +39,27 @@ final class AttemptQuestionDeliveryController extends Controller
 
         if (! $attempt instanceof Attempt) {
             throw new ApiProblemException(404, 'RESOURCE_NOT_FOUND', 'attempt not found.');
+        }
+
+        if ($attempt->scale_code === 'MBTI' && ($version = app(AttemptReleaseService::class)->pinned($attempt)) !== null) {
+            $release = data_get($attempt->answers_summary_json, 'assessment_release.id');
+            if ($request->query('locale', $attempt->locale) !== $attempt->locale || $request->query('release', $release) !== $release) {
+                throw new ApiProblemException(409, 'ASSESSMENT_RELEASE_MISMATCH', 'Restore the original assessment.');
+            }
+            $items = array_map(static fn (array $item) => [
+                'question_id' => $item['question_id'],
+                'title' => $item['title'],
+                'options' => array_map(static fn (array $option) => [
+                    'code' => $option['code'],
+                    'label' => $option['label'],
+                ], $item['options']),
+            ], $version['items']);
+
+            return response()->json([
+                'ok' => true, 'attempt_id' => $attemptId, 'locale' => $attempt->locale,
+                'release' => $release, 'form_code' => $version['binding']['form_code'],
+                'question_count' => count($items), 'questions' => ['items' => $items],
+            ])->header('Cache-Control', 'private, no-store');
         }
 
         $bank = $this->ownerBank->forAttempt($attempt);

@@ -84,6 +84,8 @@ class AttemptProgressService
             ];
         }
 
+        app(AttemptReleaseService::class)->pinned($attempt);
+
         $seq = (int) ($payload['seq'] ?? 0);
         $lastSeq = (int) ($draft['last_seq'] ?? 0);
         if ($seq < $lastSeq) {
@@ -184,6 +186,8 @@ class AttemptProgressService
                 'message' => 'draft not found.',
             ];
         }
+
+        app(AttemptReleaseService::class)->pinned($attempt);
 
         return [
             'ok' => true,
