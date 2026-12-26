@@ -32,7 +32,7 @@ final class LocalizedOrderTest extends TestCase
             $this->assertSame($existing['order_no'], $create($id, $id)['order_no']);
         }
         $count = DB::table('orders')->count();
-        foreach (['es', 'es-MX', 'pt_BR', 'fr', 'de', 'ja', 'ko', 'it', 'nl', 'pl', 'tr', 'id'] as $locale) {
+        foreach (['es', 'es-MX', 'pt_BR', 'fr', 'de', 'ja', 'ko', 'it', 'nl', 'pl', 'tr', 'id', 'ar', 'fa', 'ur', 'hi', 'bn', 'mr', 'ta', 'ru', 'vi', 'th', 'tl', 'fil-PH', 'tl_PH'] as $locale) {
             $id = (string) Str::uuid();
             $this->insertAttempt($id, 'owner', $locale);
             foreach ([null, $id] as $key) {

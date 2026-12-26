@@ -157,7 +157,7 @@ class OrderManager
                     ->whereIn('scale_code', [...array_keys(MainstreamReportPurchase::COUNTS), 'RIASEC', CareerAssessmentPurchase::SCALE])
                     ->value('locale');
                 $language = strtolower(explode('-', str_replace('_', '-', trim((string) $locale)))[0]);
-                if (in_array($language, LocalizedForm::LOCALES, true)) {
+                if ($language === 'fil' || in_array($language, LocalizedForm::LOCALES, true)) {
                     throw new ApiProblemException(403, 'REPORT_PURCHASE_UNAVAILABLE', 'Report purchase unavailable.');
                 }
             }
