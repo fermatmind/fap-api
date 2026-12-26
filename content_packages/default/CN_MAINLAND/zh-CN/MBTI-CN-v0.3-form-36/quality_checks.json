@@ -1,0 +1,41 @@
+{
+  "version": "2026.12.mbti_36",
+  "checks": [
+    {
+      "id": "min_answers",
+      "type": "min_answer_count",
+      "params": {
+        "min": 36
+      }
+    },
+    {
+      "id": "max_same_option",
+      "type": "max_same_option_ratio",
+      "params": {
+        "max_ratio": 0.85
+      }
+    }
+  ],
+  "grade_rules": {
+    "default": "A",
+    "downgrade": [
+      {
+        "grade": "C",
+        "if": {
+          "any_failed": [
+            "min_answers"
+          ]
+        }
+      },
+      {
+        "grade": "B",
+        "if": {
+          "any_failed": [
+            "max_same_option"
+          ]
+        }
+      }
+    ]
+  },
+  "schema": "fap.report.rules.v1"
+}

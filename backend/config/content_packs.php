@@ -92,6 +92,17 @@ return [
                     'estimated_minutes' => 15,
                 ],
             ],
+            'mbti_36' => [
+                // Resolve by explicit code only until the localized public entries switch.
+                'accepts_new_attempts' => false,
+                'dir_version' => 'MBTI-CN-v0.3-form-36',
+                'question_count' => 36,
+                'aliases' => ['36', 'standard_36'],
+                'public' => [
+                    'label' => ['zh' => '36题快速版', 'en' => '36-question quick version'],
+                    'short_label' => ['zh' => '36题', 'en' => '36 questions'],
+                ],
+            ],
             'mbti_93' => [
                 'dir_version' => 'MBTI-CN-v0.3-form-93',
                 'question_count' => 93,

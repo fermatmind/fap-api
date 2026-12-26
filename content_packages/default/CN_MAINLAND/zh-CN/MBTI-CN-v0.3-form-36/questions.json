@@ -1,0 +1,1553 @@
+{
+  "schema": "fap.questions.v1",
+  "items": [
+    {
+      "question_id": "MBTI-001",
+      "order": 1,
+      "dimension": "EI",
+      "text": "你经常结交新朋友。",
+      "key_pole": "E",
+      "direction": 1,
+      "code": "Q1",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-079",
+      "order": 2,
+      "dimension": "SN",
+      "text": "面对一个新点子，你首先会想到它在现实中如何落地执行。",
+      "key_pole": "S",
+      "direction": -1,
+      "code": "Q79",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-093",
+      "order": 3,
+      "dimension": "TF",
+      "text": "当需要给出负面反馈时，你会尽量说得委婉以免伤害对方感受。",
+      "key_pole": "F",
+      "direction": -1,
+      "code": "Q93",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-113",
+      "order": 4,
+      "dimension": "JP",
+      "text": "你更喜欢灵活开放的行程，而不是精确到小时的时间表。",
+      "key_pole": "P",
+      "direction": -1,
+      "code": "Q113",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-005",
+      "order": 5,
+      "dimension": "AT",
+      "text": "你通常能够保持冷静，即使在很大的压力下也是如此。",
+      "key_pole": "A",
+      "direction": 1,
+      "code": "Q5",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-083",
+      "order": 6,
+      "dimension": "SN",
+      "text": "看到一件普通的物品时，你很容易联想到各种不同的用途或比喻。",
+      "key_pole": "N",
+      "direction": 1,
+      "code": "Q83",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-021",
+      "order": 7,
+      "dimension": "EI",
+      "text": "你更喜欢独自进行的爱好或活动，而不是集体的。",
+      "key_pole": "I",
+      "direction": -1,
+      "code": "Q21",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-112",
+      "order": 8,
+      "dimension": "JP",
+      "text": "面对一个大型任务，你会先把步骤拆分写下来再开始做。",
+      "key_pole": "J",
+      "direction": 1,
+      "code": "Q112",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-095",
+      "order": 9,
+      "dimension": "TF",
+      "text": "朋友向你倾诉时，你通常会先帮他分析问题，而不是单纯陪伴。",
+      "key_pole": "T",
+      "direction": 1,
+      "code": "Q95",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-128",
+      "order": 10,
+      "dimension": "AT",
+      "text": "一旦犯错，你会在脑海里反复回放当时的情景。",
+      "key_pole": "T",
+      "direction": -1,
+      "code": "Q128",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-008",
+      "order": 11,
+      "dimension": "TF",
+      "text": "与数字或数据相比，人们的故事和情感对你来说更有说服力。",
+      "key_pole": "F",
+      "direction": -1,
+      "code": "Q8",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-114",
+      "order": 12,
+      "dimension": "JP",
+      "text": "你常常一边做事一边根据感觉调整优先级，而不是严格按原计划执行。",
+      "key_pole": "P",
+      "direction": -1,
+      "code": "Q114",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-062",
+      "order": 13,
+      "dimension": "EI",
+      "text": "长时间独处后，你会明显感到精力下降。",
+      "key_pole": "E",
+      "direction": 1,
+      "code": "Q62",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-087",
+      "order": 14,
+      "dimension": "SN",
+      "text": "当别人只给一个大概方向时，你会要求更多细节再开始行动。",
+      "key_pole": "S",
+      "direction": -1,
+      "code": "Q87",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-133",
+      "order": 15,
+      "dimension": "AT",
+      "text": "遇到困难任务时，你通常相信“总能想出办法解决”。",
+      "key_pole": "A",
+      "direction": 1,
+      "code": "Q133",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-009",
+      "order": 16,
+      "dimension": "JP",
+      "text": "你喜欢使用日程表和清单等整理工具。",
+      "key_pole": "J",
+      "direction": 1,
+      "code": "Q9",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-088",
+      "order": 17,
+      "dimension": "SN",
+      "text": "你喜欢和人一起讨论各种假设情境和可能性。",
+      "key_pole": "N",
+      "direction": 1,
+      "code": "Q88",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-105",
+      "order": 18,
+      "dimension": "TF",
+      "text": "你宁愿牺牲一点效率，也希望团队氛围保持和谐。",
+      "key_pole": "F",
+      "direction": -1,
+      "code": "Q105",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-020",
+      "order": 19,
+      "dimension": "AT",
+      "text": "你容易担心事情会变得更糟。",
+      "key_pole": "T",
+      "direction": -1,
+      "code": "Q20",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-066",
+      "order": 20,
+      "dimension": "EI",
+      "text": "在陌生环境中，你更愿意先观察一会儿再开口说话。",
+      "key_pole": "I",
+      "direction": -1,
+      "code": "Q66",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-035",
+      "order": 21,
+      "dimension": "AT",
+      "text": "你很少会对自己所做的决定产生怀疑。",
+      "key_pole": "A",
+      "direction": 1,
+      "code": "Q35",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-073",
+      "order": 22,
+      "dimension": "EI",
+      "text": "你在大型活动中经常感到被人群包围得有些疲惫。",
+      "key_pole": "I",
+      "direction": -1,
+      "code": "Q73",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-013",
+      "order": 23,
+      "dimension": "TF",
+      "text": "在决定行动方案时，你更看重事实，而不是人们的感受。",
+      "key_pole": "T",
+      "direction": 1,
+      "code": "Q13",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-125",
+      "order": 24,
+      "dimension": "JP",
+      "text": "完成工作后，你会系统地整理文件和记录，方便以后查找。",
+      "key_pole": "J",
+      "direction": 1,
+      "code": "Q125",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-090",
+      "order": 25,
+      "dimension": "SN",
+      "text": "看电影时，你更关注故事想表达的主题，而不是场景是否真实。",
+      "key_pole": "N",
+      "direction": 1,
+      "code": "Q90",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-129",
+      "order": 26,
+      "dimension": "AT",
+      "text": "收到表扬时，你会怀疑对方是不是夸大其词。",
+      "key_pole": "T",
+      "direction": -1,
+      "code": "Q129",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-091",
+      "order": 27,
+      "dimension": "SN",
+      "text": "对你来说，你更信任亲眼看到、亲手摸到的东西，而不是抽象的理论。",
+      "key_pole": "S",
+      "direction": -1,
+      "code": "Q91",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-064",
+      "order": 28,
+      "dimension": "EI",
+      "text": "遇到好消息时，你会忍不住立刻分享给很多人。",
+      "key_pole": "E",
+      "direction": 1,
+      "code": "Q64",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-014",
+      "order": 29,
+      "dimension": "JP",
+      "text": "你经常让一天自然而然地展开，完全没有任何计划。",
+      "key_pole": "P",
+      "direction": -1,
+      "code": "Q14",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-048",
+      "order": 30,
+      "dimension": "TF",
+      "text": "在做决定时，你更关注受影响者的感受，而不是最合乎逻辑或最高效的做法。",
+      "key_pole": "F",
+      "direction": -1,
+      "code": "Q48",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-138",
+      "order": 31,
+      "dimension": "AT",
+      "text": "在众人面前出糗后，你会想着“下次表现好一点就好了”，而不是一直后悔。",
+      "key_pole": "A",
+      "direction": 1,
+      "code": "Q138",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-107",
+      "order": 32,
+      "dimension": "TF",
+      "text": "和别人争论时，你更在意逻辑是否严谨，而不是语气是否好听。",
+      "key_pole": "T",
+      "direction": 1,
+      "code": "Q107",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-085",
+      "order": 33,
+      "dimension": "SN",
+      "text": "相比长远的蓝图，你更在意今天具体要完成什么。",
+      "key_pole": "S",
+      "direction": -1,
+      "code": "Q85",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-016",
+      "order": 34,
+      "dimension": "EI",
+      "text": "你喜欢参与团队合作的活动。",
+      "key_pole": "E",
+      "direction": 1,
+      "code": "Q16",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-121",
+      "order": 35,
+      "dimension": "JP",
+      "text": "你会定期回顾目标和进度，确保自己走在既定方向上。",
+      "key_pole": "J",
+      "direction": 1,
+      "code": "Q121",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    },
+    {
+      "question_id": "MBTI-136",
+      "order": 36,
+      "dimension": "AT",
+      "text": "遇到压力时，你往往会先自责，而不是责怪环境或他人。",
+      "key_pole": "T",
+      "direction": -1,
+      "code": "Q136",
+      "ver": "2025",
+      "version": "v2025",
+      "irt": {
+        "a": 1.0,
+        "b": 0.0
+      },
+      "is_active": true,
+      "options": [
+        {
+          "code": "A",
+          "text": "非常认同",
+          "score": 2
+        },
+        {
+          "code": "B",
+          "text": "认同",
+          "score": 1
+        },
+        {
+          "code": "C",
+          "text": "不确定",
+          "score": 0
+        },
+        {
+          "code": "D",
+          "text": "不认同",
+          "score": -1
+        },
+        {
+          "code": "E",
+          "text": "非常不认同",
+          "score": -2
+        }
+      ]
+    }
+  ]
+}

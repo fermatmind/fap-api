@@ -17,6 +17,6 @@ final class MbtiLandingAttribution
 
     public static function form(mixed $value): ?string
     {
-        return in_array($value, ['mbti_93', 'mbti_144'], true) ? $value : null;
+        return in_array($value, ['mbti_36', 'mbti_93', 'mbti_144'], true) ? $value : null;
     }
 }

@@ -195,6 +195,9 @@ class AssessmentEngine
         }
 
         try {
+            if ($scaleCode === 'MBTI' && $dirVersion === 'MBTI-CN-v0.3-form-36') {
+                MbtiFormCatalog::validateQuickAnswers($questions['items'] ?? [], $answers, $scoringSpec);
+            }
             $result = $driver->score($answers, $scoringSpec, $ctxMerged);
         } catch (\Throwable $e) {
             if ($e instanceof \InvalidArgumentException) {

@@ -18,6 +18,30 @@ final class MbtiFormCatalog
      */
     private array $resolved = [];
 
+    // The generic driver otherwise skips unknown items and normalizes partial axes.
+    public static function validateQuickAnswers(array $items, array $answers, array $spec): void
+    {
+        $remaining = array_fill_keys(array_column($items, 'question_id'), true);
+        $counts = array_count_values(array_column($items, 'dimension'));
+        if (count($items) !== 36 || count($remaining) !== 36
+            || $counts != ['EI' => 7, 'SN' => 7, 'TF' => 7, 'JP' => 7, 'AT' => 8]
+            || $counts != ($spec['axis_counts'] ?? [])
+            || ($spec['engine_version'] ?? '') !== self::KEY_POLE_ENGINE_VERSION) {
+            throw new \RuntimeException('Invalid MBTI quick form pack.');
+        }
+        foreach ($answers as $answer) {
+            $id = $answer['question_id'] ?? '';
+            $code = strtoupper(trim((string) ($answer['code'] ?? $answer['option_code'] ?? '')));
+            if (! isset($remaining[$id]) || ! isset($spec['score_map'][$code])) {
+                throw new \InvalidArgumentException('Invalid or duplicate quick form response.');
+            }
+            unset($remaining[$id]);
+        }
+        if ($remaining !== []) {
+            throw new \InvalidArgumentException('Complete all 36 questions.');
+        }
+    }
+
     public function __construct(
         private readonly ContentPacksIndex $packsIndex,
     ) {}

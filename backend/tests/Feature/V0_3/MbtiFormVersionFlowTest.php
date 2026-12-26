@@ -9,6 +9,8 @@ use App\Models\Result;
 use App\Services\Assessment\AssessmentEngine;
 use App\Services\Assessment\Drivers\MbtiDriver;
 use App\Services\Mbti\MbtiFormCatalog;
+use App\Services\Psychometrics\MbtiQualityEvaluator;
+use App\Services\Report\ReportComposer;
 use Database\Seeders\ScaleRegistrySeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\DB;
@@ -130,6 +132,8 @@ final class MbtiFormVersionFlowTest extends TestCase
     public static function formLocales(): array
     {
         return [
+            '36 zh-CN' => ['mbti_36', 'zh-CN', 36, [57, 57, 43, 57, 50], [43, 43, 57, 43, 50]],
+            '36 en' => ['mbti_36', 'en', 36, [57, 57, 43, 57, 50], [43, 43, 57, 43, 50]],
             '93 zh-CN' => ['mbti_93', 'zh-CN', 93, [56, 47, 53, 53, 45], [44, 53, 47, 47, 55]],
             '93 en' => ['mbti_93', 'en', 93, [56, 47, 53, 53, 45], [44, 53, 47, 47, 55]],
             '144 zh-CN' => ['mbti_144', 'zh-CN', 144, [55, 46, 52, 55, 45], [45, 54, 48, 45, 55]],
@@ -156,8 +160,8 @@ final class MbtiFormVersionFlowTest extends TestCase
         $publicItems = $response->json('questions.items');
         $this->assertCount($count, $publicItems);
         $subjects = [
-            'left' => ['ENTJ-T', $leftScores, 0],
-            'right' => ['ISFP-A', $rightScores, 4],
+            'left' => [$count === 36 ? 'ESFJ-A' : 'ENTJ-T', $leftScores, 0],
+            'right' => [$count === 36 ? 'INTP-A' : 'ISFP-A', $rightScores, 4],
             'neutral' => ['ESTJ-A', [50, 50, 50, 50, 50], 2],
             'INFP' => ['INFP-A', [0, 0, 0, 0, 100], ['EI' => 'I', 'SN' => 'N', 'TF' => 'F', 'JP' => 'P', 'AT' => 'A']],
             'ENTJ' => ['ENTJ-A', [100, 0, 100, 100, 100], ['EI' => 'E', 'SN' => 'N', 'TF' => 'T', 'JP' => 'J', 'AT' => 'A']],
@@ -187,7 +191,22 @@ final class MbtiFormVersionFlowTest extends TestCase
             $this->assertSame(array_combine(['EI', 'SN', 'TF', 'JP', 'AT'], $scores), $scored['result']->axisScoresJson['scores_pct'], $scenario);
             $this->assertSame('generic_scoring', $scored['driver_type']);
 
-            if ($scenario === 'left') {
+            if ($count === 36 && $scenario === 'neutral') {
+                $quality = app(MbtiQualityEvaluator::class)->evaluate(
+                    'CN_MAINLAND', $locale, $form['content_package_version'], $form['dir_version'], $answers
+                );
+                $this->assertSame('B', $quality['grade'] ?? null);
+                $this->assertCount(2, $quality['checks']);
+                $incomplete = array_slice($answers, 1);
+                foreach ([$incomplete, [...$incomplete, $answers[1]], [...$answers, $answers[0]]] as $bad) {
+                    $this->assertSame('SCORING_INPUT_INVALID', $engine->score($attempt, $bad)['error']);
+                }
+                $answers[0]['code'] = 'B';
+                $near = $engine->score($attempt, $answers);
+                $this->assertSame(54, $near['result']->axisScoresJson['scores_pct']['EI']);
+            }
+
+            if ($scenario === 'left' && $count !== 36) {
                 $legacy = $mbtiDriver->score($answers, $oldSpec, ['questions' => $questions]);
                 $this->assertSame('ENTJ-A', $legacy->typeCode);
                 $this->assertSame('mbti-legacy-v1', $legacy->axisScoresJson['engine_version']);
@@ -195,7 +214,13 @@ final class MbtiFormVersionFlowTest extends TestCase
         }
     }
 
-    public function test_mbti_submit_scores_against_93_source(): void
+    public static function reportForms(): array
+    {
+        return [[93], [36], [144]];
+    }
+
+    #[DataProvider('reportForms')]
+    public function test_mbti_submit_scores_against_selected_source(int $size): void
     {
         $this->seedScales();
 
@@ -207,7 +232,7 @@ final class MbtiFormVersionFlowTest extends TestCase
         ])->postJson('/api/v0.3/attempts/start', [
             'scale_code' => 'MBTI',
             'anon_id' => $anonId,
-            'form_code' => 'mbti_93',
+            'form_code' => "mbti_{$size}",
             'meta' => [
                 'entry_surface' => 'mbti_test_landing',
                 'landing_path' => '/zh/tests/mbti-personality-test-16-personality-types',
@@ -221,7 +246,8 @@ final class MbtiFormVersionFlowTest extends TestCase
         $this->assertNotNull($startMeta);
         $this->assertArrayNotHasKey('landing_path', json_decode((string) $startMeta, true));
 
-        $doc = json_decode((string) File::get(base_path('../content_packages/default/CN_MAINLAND/zh-CN/MBTI-CN-v0.3-form-93/questions.json')), true);
+        $version = $size === 144 ? 'v0.3' : "v0.3-form-{$size}";
+        $doc = json_decode((string) File::get(base_path("../content_packages/default/CN_MAINLAND/zh-CN/MBTI-CN-{$version}/questions.json")), true);
         $items = is_array($doc['items'] ?? null) ? $doc['items'] : [];
 
         $answers = [];
@@ -257,14 +283,30 @@ final class MbtiFormVersionFlowTest extends TestCase
         $this->assertIsString((string) $submit->json('result.type_code'));
 
         $attempt = Attempt::query()->findOrFail($attemptId);
-        $this->assertSame('MBTI-CN-v0.3-form-93', (string) $attempt->dir_version);
-        $this->assertSame('mbti_93', data_get($attempt->answers_summary_json, 'meta.form_code'));
+        $this->assertSame("MBTI-CN-{$version}", (string) $attempt->dir_version);
+        $this->assertSame("mbti_{$size}", data_get($attempt->answers_summary_json, 'meta.form_code'));
 
         $result = Result::query()->where('attempt_id', $attemptId)->first();
         $this->assertNotNull($result);
-        $this->assertSame('MBTI-CN-v0.3-form-93', (string) ($result->dir_version ?? ''));
-        $this->assertSame('v0.3-form-93', (string) ($result->content_package_version ?? ''));
-        $this->assertSame('2026.12.mbti_93', (string) ($result->scoring_spec_version ?? ''));
+        $this->assertSame("MBTI-CN-{$version}", (string) ($result->dir_version ?? ''));
+        $this->assertSame($version, (string) ($result->content_package_version ?? ''));
+        $this->assertSame("2026.12.mbti_{$size}", (string) ($result->scoring_spec_version ?? ''));
+
+        $report = $this->withHeaders([
+            'X-Anon-Id' => $anonId,
+            'Authorization' => 'Bearer '.$anonToken,
+        ])->getJson("/api/v0.3/attempts/{$attemptId}/report");
+        $report->assertOk();
+        $report->assertJsonPath('locked', false)->assertJsonPath('variant', 'full')
+            ->assertJsonPath('paywall_suppressed', true)->assertJsonPath('offers', []);
+        $composed = app(ReportComposer::class)->compose($attempt, [], $result);
+        $this->assertTrue($composed['ok']);
+        $report->assertJsonPath('mbti_form_v1.form_code', "mbti_{$size}")
+            ->assertJsonPath('mbti_form_v1.question_count', $size);
+        $this->assertEqualsCanonicalizing(['traits', 'career', 'growth', 'relationships'], array_keys($composed['report']['sections']));
+        foreach ($composed['report']['sections'] as $section) {
+            $this->assertNotEmpty($section);
+        }
 
         $submitEvent = DB::table('events')
             ->where('event_code', 'test_submit')
@@ -272,6 +314,6 @@ final class MbtiFormVersionFlowTest extends TestCase
             ->latest('created_at')
             ->first();
         $this->assertNotNull($submitEvent);
-        $this->assertSame('mbti_93', (string) data_get(json_decode((string) ($submitEvent->meta_json ?? '{}'), true), 'form_code'));
+        $this->assertSame("mbti_{$size}", (string) data_get(json_decode((string) ($submitEvent->meta_json ?? '{}'), true), 'form_code'));
     }
 }
